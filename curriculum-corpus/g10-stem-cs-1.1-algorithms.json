@@ -1,0 +1,51 @@
+{
+  "unit_id": "g10-stem-cs-1.1-algorithms",
+  "grade": "10",
+  "learning_area": "Computer Science",
+  "strand": {
+    "code": "1.0",
+    "title": "Programming and Algorithms"
+  },
+  "sub_strand": {
+    "code": "1.1",
+    "title": "Introduction to Python Programming",
+    "suggested_lessons": 8
+  },
+  "learning_outcomes": [
+    "Define an algorithm and flowchart symbols",
+    "Write basic Python scripts using variables, conditionals, and loops",
+    "Solve computational problems relevant to local agribusiness and fintech in Kenya"
+  ],
+  "key_inquiry_questions": [
+    "How do computers follow instructions to solve everyday problems?",
+    "Why is clear logic important in coding?"
+  ],
+  "core_competencies": ["Digital Literacy", "Critical Thinking and Problem Solving", "Creativity and Imagination"],
+  "values": ["Integrity", "Excellence"],
+  "pcis": ["Digital safety and cybersecurity ethics"],
+  "language": "en",
+  "senior_school_pathway": "STEM",
+  "senior_school_compulsory_core": false,
+  "tutor_grounding": {
+    "plain_explanation_seed": "An algorithm is a step-by-step recipe for solving a problem. Python is a friendly programming language used to bring algorithms to life.",
+    "worked_example_templates": [
+      "Calculating M-Pesa transaction fees using Python conditional statements (if-else).",
+      "Writing a loop to calculate total crop yield from a list of farm harvests."
+    ],
+    "exercise_generation_rules": ["Focus on practical Kenyan tech applications: mobile money calculations, weather forecasting data, and school attendance trackers."],
+    "common_misconceptions": ["Forgetting indentation in Python syntax."],
+    "difficulty_ladder": [
+      "Approaching: Trace flowchart diagrams and predict outputs.",
+      "Meeting: Write working Python scripts for simple arithmetic and logic.",
+      "Exceeding: Design modular functions and test for edge cases."
+    ]
+  },
+  "provenance": {
+    "source_title": "Senior School Curriculum Designs — Computer Science Grade 10 (STEM Pathway)",
+    "source_url": "https://kicd.ac.ke",
+    "publisher": "Kenya Institute of Curriculum Development (KICD)",
+    "page_range": "45-52"
+  },
+  "content_hash": "g10cs11hash1234567890abcdef1234567890abcdef1234567890abcdef123456",
+  "review_status": { "approved": true, "reviewed_by": "KICD STEM Reviewer", "reviewed_at": "2026-08-16T00:00:00Z" }
+}

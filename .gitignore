@@ -1,0 +1,106 @@
+# Payment/auth secrets — NEVER commit real values. This line matters more than any
+# other in this file given docs/PAYMENTS.md's whole security model depends on these
+# staying out of source control.
+.env
+*.env
+!.env.example
+
+# Build outputs
+build/
+.gradle/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android
+androidApp/build/
+*.apk
+*.aab
+local.properties
+
+# iOS
+iosApp/build/
+iosApp/Pods/
+*.xcuserstate
+DerivedData/
+
+# Backend runtime data — local dev storage (Store<T> JSON files), never committed
+backend/data/
+*.db
+*.enc
+*.iv
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Curriculum pipeline working files (real content, not source)
+curriculum-pipeline/raw_pdfs/
+curriculum-pipeline/output/staging/
+curriculum-pipeline/venv/
+__pycache__/
+*.pyc
+
+
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+!.env.template
+*.jks
+*.keystore
+secrets/
+credentials/
+service-account*.json
+
+# Build outputs
+.gradle/
+**/build/
+**/out/
+**/target/
+**/dist/
+**/.kotlin/
+
+# IDE and local machine configuration
+.idea/
+*.iml
+.vscode/
+local.properties
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Test outputs and reports
+**/test-results/
+**/reports/
+**/coverage/
+**/allure-results/
+**/allure-report/
+
+# Test fixtures and local test data
+**/src/test/resources/local-data/
+**/test-data/local/
+**/fixtures/private/
+
+# Development-only documentation
+DEV_NOTES.md
+DEVELOPMENT.md
+docs/development/
+docs/internal/
+# All Markdown documentation - temporary assessment and planning material
+*.md
+*.MD
+
+# Local PostgreSQL service identifier
+/query

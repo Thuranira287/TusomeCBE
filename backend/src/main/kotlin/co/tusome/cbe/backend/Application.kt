@@ -1,0 +1,1193 @@
+package co.tusome.cbe.backend
+
+import co.tusome.cbe.backend.db.*
+import co.tusome.cbe.backend.logic.*
+import co.tusome.cbe.backend.logic.llm.LlmClient
+import co.tusome.cbe.backend.logic.llm.OpenAiChatClient
+import co.tusome.cbe.backend.storage.Store
+import co.tusome.cbe.data.remote.*
+import co.tusome.cbe.domain.model.DifficultyBand
+import io.ktor.http.*
+import io.ktor.serialization.kotlinx.json.*
+import io.ktor.server.application.*
+import io.ktor.server.engine.*
+import io.ktor.server.netty.*
+import io.ktor.server.plugins.callloging.*
+import io.ktor.server.plugins.contentnegotiation.*
+import io.ktor.server.plugins.cors.routing.*
+import io.ktor.server.plugins.origin
+import io.ktor.server.plugins.statuspages.*
+import io.ktor.server.request.*
+import io.ktor.server.response.*
+import io.ktor.server.routing.*
+import kotlinx.serialization.json.Json
+import java.io.File
+import java.util.UUID
+
+private const val SUBSCRIPTION_PERIOD_MILLIS = 30L * 24 * 60 * 60 * 1000
+
+fun main() {
+    val port = System.getenv("PORT")?.toIntOrNull() ?: 8080
+    val corpusDir = File(System.getenv("CURRICULUM_CORPUS_DIR") ?: "./curriculum-corpus")
+
+    embeddedServer(Netty, port = port, module = { module(corpusDir, port) }).start(wait = true)
+}
+
+fun Application.module(corpusDir: File, port: Int) {
+    DatabaseFactory.init()
+    install(ContentNegotiation) { json(Json { ignoreUnknownKeys = true; isLenient = true }) }
+    install(CallLogging)
+    install(CORS) {
+        // Browser access is opt-in. Native Android/iOS clients do not rely on CORS.
+        // Configure exact origins (including scheme and port) in CORS_ALLOWED_ORIGINS.
+        val allowedOrigins = System.getenv("CORS_ALLOWED_ORIGINS")
+            ?.split(',')
+            ?.map(String::trim)
+            ?.filter(String::isNotEmpty)
+            ?.toSet()
+            .orEmpty()
+        allowOrigins { origin -> origin in allowedOrigins }
+        allowHeader(HttpHeaders.ContentType)
+        allowHeader(HttpHeaders.Authorization)
+        allowMethod(HttpMethod.Get); allowMethod(HttpMethod.Post); allowMethod(HttpMethod.Delete)
+    }
+    install(StatusPages) {
+        exception<IllegalArgumentException> { call, cause ->
+            call.respond(HttpStatusCode.BadRequest, mapOf("error" to (cause.message ?: "invalid request")))
+        }
+        exception<Throwable> { call, cause ->
+            this@module.log.error("Unhandled error", cause)
+            call.respond(HttpStatusCode.InternalServerError, mapOf("error" to "internal error"))
+        }
+    }
+
+    val corpus = CorpusRepository(corpusDir)
+
+    val users = PgUserStore()
+    val sessions = PgSessionStore()
+    val auth = AuthService(users, sessions)
+    auth.ensureAdminBootstrap(System.getenv("ADMIN_BOOTSTRAP_EMAIL"), System.getenv("ADMIN_BOOTSTRAP_PASSWORD"))
+
+    val rateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 5 * 60 * 1000)
+    val profileCreationRateLimiter = RateLimiter(maxAttempts = 60, windowMillis = 10 * 60 * 1000)
+
+    val gamStore = PgGamificationStore()
+    val gamification = GamificationEngine(gamStore)
+
+    val profiles = PgLearnerProfileStore()
+    val threads = PgThreadStore()
+    val messages = PgMessageStore()
+    val messageAuthors = PgMessageAuthorStore()
+    val exams = PgExamStore()
+    val guardianLinks = PgGuardianLinkStore()
+    val examResults = PgExamResultStore()
+    val passwordResets = PgPasswordResetStore()
+    val syncedEvents = PgSyncedEventsStore()
+    val assignments = PgTeacherAssignmentStore()
+    val auditLogs = PgAuditLogStore()
+    val tutorFeedback = PgTutorFeedbackStore()
+
+    val studentPriceKes = System.getenv("STUDENT_MONTHLY_PRICE_KES")?.toIntOrNull()
+        ?: co.tusome.cbe.domain.model.DefaultPricing.STUDENT_MONTHLY_KES
+    val teacherPriceKes = System.getenv("TEACHER_MONTHLY_PRICE_KES")?.toIntOrNull()
+        ?: co.tusome.cbe.domain.model.DefaultPricing.TEACHER_MONTHLY_KES
+    val callbackBaseUrl = System.getenv("PAYMENT_CALLBACK_BASE_URL") ?: "http://localhost:$port"
+
+    val mpesaGateway: co.tusome.cbe.backend.payment.PaymentGateway? = run {
+        val key = System.getenv("MPESA_CONSUMER_KEY"); val secret = System.getenv("MPESA_CONSUMER_SECRET")
+        val shortcode = System.getenv("MPESA_SHORTCODE"); val passkey = System.getenv("MPESA_PASSKEY")
+        if (key != null && secret != null && shortcode != null && passkey != null) {
+            val baseUrl = System.getenv("MPESA_BASE_URL") ?: "https://sandbox.safaricom.co.ke"
+            co.tusome.cbe.backend.payment.MpesaGateway(key, secret, shortcode, passkey, callbackBaseUrl, baseUrl)
+        } else null
+    }
+    val airtelGateway: co.tusome.cbe.backend.payment.PaymentGateway? = run {
+        val id = System.getenv("AIRTEL_CLIENT_ID"); val secret = System.getenv("AIRTEL_CLIENT_SECRET")
+        if (id != null && secret != null) {
+            val baseUrl = System.getenv("AIRTEL_BASE_URL") ?: "https://openapiuat.airtel.africa"
+            co.tusome.cbe.backend.payment.AirtelGateway(id, secret, callbackBaseUrl, baseUrl)
+        } else null
+    }
+
+    val transactions = PgPaymentStore()
+
+    val tutorLlm: LlmClient? = System.getenv("OPENAI_API_KEY")?.takeIf { it.isNotBlank() }?.let { key ->
+        OpenAiChatClient(
+            apiKey = key,
+            model = System.getenv("OPENAI_MODEL") ?: "gpt-4o",
+            baseUrl = System.getenv("OPENAI_BASE_URL") ?: "https://api.openai.com/v1",
+            timeoutMillis = System.getenv("TUTOR_LLM_TIMEOUT_MS")?.toLongOrNull() ?: 20_000
+        )
+    }
+    val tutorService = TutorService(tutorLlm, this@module.log)
+    val tutorRateLimiter = RateLimiter(maxAttempts = 30, windowMillis = 60 * 1000)
+
+    fun ApplicationCall.bearerToken(): String? =
+        request.headers[HttpHeaders.Authorization]?.removePrefix("Bearer ")?.trim()?.takeIf { it.isNotBlank() }
+
+    fun ApplicationCall.callerAccount(): UserAccount? {
+        val token = bearerToken() ?: return null
+        return auth.validateSession(token)
+    }
+
+    suspend fun ApplicationCall.requireLearnerOwnership(learnerProfileId: String): Boolean {
+        val account = callerAccount()
+        if (account?.learnerProfileId != learnerProfileId) {
+            respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized for this learner profile"))
+            return false
+        }
+        return true
+    }
+
+    suspend fun ApplicationCall.requireAdmin(): UserAccount? {
+        val account = callerAccount()
+            ?: run { respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required")); return null }
+        if (account.role != "ADMIN") {
+            respond(HttpStatusCode.Forbidden, mapOf("error" to "administrator role required"))
+            return null
+        }
+        return account
+    }
+
+    suspend fun ApplicationCall.requireActiveSubscription(): UserAccount? {
+        val account = callerAccount()
+            ?: run { respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required")); return null }
+        if (account.role == "GUARDIAN") {
+            respond(HttpStatusCode.Forbidden, mapOf("error" to "guardian accounts cannot access learner/teacher content features"))
+            return null
+        }
+        val entitled = AccessGate.checkAccess(account.role, account.createdAt, account.subscriptionExpiresAt, studentPriceKes, teacherPriceKes)
+        if (!entitled) {
+            respond(HttpStatusCode.PaymentRequired, mapOf("error" to "your free trial has ended — subscribe to keep using this feature"))
+            return null
+        }
+        return account
+    }
+
+    routing {
+        route("/v1") {
+
+            route("/auth") {
+                post("/signup") {
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again in a few minutes"))
+                    }
+                    val req = call.receive<SignupRequest>()
+                    if (req.role.uppercase() !in setOf("LEARNER", "TEACHER", "GUARDIAN")) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "cannot self-register privileged role"))
+                    }
+                    val learnerProfileId = if (req.role.uppercase() == "LEARNER") {
+                        val id = UUID.randomUUID().toString()
+                        profiles.put(id, LearnerProfileDto(id, req.displayHandle, req.grade ?: "", "en"))
+                        id
+                    } else null
+
+                    auth.signup(req.email, req.password, req.role, learnerProfileId).fold(
+                        onSuccess = { (account, session) ->
+                            auditLogs.append(account.userId, account.role, "SIGNUP", account.userId)
+                            call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
+                        },
+                        onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to it.message)) }
+                    )
+                }
+                post("/login") {
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again in a few minutes"))
+                    }
+                    val req = call.receive<LoginRequest>()
+                    auth.login(req.email, req.password).fold(
+                        onSuccess = { (account, session) ->
+                            call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
+                        },
+                        onFailure = { call.respond(HttpStatusCode.Unauthorized, mapOf("error" to it.message)) }
+                    )
+                }
+                get("/me") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val profile = account.learnerProfileId?.let { profiles.get(it) }
+                    call.respond(
+                        AuthProfileSummary(
+                            userId = account.userId,
+                            email = account.email,
+                            role = account.role,
+                            learnerProfileId = account.learnerProfileId,
+                            displayHandle = profile?.displayHandle ?: account.email.substringBefore("@"),
+                            grade = profile?.grade,
+                            language = profile?.language ?: "en",
+                            pathway = profile?.pathway
+                        )
+                    )
+                }
+                post("/logout") {
+                    call.bearerToken()?.let { auth.revokeSession(it) }
+                    call.respond(SimpleStatusResponse(ok = true, message = "Signed out"))
+                }
+                post("/forgot-password") {
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again shortly"))
+                    }
+                    val req = call.receive<ForgotPasswordRequest>()
+                    val account = users.findByEmail(req.email.trim().lowercase())
+                    if (account != null && account.passwordHash.isNotBlank()) {
+                        val token = UUID.randomUUID().toString()
+                        passwordResets.put(
+                            token,
+                            PasswordResetRecord(
+                                token = token,
+                                userId = account.userId,
+                                expiresAt = System.currentTimeMillis() + 30 * 60 * 1000L,
+                                used = false
+                            )
+                        )
+                    }
+                    call.respond(
+                        ForgotPasswordResponse(
+                            accepted = true,
+                            message = "If an account exists for that email, recovery instructions have been issued."
+                        )
+                    )
+                }
+                post("/reset-password") {
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts"))
+                    }
+                    val req = call.receive<ResetPasswordRequest>()
+                    val record = passwordResets.get(req.token.trim())
+                    if (record == null || record.used || record.expiresAt < System.currentTimeMillis()) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "Invalid or expired reset token"))
+                    }
+                    auth.forceSetPassword(record.userId, req.newPassword).fold(
+                        onSuccess = {
+                            passwordResets.put(record.token, record.copy(used = true))
+                            auditLogs.append(record.userId, "USER", "PASSWORD_RESET", record.userId)
+                            call.respond(SimpleStatusResponse(ok = true, message = "Password updated. Sign in with your new password."))
+                        },
+                        onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to it.message)) }
+                    )
+                }
+                post("/change-password") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val req = call.receive<ChangePasswordRequest>()
+                    auth.changePassword(account.userId, req.currentPassword, req.newPassword, call.bearerToken()).fold(
+                        onSuccess = {
+                            auditLogs.append(account.userId, account.role, "PASSWORD_CHANGE", account.userId)
+                            call.respond(SimpleStatusResponse(ok = true, message = "Password updated"))
+                        },
+                        onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to (it.message ?: "Could not change password"))) }
+                    )
+                }
+                get("/sessions") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val current = call.bearerToken()
+                    val list = auth.listUserSessions(account.userId).map {
+                        ActiveSessionDto(
+                            tokenPrefix = it.token.take(8),
+                            createdAtMillis = it.createdAtMillis,
+                            isCurrent = it.token == current
+                        )
+                    }
+                    call.respond(list)
+                }
+                post("/sessions/revoke") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val req = call.receive<RevokeSessionRequest>()
+                    auth.listUserSessions(account.userId)
+                        .filter { it.token.startsWith(req.tokenPrefix) }
+                        .forEach { auth.revokeSession(it.token) }
+                    call.respond(SimpleStatusResponse(ok = true, message = "Session revoked"))
+                }
+            }
+
+            route("/account") {
+                get("/export") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val completed = account.learnerProfileId?.let { syncedEvents.completedUnitIds(it) } ?: emptyList()
+                    val examsCount = account.learnerProfileId?.let { id -> exams.all().count { it.learnerProfileId == id } } ?: 0
+                    call.respond(
+                        AccountExportResponse(
+                            userId = account.userId,
+                            email = account.email,
+                            role = account.role,
+                            learnerProfileId = account.learnerProfileId,
+                            exportedAt = System.currentTimeMillis(),
+                            completedLessons = completed,
+                            examResultsCount = examsCount
+                        )
+                    )
+                }
+                delete {
+                    val account = call.callerAccount()
+                        ?: return@delete call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    auth.revokeOtherSessions(account.userId, null)
+                    call.bearerToken()?.let { auth.revokeSession(it) }
+                    val hasPayments = transactions.findByAccount(account.userId).isNotEmpty()
+                    if (hasPayments) {
+                        // Financial audit retention policy: anonymize PII on users row instead of violating ON DELETE RESTRICT
+                        users.put(
+                            account.userId,
+                            account.copy(email = "deleted-${account.userId}@deleted.invalid", passwordHash = "")
+                        )
+                    } else {
+                        users.delete(account.userId)
+                        account.learnerProfileId?.let { profiles.delete(it) }
+                    }
+                    auditLogs.append(null, account.role, "ACCOUNT_DELETED", account.userId)
+                    call.respond(SimpleStatusResponse(ok = true, message = "Account deletion processed"))
+                }
+            }
+
+            route("/curriculum") {
+                get("/units") {
+                    val grade = call.request.queryParameters["grade"]
+                    val pathway = call.request.queryParameters["pathway"]
+                    val subject = call.request.queryParameters["subject"]
+                    val all = corpus.loadAll()
+                    val filtered = all.filter { u ->
+                        (grade == null || u.grade == grade) &&
+                                (subject == null || u.learningArea.equals(subject, ignoreCase = true)) &&
+                                (pathway == null || u.seniorSchoolPathway == pathway || u.seniorSchoolCompulsoryCore)
+                    }
+                    call.respond(filtered)
+                }
+            }
+
+            route("/sync") {
+                post("/events") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val req = call.receive<SyncEventsRequest>()
+                    val accepted = mutableListOf<String>()
+                    val skipped = mutableListOf<String>()
+                    for (event in req.events.take(100)) {
+                        if (account.learnerProfileId != event.learnerProfileId) continue
+                        val inserted = syncedEvents.recordIfNew(event.eventId, event.learnerProfileId, event.eventType, event.unitId)
+                        if (inserted) {
+                            accepted += event.eventId
+                        } else {
+                            skipped += event.eventId
+                        }
+                    }
+                    call.respond(SyncEventsResponse(acceptedEventIds = accepted, skippedDuplicateIds = skipped))
+                }
+            }
+
+            route("/tutor") {
+                post("/turn") {
+                    val account = call.requireActiveSubscription() ?: return@post
+                    if (!tutorRateLimiter.tryAcquire(account.userId)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "slow down a little and try again"))
+                    }
+                    val req = call.receive<TutorTurnRequest>()
+                    if (req.learnerMessage.length > TutorService.MAX_MESSAGE_CHARS) {
+                        return@post call.respond(HttpStatusCode.PayloadTooLarge, mapOf("error" to "message is too long"))
+                    }
+                    val unit = corpus.byUnitId(req.unitId)
+                        ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    val band = runCatching { DifficultyBand.valueOf(req.difficultyBand) }.getOrDefault(DifficultyBand.MEETING)
+                    val reply = tutorService.reply(
+                        unit = unit, grade = req.learnerGrade, learnerMessage = req.learnerMessage,
+                        recentTurns = req.recentTurns, band = band, language = req.language,
+                        hasAttachedImage = req.attachedImageBase64 != null
+                    )
+                    call.respond(
+                        TutorTurnResponse(
+                            reply = reply.text,
+                            suggestedFollowUps = listOf("Show me a worked example", "Give me a hint", "Practice this topic"),
+                            flaggedForReview = reply.flaggedForReview,
+                            explanation = reply.text,
+                            workedExample = unit.tutorGrounding.workedExampleTemplates.firstOrNull(),
+                            checkQuestion = unit.keyInquiryQuestions.firstOrNull(),
+                            hint = unit.tutorGrounding.commonMisconceptions.firstOrNull(),
+                            nextStep = unit.learningOutcomes.firstOrNull(),
+                            sourceCitation = "${unit.provenance.sourceTitle} (${unit.provenance.publisher}, pp. ${unit.provenance.pageRange})",
+                            isLiveAi = (tutorLlm != null && !reply.flaggedForReview)
+                        )
+                    )
+                }
+                post("/feedback") {
+                    call.callerAccount() ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val req = call.receive<TutorFeedbackRequest>()
+                    tutorFeedback.record(req.unitId, req.rating, req.reportUnsafe, req.comment)
+                    call.respond(SimpleStatusResponse(ok = true, message = "Feedback recorded"))
+                }
+                post("/exercise") {
+                    if (call.requireActiveSubscription() == null) return@post
+                    val req = call.receive<ExerciseRequest>()
+                    val unit = corpus.byUnitId(req.unitId)
+                        ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    val band = runCatching { DifficultyBand.valueOf(req.difficultyBand) }.getOrDefault(DifficultyBand.MEETING)
+                    call.respond(ExerciseResponse(ExerciseGenerator.generate(unit, band, req.count)))
+                }
+                post("/exercise/answer") {
+                    val req = call.receive<ExerciseAnswerRequest>()
+                    if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
+                    if (call.requireActiveSubscription() == null) return@post
+                    val unit = corpus.byUnitId(req.unitId)
+                        ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    val feedback = ExerciseGenerator.checkAnswer(req.question, req.learnerAnswerText, unit)
+                    gamification.recordActivity(req.learnerProfileId, "exercise", feedback.correct)
+                    call.respond(ExerciseAnswerResponse(feedback.correct, feedback.message))
+                }
+            }
+
+            route("/discussions") {
+                get("/{grade}/threads") {
+                    val grade = call.parameters["grade"]!!
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val callerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
+                    if (callerGrade != null && callerGrade != grade) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not your grade"))
+                    }
+                    val subject = call.request.queryParameters["subject"]
+                    val result = threads.all().filter { it.grade == grade && (subject == null || it.subject == subject) }
+                    call.respond(result)
+                }
+                post("/{grade}/threads") {
+                    val grade = call.parameters["grade"]!!
+                    if (call.requireActiveSubscription() == null) return@post
+                    val req = call.receive<CreateThreadRequest>()
+                    val account = call.callerAccount()
+                    val handle = account?.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
+                    val threadId = UUID.randomUUID().toString()
+                    val thread = DiscussionThread(threadId, grade, req.subject, req.title, handle, messageCount = 0, createdAt = System.currentTimeMillis())
+                    threads.put(threadId, thread)
+
+                    val moderation = ModerationFilter.review(req.openingMessage)
+                    val messageId = UUID.randomUUID().toString()
+                    messages.put(messageId, DiscussionMessage(messageId, threadId, handle, req.openingMessage, System.currentTimeMillis(), moderation.status))
+                    call.respond(thread)
+                }
+                get("/threads/{threadId}/messages") {
+                    val threadId = call.parameters["threadId"]!!
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val threadGrade = threads.get(threadId)?.grade
+                    val callerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
+                    if (threadGrade != null && callerGrade != null && threadGrade != callerGrade) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not your grade's discussion"))
+                    }
+                    call.respond(messages.all().filter { it.threadId == threadId })
+                }
+                post("/threads/{threadId}/messages") {
+                    val threadId = call.parameters["threadId"]!!
+                    if (call.requireActiveSubscription() == null) return@post
+                    if (threads.get(threadId) == null) return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "thread not found"))
+                    val req = call.receive<PostMessageRequest>()
+                    val account = call.callerAccount()
+                    val handle = account?.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
+                    val moderation = ModerationFilter.review(req.text)
+                    val messageId = UUID.randomUUID().toString()
+                    val message = DiscussionMessage(messageId, threadId, handle, req.text, System.currentTimeMillis(), moderation.status)
+                    messages.put(messageId, message)
+                    account?.learnerProfileId?.let { messageAuthors.put(messageId, MessageAuthor(messageId, it)) }
+                    call.respond(message)
+                }
+                post("/messages/{messageId}/report") {
+                    val messageId = call.parameters["messageId"]!!
+                    call.receive<ReportRequest>()
+                    messages.get(messageId)?.let { messages.put(messageId, it.copy(moderationStatus = "pending")) }
+                    call.respond(ReportResponse(received = true, referenceId = UUID.randomUUID().toString()))
+                }
+            }
+
+            route("/moderation") {
+                get("/{grade}/pending") {
+                    val account = call.callerAccount()
+                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
+                    }
+                    val grade = call.parameters["grade"]!!
+                    val threadIdsForGrade = threads.all().filter { it.grade == grade }.map { it.threadId }.toSet()
+                    val pending = messages.all().filter { it.threadId in threadIdsForGrade && it.moderationStatus == "pending" }
+                    call.respond(pending)
+                }
+                get("/{grade}/history") {
+                    val account = call.callerAccount()
+                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
+                    }
+                    val grade = call.parameters["grade"]!!
+                    val threadIdsForGrade = threads.all().filter { it.grade == grade }.map { it.threadId }.toSet()
+                    val resolved = messages.all().filter { it.threadId in threadIdsForGrade && it.moderationStatus != "pending" }
+                    call.respond(resolved)
+                }
+                post("/messages/{messageId}/approve") {
+                    val account = call.callerAccount()
+                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
+                    }
+                    val messageId = call.parameters["messageId"]!!
+                    val message = messages.get(messageId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    val approved = message.copy(moderationStatus = "approved")
+                    messages.put(messageId, approved)
+                    auditLogs.append(account?.userId, account?.role ?: "TEACHER", "MODERATE_APPROVE", messageId)
+                    messageAuthors.get(messageId)?.learnerProfileId?.let {
+                        gamification.recordActivity(it, "discussion_post_approved", true)
+                    }
+                    call.respond(approved)
+                }
+                post("/messages/{messageId}/reject") {
+                    val account = call.callerAccount()
+                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
+                    }
+                    val messageId = call.parameters["messageId"]!!
+                    val message = messages.get(messageId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    val rejected = message.copy(moderationStatus = "removed")
+                    messages.put(messageId, rejected)
+                    auditLogs.append(account?.userId, account?.role ?: "TEACHER", "MODERATE_REJECT", messageId)
+                    call.respond(rejected)
+                }
+            }
+
+            route("/exams") {
+                post("/challenge/start") {
+                    val req = call.receive<StartExamRequest>()
+                    if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
+                    if (call.requireActiveSubscription() == null) return@post
+                    val units = corpus.forGrade(req.grade)
+                    if (units.isEmpty()) {
+                        return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "no approved content for this grade yet"))
+                    }
+                    val examId = UUID.randomUUID().toString()
+                    val questions = units.map { unit ->
+                        ExamQuestionItem(
+                            questionId = UUID.randomUUID().toString(), subject = unit.learningArea, unitId = unit.unitId,
+                            prompt = unit.keyInquiryQuestions.firstOrNull() ?: "Explain what you know about ${unit.subStrand.title}."
+                        )
+                    }
+                    val exam = ChallengeExam(examId, req.grade, units.map { it.learningArea }.distinct(), questions, timeLimitMinutes = questions.size * 5)
+                    exams.put(examId, StoredExam(exam, req.learnerProfileId, req.term, answers = emptyMap()))
+                    call.respond(exam)
+                }
+                post("/challenge/{examId}/answer") {
+                    val examId = call.parameters["examId"]!!
+                    val req = call.receive<SubmitAnswerRequest>()
+                    val stored = exams.get(examId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    if (!call.requireLearnerOwnership(stored.learnerProfileId)) return@post
+                    if (examResults.get(examId) != null) {
+                        return@post call.respond(HttpStatusCode.Conflict, mapOf("error" to "exam already submitted"))
+                    }
+                    exams.put(examId, stored.copy(answers = stored.answers + (req.questionId to req.learnerAnswerText)))
+                    call.respond(AnswerReceipt(req.questionId, received = true))
+                }
+                post("/challenge/{examId}/submit") {
+                    val examId = call.parameters["examId"]!!
+                    val stored = exams.get(examId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    if (!call.requireLearnerOwnership(stored.learnerProfileId)) return@post
+                    examResults.get(examId)?.let { return@post call.respond(it) }
+
+                    val bySubject = stored.exam.questions.groupBy { it.subject }
+                    val subjectResults = bySubject.map { (subject, questions) ->
+                        val unit = corpus.byUnitId(questions.first().unitId)!!
+                        val answers = questions.mapNotNull { stored.answers[it.questionId] }
+                        ExamGrader.gradeSubjectAnswers(unit, answers.ifEmpty { listOf("") })
+                    }
+                    val bandOrder = listOf("BELOW", "APPROACHING", "MEETING", "EXCEEDING")
+                    val overallBand = bandOrder[subjectResults.map { bandOrder.indexOf(it.overallBand) }.average().toInt().coerceIn(0, 3)]
+                    val overallPercent = (subjectResults.map { bandOrder.indexOf(it.overallBand) }.average() / 3.0 * 100).toFloat()
+
+                    val result = ExamResult(examId, overallBand, overallPercent, subjectResults, reportAvailable = true)
+                    examResults.put(examId, result)
+                    gamification.recordActivity(stored.learnerProfileId, "exam_completed", true)
+                    call.respond(result)
+                }
+                get("/challenge/{examId}/result") {
+                    val examId = call.parameters["examId"]!!
+                    val stored = exams.get(examId) ?: return@get call.respond(HttpStatusCode.NotFound)
+                    if (!call.requireLearnerOwnership(stored.learnerProfileId)) return@get
+                    val result = examResults.get(examId) ?: return@get call.respond(HttpStatusCode.NotFound)
+                    val rankInfo = computeRank(examResults, exams, examId)
+                    call.respond(result.copy(rankThisTerm = rankInfo?.first, totalLearnersRanked = rankInfo?.second))
+                }
+                get("/challenge/{examId}/report") {
+                    val examId = call.parameters["examId"]!!
+                    val stored = exams.get(examId) ?: return@get call.respond(HttpStatusCode.NotFound)
+                    if (!call.requireLearnerOwnership(stored.learnerProfileId)) return@get
+                    call.respond(ReportDownloadResponse(url = "", expiresAt = 0))
+                }
+                get("/leaderboard/{grade}") {
+                    val grade = call.parameters["grade"]!!
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val callerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
+                    if (callerGrade != null && callerGrade != grade) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not your grade's leaderboard"))
+                    }
+                    val term = call.request.queryParameters["term"] ?: ""
+                    val viewerLearnerProfileId = account.learnerProfileId
+                    val gradeExamIds = exams.all().filter { it.exam.grade == grade && it.term == term }.map { it.exam.examId }
+                    val entries = gradeExamIds.mapNotNull { examId -> examResults.get(examId)?.let { examId to it } }
+                        .sortedByDescending { it.second.overallScorePercent }
+                        .mapIndexed { index, (examId, result) ->
+                            val storedExam = exams.get(examId)!!
+                            val handle = profiles.get(storedExam.learnerProfileId)?.displayHandle ?: "Learner"
+                            LeaderboardEntry(
+                                rank = index + 1, displayHandle = handle, scorePercent = result.overallScorePercent,
+                                band = result.overallBand, isCurrentLearner = storedExam.learnerProfileId == viewerLearnerProfileId
+                            )
+                        }
+                    call.respond(Leaderboard(grade, term, entries, visibilityScope = "grade"))
+                }
+            }
+
+            route("/gamification") {
+                get("/{learnerProfileId}") {
+                    val id = call.parameters["learnerProfileId"]!!
+                    if (!call.requireLearnerOwnership(id)) return@get
+                    val record = gamification.get(id)
+                    call.respond(LearnerGamificationStateDto(id, record.totalPoints, record.currentStreakDays, record.longestStreakDays, record.earnedBadgeIds))
+                }
+                post("/activity") {
+                    val req = call.receive<RecordActivityRequest>()
+                    if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
+                    val record = gamification.recordActivity(req.learnerProfileId, req.activityType, req.correct)
+                    call.respond(LearnerGamificationStateDto(req.learnerProfileId, record.totalPoints, record.currentStreakDays, record.longestStreakDays, record.earnedBadgeIds))
+                }
+            }
+
+            route("/profiles") {
+                post {
+                    if (!profileCreationRateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "too many attempts, try again shortly"))
+                    }
+                    val req = call.receive<CreateProfileRequest>()
+                    val id = UUID.randomUUID().toString()
+                    val profile = LearnerProfileDto(id, req.displayHandle, req.grade, req.language)
+                    profiles.put(id, profile)
+                    val session = auth.createDeviceSessionForLearner(id)
+                    call.respond(profile.copy(sessionToken = session.token))
+                }
+                get("/{id}") {
+                    val id = call.parameters["id"]!!
+                    if (!call.requireLearnerOwnership(id)) return@get
+                    val existing = profiles.get(id) ?: return@get call.respond(HttpStatusCode.NotFound)
+                    call.respond(existing)
+                }
+                post("/{id}/pathway") {
+                    val id = call.parameters["id"]!!
+                    if (!call.requireLearnerOwnership(id)) return@post
+                    val req = call.receive<SelectPathwayRequest>()
+                    val existing = profiles.get(id) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    val updated = existing.copy(pathway = req.pathway)
+                    profiles.put(id, updated)
+                    call.respond(updated)
+                }
+            }
+
+            route("/dashboard") {
+                get("/{learnerProfileId}") {
+                    val id = call.parameters["learnerProfileId"]!!
+                    val account = call.callerAccount()
+                    val isSelf = account?.learnerProfileId == id
+                    val isLinkedGuardian = account?.role == "GUARDIAN" &&
+                            guardianLinks.all().any { it.guardianProfileId == account.userId && it.learnerProfileId == id && it.status == GuardianLink.APPROVED }
+                    if (!isSelf && !isLinkedGuardian) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized for this learner's dashboard"))
+                    }
+                    if (isLinkedGuardian) {
+                        val learnerAccount = users.findByLearnerProfileId(id)
+                        val learnerEntitled = learnerAccount == null || AccessGate.checkAccess(
+                            "LEARNER", learnerAccount.createdAt, learnerAccount.subscriptionExpiresAt, studentPriceKes, teacherPriceKes
+                        )
+                        if (!learnerEntitled) {
+                            return@get call.respond(
+                                HttpStatusCode.PaymentRequired,
+                                mapOf("error" to "this learner's subscription has ended", "learnerProfileId" to id)
+                            )
+                        }
+                    }
+                    val profile = profiles.get(id) ?: return@get call.respond(HttpStatusCode.NotFound)
+                    val learnerExamResults = exams.all().filter { it.learnerProfileId == id }
+                        .mapNotNull { stored -> examResults.get(stored.exam.examId)?.let { stored.term to it } }
+
+                    call.respond(
+                        DashboardSummary(
+                            learnerProfileId = id, grade = profile.grade,
+                            overallProgressBand = learnerExamResults.lastOrNull()?.second?.overallBand ?: "MEETING",
+                            subjectBreakdown = learnerExamResults.lastOrNull()?.second?.subjectResults?.map {
+                                SubjectProgressSummary(it.subject, it.overallBand, exercisesCompleted = 0)
+                            } ?: emptyList(),
+                            recentExamResults = learnerExamResults.map { (term, r) -> ExamResultSummary(r.examId, term, r.overallScorePercent, r.overallBand) },
+                            recommendedFocusAreas = learnerExamResults.lastOrNull()?.second?.subjectResults
+                                ?.filter { it.overallBand in listOf("BELOW", "APPROACHING") }?.map { it.subject } ?: emptyList()
+                        )
+                    )
+                }
+                get("/{guardianProfileId}/learners") {
+                    val guardianProfileId = call.parameters["guardianProfileId"]!!
+                    val account = call.callerAccount()
+                    if (account?.role != "GUARDIAN" || account.userId != guardianProfileId) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized as this guardian"))
+                    }
+                    val links = guardianLinks.all().filter { it.guardianProfileId == guardianProfileId && it.status == GuardianLink.APPROVED }
+                    val summaries = links.mapNotNull { link ->
+                        profiles.get(link.learnerProfileId)?.let { LinkedLearnerSummary(it.learnerProfileId, it.displayHandle, it.grade) }
+                    }
+                    call.respond(summaries)
+                }
+                get("/{guardianProfileId}/links") {
+                    val guardianProfileId = call.parameters["guardianProfileId"]!!
+                    val account = call.callerAccount()
+                    if (account?.role != "GUARDIAN" || account.userId != guardianProfileId) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized as this guardian"))
+                    }
+                    val links = guardianLinks.all().filter { it.guardianProfileId == guardianProfileId }.mapNotNull { link ->
+                        profiles.get(link.learnerProfileId)?.let { p ->
+                            GuardianLinkSummary(
+                                guardianProfileId = link.guardianProfileId,
+                                learnerProfileId = link.learnerProfileId,
+                                displayHandle = p.displayHandle,
+                                grade = p.grade,
+                                status = link.status,
+                                updatedAt = link.updatedAt
+                            )
+                        }
+                    }
+                    call.respond(links)
+                }
+                post("/{guardianProfileId}/learners") {
+                    val guardianProfileId = call.parameters["guardianProfileId"]!!
+                    val account = call.callerAccount()
+                    if (account?.role != "GUARDIAN" || account.userId != guardianProfileId) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized as this guardian"))
+                    }
+                    val req = call.receive<LinkLearnerRequest>()
+                    val learner = profiles.get(req.learnerProfileId)
+                        ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "no learner profile with that ID"))
+                    val linkId = "$guardianProfileId:${req.learnerProfileId}"
+                    val existing = guardianLinks.get(linkId)
+                    if (existing?.status == GuardianLink.DENIED) {
+                        val elapsed = System.currentTimeMillis() - existing.updatedAt
+                        if (elapsed < GuardianLink.DENIAL_COOLDOWN_MILLIS) {
+                            val daysLeft = (GuardianLink.DENIAL_COOLDOWN_MILLIS - elapsed) / (24 * 60 * 60 * 1000) + 1
+                            return@post call.respond(
+                                HttpStatusCode.TooManyRequests,
+                                mapOf("error" to "This learner declined your last request. Try again in $daysLeft day(s).")
+                            )
+                        }
+                    }
+                    guardianLinks.put(linkId, GuardianLink(guardianProfileId, req.learnerProfileId, GuardianLink.PENDING, System.currentTimeMillis()))
+                    call.respond(GuardianLinkRequestResult(status = GuardianLink.PENDING, learnerProfileId = learner.learnerProfileId))
+                }
+            }
+
+            route("/profiles/{learnerProfileId}/guardian-requests") {
+                get {
+                    val id = call.parameters["learnerProfileId"]!!
+                    if (!call.requireLearnerOwnership(id)) return@get
+                    val pending = guardianLinks.all().filter { it.learnerProfileId == id && it.status == GuardianLink.PENDING }
+                    call.respond(pending.map { GuardianRequestSummary(it.guardianProfileId, it.learnerProfileId) })
+                }
+                post("/{guardianProfileId}/respond") {
+                    val id = call.parameters["learnerProfileId"]!!
+                    if (!call.requireLearnerOwnership(id)) return@post
+                    val guardianProfileId = call.parameters["guardianProfileId"]!!
+                    val req = call.receive<RespondToGuardianRequest>()
+                    val linkId = "$guardianProfileId:$id"
+                    val existing = guardianLinks.get(linkId)
+                        ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "no such request"))
+                    val newStatus = if (req.approve) GuardianLink.APPROVED else GuardianLink.DENIED
+                    guardianLinks.put(linkId, existing.copy(status = newStatus, updatedAt = System.currentTimeMillis()))
+                    auditLogs.append(id, "LEARNER", "GUARDIAN_CONSENT_$newStatus", guardianProfileId)
+                    call.respond(mapOf("status" to newStatus))
+                }
+            }
+
+            route("/profiles/{learnerProfileId}/guardian-links") {
+                get {
+                    val id = call.parameters["learnerProfileId"]!!
+                    if (!call.requireLearnerOwnership(id)) return@get
+                    val links = guardianLinks.all().filter { it.learnerProfileId == id }.map { link ->
+                        val guardianEmail = users.get(link.guardianProfileId)?.email?.substringBefore("@") ?: "Parent/Guardian"
+                        GuardianLinkSummary(
+                            guardianProfileId = link.guardianProfileId,
+                            learnerProfileId = id,
+                            displayHandle = guardianEmail,
+                            grade = "",
+                            status = link.status,
+                            updatedAt = link.updatedAt
+                        )
+                    }
+                    call.respond(links)
+                }
+                post("/{guardianProfileId}/revoke") {
+                    val id = call.parameters["learnerProfileId"]!!
+                    val guardianProfileId = call.parameters["guardianProfileId"]!!
+                    val account = call.callerAccount()
+                    val isLearner = account?.learnerProfileId == id
+                    val isGuardian = account?.role == "GUARDIAN" && account.userId == guardianProfileId
+                    if (!isLearner && !isGuardian) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized to revoke this link"))
+                    }
+                    val linkId = "$guardianProfileId:$id"
+                    val existing = guardianLinks.get(linkId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    guardianLinks.put(linkId, existing.copy(status = GuardianLink.REVOKED, updatedAt = System.currentTimeMillis()))
+                    auditLogs.append(account?.userId, account?.role ?: "UNKNOWN", "GUARDIAN_LINK_REVOKED", linkId)
+                    call.respond(SimpleStatusResponse(ok = true, message = "Guardian link revoked"))
+                }
+            }
+
+            route("/subscription") {
+                get("/status") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val state = AccessGate.subscriptionState(
+                        accountType = if (account.role == "TEACHER") "TEACHER" else "STUDENT",
+                        accountCreatedAt = account.createdAt, subscriptionExpiresAt = account.subscriptionExpiresAt,
+                        studentPriceKes = studentPriceKes, teacherPriceKes = teacherPriceKes
+                    )
+                    call.respond(SubscriptionStatusResponse(state))
+                }
+                get("/history") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val targetUserIds = PaymentAuthorization.authorizedTargetUserIdsForHistory(
+                        account = account,
+                        guardianLinks = guardianLinks.all(),
+                        findUserByLearnerProfileId = { users.findByLearnerProfileId(it) }
+                    )
+                    val history = targetUserIds.flatMap { transactions.findByAccount(it) }
+                        .distinctBy { it.transactionId }
+                        .sortedByDescending { it.createdAt }
+                        .map {
+                            PaymentHistoryItem(
+                                transactionId = it.transactionId,
+                                provider = it.provider,
+                                amountKes = it.amountKes,
+                                status = it.status,
+                                receiptNumber = it.providerReceiptNumber,
+                                createdAt = it.createdAt
+                            )
+                        }
+                    call.respond(history)
+                }
+                post("/pay") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "too many attempts, try again shortly"))
+                    }
+                    val req = call.receive<co.tusome.cbe.domain.model.InitiatePaymentRequest>()
+                    val normalizedPhone = co.tusome.cbe.backend.payment.normalizeKenyanPhoneNumber(req.phoneNumber)
+                        ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "that doesn't look like a valid Kenyan phone number"))
+
+                    val gateway = when (req.provider.uppercase()) {
+                        "MPESA" -> mpesaGateway
+                        "AIRTEL" -> airtelGateway
+                        else -> null
+                    } ?: return@post call.respond(HttpStatusCode.ServiceUnavailable, mapOf("error" to "that payment provider isn't configured on this server yet"))
+
+                    val paymentTarget = if (req.payForLearnerProfileId != null) {
+                        val learnerProfileId = req.payForLearnerProfileId!!
+                        if (account.role != "GUARDIAN") {
+                            return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "only guardian accounts can pay for another profile"))
+                        }
+                        val linked = guardianLinks.all().any {
+                            it.guardianProfileId == account.userId && it.learnerProfileId == learnerProfileId && it.status == GuardianLink.APPROVED
+                        }
+                        if (!linked) {
+                            return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "you don't have an approved link to that learner"))
+                        }
+                        val learnerAccount = users.findByLearnerProfileId(learnerProfileId)
+                            ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "that learner has no account to credit"))
+                        learnerAccount.userId to studentPriceKes
+                    } else {
+                        account.userId to (if (account.role == "TEACHER") teacherPriceKes else studentPriceKes)
+                    }
+                    val (targetAccountUserId, amount) = paymentTarget
+
+                    val transactionId = UUID.randomUUID().toString()
+                    transactions.put(transactionId, co.tusome.cbe.backend.payment.PaymentTransaction(
+                        transactionId = transactionId, accountUserId = targetAccountUserId, provider = req.provider.uppercase(),
+                        phoneNumber = normalizedPhone, amountKes = amount, status = "PENDING", createdAt = System.currentTimeMillis()
+                    ))
+
+                    val result = gateway.initiate(transactionId, normalizedPhone, amount)
+                    if (result.success) {
+                        transactions.put(transactionId, transactions.get(transactionId)!!.copy(providerReference = result.providerReference))
+                        call.respond(co.tusome.cbe.domain.model.InitiatePaymentResponse(transactionId, "PENDING", result.message))
+                    } else {
+                        transactions.put(transactionId, transactions.get(transactionId)!!.copy(status = "FAILED", resolvedAt = System.currentTimeMillis()))
+                        call.respond(HttpStatusCode.BadGateway, co.tusome.cbe.domain.model.InitiatePaymentResponse(transactionId, "FAILED", result.message))
+                    }
+                }
+                get("/payment/{transactionId}") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val txId = call.parameters["transactionId"]!!
+                    val tx = transactions.get(txId) ?: return@get call.respond(HttpStatusCode.NotFound)
+                    val beneficiary = users.get(tx.accountUserId)
+                    val isAuthorized = PaymentAuthorization.isAuthorizedToViewTransaction(
+                        account = account,
+                        tx = tx,
+                        beneficiary = beneficiary,
+                        guardianLinks = guardianLinks.all()
+                    )
+                    if (!isAuthorized) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized to view this transaction"))
+                    }
+                    val refreshedAccount = beneficiary
+                        ?: return@get call.respond(HttpStatusCode.NotFound, mapOf("error" to "transaction account no longer exists"))
+                    val state = if (tx.status == "COMPLETED") AccessGate.subscriptionState(
+                        if (refreshedAccount.role == "TEACHER") "TEACHER" else "STUDENT",
+                        refreshedAccount.createdAt, refreshedAccount.subscriptionExpiresAt, studentPriceKes, teacherPriceKes
+                    ) else null
+                    call.respond(co.tusome.cbe.domain.model.PaymentStatusResponse(txId, tx.status, state))
+                }
+
+                post("/mpesa/callback") {
+                    val body = call.receive<kotlinx.serialization.json.JsonObject>()
+                    val parsed = co.tusome.cbe.backend.payment.parseMpesaCallback(body)
+                    if (parsed == null) {
+                        call.application.log.warn("Unrecognized M-Pesa callback payload")
+                        return@post call.respond(HttpStatusCode.OK)
+                    }
+                    val tx = transactions.findPendingByProviderReference(parsed.checkoutRequestId)
+                    if (tx == null) {
+                        call.application.log.warn("M-Pesa callback for unknown/already-resolved CheckoutRequestID: {}", parsed.checkoutRequestId)
+                        return@post call.respond(HttpStatusCode.OK)
+                    }
+                    if (tx.provider != "MPESA") {
+                        call.application.log.warn("M-Pesa callback provider mismatch for transaction {}", tx.transactionId)
+                        return@post call.respond(HttpStatusCode.OK)
+                    }
+                    if (parsed.success) {
+                        // Never grant entitlement from a success callback unless the amount
+                        // and receipt are present and match the server-created pending order.
+                        if (parsed.amount != tx.amountKes || parsed.mpesaReceiptNumber.isNullOrBlank()) {
+                            call.application.log.error(
+                                "M-Pesa callback validation failed for transaction {} (amount/receipt mismatch)",
+                                tx.transactionId
+                            )
+                            return@post call.respond(HttpStatusCode.OK)
+                        }
+                        val completed = transactions.completeAndExtendSubscription(
+                            tx.transactionId, parsed.mpesaReceiptNumber, SUBSCRIPTION_PERIOD_MILLIS
+                        )
+                        if (completed) {
+                            auditLogs.append(tx.accountUserId, "PAYMENT_WEBHOOK", "MPESA_COMPLETED", tx.transactionId)
+                        }
+                    } else {
+                        val failedStatus = if (parsed.resultDesc.contains("cancel", ignoreCase = true)) "CANCELLED" else "FAILED"
+                        transactions.put(tx.transactionId, tx.copy(status = failedStatus, resolvedAt = System.currentTimeMillis()))
+                    }
+                    call.respond(HttpStatusCode.OK)
+                }
+                post("/airtel/callback") {
+                    val body = call.receive<kotlinx.serialization.json.JsonObject>()
+                    val parsed = co.tusome.cbe.backend.payment.parseAirtelCallback(body)
+                    if (parsed == null) {
+                        call.application.log.warn("Unrecognized Airtel callback payload")
+                        return@post call.respond(HttpStatusCode.OK)
+                    }
+                    val tx = transactions.findPendingByProviderReference(parsed.transactionId)
+                    if (tx == null) {
+                        call.application.log.warn("Airtel callback for unknown/already-resolved transaction: {}", parsed.transactionId)
+                        return@post call.respond(HttpStatusCode.OK)
+                    }
+                    if (parsed.success) {
+                        transactions.completeAndExtendSubscription(tx.transactionId, null, SUBSCRIPTION_PERIOD_MILLIS)
+                        auditLogs.append(tx.accountUserId, "PAYMENT_WEBHOOK", "AIRTEL_COMPLETED", tx.transactionId)
+                    } else {
+                        transactions.put(tx.transactionId, tx.copy(status = "FAILED", resolvedAt = System.currentTimeMillis()))
+                    }
+                    call.respond(HttpStatusCode.OK)
+                }
+            }
+
+            route("/teacher") {
+                get("/overview") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role != "TEACHER") {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "teacher account required"))
+                    }
+                    val units = corpus.loadAll()
+                    val pendingCount = messages.all().count { it.moderationStatus == "pending" }
+                    val teacherAssignments = assignments.all().filter { it.teacherUserId == account.userId }
+                    call.respond(
+                        TeacherOverviewDto(
+                            availableGrades = units.map { it.grade }.distinct().sorted(),
+                            availableSubjects = units.map { it.learningArea }.distinct().sorted(),
+                            pendingModerationCount = pendingCount,
+                            assignmentCount = teacherAssignments.size,
+                            recentExamCount = examResults.all().size
+                        )
+                    )
+                }
+                get("/assignments") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val grade = call.request.queryParameters["grade"]
+                    val list = when (account.role) {
+                        "TEACHER" -> assignments.all().filter { it.teacherUserId == account.userId && (grade == null || it.grade == grade) }
+                        "LEARNER" -> {
+                            val learnerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
+                            assignments.all().filter { it.grade == learnerGrade }
+                        }
+                        else -> return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized"))
+                    }
+                    call.respond(list.map {
+                        TeacherAssignmentDto(it.assignmentId, it.grade, it.subject, it.title, it.unitId, it.dueDateText, it.createdAt)
+                    })
+                }
+                post("/assignments") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role != "TEACHER") {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "teacher account required"))
+                    }
+                    val req = call.receive<CreateAssignmentRequest>()
+                    val id = UUID.randomUUID().toString()
+                    val stored = StoredAssignment(
+                        assignmentId = id,
+                        teacherUserId = account.userId,
+                        grade = req.grade,
+                        subject = req.subject,
+                        title = req.title,
+                        unitId = req.unitId,
+                        dueDateText = req.dueDateText,
+                        createdAt = System.currentTimeMillis()
+                    )
+                    assignments.put(id, stored)
+                    auditLogs.append(account.userId, account.role, "ASSIGNMENT_CREATED", id)
+                    call.respond(TeacherAssignmentDto(id, stored.grade, stored.subject, stored.title, stored.unitId, stored.dueDateText, stored.createdAt))
+                }
+                post("/scheme/generate") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role != "TEACHER") {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "teacher account required"))
+                    }
+                    if (!AccessGate.checkAccess(account.role, account.createdAt, account.subscriptionExpiresAt, studentPriceKes, teacherPriceKes)) {
+                        return@post call.respond(HttpStatusCode.PaymentRequired, mapOf("error" to "your trial has ended — subscribe to keep generating schemes of work"))
+                    }
+                    val req = call.receive<GenerateSchemeRequest>()
+                    val allUnitsForGrade = corpus.forGrade(req.grade)
+                    val units = allUnitsForGrade.filter {
+                        it.learningArea == req.subject && (req.strand == null || it.strand.title == req.strand)
+                    }
+                    if (units.isEmpty()) {
+                        return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "no approved curriculum content for that selection yet"))
+                    }
+                    val scheme = co.tusome.cbe.domain.model.SchemeOfWorkGenerator.generate(
+                        units = units, grade = req.grade, subject = req.subject, term = req.term,
+                        weeksRequested = req.weeksRequested, lessonsPerWeek = req.lessonsPerWeek
+                    )
+                    call.respond(scheme)
+                }
+            }
+
+            route("/admin") {
+                get("/overview") {
+                    if (call.requireAdmin() == null) return@get
+                    val allUsers = users.all()
+                    val allPayments = transactions.all()
+                    val completed = allPayments.filter { it.status == "COMPLETED" }
+                    call.respond(
+                        AdminOverviewDto(
+                            totalUsers = allUsers.size,
+                            learnerCount = allUsers.count { it.role == "LEARNER" },
+                            teacherCount = allUsers.count { it.role == "TEACHER" },
+                            guardianCount = allUsers.count { it.role == "GUARDIAN" },
+                            approvedUnitsCount = corpus.loadAll().size,
+                            pendingModerationCount = messages.all().count { it.moderationStatus == "pending" },
+                            completedPaymentsCount = completed.size,
+                            totalRevenueKes = completed.sumOf { it.amountKes },
+                            systemHealth = "OK"
+                        )
+                    )
+                }
+                get("/users") {
+                    if (call.requireAdmin() == null) return@get
+                    call.respond(users.all().map { AdminUserDto(it.userId, it.email, it.role, it.createdAt) })
+                }
+                post("/users/{userId}/role") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val targetId = call.parameters["userId"]!!
+                    val req = call.receive<UpdateUserRoleRequest>()
+                    val newRole = req.role.uppercase()
+                    if (newRole !in setOf("LEARNER", "TEACHER", "GUARDIAN", "MODERATOR", "ADMIN")) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid role"))
+                    }
+                    val target = users.get(targetId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    val updated = target.copy(role = newRole)
+                    users.put(targetId, updated)
+                    auditLogs.append(admin.userId, admin.role, "ROLE_CHANGED_$newRole", targetId)
+                    call.respond(AdminUserDto(updated.userId, updated.email, updated.role, updated.createdAt))
+                }
+                get("/corpus") {
+                    if (call.requireAdmin() == null) return@get
+                    call.respond(corpus.loadAll().map {
+                        AdminCorpusItemDto(
+                            unitId = it.unitId,
+                            grade = it.grade,
+                            learningArea = it.learningArea,
+                            strandTitle = it.strand.title,
+                            subStrandTitle = it.subStrand.title,
+                            sourceTitle = it.provenance.sourceTitle,
+                            contentHash = it.contentHash,
+                            approved = true
+                        )
+                    })
+                }
+                get("/payments") {
+                    if (call.requireAdmin() == null) return@get
+                    call.respond(transactions.all().sortedByDescending { it.createdAt }.map {
+                        PaymentHistoryItem(it.transactionId, it.provider, it.amountKes, it.status, it.providerReceiptNumber, it.createdAt)
+                    })
+                }
+                get("/audit-logs") {
+                    if (call.requireAdmin() == null) return@get
+                    call.respond(auditLogs.recent().map {
+                        AuditLogEntryDto(it.logId, it.actorRole, it.action, it.targetId, it.createdAt)
+                    })
+                }
+            }
+        }
+
+        get("/health") { call.respond(mapOf("status" to "ok")) }
+    }
+}
+
+@kotlinx.serialization.Serializable
+data class StoredExam(val exam: ChallengeExam, val learnerProfileId: String, val term: String, val answers: Map<String, String>)
+
+@kotlinx.serialization.Serializable
+data class MessageAuthor(val messageId: String, val learnerProfileId: String)
+
+@kotlinx.serialization.Serializable
+data class GuardianLink(val guardianProfileId: String, val learnerProfileId: String, val status: String = "PENDING", val updatedAt: Long = 0) {
+    companion object {
+        const val PENDING = "PENDING"
+        const val APPROVED = "APPROVED"
+        const val DENIED = "DENIED"
+        const val REVOKED = "REVOKED"
+        const val DENIAL_COOLDOWN_MILLIS = 7L * 24 * 60 * 60 * 1000
+    }
+}
+
+@kotlinx.serialization.Serializable
+data class GuardianLinkRequestResult(val status: String, val learnerProfileId: String)
+
+@kotlinx.serialization.Serializable
+data class GuardianRequestSummary(val guardianProfileId: String, val learnerProfileId: String)
+
+@kotlinx.serialization.Serializable
+data class RespondToGuardianRequest(val approve: Boolean)
+
+private fun computeRank(examResults: Store<ExamResult>, exams: Store<StoredExam>, examId: String): Pair<Int, Int>? {
+    val stored = exams.get(examId) ?: return null
+    val gradeExamIds = exams.all().filter { it.exam.grade == stored.exam.grade && it.term == stored.term }.map { it.exam.examId }
+    val ranked = gradeExamIds.mapNotNull { id -> examResults.get(id)?.let { id to it.overallScorePercent } }
+        .sortedByDescending { it.second }
+    val rank = ranked.indexOfFirst { it.first == examId }
+    return if (rank >= 0) (rank + 1) to ranked.size else null
+}

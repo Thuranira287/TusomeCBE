@@ -1,0 +1,101 @@
+package co.tusome.cbe.ui.onboarding
+
+import co.tusome.cbe.data.local.LearnerPathwaySelectionEntity
+import co.tusome.cbe.data.local.PathwaySelectionDao
+import co.tusome.cbe.data.remote.CreateProfileRequest
+import co.tusome.cbe.data.remote.SelectPathwayRequest
+import co.tusome.cbe.data.remote.TusomeApiClient
+import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
+import co.tusome.cbe.domain.model.SeniorSchoolPathway
+import co.tusome.cbe.platform.currentTimeMillis
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+
+data class OnboardingUiState(
+    val step: OnboardingStep = OnboardingStep.CHOOSE_HANDLE,
+    val displayHandle: String = "",
+    val grade: String = "",
+    val language: String = "en",
+    val selectedPathway: SeniorSchoolPathway? = null,
+    val selectedElectives: List<String> = emptyList(),
+    val isSubmitting: Boolean = false,
+    val error: String? = null,
+    val completedProfileId: String? = null
+)
+
+enum class OnboardingStep { CHOOSE_HANDLE, CHOOSE_GRADE, CHOOSE_PATHWAY, CONFIRM }
+
+class OnboardingViewModel(
+    private val apiClient: TusomeApiClient,
+    private val pathwaySelectionDao: PathwaySelectionDao,
+    private val sessionStorage: co.tusome.cbe.platform.SecureSessionStorage
+) {
+    private val scope = CoroutineScope(SupervisorJob())
+    private val _state = MutableStateFlow(OnboardingUiState())
+    val state: StateFlow<OnboardingUiState> = _state.asStateFlow()
+
+    fun setHandle(handle: String) { _state.value = _state.value.copy(displayHandle = handle) }
+
+    fun setGrade(grade: String) {
+        val nextStep = if (SeniorSchoolCurriculum.isSeniorSchool(grade)) OnboardingStep.CHOOSE_PATHWAY else OnboardingStep.CONFIRM
+        _state.value = _state.value.copy(grade = grade, step = nextStep)
+    }
+
+    fun setLanguage(lang: String) { _state.value = _state.value.copy(language = lang) }
+
+    fun choosePathway(pathway: SeniorSchoolPathway, electives: List<String>) {
+        _state.value = _state.value.copy(
+            selectedPathway = pathway, selectedElectives = electives, step = OnboardingStep.CONFIRM
+        )
+    }
+
+    fun submit() {
+        val s = _state.value
+        if (s.completedProfileId != null) return // Idempotent: already completed successfully
+        _state.value = s.copy(isSubmitting = true, error = null)
+        scope.launch {
+            try {
+                val profile = apiClient.createLearnerProfile(
+                    CreateProfileRequest(displayHandle = s.displayHandle.ifBlank { "Learner" }, grade = s.grade, language = s.language)
+                )
+                apiClient.sessionToken = profile.sessionToken
+
+                sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(
+                    co.tusome.cbe.platform.SessionPayload(
+                        sessionToken = profile.sessionToken ?: "", learnerProfileId = profile.learnerProfileId,
+                        grade = s.grade, language = s.language,
+                        pathway = s.selectedPathway?.name, electives = s.selectedElectives,
+                        displayHandle = s.displayHandle.ifBlank { "Learner" }
+                    )
+                ))
+                s.selectedPathway?.let { pathway ->
+                    apiClient.selectPathway(
+                        profile.learnerProfileId,
+                        SelectPathwayRequest(pathway.name, s.selectedElectives)
+                    )
+                    pathwaySelectionDao.upsert(
+                        LearnerPathwaySelectionEntity(
+                            learnerProfileId = profile.learnerProfileId,
+                            pathway = pathway.name,
+                            electiveSubjectsCsv = s.selectedElectives.joinToString(","),
+                            lockedAt = currentTimeMillis()
+                        )
+                    )
+                }
+                _state.value = s.copy(isSubmitting = false, completedProfileId = profile.learnerProfileId)
+            } catch (e: Exception) {
+                val msg = e.message ?: "Unknown network error"
+                val errorDetails = if (msg.contains("CLEARTEXT") || msg.contains("refused") || msg.contains("failed to connect")) {
+                    "Unable to reach backend server. Please check that your backend is running and network security config permits cleartext for your dev IP."
+                } else {
+                    "Couldn't finish setup — check your connection and try again ($msg)."
+                }
+                _state.value = s.copy(isSubmitting = false, error = errorDetails)
+            }
+        }
+    }
+}

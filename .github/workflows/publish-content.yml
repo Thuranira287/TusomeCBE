@@ -1,0 +1,85 @@
+name: Publish Curriculum Content
+
+# Triggers only on push to main touching curriculum-corpus/ — meaning a human already
+# reviewed and approved the content via the curriculum-sync PR (see curriculum-sync.yml)
+# or a direct approve run. This job's only responsibility is DISTRIBUTION: taking
+# already-approved corpus files and making them fetchable by the app. It never approves
+# anything itself.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "curriculum-corpus/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rebuild the retrieval index
+        working-directory: curriculum-pipeline
+        run: |
+          pip install jsonschema requests
+          python3 ingest.py build-index
+
+      - name: Validate grade/subject mapping (blocks publish on failure)
+        working-directory: curriculum-pipeline
+        run: python3 validate_grade_subject_mapping.py
+
+      - name: Stamp a content version
+        id: version
+        run: |
+          # Content version = short commit SHA of the corpus change, not a manually
+          # bumped number — ties every published version to an exact, auditable commit.
+          echo "sha=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Assemble the publish directory
+        run: |
+          mkdir -p _site
+          cp curriculum-corpus/*.json _site/
+          mkdir -p _site/career-guidance
+          cp curriculum-corpus/career-guidance/*.json _site/career-guidance/
+          # manifest.json is what the app actually polls — a flat list of {unitId,
+          # contentHash, path} so the client can diff against its local Room cache
+          # without downloading anything it already has.
+          python3 - << 'PYEOF'
+          import json, os, datetime
+          entries = []
+          for f in os.listdir("curriculum-corpus"):
+              if f == "index.json" or not f.endswith(".json"):
+                  continue
+              unit = json.load(open(f"curriculum-corpus/{f}"))
+              entries.append({
+                  "unitId": unit.get("unit_id"),
+                  "grade": unit.get("grade"),
+                  "learningArea": unit.get("learning_area"),
+                  "contentHash": unit.get("content_hash"),
+                  "path": f,
+              })
+          manifest = {
+              "contentVersion": "${{ steps.version.outputs.sha }}",
+              "publishedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "units": entries,
+          }
+          json.dump(manifest, open("_site/manifest.json", "w"), indent=2)
+          print(f"Published manifest with {len(entries)} units")
+          PYEOF
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - uses: actions/deploy-pages@v4
+        id: deployment

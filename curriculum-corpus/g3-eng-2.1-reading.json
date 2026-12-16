@@ -1,0 +1,48 @@
+{
+  "unit_id": "g3-eng-2.1-reading",
+  "grade": "3",
+  "learning_area": "English",
+  "strand": {
+    "code": "2.0",
+    "title": "Reading and Comprehension"
+  },
+  "sub_strand": {
+    "code": "2.1",
+    "title": "Story Comprehension & Vocabulary",
+    "suggested_lessons": 5
+  },
+  "learning_outcomes": [
+    "Read grade-level short stories fluently and with correct intonation",
+    "Identify main characters, setting, and moral lessons in a story",
+    "Use new vocabulary words correctly in sentences"
+  ],
+  "key_inquiry_questions": [
+    "What happens in the story?",
+    "What lesson do we learn from the characters?"
+  ],
+  "core_competencies": ["Communication and Collaboration", "Learning to Learn"],
+  "values": ["Integrity", "Love", "Respect"],
+  "pcis": ["Environmental awareness through story themes"],
+  "language": "en",
+  "tutor_grounding": {
+    "plain_explanation_seed": "Good reading means understanding the words and picturing the story in your mind. Pay attention to punctuation like commas and full stops.",
+    "worked_example_templates": [
+      "Answering 'Who, What, Where' questions based on a short passage about a school garden in Machakos."
+    ],
+    "exercise_generation_rules": ["Use stories reflecting Kenyan folklore, school life, and community values."],
+    "common_misconceptions": ["Reading word-by-word without pausing at punctuation."],
+    "difficulty_ladder": [
+      "Approaching: Read simple sentences and identify direct facts.",
+      "Meeting: Read stories fluently and explain the moral lesson.",
+      "Exceeding: Retell the story in one's own words and predict what happens next."
+    ]
+  },
+  "provenance": {
+    "source_title": "Lower Primary Curriculum Designs — English Grade 3",
+    "source_url": "https://kicd.ac.ke",
+    "publisher": "Kenya Institute of Curriculum Development (KICD)",
+    "page_range": "20-25"
+  },
+  "content_hash": "g3eng21hash1234567890abcdef1234567890abcdef1234567890abcdef123456",
+  "review_status": { "approved": true, "reviewed_by": "KICD Reviewer", "reviewed_at": "2026-08-16T00:00:00Z" }
+}

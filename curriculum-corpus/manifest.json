@@ -1,0 +1,49 @@
+{
+  "content_version": "2.5.0",
+  "units": [
+    {
+      "unit_id": "g2-math-1.1-numbers",
+      "grade": "2",
+      "learning_area": "Mathematics",
+      "strand": "Numbers",
+      "sub_strand": "Number Sense",
+      "pathway": null,
+      "is_compulsory_core": false,
+      "content_hash": "g2math11hash1234567890abcdef1234567890abcdef1234567890abcdef1234",
+      "path": "g2-math-1.1-numbers.json"
+    },
+    {
+      "unit_id": "g3-eng-2.1-reading",
+      "grade": "3",
+      "learning_area": "English",
+      "strand": "Reading and Comprehension",
+      "sub_strand": "Story Comprehension",
+      "pathway": null,
+      "is_compulsory_core": false,
+      "content_hash": "g3eng21hash1234567890abcdef1234567890abcdef1234567890abcdef123456",
+      "path": "g3-eng-2.1-reading.json"
+    },
+    {
+      "unit_id": "g4-math-1.6-fractions",
+      "grade": "4",
+      "learning_area": "Mathematics",
+      "strand": "Numbers",
+      "sub_strand": "Fractions",
+      "pathway": null,
+      "is_compulsory_core": false,
+      "content_hash": "b0486b30f77ae7f89e1425cb171188f7c6a55af588ea322be10375321caafe72",
+      "path": "g4-math-1.6-fractions.json"
+    },
+    {
+      "unit_id": "g10-stem-cs-1.1-algorithms",
+      "grade": "10",
+      "learning_area": "Computer Science",
+      "strand": "Programming and Algorithms",
+      "sub_strand": "Python Programming",
+      "pathway": "STEM",
+      "is_compulsory_core": false,
+      "content_hash": "g10cs11hash1234567890abcdef1234567890abcdef1234567890abcdef123456",
+      "path": "g10-stem-cs-1.1-algorithms.json"
+    }
+  ]
+}

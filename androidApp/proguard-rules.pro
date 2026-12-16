@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class co.tusome.cbe.**$$serializer { *; }
+-keepclassmembers class co.tusome.cbe.** { *** Companion; }
+-keep class androidx.room.** { *; }
+-dontwarn io.ktor.**

@@ -1,0 +1,80 @@
+name: Curriculum Sync — KICD Source Watch
+
+# Runs weekly, plus on-demand. Detects changes in KICD's published curriculum designs
+# and opens a PR with the new/changed raw material staged for human curriculum review.
+# It NEVER auto-merges into the approved corpus — see curriculum-pipeline/ingest.py's
+# review/approve gate. This workflow's job ends at "here's what changed, a human should
+# look at it," matching the pipeline diagram in ARCHITECTURE.md.
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # Mondays 03:00 UTC — adjust to your team's review cadence
+  workflow_dispatch:        # manual "run now" button in the Actions tab
+    inputs:
+      grade:
+        description: "Sync a single grade (2-12), or leave blank for all"
+        required: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pipeline dependencies
+        working-directory: curriculum-pipeline
+        run: pip install -r requirements.txt
+
+      - name: Sync KICD sources
+        working-directory: curriculum-pipeline
+        run: |
+          if [ -n "${{ github.event.inputs.grade }}" ]; then
+            python sync.py sync --grade "${{ github.event.inputs.grade }}"
+          else
+            python sync.py sync --all
+          fi
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if git diff --quiet -- curriculum-pipeline/raw_pdfs curriculum-pipeline/output curriculum-pipeline/sync_state.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open PR with staged changes
+        if: steps.diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "curriculum sync: KICD source changes detected"
+          title: "KICD curriculum update detected — needs review"
+          body: |
+            `sync.py` found new or changed content on kicd.ac.ke since the last run.
+
+            **This PR does not touch the live corpus.** Changed PDFs and their parsed
+            raw blocks are staged under `curriculum-pipeline/raw_pdfs/` and
+            `curriculum-pipeline/output/staging/`. A curriculum reviewer must run
+            `ingest.py review` and `ingest.py approve` for each affected unit before
+            anything reaches learners — same human-in-the-loop gate as any manually
+            ingested content.
+
+            Review checklist:
+            - [ ] Confirm the source page/PDF actually changed (not a false positive from a re-hosted identical file)
+            - [ ] Diff the structured content against the previous approved version for each affected unit
+            - [ ] Re-run `ingest.py validate` and `ingest.py review`
+            - [ ] Approve each unit individually with `ingest.py approve`
+          branch: curriculum-sync/auto-update
+          labels: curriculum-review-needed
+          reviewers: "" # set your curriculum review team here
+
+      - name: No changes
+        if: steps.diff.outputs.changed == 'false'
+        run: echo "No KICD source changes detected this run."

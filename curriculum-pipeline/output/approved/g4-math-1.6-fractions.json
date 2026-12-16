@@ -1,0 +1,106 @@
+{
+  "unit_id": "g4-math-1.6-fractions",
+  "grade": "4",
+  "learning_area": "Mathematics",
+  "strand": {
+    "code": "1.0",
+    "title": "Numbers"
+  },
+  "sub_strand": {
+    "code": "1.6",
+    "title": "Fractions",
+    "suggested_lessons": 6
+  },
+  "learning_outcomes": [
+    "Convert between improper fractions and mixed numbers",
+    "Identify the numerator and denominator of a fraction",
+    "Name different types of fractions (proper, improper, mixed)",
+    "Represent a fraction as part of a group of objects",
+    "Represent a fraction as part of a whole object",
+    "Write fractions with denominators up to 12 correctly"
+  ],
+  "key_inquiry_questions": [
+    "How can you represent a fraction?",
+    "When do you use fractions in real life?"
+  ],
+  "core_competencies": [
+    "Critical Thinking and Problem Solving",
+    "Digital Literacy",
+    "Learning to Learn"
+  ],
+  "values": [
+    "Respect",
+    "Responsibility"
+  ],
+  "pcis": [
+    "Financial literacy — grouping money/denominations using fraction concepts",
+    "Life skills — working cooperatively in pairs and groups"
+  ],
+  "links_to_other_learning_areas": [
+    "Languages (discussion and explanation skills)"
+  ],
+  "language": "en",
+  "tutor_grounding": {
+    "plain_explanation_seed": "A fraction shows a part of something whole, or a part of a group. The bottom number (denominator) says how many equal parts the whole was cut into. The top number (numerator) says how many of those parts we're talking about.",
+    "worked_example_templates": [
+      "Sharing food: 'If you cut a chapati into 4 equal pieces and eat 1 piece, you ate {numerator}/{denominator} of the chapati.'",
+      "Grouping objects: 'If you have 12 mangoes and 3 are ripe, {ripe}/{total} of the mangoes are ripe.'",
+      "Improper-to-mixed conversion: walk through dividing numerator by denominator, keeping the remainder as the new numerator."
+    ],
+    "exercise_generation_rules": [
+      "Grade 4 denominators must not exceed 12, per the curriculum design.",
+      "Alternate between 'part of a whole' (shapes, food) and 'part of a group' (counted objects) contexts.",
+      "Include at least one improper-to-mixed and one mixed-to-improper conversion per practice set.",
+      "Use Kenyan everyday contexts: chapati, ugali, mangoes, shillings, matatu seats — not generic 'pizza' examples."
+    ],
+    "common_misconceptions": [
+      "Learner confuses numerator and denominator positions.",
+      "Learner assumes a larger denominator always means a larger fraction.",
+      "Learner struggles to see 'part of a group' fractions when objects aren't visually identical."
+    ],
+    "difficulty_ladder": [
+      "Approaching: identify numerator/denominator only, with denominators up to 4, using visual aids.",
+      "Meeting: represent and write fractions with denominators up to 12 in real-life contexts.",
+      "Exceeding: convert improper/mixed fractions fluently and explain reasoning aloud.",
+      "Below: needs guided, one-on-one work with concrete objects (cut-outs, counters) before symbolic notation."
+    ]
+  },
+  "assessment": {
+    "modes": [
+      "Oral questions",
+      "Observation",
+      "Written exercises",
+      "Quizzes"
+    ],
+    "rubric_bands": [
+      {
+        "indicator": "Represents fractions as part of a whole",
+        "below_expectation": "Represents only 1/2 and 1/4 with guidance",
+        "approaching_expectation": "Represents fractions with assistance",
+        "meeting_expectation": "Represents fractions independently",
+        "exceeding_expectation": "Represents fractions neatly and applies them beyond the given examples"
+      },
+      {
+        "indicator": "Converts improper fractions to mixed numbers",
+        "below_expectation": "Attempts conversion with single-digit numerators/denominators and heavy guidance",
+        "approaching_expectation": "Converts with guidance",
+        "meeting_expectation": "Converts independently",
+        "exceeding_expectation": "Converts correctly and with ease across varied examples"
+      }
+    ]
+  },
+  "provenance": {
+    "source_title": "Upper Primary Curriculum Designs, Volume One — Mathematics, Science & Technology, Agriculture, Home Science, Grade 4",
+    "source_url": "https://kicd.ac.ke/wp-content/uploads/2019/12/FINAL_-GRADE-4-VOLUME-1-PI-12_11_2019.pdf",
+    "publisher": "Kenya Institute of Curriculum Development (KICD)",
+    "page_range": "25-29",
+    "extracted_at": "2026-08-16T00:00:00+00:00",
+    "isbn": "978-9966-31-824-4"
+  },
+  "content_hash": "b0486b30f77ae7f89e1425cb171188f7c6a55af588ea322be10375321caafe72",
+  "review_status": {
+    "approved": true,
+    "reviewed_by": "Pilot Curriculum Reviewer",
+    "reviewed_at": "2026-08-16T07:46:50.017946+00:00"
+  }
+}

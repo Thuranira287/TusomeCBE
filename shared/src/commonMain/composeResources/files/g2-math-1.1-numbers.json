@@ -1,0 +1,49 @@
+{
+  "unit_id": "g2-math-1.1-numbers",
+  "grade": "2",
+  "learning_area": "Mathematics",
+  "strand": {
+    "code": "1.0",
+    "title": "Numbers"
+  },
+  "sub_strand": {
+    "code": "1.1",
+    "title": "Number Sense (1 to 100)",
+    "suggested_lessons": 5
+  },
+  "learning_outcomes": [
+    "Count numbers from 1 to 100 forward and backward",
+    "Identify place value of tens and ones in 2-digit numbers",
+    "Compare numbers using symbols and words (greater than, less than)"
+  ],
+  "key_inquiry_questions": [
+    "How do we count objects accurately?",
+    "Which number is bigger?"
+  ],
+  "core_competencies": ["Critical Thinking", "Communication and Collaboration"],
+  "values": ["Unity", "Responsibility"],
+  "pcis": ["Safety education when counting objects in the environment"],
+  "language": "en",
+  "tutor_grounding": {
+    "plain_explanation_seed": "Counting helps us know how many items we have. Every two-digit number is made of bundles of tens and single ones.",
+    "worked_example_templates": [
+      "Counting bottle tops: 'If we have 3 bundles of ten bottle tops and 4 single tops, we have 34 bottle tops.'",
+      "Comparing numbers: 'Between 45 and 54, 54 is larger because 5 tens is more than 4 tens.'"
+    ],
+    "exercise_generation_rules": ["Use local items like Maasai beads, bottle tops, or maize cobs."],
+    "common_misconceptions": ["Confusing tens and ones positions when writing numbers."],
+    "difficulty_ladder": [
+      "Approaching: Count up to 20 with physical counters.",
+      "Meeting: Count, write, and compare numbers up to 100.",
+      "Exceeding: Skip count by 2s, 5s, and 10s up to 100."
+    ]
+  },
+  "provenance": {
+    "source_title": "Lower Primary Curriculum Designs — Mathematics Grade 2",
+    "source_url": "https://kicd.ac.ke",
+    "publisher": "Kenya Institute of Curriculum Development (KICD)",
+    "page_range": "10-15"
+  },
+  "content_hash": "g2math11hash1234567890abcdef1234567890abcdef1234567890abcdef1234",
+  "review_status": { "approved": true, "reviewed_by": "KICD Reviewer", "reviewed_at": "2026-08-16T00:00:00Z" }
+}

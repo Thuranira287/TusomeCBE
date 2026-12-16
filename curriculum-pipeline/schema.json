@@ -1,0 +1,129 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TusomeCurriculumUnit",
+  "description": "One sub-strand of a KICD CBC curriculum design, normalized for AI grounding.",
+  "type": "object",
+  "required": [
+    "unit_id", "grade", "learning_area", "strand", "sub_strand",
+    "learning_outcomes", "core_competencies", "values", "pcis",
+    "key_inquiry_questions", "assessment", "provenance", "content_hash",
+    "review_status"
+  ],
+  "properties": {
+    "unit_id": {
+      "type": "string",
+      "description": "Deterministic slug, e.g. g4-math-1.6-fractions"
+    },
+    "grade": { "type": "string", "enum": ["2","3","4","5","6","7","8","9","10","11","12"] },
+    "learning_area": { "type": "string", "description": "e.g. Mathematics, English, Science and Technology, Kiswahili, Social Studies, Agriculture, Home Science, CRE/IRE/HRE, Creative Arts. For grades 10-12, this is a Senior School subject name (e.g. Physics, Sports Coaching and Officiating)." },
+    "senior_school_pathway": {
+      "type": ["string", "null"],
+      "enum": ["STEM", "SOCIAL_SCIENCES", "ARTS_AND_SPORTS_SCIENCE", null],
+      "description": "Required for grade 10-12 units; null for grades 2-9. A unit belongs to exactly one pathway (or none, if compulsory core) so the app can keep a learner inside their locked pathway."
+    },
+    "senior_school_compulsory_core": {
+      "type": "boolean",
+      "default": false,
+      "description": "True for the ~4 subjects every Senior School learner takes regardless of pathway (English, Kiswahili, PE, Community Service Learning per KICD's published list — see SeniorSchoolPathway.kt doc comment for the compulsory-core verification caveat)."
+    },
+    "strand": {
+      "type": "object",
+      "required": ["code", "title"],
+      "properties": {
+        "code": { "type": "string" },
+        "title": { "type": "string" }
+      }
+    },
+    "sub_strand": {
+      "type": "object",
+      "required": ["code", "title", "suggested_lessons"],
+      "properties": {
+        "code": { "type": "string" },
+        "title": { "type": "string" },
+        "suggested_lessons": { "type": "integer" }
+      }
+    },
+    "learning_outcomes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Specific learning outcomes, paraphrased into learner-facing 'can do' statements"
+    },
+    "key_inquiry_questions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "core_competencies": {
+      "type": "array",
+      "items": { "type": "string", "enum": [
+        "Communication and Collaboration", "Critical Thinking and Problem Solving",
+        "Creativity and Imagination", "Citizenship", "Digital Literacy",
+        "Learning to Learn", "Self-Efficacy"
+      ]}
+    },
+    "values": { "type": "array", "items": { "type": "string" } },
+    "pcis": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Pertinent and Contemporary Issues touched by this sub-strand"
+    },
+    "links_to_other_learning_areas": { "type": "array", "items": { "type": "string" } },
+    "tutor_grounding": {
+      "type": "object",
+      "description": "What the AI tutor is actually allowed to say/generate for this unit — derived FROM the design, not copied from it",
+      "properties": {
+        "plain_explanation_seed": { "type": "string" },
+        "worked_example_templates": { "type": "array", "items": { "type": "string" } },
+        "exercise_generation_rules": { "type": "array", "items": { "type": "string" } },
+        "common_misconceptions": { "type": "array", "items": { "type": "string" } },
+        "difficulty_ladder": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Mirrors the rubric's 4 bands: below/approaching/meeting/exceeding expectations, restated as adaptive-question difficulty tiers"
+        }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "modes": { "type": "array", "items": { "type": "string" } },
+        "rubric_bands": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "indicator": { "type": "string" },
+              "below_expectation": { "type": "string" },
+              "approaching_expectation": { "type": "string" },
+              "meeting_expectation": { "type": "string" },
+              "exceeding_expectation": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "language": { "type": "string", "enum": ["en", "sw"] },
+    "provenance": {
+      "type": "object",
+      "required": ["source_title", "source_url", "publisher", "page_range", "extracted_at"],
+      "properties": {
+        "source_title": { "type": "string" },
+        "source_url": { "type": "string" },
+        "publisher": { "type": "string", "const": "Kenya Institute of Curriculum Development (KICD)" },
+        "page_range": { "type": "string" },
+        "extracted_at": { "type": "string", "format": "date-time" },
+        "isbn": { "type": "string" }
+      }
+    },
+    "content_hash": { "type": "string", "description": "SHA-256 of normalized unit content, for dedup/conflict detection" },
+    "review_status": {
+      "type": "object",
+      "required": ["approved"],
+      "properties": {
+        "approved": { "type": "boolean" },
+        "reviewed_by": { "type": "string" },
+        "reviewed_at": { "type": "string", "format": "date-time" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

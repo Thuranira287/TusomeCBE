@@ -1,0 +1,152 @@
+package co.tusome.cbe.backend.db
+
+import org.jetbrains.exposed.sql.Table
+
+object LearnerProfilesTable : Table("learner_profiles") {
+    val id = uuid("learner_profile_id")
+    val displayHandle = varchar("display_handle", 100)
+    val grade = varchar("grade", 10)
+    val language = varchar("language", 10)
+    val pathway = varchar("pathway", 30).nullable()
+    override val primaryKey = PrimaryKey(id)
+}
+
+object UsersTable : Table("users") {
+    val id = uuid("user_id")
+    val email = varchar("email", 255)
+    val passwordHash = varchar("password_hash", 255)
+    val role = varchar("role", 20)
+    val learnerProfileId = uuid("learner_profile_id").nullable()
+    val createdAt = long("created_at")
+    val subscriptionExpiresAt = long("subscription_expires_at").nullable()
+    override val primaryKey = PrimaryKey(id)
+}
+
+object SessionsTable : Table("sessions") {
+    val token = varchar("token", 100)
+    val userId = uuid("user_id")
+    val createdAtMillis = long("created_at_millis")
+    override val primaryKey = PrimaryKey(token)
+}
+
+object GuardianLinksTable : Table("guardian_links") {
+    val guardianUserId = uuid("guardian_user_id")
+    val learnerProfileId = uuid("learner_profile_id")
+    val status = varchar("status", 20)
+    val updatedAt = long("updated_at")
+    override val primaryKey = PrimaryKey(guardianUserId, learnerProfileId)
+}
+
+object DiscussionThreadsTable : Table("discussion_threads") {
+    val id = uuid("thread_id")
+    val grade = varchar("grade", 10)
+    val subject = varchar("subject", 100)
+    val title = varchar("title", 300)
+    val authorHandle = varchar("author_handle", 100)
+    val messageCount = integer("message_count")
+    val createdAt = long("created_at")
+    override val primaryKey = PrimaryKey(id)
+}
+
+object DiscussionMessagesTable : Table("discussion_messages") {
+    val id = uuid("message_id")
+    val threadId = uuid("thread_id")
+    val authorHandle = varchar("author_handle", 100)
+    val bodyText = text("body_text")
+    val postedAt = long("posted_at")
+    val moderationStatus = varchar("moderation_status", 20)
+    val authorLearnerProfileId = uuid("author_learner_profile_id").nullable()
+    override val primaryKey = PrimaryKey(id)
+}
+
+object ExamsTable : Table("exams") {
+    val id = uuid("exam_id")
+    val learnerProfileId = uuid("learner_profile_id")
+    val grade = varchar("grade", 10)
+    val term = varchar("term", 50)
+    val examJson = text("exam_json")
+    val answersJson = text("answers_json")
+    val createdAt = long("created_at")
+    override val primaryKey = PrimaryKey(id)
+}
+
+object ExamResultsTable : Table("exam_results") {
+    val id = uuid("exam_id")
+    val overallBand = varchar("overall_band", 20)
+    val overallScorePercent = float("overall_score_percent")
+    val resultJson = text("result_json")
+    override val primaryKey = PrimaryKey(id)
+}
+
+object PaymentTransactionsTable : Table("payment_transactions") {
+    val id = uuid("transaction_id")
+    val accountUserId = uuid("account_user_id")
+    val provider = varchar("provider", 20)
+    val phoneNumber = varchar("phone_number", 20)
+    val amountKes = integer("amount_kes")
+    val status = varchar("status", 20)
+    val providerReference = varchar("provider_reference", 100).nullable()
+    val providerReceiptNumber = varchar("provider_receipt_number", 100).nullable()
+    val createdAt = long("created_at")
+    val resolvedAt = long("resolved_at").nullable()
+    override val primaryKey = PrimaryKey(id)
+}
+
+object GamificationTable : Table("gamification") {
+    val id = uuid("learner_profile_id")
+    val totalPoints = integer("total_points")
+    val currentStreakDays = integer("current_streak_days")
+    val longestStreakDays = integer("longest_streak_days")
+    val lastActivityDate = varchar("last_activity_date", 10).nullable()
+    val earnedBadgeIds = text("earned_badge_ids")
+    override val primaryKey = PrimaryKey(id)
+}
+
+object PasswordResetTokensTable : Table("password_reset_tokens") {
+    val token = varchar("token", 120)
+    val userId = uuid("user_id")
+    val expiresAt = long("expires_at")
+    val used = bool("used")
+    override val primaryKey = PrimaryKey(token)
+}
+
+object SyncedEventsTable : Table("synced_events") {
+    val eventId = varchar("event_id", 120)
+    val learnerProfileId = uuid("learner_profile_id")
+    val eventType = varchar("event_type", 60)
+    val unitId = varchar("unit_id", 120).nullable()
+    val syncedAt = long("synced_at")
+    override val primaryKey = PrimaryKey(eventId)
+}
+
+object TeacherAssignmentsTable : Table("teacher_assignments") {
+    val id = uuid("assignment_id")
+    val teacherUserId = uuid("teacher_user_id")
+    val grade = varchar("grade", 10)
+    val subject = varchar("subject", 100)
+    val title = varchar("title", 300)
+    val unitId = varchar("unit_id", 120)
+    val dueDateText = varchar("due_date_text", 80)
+    val createdAt = long("created_at")
+    override val primaryKey = PrimaryKey(id)
+}
+
+object AuditLogsTable : Table("audit_logs") {
+    val id = uuid("log_id")
+    val actorUserId = uuid("actor_user_id").nullable()
+    val actorRole = varchar("actor_role", 30)
+    val action = varchar("action", 120)
+    val targetId = varchar("target_id", 120)
+    val createdAt = long("created_at")
+    override val primaryKey = PrimaryKey(id)
+}
+
+object TutorFeedbackTable : Table("tutor_feedback") {
+    val id = uuid("feedback_id")
+    val unitId = varchar("unit_id", 120)
+    val rating = varchar("rating", 30)
+    val reportUnsafe = bool("report_unsafe")
+    val commentText = text("comment_text")
+    val createdAt = long("created_at")
+    override val primaryKey = PrimaryKey(id)
+}

@@ -1,0 +1,53 @@
+{
+  "_provenance": "Career lists grounded in KICD's Grade 10 Senior School pathway guidance as reported by educationnews.co.ke (2026-08), which cites KICD's curriculum designs directly. This is illustrative career guidance, NOT an official KICD-published career catalog with the same authority as the curriculum designs themselves — present it to learners as guidance, not a definitive or exhaustive list, and prefer updating this file over time as more authoritative KICD career-mapping material is published.",
+  "pathways": [
+    {
+      "pathway": "STEM",
+      "description": "Science, Technology, Engineering and Mathematics — Pure Sciences, Applied Sciences, and Technical Studies clusters.",
+      "example_careers": [
+        "Medicine", "Nursing", "Pharmacy", "Engineering (all disciplines)", "Aviation",
+        "Agriculture and agribusiness", "Software development", "Data analysis",
+        "Cybersecurity", "Construction and architecture", "Technical trades (electrical, mechanical, marine)"
+      ],
+      "subject_career_notes": [
+        { "subject": "Biology", "careers": ["Medicine", "Nursing", "Pharmacy", "Biotechnology"] },
+        { "subject": "Physics", "careers": ["Engineering", "Aviation", "Physics research"] },
+        { "subject": "Chemistry", "careers": ["Pharmacy", "Chemical engineering", "Lab science"] },
+        { "subject": "Computer Studies", "careers": ["Software development", "Data analysis", "Cybersecurity"] },
+        { "subject": "Power Mechanics", "careers": ["Automotive engineering", "Technical trades"] }
+      ]
+    },
+    {
+      "pathway": "SOCIAL_SCIENCES",
+      "description": "Languages and Literature, Humanities, and Business Studies clusters.",
+      "example_careers": [
+        "Journalism", "Teaching", "Writing and publishing", "Law", "Diplomacy and international relations",
+        "Translation and interpretation", "Political analysis", "Surveying and urban planning",
+        "Entrepreneurship", "Accounting", "Banking and finance", "Economics"
+      ],
+      "subject_career_notes": [
+        { "subject": "History and Citizenship", "careers": ["Law", "Diplomacy", "Political analysis", "Teaching"] },
+        { "subject": "Geography", "careers": ["Urban planning", "Surveying", "Environmental policy"] },
+        { "subject": "Business Studies", "careers": ["Entrepreneurship", "Accounting", "Banking", "Economics"] },
+        { "subject": "Literature in English", "careers": ["Writing and publishing", "Journalism", "Teaching"] },
+        { "subject": "French", "careers": ["Translation and interpretation", "Diplomacy"] }
+      ]
+    },
+    {
+      "pathway": "ARTS_AND_SPORTS_SCIENCE",
+      "description": "Performing Arts, Visual Arts, and Sports Science clusters.",
+      "example_careers": [
+        "Film and media production", "Design (graphic, fashion, product)", "Sports science and physiotherapy",
+        "Music production and performance", "Fine art", "Sports coaching and management",
+        "Education (arts/PE teaching)", "Communications and media"
+      ],
+      "subject_career_notes": [
+        { "subject": "Theatre and Film", "careers": ["Film and media production", "Communications"] },
+        { "subject": "Music and Dance", "careers": ["Music production and performance", "Education"] },
+        { "subject": "Sports Coaching and Officiating", "careers": ["Sports coaching and management", "Education"] },
+        { "subject": "Sports and Recreation", "careers": ["Sports science and physiotherapy"] },
+        { "subject": "Fine Art", "careers": ["Fine art", "Design"] }
+      ]
+    }
+  ]
+}

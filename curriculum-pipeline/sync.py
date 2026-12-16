@@ -1,0 +1,328 @@
+"""
+Tusome CBE — KICD Source Sync
+================================
+Replaces manual "download one PDF, upload it, repeat per subject per grade" with a
+single sync step per grade:
+
+    python sync.py sync --grade 5
+    python sync.py sync --all              # every grade in sources.json
+
+What it does:
+  1. Fetches the grade's listing page from sources.json (one page lists every subject
+     for that grade on kicd.ac.ke).
+  2. Parses out each "### <Subject>" heading + its link. KICD hosts these as Google
+     Drive preview links, not direct PDFs on kicd.ac.ke — this normalizes those into
+     direct-download URLs.
+  3. Compares each subject's source against sync_state.json (by URL + content hash /
+     Last-Modified, whichever the server gives us). Unchanged subjects are skipped
+     entirely — this is a sync, not a re-download-everything script.
+  4. Downloads only new/changed PDFs into raw_pdfs/<grade>/<subject>.pdf.
+  5. Feeds each downloaded PDF straight into ingest.py's parse_pdf(), so one command
+     takes a grade from "nothing local" to "raw blocks staged for curriculum review" —
+     no manual per-file upload step.
+
+Sandbox note: this container's network egress is restricted to a small allowlist
+(pypi, npm, github, etc.) and does not include kicd.ac.ke or drive.google.com, so this
+script cannot actually reach KICD from inside this chat session. It runs correctly in
+any normal environment (your CI, a dev machine, or a build server with open internet).
+Run `python sync.py discover --grade 5` there first to sanity-check the parse before
+downloading everything.
+"""
+import argparse
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import urlparse, parse_qs
+
+import requests
+from bs4 import BeautifulSoup
+
+from ingest import parse_pdf  # reuse the existing parse stage — sync feeds it directly
+
+ROOT = Path(__file__).parent
+SOURCES_PATH = ROOT / "sources.json"
+STATE_PATH = ROOT / "sync_state.json"
+RAW_DIR = ROOT / "raw_pdfs"
+
+HEADERS = {"User-Agent": "TusomeCBE-CurriculumSync/1.0 (contact: curriculum-team@tusome.example)"}
+
+
+def load_json(path: Path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def save_json(path: Path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False))
+
+
+def slugify(subject: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", subject.lower()).strip("-")
+
+
+def normalize_drive_link(url: str) -> str:
+    """Google Drive '.../file/d/<ID>/preview' -> a direct-download URL."""
+    m = re.search(r"/file/d/([^/]+)/", url)
+    if m:
+        file_id = m.group(1)
+        return f"https://drive.google.com/uc?export=download&id={file_id}"
+    return url
+
+
+def discover_subjects(listing_html: str) -> dict[str, str]:
+    """
+    Parses a Grades 4-9 style KICD listing page.
+    Attempts two strategies:
+    1. New Layout: Nested <details> and <iframe> structure (discovered 2026-08).
+    2. Legacy Layout: '### <Subject>' headings + direct links.
+    """
+    subjects = discover_nested_subjects(listing_html)
+    if subjects:
+        return subjects
+
+    # Fallback to legacy regex-based discovery
+    pattern = re.compile(r"###\s+([A-Za-z &]+?)\s*\n+\s*\[?(https?://\S+?)\]?\s*(?:\(|\n|$)")
+    for match in pattern.finditer(listing_html):
+        subject, url = match.group(1).strip(), match.group(2).strip()
+        subjects[subject] = normalize_drive_link(url)
+    return subjects
+
+
+def discover_nested_subjects(listing_html: str) -> dict[str, str]:
+    """
+    Parses the new KICD layout using <details> and <iframe>.
+    Typical structure: <details><summary>Subject Name</summary>...<iframe src=".../preview"></iframe></details>
+    Also handles nesting where subjects might be grouped under category <details>.
+    """
+    soup = BeautifulSoup(listing_html, "html.parser")
+    subjects = {}
+
+    # Look for all <details> tags that contain an <iframe>
+    for details in soup.find_all("details"):
+        summary = details.find("summary")
+        if not summary:
+            continue
+
+        subject = summary.get_text(strip=True)
+        # Some summary tags might have nested tags, get_text(strip=True) is safest.
+
+        # Look for iframe inside THIS details block (not in its children's details blocks)
+        # but find() is recursive. We want the one closest to this summary.
+        iframe = details.find("iframe", recursive=True)
+        if iframe and iframe.get("src"):
+            url = iframe["src"]
+            # Check if this is a Drive link
+            if "drive.google.com" in url:
+                subjects[subject] = normalize_drive_link(url)
+
+    return subjects
+
+
+def discover_senior_school_links(listing_html: str) -> dict[str, list[str]]:
+    """
+    Grade 10-12 pages use a DIFFERENT layout: '### <Category>' (e.g. "Pure Sciences",
+    "Technical Studies") followed by SEVERAL links with no per-subject name in the page
+    text at all — the individual subject names only exist inside each PDF itself.
+    Returns {category_name: [url, url, ...]}.
+
+    This is a real structural difference from the Grade 4-9 pages, confirmed against
+    the live Grade 10 page (fetched 2026-08-17) — e.g. "Pure Sciences" grouped 6 links,
+    "Applied Sciences" grouped 4, with zero subject names in the surrounding text.
+    Do not assume link order maps predictably to any subject list — identify each PDF
+    from its own content (see identify_pdf_subject) rather than positional guessing.
+    """
+    categories: dict[str, list[str]] = {}
+    # Split on "### Heading" blocks, capture every URL until the next heading
+    blocks = re.split(r"###\s+([A-Za-z &]+?)\s*\n", listing_html)[1:]  # drop preamble
+    for i in range(0, len(blocks) - 1, 2):
+        category, body = blocks[i].strip(), blocks[i + 1]
+        urls = re.findall(r"https?://\S+", body.split("###")[0])
+        # dedupe while preserving order (markdown link syntax repeats the URL twice)
+        seen = []
+        for u in urls:
+            u = u.rstrip(")]")
+            norm = normalize_drive_link(u)
+            if norm not in seen:
+                seen.append(norm)
+        categories[category] = seen
+    return categories
+
+
+def identify_pdf_subject(pdf_path: Path, known_subjects: list[str]) -> str | None:
+    """
+    Senior School PDFs aren't named by the listing page, so identify each one from its
+    own first-page text (KICD design PDFs carry the subject name in a title/header).
+    Matches against `known_subjects` (pull this from SeniorSchoolCurriculum.pathwaySubjects
+    names on the Kotlin side, kept in sync manually — see domain/model/SeniorSchoolPathway.kt).
+
+    Returns the matched subject name, or None if no confident match — in which case
+    the file MUST be routed to manual curriculum-reviewer tagging (see
+    raw_pdfs/<grade>/_unidentified/ in sync_senior_school_grade), never guessed.
+    """
+    import pdfplumber
+
+    with pdfplumber.open(pdf_path) as pdf:
+        first_page_text = (pdf.pages[0].extract_text() or "") if pdf.pages else ""
+
+    normalized = first_page_text.upper()
+    matches = [s for s in known_subjects if s.upper() in normalized]
+    if len(matches) == 1:
+        return matches[0]
+    # Zero or ambiguous (multiple) matches both fail closed — no guessing.
+    return None
+
+
+def sync_senior_school_grade(grade: str, known_subjects: list[str], dry_run: bool = False):
+    """
+    Grade 10-12 sync: download every link per category, then identify each PDF from
+    its own content. Confidently identified files feed straight into parse_pdf with the
+    correct learning_area; everything else lands in _unidentified/ for a human to tag —
+    never auto-approved with a guessed subject name.
+    """
+    sources = load_json(SOURCES_PATH, {"grades": {}})
+    grade_cfg = sources["grades"].get(grade)
+    if not grade_cfg:
+        print(f"[sync] no source configured for grade {grade}")
+        return
+
+    state = load_json(STATE_PATH, {})
+    grade_dir = RAW_DIR / grade
+    unidentified_dir = grade_dir / "_unidentified"
+    grade_dir.mkdir(parents=True, exist_ok=True)
+    unidentified_dir.mkdir(parents=True, exist_ok=True)
+
+    html = fetch_listing_page(grade_cfg["listing_url"])
+    categories = discover_senior_school_links(html)
+    total_links = sum(len(v) for v in categories.values())
+    print(f"[sync] grade {grade}: {len(categories)} categories, {total_links} PDF links discovered")
+
+    if dry_run:
+        for cat, urls in categories.items():
+            print(f"  [discover] {cat}: {len(urls)} link(s)")
+        return
+
+    for category, urls in categories.items():
+        for idx, url in enumerate(urls, start=1):
+            key = f"{grade}:{category}:{idx}"
+            resp = requests.get(url, headers=HEADERS, timeout=60, stream=True)
+            resp.raise_for_status()
+            body = resp.content
+            sig = f"sha256:{hashlib.sha256(body).hexdigest()}"
+
+            if state.get(key, {}).get("signature") == sig:
+                print(f"  [skip] {category} #{idx} — unchanged")
+                continue
+
+            tmp_path = unidentified_dir / f"{slugify(category)}-{idx}.pdf"
+            tmp_path.write_bytes(body)
+
+            subject = identify_pdf_subject(tmp_path, known_subjects)
+            if subject:
+                dest = grade_dir / f"{slugify(subject)}.pdf"
+                tmp_path.rename(dest)
+                state[key] = {"url": url, "signature": sig, "local_path": str(dest), "subject": subject}
+                print(f"  [identified] {category} #{idx} -> {subject} -> {dest}")
+                parse_pdf(dest, grade=grade, learning_area=subject)
+            else:
+                state[key] = {"url": url, "signature": sig, "local_path": str(tmp_path), "subject": None}
+                print(f"  [NEEDS MANUAL TAGGING] {category} #{idx} -> {tmp_path} (no confident subject match)")
+
+    save_json(STATE_PATH, state)
+    unidentified_remaining = list(unidentified_dir.glob("*.pdf"))
+    if unidentified_remaining:
+        print(f"[sync] {len(unidentified_remaining)} file(s) in {unidentified_dir} need manual subject tagging before they can be parsed.")
+
+
+
+def fetch_listing_page(url: str) -> str:
+    resp = requests.get(url, headers=HEADERS, timeout=30)
+    resp.raise_for_status()
+    return resp.text
+
+
+def content_signature(resp: requests.Response) -> str:
+    """Prefer a server-provided change signal; fall back to hashing the body."""
+    if etag := resp.headers.get("ETag"):
+        return f"etag:{etag}"
+    if last_mod := resp.headers.get("Last-Modified"):
+        return f"lastmod:{last_mod}"
+    return f"sha256:{hashlib.sha256(resp.content).hexdigest()}"
+
+
+def sync_grade(grade: str, dry_run: bool = False):
+    if int(grade) >= 10:
+        from domain_subjects import KNOWN_SENIOR_SCHOOL_SUBJECTS  # kept in sync with SeniorSchoolPathway.kt
+        sync_senior_school_grade(grade, KNOWN_SENIOR_SCHOOL_SUBJECTS, dry_run=dry_run)
+        return
+
+    sources = load_json(SOURCES_PATH, {"grades": {}})
+    grade_cfg = sources["grades"].get(grade)
+    if not grade_cfg:
+        print(f"[sync] no source configured for grade {grade} in sources.json")
+        return
+
+    state = load_json(STATE_PATH, {})
+    grade_dir = RAW_DIR / grade
+    grade_dir.mkdir(parents=True, exist_ok=True)
+
+    print(f"[sync] fetching listing page for grade {grade}: {grade_cfg['listing_url']}")
+    html = fetch_listing_page(grade_cfg["listing_url"])
+    subjects = discover_subjects(html)
+    print(f"[sync] discovered {len(subjects)} subjects: {', '.join(subjects) or '(none — check page template)'}")
+
+    for subject, url in subjects.items():
+        key = f"{grade}:{subject}"
+        dest = grade_dir / f"{slugify(subject)}.pdf"
+
+        if dry_run:
+            print(f"  [discover] {subject} -> {url}")
+            continue
+
+        # HEAD first where possible to check for changes cheaply; Google Drive doesn't
+        # always cooperate with HEAD, so fall back to a streamed GET either way.
+        resp = requests.get(url, headers=HEADERS, timeout=60, stream=True)
+        resp.raise_for_status()
+        body = resp.content
+        sig = f"sha256:{hashlib.sha256(body).hexdigest()}"  # hash actual bytes — most reliable across Drive/KICD
+
+        if state.get(key, {}).get("signature") == sig:
+            print(f"  [skip] {subject} — unchanged since last sync")
+            continue
+
+        dest.write_bytes(body)
+        state[key] = {"url": url, "signature": sig, "local_path": str(dest)}
+        print(f"  [downloaded] {subject} -> {dest} ({len(body)} bytes)")
+
+        # Feed straight into the existing parse stage — no manual upload step.
+        parse_pdf(dest, grade=grade, learning_area=subject)
+
+    if not dry_run:
+        save_json(STATE_PATH, state)
+        print(f"[sync] state saved -> {STATE_PATH}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Sync KICD curriculum design PDFs by grade")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    p_sync = sub.add_parser("sync", help="download changed PDFs and parse them")
+    p_sync.add_argument("--grade")
+    p_sync.add_argument("--all", action="store_true")
+
+    p_discover = sub.add_parser("discover", help="dry-run: show what would be synced, download nothing")
+    p_discover.add_argument("--grade", required=True)
+
+    args = ap.parse_args()
+    sources = load_json(SOURCES_PATH, {"grades": {}})
+
+    if args.cmd == "discover":
+        sync_grade(args.grade, dry_run=True)
+    elif args.cmd == "sync":
+        grades = sources["grades"].keys() if args.all else [args.grade]
+        for g in grades:
+            sync_grade(g, dry_run=False)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,83 @@
+{
+  "grades": {
+    "2": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/",
+      "page_layout": "lower_primary_combined_volume",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "3": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/",
+      "page_layout": "lower_primary_combined_volume",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "4": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-four-designs/",
+      "page_layout": "grades_4_9_standard",
+      "approved_subjects": [
+        "Mathematics"
+      ],
+      "approved_count": 1,
+      "status": "PARTIAL — run sync.py and approve remaining units"
+    },
+    "5": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-five-designs/",
+      "page_layout": "grades_4_9_standard",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "6": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-six-designs/",
+      "page_layout": "grades_4_9_standard",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "7": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-seven-designs/",
+      "page_layout": "grades_4_9_standard",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "8": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-eight-designs/",
+      "page_layout": "grades_4_9_standard",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "9": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-nine-designs/",
+      "page_layout": "grades_4_9_standard",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "10": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-ten/",
+      "page_layout": "senior_school_category",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "11": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-eleven/",
+      "page_layout": "senior_school_category",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    },
+    "12": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-twelve/",
+      "page_layout": "senior_school_category",
+      "approved_subjects": [],
+      "approved_count": 0,
+      "status": "NOT STARTED"
+    }
+  }
+}
