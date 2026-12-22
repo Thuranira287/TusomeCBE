@@ -235,8 +235,11 @@ fun AuthScreen(
                     scope.launch {
                         try {
                             if (isForgotPassword) {
+                                if (!email.contains("@")) {
+                                    throw IllegalArgumentException("Enter the email address associated with your account for password recovery.")
+                                }
                                 apiClient.forgotPassword(ForgotPasswordRequest(email))
-                                successMessage = "Password reset instructions sent to $email."
+                                successMessage = "If an account exists for that email, recovery instructions have been issued."
                             } else if (isSignupMode && role == "LEARNER" && usePhoneRegistration) {
                                 if (phoneChallengeId == null) {
                                     val challenge = apiClient.requestLearnerPhoneOtp(
@@ -287,12 +290,14 @@ fun AuthScreen(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                TextButton(onClick = {
-                    isForgotPassword = !isForgotPassword
-                    error = null
-                    successMessage = null
-                }) {
-                    Text(if (isForgotPassword) "Back to Sign In" else "Forgot password?")
+                if (isForgotPassword || email.contains("@")) {
+                    TextButton(onClick = {
+                        isForgotPassword = !isForgotPassword
+                        error = null
+                        successMessage = null
+                    }) {
+                        Text(if (isForgotPassword) "Back to Sign In" else "Forgot password?")
+                    }
                 }
 
                 if (!isForgotPassword && initialRole != "ADMIN") {
