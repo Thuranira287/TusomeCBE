@@ -246,6 +246,7 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again in a few minutes"))
                     }
                     val req = call.receive<SignupRequest>()
+                    val requestedGrade = requestedGrade
                     if (req.role.uppercase() !in setOf("LEARNER", "TEACHER", "GUARDIAN")) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "cannot self-register privileged role"))
                     }
@@ -253,7 +254,7 @@ fun Application.module(corpusDir: File, port: Int) {
                         if (req.displayHandle.isBlank() || req.displayHandle.length > 100) {
                             return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "displayHandle must contain 1 to 100 characters"))
                         }
-                        if (req.grade != null && !isSupportedLearnerGrade(req.grade)) {
+                        if (requestedGrade != null && !isSupportedLearnerGrade(requestedGrade)) {
                             return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "unsupported learner grade"))
                         }
                     }
@@ -261,8 +262,8 @@ fun Application.module(corpusDir: File, port: Int) {
 
                     auth.signup(req.email, req.password, req.role, learnerProfileId).fold(
                         onSuccess = { (account, session) ->
-                            if (learnerProfileId != null && req.grade != null) {
-                                profiles.put(learnerProfileId, LearnerProfileDto(learnerProfileId, req.displayHandle.trim(), req.grade, "en"))
+                            if (learnerProfileId != null && requestedGrade != null) {
+                                profiles.put(learnerProfileId, LearnerProfileDto(learnerProfileId, req.displayHandle.trim(), requestedGrade, "en"))
                             }
                             auditLogs.append(account.userId, account.role, "SIGNUP", account.userId)
                             call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
