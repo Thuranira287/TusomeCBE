@@ -55,7 +55,7 @@ fun Application.module(corpusDir: File, port: Int) {
         allowOrigins { origin -> origin in allowedOrigins }
         allowHeader(HttpHeaders.ContentType)
         allowHeader(HttpHeaders.Authorization)
-        allowMethod(HttpMethod.Get); allowMethod(HttpMethod.Post); allowMethod(HttpMethod.Delete)
+        allowMethod(HttpMethod.Get); allowMethod(HttpMethod.Post); allowMethod(HttpMethod.Put); allowMethod(HttpMethod.Delete)
     }
     install(StatusPages) {
         exception<IllegalArgumentException> { call, cause ->
@@ -356,7 +356,7 @@ fun Application.module(corpusDir: File, port: Int) {
                             role = account.role,
                             phoneNumber = account.phoneNumber,
                             learnerProfileId = account.learnerProfileId,
-                            displayHandle = profile?.displayHandle ?: account.email.substringBefore("@"),
+                            displayHandle = profile?.displayHandle ?: account.email.substringBefore("@").ifBlank { account.phoneNumber.orEmpty() },
                             grade = profile?.grade,
                             language = profile?.language ?: "en",
                             pathway = profile?.pathway
