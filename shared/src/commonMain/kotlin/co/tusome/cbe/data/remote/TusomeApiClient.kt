@@ -177,9 +177,11 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
         client.post("$baseUrl/v1/gamification/activity") { contentType(ContentType.Application.Json); setBody(request) }.body()
 
     // ---------------- Onboarding / Profile ----------------
-    suspend fun createLearnerProfile(request: CreateProfileRequest): LearnerProfileDto =
-        client.post("$baseUrl/v1/profiles") { contentType(ContentType.Application.Json); setBody(request) }.body<LearnerProfileDto>()
-            .also { sessionToken = it.sessionToken }
+    suspend fun completeLearnerProfile(request: CreateProfileRequest): LearnerProfileDto =
+        client.put("$baseUrl/v1/profiles/me") {
+            contentType(ContentType.Application.Json)
+            setBody(request)
+        }.body()
 
     suspend fun getLearnerProfile(learnerProfileId: String): LearnerProfileDto =
         client.get("$baseUrl/v1/profiles/$learnerProfileId").body()
