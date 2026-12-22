@@ -128,6 +128,7 @@ fun Application.module(corpusDir: File, port: Int) {
     val tutorService = TutorService(tutorLlm, this@module.log)
     val tutorRateLimiter = RateLimiter(maxAttempts = 30, windowMillis = 60 * 1000)
     val discussionReportRateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 60 * 1000)
+    val discussionWriteRateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 60 * 1000)
 
     fun ApplicationCall.bearerToken(): String? =
         request.headers[HttpHeaders.Authorization]?.removePrefix("Bearer ")?.trim()?.takeIf { it.isNotBlank() }
@@ -572,6 +573,9 @@ fun Application.module(corpusDir: File, port: Int) {
                 post("/{grade}/threads") {
                     val grade = call.parameters["grade"]!!
                     val account = call.requireActiveSubscription() ?: return@post
+                    if (!discussionWriteRateLimiter.tryAcquire(account.userId)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "discussion write limit reached"))
+                    }
                     val req = call.receive<CreateThreadRequest>()
                     if (!call.canAccessSubject(account, grade, req.subject)) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "subject is not available to this learner"))
@@ -581,7 +585,7 @@ fun Application.module(corpusDir: File, port: Int) {
                     }
                     val handle = account.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
                     val threadId = UUID.randomUUID().toString()
-                    val thread = DiscussionThread(threadId, grade, req.subject, req.title.trim(), handle, messageCount = 0, createdAt = System.currentTimeMillis())
+                    val thread = DiscussionThread(threadId, grade, req.subject, req.title.trim(), handle, messageCount = 1, createdAt = System.currentTimeMillis())
                     threads.put(threadId, thread)
                     val moderation = ModerationFilter.review(req.openingMessage)
                     val messageId = UUID.randomUUID().toString()
@@ -601,6 +605,9 @@ fun Application.module(corpusDir: File, port: Int) {
                 post("/threads/{threadId}/messages") {
                     val threadId = call.parameters["threadId"]!!
                     val account = call.requireActiveSubscription() ?: return@post
+                    if (!discussionWriteRateLimiter.tryAcquire(account.userId)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "discussion write limit reached"))
+                    }
                     val thread = threads.get(threadId) ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "thread not found"))
                     if (!call.canAccessSubject(account, thread.grade, thread.subject)) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "discussion is not available to this learner"))
@@ -614,6 +621,7 @@ fun Application.module(corpusDir: File, port: Int) {
                     val messageId = UUID.randomUUID().toString()
                     val message = DiscussionMessage(messageId, threadId, handle, req.text.trim(), System.currentTimeMillis(), moderation.status)
                     messages.put(messageId, message)
+                    threads.put(threadId, thread.copy(messageCount = thread.messageCount + 1))
                     account.learnerProfileId?.let { messageAuthors.put(messageId, MessageAuthor(messageId, it)) }
                     call.respond(message)
                 }
