@@ -246,7 +246,7 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again in a few minutes"))
                     }
                     val req = call.receive<SignupRequest>()
-                    val requestedGrade = requestedGrade
+                    val requestedGrade = req.grade
                     if (req.role.uppercase() !in setOf("LEARNER", "TEACHER", "GUARDIAN")) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "cannot self-register privileged role"))
                     }
