@@ -158,18 +158,6 @@ class AuthService(
         runCatching { users.put(account.userId, account) }
     }
 
-    fun createDeviceSessionForLearner(learnerProfileId: String): Session {
-        val account = UserAccount(
-            userId = UUID.randomUUID().toString(),
-            email = "device-learner-$learnerProfileId@local.invalid",
-            passwordHash = "",
-            role = "LEARNER",
-            learnerProfileId = learnerProfileId
-        )
-        users.put(account.userId, account)
-        return createSession(account.userId)
-    }
-
     private fun createSession(userId: String): Session {
         val bytes = ByteArray(32)
         secureRandom.nextBytes(bytes)
