@@ -583,6 +583,10 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (req.title.isBlank() || req.title.length > 200 || req.openingMessage.isBlank() || req.openingMessage.length > 5000) {
                         return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid discussion content"))
                     }
+                    val titleModeration = ModerationFilter.review(req.title)
+                    if (titleModeration.status != "approved") {
+                        return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "discussion title requires moderation"))
+                    }
                     val handle = account.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
                     val threadId = UUID.randomUUID().toString()
                     val thread = DiscussionThread(threadId, grade, req.subject, req.title.trim(), handle, messageCount = 1, createdAt = System.currentTimeMillis())
@@ -600,7 +604,7 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (!call.canAccessSubject(account, thread.grade, thread.subject)) {
                         return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "discussion is not available to this learner"))
                     }
-                    call.respond(messages.all().filter { it.threadId == threadId })
+                    call.respond(messages.all().filter { it.threadId == threadId && it.moderationStatus == "approved" })
                 }
                 post("/threads/{threadId}/messages") {
                     val threadId = call.parameters["threadId"]!!
