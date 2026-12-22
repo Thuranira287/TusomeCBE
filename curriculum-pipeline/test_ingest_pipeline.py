@@ -28,6 +28,24 @@ class BuildIndexTests(unittest.TestCase):
         unit["content_hash"] = ingest.content_hash(unit)
         return unit
 
+    def write_authorized_source_registry(self, root, unit):
+        provenance = unit["provenance"]
+        registry = {
+            "schema_version": 1,
+            "sources": [{
+                "source_url": provenance["source_url"],
+                "grade": unit["grade"],
+                "learning_area": unit["learning_area"],
+                "source_verified": True,
+                "grade_subject_match_verified": True,
+                "redistribution_authorized": True,
+                "reviewed_by": "Independent source reviewer",
+            }],
+        }
+        path = root / "approved_sources.json"
+        path.write_text(json.dumps(registry), encoding="utf-8")
+        return path
+
     def test_build_index_ignores_manifest_and_index_metadata(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -36,7 +54,8 @@ class BuildIndexTests(unittest.TestCase):
             valid = self.make_unit()
             (root / "approved.json").write_text(json.dumps(valid), encoding="utf-8")
             output = root / "index.json"
-            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output):
+            source_registry = self.write_authorized_source_registry(root, valid)
+            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output), patch.object(ingest, "APPROVED_SOURCES_PATH", source_registry):
                 ingest.build_index()
             entries = json.loads(output.read_text(encoding="utf-8"))
             self.assertEqual([valid["unit_id"]], [entry["unit_id"] for entry in entries])
@@ -54,10 +73,22 @@ class BuildIndexTests(unittest.TestCase):
             for name, unit in (("valid.json", valid), ("unapproved.json", unapproved), ("tampered.json", tampered)):
                 (root / name).write_text(json.dumps(unit), encoding="utf-8")
             output = root / "index.json"
-            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output):
+            source_registry = self.write_authorized_source_registry(root, valid)
+            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output), patch.object(ingest, "APPROVED_SOURCES_PATH", source_registry):
                 ingest.build_index()
             entries = json.loads(output.read_text(encoding="utf-8"))
             self.assertEqual([valid["unit_id"]], [entry["unit_id"] for entry in entries])
+
+    def test_build_index_excludes_units_without_explicit_source_authorization(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            unit = self.make_unit()
+            (root / "unit.json").write_text(json.dumps(unit), encoding="utf-8")
+            output = root / "index.json"
+            missing_registry = root / "missing-approved-sources.json"
+            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output), patch.object(ingest, "APPROVED_SOURCES_PATH", missing_registry):
+                ingest.build_index()
+            self.assertEqual([], json.loads(output.read_text(encoding="utf-8")))
 
 
 if __name__ == "__main__":
