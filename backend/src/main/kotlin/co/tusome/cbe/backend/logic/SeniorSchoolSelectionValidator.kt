@@ -3,12 +3,6 @@ package co.tusome.cbe.backend.logic
 import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
 import co.tusome.cbe.domain.model.SeniorSchoolPathway
 
-/**
- * Validates the shape of a learner's Senior School selection against the
- * subject catalogue shipped by this application. This is an integrity check,
- * not a claim that the catalogue is an authoritative KICD subject-placement
- * matrix; official pathway eligibility must be sourced and versioned separately.
- */
 object SeniorSchoolSelectionValidator {
     fun validate(grade: String, pathway: String, electiveSubjectIds: List<String>): String? {
         val numericGrade = grade.toIntOrNull()
