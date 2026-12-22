@@ -720,6 +720,14 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (examResults.get(examId) != null) {
                         return@post call.respond(HttpStatusCode.Conflict, mapOf("error" to "exam already submitted"))
                     }
+                    val question = stored.exam.questions.firstOrNull { it.questionId == req.questionId }
+                        ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "question does not belong to this exam"))
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val availableUnits = call.accessibleCurriculumUnits(account, stored.exam.grade)
+                    if (availableUnits.none { it.unitId == question.unitId }) {
+                        return@post call.respond(HttpStatusCode.Gone, mapOf("error" to "exam content is no longer available"))
+                    }
                     exams.put(examId, stored.copy(answers = stored.answers + (req.questionId to req.learnerAnswerText)))
                     call.respond(AnswerReceipt(req.questionId, received = true))
                 }
@@ -728,10 +736,17 @@ fun Application.module(corpusDir: File, port: Int) {
                     val stored = exams.get(examId) ?: return@post call.respond(HttpStatusCode.NotFound)
                     if (!call.requireLearnerOwnership(stored.learnerProfileId)) return@post
                     examResults.get(examId)?.let { return@post call.respond(it) }
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val availableUnits = call.accessibleCurriculumUnits(account, stored.exam.grade).associateBy { it.unitId }
+                    if (stored.exam.questions.any { it.unitId !in availableUnits }) {
+                        return@post call.respond(HttpStatusCode.Gone, mapOf("error" to "exam content is no longer available"))
+                    }
 
                     val bySubject = stored.exam.questions.groupBy { it.subject }
-                    val subjectResults = bySubject.map { (subject, questions) ->
-                        val unit = corpus.byUnitId(questions.first().unitId)!!
+                    val subjectResults = bySubject.map { (_, questions) ->
+                        val unit = availableUnits[questions.first().unitId]
+                            ?: return@post call.respond(HttpStatusCode.Gone, mapOf("error" to "exam content is no longer available"))
                         val answers = questions.mapNotNull { stored.answers[it.questionId] }
                         ExamGrader.gradeSubjectAnswers(unit, answers.ifEmpty { listOf("") })
                     }
