@@ -381,6 +381,7 @@ class PublicationService {
         val host = uri.host?.lowercase() ?: return@runCatching false
         uri.scheme.equals("https", ignoreCase = true) &&
             (host == "kicd.ac.ke" || host.endsWith(".kicd.ac.ke")) &&
+            uri.port in setOf(-1, 443) &&
             uri.userInfo == null && uri.fragment == null
     }.getOrDefault(false)
 
