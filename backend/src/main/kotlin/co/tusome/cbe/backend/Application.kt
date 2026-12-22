@@ -75,7 +75,6 @@ fun Application.module(corpusDir: File, port: Int) {
     auth.ensureAdminBootstrap(System.getenv("ADMIN_BOOTSTRAP_EMAIL"), System.getenv("ADMIN_BOOTSTRAP_PASSWORD"))
 
     val rateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 5 * 60 * 1000)
-    val profileCreationRateLimiter = RateLimiter(maxAttempts = 60, windowMillis = 10 * 60 * 1000)
 
     val gamStore = PgGamificationStore()
     val gamification = GamificationEngine(gamStore)
@@ -251,19 +250,19 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "cannot self-register privileged role"))
                     }
                     if (req.role.equals("LEARNER", ignoreCase = true)) {
-                        if (!isSupportedLearnerGrade(req.grade.orEmpty())) {
-                            return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "a supported learner grade is required"))
-                        }
                         if (req.displayHandle.isBlank() || req.displayHandle.length > 100) {
                             return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "displayHandle must contain 1 to 100 characters"))
+                        }
+                        if (req.grade != null && !isSupportedLearnerGrade(req.grade)) {
+                            return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "unsupported learner grade"))
                         }
                     }
                     val learnerProfileId = if (req.role.equals("LEARNER", ignoreCase = true)) UUID.randomUUID().toString() else null
 
                     auth.signup(req.email, req.password, req.role, learnerProfileId).fold(
                         onSuccess = { (account, session) ->
-                            if (learnerProfileId != null) {
-                                profiles.put(learnerProfileId, LearnerProfileDto(learnerProfileId, req.displayHandle.trim(), req.grade!!, "en"))
+                            if (learnerProfileId != null && req.grade != null) {
+                                profiles.put(learnerProfileId, LearnerProfileDto(learnerProfileId, req.displayHandle.trim(), req.grade, "en"))
                             }
                             auditLogs.append(account.userId, account.role, "SIGNUP", account.userId)
                             call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
@@ -828,22 +827,28 @@ fun Application.module(corpusDir: File, port: Int) {
             }
 
             route("/profiles") {
-                post {
-                    if (!profileCreationRateLimiter.tryAcquire(call.request.origin.remoteHost)) {
-                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "too many attempts, try again shortly"))
+                put("/me") {
+                    val account = call.callerAccount()
+                        ?: return@put call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role != "LEARNER") {
+                        return@put call.respond(HttpStatusCode.Forbidden, mapOf("error" to "learner account required"))
                     }
+                    val id = account.learnerProfileId
+                        ?: return@put call.respond(HttpStatusCode.Conflict, mapOf("error" to "learner profile is not provisioned"))
                     val req = call.receive<CreateProfileRequest>()
                     if (!isSupportedLearnerGrade(req.grade)) {
-                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "a supported learner grade is required"))
+                        return@put call.respond(HttpStatusCode.BadRequest, mapOf("error" to "a supported learner grade is required"))
                     }
                     if (req.displayHandle.isBlank() || req.displayHandle.length > 100 || req.language !in setOf("en", "sw")) {
-                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid learner profile details"))
+                        return@put call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid learner profile details"))
                     }
-                    val id = UUID.randomUUID().toString()
-                    val profile = LearnerProfileDto(id, req.displayHandle.trim(), req.grade, req.language)
-                    profiles.put(id, profile)
-                    val session = auth.createDeviceSessionForLearner(id)
-                    call.respond(profile.copy(sessionToken = session.token))
+                    val existing = profiles.get(id)
+                    if (existing == null) {
+                        profiles.put(id, LearnerProfileDto(id, req.displayHandle.trim(), req.grade, req.language))
+                    } else {
+                        return@put call.respond(HttpStatusCode.Conflict, mapOf("error" to "learner profile has already been completed"))
+                    }
+                    call.respond(profiles.get(id)!!)
                 }
                 get("/{id}") {
                     val id = call.parameters["id"]!!
