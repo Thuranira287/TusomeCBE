@@ -138,6 +138,19 @@ def dedup_check(unit: dict, existing_hashes: set[str]) -> bool:
     return unit["content_hash"] in existing_hashes
 
 
+def is_verified_source_record(source: dict) -> bool:
+    if not isinstance(source, dict):
+        return False
+    reviewer = str(source.get("reviewed_by", "")).strip().lower()
+    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", reviewer):
+        return False
+    try:
+        reviewed_at = datetime.fromisoformat(str(source.get("reviewed_at", "")).replace("Z", "+00:00"))
+        return reviewed_at.tzinfo is not None and reviewed_at.utcoffset() is not None
+    except ValueError:
+        return False
+
+
 def is_publishable_unit(unit: dict) -> bool:
     """Validate curriculum publication prerequisites."""
     if not isinstance(unit, dict):
@@ -196,7 +209,7 @@ def is_publishable_unit(unit: dict) -> bool:
     learning_area = unit.get("learning_area")
     approved_sources = registry.get("sources", []) if isinstance(registry, dict) else []
     source_is_authorized = any(
-        isinstance(source, dict)
+        is_verified_source_record(source)
         and source.get("source_url") == source_url
         and source.get("source_title") == provenance.get("source_title")
         and str(source.get("source_sha256", "")).lower() == provenance.get("source_sha256", "").lower()
@@ -206,7 +219,6 @@ def is_publishable_unit(unit: dict) -> bool:
         and source.get("source_verified") is True
         and source.get("grade_subject_match_verified") is True
         and source.get("redistribution_authorized") is True
-        and re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", str(source.get("reviewed_by", "")).strip())
         and str(source.get("reviewed_by", "")).strip().lower() != reviewer_email
         for source in approved_sources
     )
