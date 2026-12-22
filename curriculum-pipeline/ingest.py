@@ -34,6 +34,7 @@ STAGING_DIR = OUTPUT_DIR / "staging"       # parsed, not yet reviewed
 APPROVED_DIR = OUTPUT_DIR / "approved"     # reviewed + approved -> feeds the corpus
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
 INDEX_PATH = CORPUS_DIR / "index.json"
+APPROVED_SOURCES_PATH = ROOT / "approved_sources.json"
 
 for d in (STAGING_DIR, APPROVED_DIR, CORPUS_DIR):
     d.mkdir(parents=True, exist_ok=True)
@@ -152,6 +153,32 @@ def is_publishable_unit(unit: dict) -> bool:
         return False
     if provenance.get("publisher") != "Kenya Institute of Curriculum Development (KICD)":
         return False
+
+    # KICD-hosted URLs and a self-declared reviewer are not enough to establish
+    # that a PDF belongs to this grade/subject or may be redistributed. Require
+    # an explicit, reviewed source-registry entry for every published unit.
+    try:
+        registry = json.loads(APPROVED_SOURCES_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return False
+    source_url = provenance.get("source_url")
+    grade = str(unit.get("grade", ""))
+    learning_area = unit.get("learning_area")
+    approved_sources = registry.get("sources", []) if isinstance(registry, dict) else []
+    source_is_authorized = any(
+        isinstance(source, dict)
+        and source.get("source_url") == source_url
+        and str(source.get("grade", "")) == grade
+        and source.get("learning_area") == learning_area
+        and source.get("source_verified") is True
+        and source.get("grade_subject_match_verified") is True
+        and source.get("redistribution_authorized") is True
+        and str(source.get("reviewed_by", "")).strip()
+        for source in approved_sources
+    )
+    if not source_is_authorized:
+        return False
+
     supplied_hash = unit.get("content_hash")
     if not isinstance(supplied_hash, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", supplied_hash):
         return False
