@@ -104,23 +104,25 @@
     "language": { "type": "string", "enum": ["en", "sw"] },
     "provenance": {
       "type": "object",
-      "required": ["source_title", "source_url", "publisher", "page_range", "extracted_at"],
+      "required": ["source_title", "source_url", "publisher", "page_range", "extracted_at", "source_sha256", "rights_evidence_reference"],
       "properties": {
         "source_title": { "type": "string" },
         "source_url": { "type": "string" },
         "publisher": { "type": "string", "const": "Kenya Institute of Curriculum Development (KICD)" },
         "page_range": { "type": "string" },
         "extracted_at": { "type": "string", "format": "date-time" },
+        "source_sha256": { "type": "string", "pattern": "^[0-9a-fA-F]{64}$" },
+        "rights_evidence_reference": { "type": "string", "minLength": 1 },
         "isbn": { "type": "string" }
       }
     },
     "content_hash": { "type": "string", "description": "SHA-256 of normalized unit content, for dedup/conflict detection" },
     "review_status": {
       "type": "object",
-      "required": ["approved"],
+      "required": ["approved", "revoked", "reviewed_by", "reviewed_at"],
       "properties": {
         "approved": { "type": "boolean" },
-        "reviewed_by": { "type": "string" },
+        "reviewed_by": { "type": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$" },
         "reviewed_at": { "type": "string", "format": "date-time" },
         "notes": { "type": "string" }
       }

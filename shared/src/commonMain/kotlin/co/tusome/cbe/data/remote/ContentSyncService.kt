@@ -15,6 +15,8 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 
 sealed class ContentSyncStatus {
     data object Idle : ContentSyncStatus()
@@ -40,13 +42,21 @@ class ContentSyncService(
         _status.value = ContentSyncStatus.Syncing
         try {
             val manifest: ContentManifest = client.get("$contentBaseUrl/manifest.json").body()
+            val activeUnitIds = manifest.units.map { it.unitId }.toSet()
+            curriculumDao.getAll()
+                .filterNot { it.unitId in activeUnitIds }
+                .forEach { curriculumDao.deleteByUnitId(it.unitId) }
             var updated = 0
 
             for (entry in manifest.units) {
                 val existing = curriculumDao.getByUnitId(entry.unitId)
-                if (existing != null && existing.rawJson.contains("\"content_hash\":\"${entry.contentHash}\"")) {
+                val cachedUnit = existing?.let {
+                    runCatching { json.decodeFromString(CurriculumUnit.serializer(), it.rawJson) }.getOrNull()
+                }
+                if (cachedUnit != null && cachedUnit.contentHash == entry.contentHash && cachedUnit.isPublishedEligible()) {
                     continue
                 }
+                if (existing != null) curriculumDao.deleteByUnitId(entry.unitId)
 
                 val unit: CurriculumUnit = client.get("$contentBaseUrl/${entry.path}").body()
                 if (unit.contentHash != entry.contentHash || !unit.isPublishedEligible()) continue
@@ -75,23 +85,27 @@ class ContentSyncService(
                 contentVersion = manifest.contentVersion
             )
         } catch (e: Exception) {
-            val fallbackUnits = apiClient?.let { runCatching { it.listCurriculumUnits() }.getOrNull() }?.filter { it.isPublishedEligible() }
-            if (!fallbackUnits.isNullOrEmpty()) {
-                curriculumDao.upsertAll(
-                    fallbackUnits.map { unit ->
-                        CurriculumUnitEntity(
-                            unitId = unit.unitId,
-                            grade = unit.grade,
-                            learningArea = unit.learningArea,
-                            strandTitle = unit.strand.title,
-                            subStrandTitle = unit.subStrand.title,
-                            pathway = unit.seniorSchoolPathway,
-                            isCompulsoryCore = unit.seniorSchoolCompulsoryCore,
-                            rawJson = json.encodeToString(CurriculumUnit.serializer(), unit),
-                            syncedAt = currentTimeMillis()
-                        )
-                    }
-                )
+            val fallbackResult = apiClient?.let { runCatching { it.listCurriculumUnits() } }
+            if (fallbackResult?.isSuccess == true) {
+                val fallbackUnits = fallbackResult.getOrThrow().filter { it.isPublishedEligible() }
+                curriculumDao.clearAll()
+                if (fallbackUnits.isNotEmpty()) {
+                    curriculumDao.upsertAll(
+                        fallbackUnits.map { unit ->
+                            CurriculumUnitEntity(
+                                unitId = unit.unitId,
+                                grade = unit.grade,
+                                learningArea = unit.learningArea,
+                                strandTitle = unit.strand.title,
+                                subStrandTitle = unit.subStrand.title,
+                                pathway = unit.seniorSchoolPathway,
+                                isCompulsoryCore = unit.seniorSchoolCompulsoryCore,
+                                rawJson = json.encodeToString(CurriculumUnit.serializer(), unit),
+                                syncedAt = currentTimeMillis()
+                            )
+                        }
+                    )
+                }
                 _status.value = ContentSyncStatus.Complete(
                     updatedCount = fallbackUnits.size,
                     totalCount = fallbackUnits.size,
@@ -113,7 +127,9 @@ class ContentSyncService(
                 eventId = it.eventId,
                 learnerProfileId = it.learnerProfileId,
                 eventType = it.eventType,
-                unitId = it.payloadJson.takeIf { p -> p.isNotBlank() },
+                unitId = runCatching {
+                    json.parseToJsonElement(it.payloadJson).jsonObject["unitId"]?.jsonPrimitive?.content
+                }.getOrNull(),
                 createdAt = it.createdAt
             )
         }

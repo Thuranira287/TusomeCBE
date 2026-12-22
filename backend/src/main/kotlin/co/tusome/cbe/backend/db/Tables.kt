@@ -151,9 +151,28 @@ object TutorFeedbackTable : Table("tutor_feedback") {
     override val primaryKey = PrimaryKey(id)
 }
 
+object ApprovedCurriculumSourcesTable : Table("approved_curriculum_sources") {
+    val sourceId = uuid("source_id")
+    val sourceUrl = varchar("source_url", 2048)
+    val sourceTitle = varchar("source_title", 500)
+    val sourceSha256 = varchar("source_sha256", 64)
+    val publisher = varchar("publisher", 255)
+    val grade = varchar("grade", 10)
+    val learningArea = varchar("learning_area", 150)
+    val rightsEvidenceReference = text("rights_evidence_reference")
+    val submittedBy = uuid("submitted_by")
+    val submittedAt = long("submitted_at")
+    val approvedBy = uuid("approved_by").nullable()
+    val approvedAt = long("approved_at").nullable()
+    val active = bool("active")
+    override val primaryKey = PrimaryKey(sourceId)
+}
+
 object PublishedUnitsTable : Table("published_curriculum_units") {
     val unitId = varchar("unit_id", 120)
     val contentHash = varchar("content_hash", 64)
+    val sourceId = uuid("source_id").nullable()
+    val contentJson = text("content_json").nullable()
     val corpusVersion = varchar("corpus_version", 50)
     val publisherUserId = uuid("publisher_user_id")
     val publisherEmail = varchar("publisher_email", 255)

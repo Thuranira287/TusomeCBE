@@ -33,6 +33,19 @@ jobs:
 
   backend:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: tusome
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: tusome
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U tusome"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -40,10 +53,16 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: "8.9"
+      - name: Validate Gradle wrapper
+        run: bash ./gradlew --version
       - name: Build and test backend
-        run: gradle :backend:build --no-daemon
+        env:
+          DATABASE_URL: jdbc:postgresql://localhost:5432/tusome
+          DATABASE_USER: tusome
+          DATABASE_PASSWORD: test
+        run: bash ./gradlew :backend:build --no-daemon
+      - name: Build Android debug APK
+        run: bash ./gradlew :androidApp:assembleDebug --no-daemon
 
   curriculum:
     runs-on: ubuntu-latest
@@ -54,3 +73,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r curriculum-pipeline/requirements.txt
       - run: python curriculum-pipeline/validate_grade_subject_mapping.py
+      - name: Test curriculum ingestion and publication index
+        run: python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
+      - name: Build approved curriculum index
+        run: python curriculum-pipeline/ingest.py build-index

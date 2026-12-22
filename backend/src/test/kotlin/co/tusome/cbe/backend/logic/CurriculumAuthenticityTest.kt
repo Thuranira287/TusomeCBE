@@ -44,6 +44,18 @@ class CurriculumAuthenticityTest {
         }
     """.trimIndent()
 
+
+    @Test
+    fun canonicalFormatMatchesPipelineFixture() {
+        val raw = """{"z":[true,null,"x"],"b":"text","a":1}"""
+        val canonical = """{"a":1,"b":"text","z":[true,null,"x"]}"""
+        assertEquals(canonical, CurriculumVerifier.canonicalJson(raw))
+        assertEquals(
+            "68f677337c586dbb9f6830b3e8e1b1f13241a7797ec356952f6dab33d8906a5c",
+            CurriculumVerifier.sha256Hex(CurriculumVerifier.canonicalJson(raw))
+        )
+    }
+
     @Test
     fun testCanonicalHashInvariants() {
         val unit = json.decodeFromString(CurriculumUnit.serializer(), rawJsonSample)

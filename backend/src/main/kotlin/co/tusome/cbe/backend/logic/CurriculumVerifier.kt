@@ -24,19 +24,19 @@ object CurriculumVerifier {
             }
         }
 
-        return toPythonCanonicalJsonString(JsonObject(mutableMap))
+        return toCanonicalJsonString(JsonObject(mutableMap))
     }
 
-    private fun toPythonCanonicalJsonString(element: JsonElement): String {
+    private fun toCanonicalJsonString(element: JsonElement): String {
         return when (element) {
             is JsonObject -> {
                 val sortedEntries = element.entries.sortedBy { it.key }
-                sortedEntries.joinToString(separator = ", ", prefix = "{", postfix = "}") { (k, v) ->
-                    "${escapeString(k)}: ${toPythonCanonicalJsonString(v)}"
+                sortedEntries.joinToString(separator = ",", prefix = "{", postfix = "}") { (k, v) ->
+                    "${escapeString(k)}:${toCanonicalJsonString(v)}"
                 }
             }
             is JsonArray -> {
-                element.joinToString(separator = ", ", prefix = "[", postfix = "]") { toPythonCanonicalJsonString(it) }
+                element.joinToString(separator = ",", prefix = "[", postfix = "]") { toCanonicalJsonString(it) }
             }
             is JsonPrimitive -> {
                 if (element.isString) {
@@ -65,7 +65,7 @@ object CurriculumVerifier {
                 '\r' -> sb.append("\\r")
                 '\t' -> sb.append("\\t")
                 else -> {
-                    if (c.code < 32 || c.code > 127) {
+                    if (c.code < 32 || c.code >= 127) {
                         sb.append(String.format("\\u%04x", c.code))
                     } else {
                         sb.append(c)
