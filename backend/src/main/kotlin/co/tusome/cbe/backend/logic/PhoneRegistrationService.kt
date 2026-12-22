@@ -8,7 +8,6 @@ import io.ktor.client.engine.cio.CIO
 import io.ktor.client.request.forms.submitForm
 import io.ktor.client.statement.bodyAsText
 import io.ktor.http.Parameters
-import io.ktor.http.append
 import io.ktor.http.isSuccess
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonArray
@@ -53,7 +52,7 @@ class AfricaTalkingSmsGateway(
     private val client: HttpClient = HttpClient(CIO)
 ) {
     suspend fun send(phoneNumber: String, message: String) {
-        require(username.isNotBlank() && apiKey.isNotBlank()) { "SMS provider is not configured" }
+        if (username.isBlank() || apiKey.isBlank()) throw IllegalStateException("SMS provider is not configured")
         val response = client.submitForm(
             url = "https://api.africastalking.com/version1/messaging",
             formParameters = Parameters.build {
@@ -228,7 +227,7 @@ class PhoneRegistrationService(
                 it[LearnerPhoneVerificationsTable.consumedAt] = currentTime
             }
         }
-        check(consumed == 1) { "Verification code has already been used or expired" }
+        if (consumed != 1) throw IllegalArgumentException("Verification code has already been used or expired")
 
         return VerifiedPhoneRegistration(
             phoneNumber = challenge[LearnerPhoneVerificationsTable.phoneNumber],
