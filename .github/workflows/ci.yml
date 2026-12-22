@@ -54,3 +54,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r curriculum-pipeline/requirements.txt
       - run: python curriculum-pipeline/validate_grade_subject_mapping.py
+      - name: Test curriculum ingestion and publication index
+        run: python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
+      - name: Build approved curriculum index
+        run: python curriculum-pipeline/ingest.py build-index
