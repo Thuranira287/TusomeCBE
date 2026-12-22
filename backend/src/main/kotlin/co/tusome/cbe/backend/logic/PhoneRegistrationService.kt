@@ -5,6 +5,7 @@ import co.tusome.cbe.backend.storage.UserStore
 import at.favre.lib.crypto.bcrypt.BCrypt
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.cio.CIO
+import io.ktor.client.plugins.HttpTimeout
 import io.ktor.client.request.forms.submitForm
 import io.ktor.client.statement.bodyAsText
 import io.ktor.http.Parameters
@@ -49,7 +50,13 @@ class AfricaTalkingSmsGateway(
     private val username: String,
     private val apiKey: String,
     private val senderId: String?,
-    private val client: HttpClient = HttpClient(CIO)
+    private val client: HttpClient = HttpClient(CIO) {
+        install(HttpTimeout) {
+            requestTimeoutMillis = 10_000
+            connectTimeoutMillis = 5_000
+            socketTimeoutMillis = 10_000
+        }
+    }
 ) {
     suspend fun send(phoneNumber: String, message: String) {
         if (username.isBlank() || apiKey.isBlank()) throw IllegalStateException("SMS provider is not configured")
@@ -73,8 +80,8 @@ class AfricaTalkingSmsGateway(
             val recipient = Json.parseToJsonElement(body)
                 .jsonObject["SMSMessageData"]!!.jsonObject["Recipients"]!!
                 .jsonArray.first().jsonObject
-            recipient["statusCode"]!!.jsonPrimitive.content == "101" &&
-                recipient["status"]!!.jsonPrimitive.content.equals("Success", true)
+            recipient["statusCode"]!!.jsonPrimitive.content in setOf("100", "101") &&
+                recipient["status"]!!.jsonPrimitive.content in setOf("Success", "Queued")
         }.getOrDefault(false)
         if (!delivered) throw IllegalStateException("SMS delivery could not be confirmed")
     }
