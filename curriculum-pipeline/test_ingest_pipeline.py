@@ -1,0 +1,64 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import ingest
+
+
+class BuildIndexTests(unittest.TestCase):
+    def make_unit(self):
+        unit = {
+            "unit_id": "g10-stem-computer-studies-test",
+            "grade": "10",
+            "learning_area": "Computer Studies",
+            "strand": {"title": "Programming"},
+            "sub_strand": {"title": "Algorithms"},
+            "learning_outcomes": ["Explain algorithms"],
+            "provenance": {
+                "source_title": "Curriculum Design",
+                "source_url": "https://kicd.ac.ke/example.pdf",
+                "publisher": "Kenya Institute of Curriculum Development (KICD)",
+                "page_range": "10-12",
+                "extracted_at": "2026-01-01T00:00:00Z",
+            },
+            "review_status": {"approved": True, "reviewed_by": "Reviewer"},
+        }
+        unit["content_hash"] = ingest.content_hash(unit)
+        return unit
+
+    def test_build_index_ignores_manifest_and_index_metadata(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "manifest.json").write_text(json.dumps({"units": []}), encoding="utf-8")
+            (root / "index.json").write_text("[]", encoding="utf-8")
+            valid = self.make_unit()
+            (root / "approved.json").write_text(json.dumps(valid), encoding="utf-8")
+            output = root / "index.json"
+            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output):
+                ingest.build_index()
+            entries = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual([valid["unit_id"]], [entry["unit_id"] for entry in entries])
+
+    def test_build_index_excludes_unapproved_and_hash_tampered_units(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            valid = self.make_unit()
+            unapproved = self.make_unit()
+            unapproved["unit_id"] = "unapproved"
+            unapproved["review_status"]["approved"] = False
+            tampered = self.make_unit()
+            tampered["unit_id"] = "tampered"
+            tampered["learning_outcomes"] = ["Changed after approval"]
+            for name, unit in (("valid.json", valid), ("unapproved.json", unapproved), ("tampered.json", tampered)):
+                (root / name).write_text(json.dumps(unit), encoding="utf-8")
+            output = root / "index.json"
+            with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output):
+                ingest.build_index()
+            entries = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual([valid["unit_id"]], [entry["unit_id"] for entry in entries])
+
+
+if __name__ == "__main__":
+    unittest.main()
