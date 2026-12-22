@@ -61,33 +61,6 @@ class AuthService(
         return Result.success(account to session)
     }
 
-    fun signupWithPhone(phoneNumber: String, password: String, learnerProfileId: String): Result<Pair<UserAccount, Session>> {
-        if (!KENYAN_PHONE_REGEX.matches(phoneNumber)) {
-            return Result.failure(IllegalArgumentException("Enter a valid Kenyan mobile number"))
-        }
-        if (users.findByPhoneNumber(phoneNumber) != null) {
-            return Result.failure(IllegalArgumentException("An account with this phone number already exists"))
-        }
-        if (password.length < 8) {
-            return Result.failure(IllegalArgumentException("Password must be at least 8 characters"))
-        }
-        val account = UserAccount(
-            userId = UUID.randomUUID().toString(),
-            email = "",
-            passwordHash = hash(password),
-            role = "LEARNER",
-            learnerProfileId = learnerProfileId,
-            phoneNumber = phoneNumber
-        )
-        try {
-            users.put(account.userId, account)
-        } catch (e: DuplicateKeyException) {
-            return Result.failure(IllegalArgumentException("An account with this phone number already exists"))
-        }
-        val session = createSession(account.userId)
-        return Result.success(account to session)
-    }
-
     fun login(email: String, password: String): Result<Pair<UserAccount, Session>> {
         val account = users.findByEmail(email.trim().lowercase())
             ?: return Result.failure(IllegalArgumentException("Invalid email or password"))
