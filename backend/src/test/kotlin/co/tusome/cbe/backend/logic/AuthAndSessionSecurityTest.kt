@@ -12,6 +12,8 @@ class FakeUserStore : UserStore {
         map.values.firstOrNull { it.learnerProfileId == learnerProfileId }
     override fun findByEmail(email: String): UserAccount? =
         map.values.firstOrNull { it.email.equals(email, ignoreCase = true) }
+    override fun findByPhoneNumber(phoneNumber: String): UserAccount? =
+        map.values.firstOrNull { it.phoneNumber == phoneNumber }
     override fun put(id: String, value: UserAccount) { map[id] = value }
     override fun delete(id: String) { map.remove(id) }
 }
