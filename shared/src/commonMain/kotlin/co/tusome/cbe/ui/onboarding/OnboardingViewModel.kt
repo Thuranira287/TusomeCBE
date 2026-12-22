@@ -61,12 +61,18 @@ class OnboardingViewModel(
         scope.launch {
             try {
                 val profileId = s.createdProfileId ?: run {
-                    val profile = apiClient.createLearnerProfile(
-                        CreateProfileRequest(displayHandle = s.displayHandle.ifBlank { "Learner" }, grade = s.grade, language = s.language)
+                    require(s.displayHandle.isNotBlank()) { "Enter your full name to continue" }
+                    require(apiClient.sessionToken != null) { "Sign in is required before learner setup" }
+                    val account = apiClient.getMe()
+                    require(account.role == "LEARNER" && !account.learnerProfileId.isNullOrBlank()) {
+                        "A registered learner account is required"
+                    }
+                    val id = account.learnerProfileId!!
+                    apiClient.completeLearnerProfile(
+                        CreateProfileRequest(displayHandle = s.displayHandle.trim(), grade = s.grade, language = s.language)
                     )
-                    apiClient.sessionToken = profile.sessionToken
-                    _state.value = _state.value.copy(createdProfileId = profile.learnerProfileId)
-                    profile.learnerProfileId
+                    _state.value = _state.value.copy(createdProfileId = id)
+                    id
                 }
 
                 sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(
