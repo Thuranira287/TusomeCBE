@@ -57,6 +57,32 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
         return auth
     }
 
+    suspend fun requestLearnerPhoneOtp(request: PhoneOtpRequest): PhoneOtpResponse {
+        val response = client.post("$baseUrl/v1/auth/phone/otp") {
+            contentType(ContentType.Application.Json)
+            setBody(request)
+        }
+        if (response.status.value >= 400) {
+            val error = runCatching { response.body<Map<String, String>>() }.getOrNull()
+            throw IllegalArgumentException(error?.get("error") ?: "Could not send verification code")
+        }
+        return response.body()
+    }
+
+    suspend fun verifyLearnerPhoneOtp(request: VerifyPhoneOtpRequest): AuthResponse {
+        val response = client.post("$baseUrl/v1/auth/phone/verify") {
+            contentType(ContentType.Application.Json)
+            setBody(request)
+        }
+        if (response.status.value >= 400) {
+            val error = runCatching { response.body<Map<String, String>>() }.getOrNull()
+            throw IllegalArgumentException(error?.get("error") ?: "Phone verification failed")
+        }
+        val auth = response.body<AuthResponse>()
+        sessionToken = auth.sessionToken
+        return auth
+    }
+
     suspend fun getMe(): AuthProfileSummary =
         client.get("$baseUrl/v1/auth/me").body()
 
@@ -270,12 +296,16 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
 
 // ---- DTOs ----
 @Serializable data class SignupRequest(val email: String, val password: String, val role: String, val displayHandle: String, val grade: String? = null)
+@Serializable data class PhoneOtpRequest(val phoneNumber: String, val displayName: String, val password: String, val grade: String? = null)
+@Serializable data class PhoneOtpResponse(val challengeId: String, val expiresInSeconds: Long, val resendAvailableInSeconds: Long)
+@Serializable data class VerifyPhoneOtpRequest(val challengeId: String, val otp: String)
 @Serializable data class LoginRequest(val email: String, val password: String)
 @Serializable data class AuthResponse(val sessionToken: String, val userId: String, val role: String, val learnerProfileId: String? = null)
 @Serializable data class AuthProfileSummary(
     val userId: String,
     val email: String,
     val role: String,
+    val phoneNumber: String? = null,
     val learnerProfileId: String? = null,
     val displayHandle: String = "",
     val grade: String? = null,
