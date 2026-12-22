@@ -67,6 +67,27 @@ class AuthAndSessionSecurityTest {
     }
 
     @Test
+    fun verifiedPhoneSignupCreatesLearnerAndSupportsPhoneLogin() {
+        val users = FakeUserStore()
+        val sessions = FakeSessionStore()
+        val auth = AuthService(users, sessions)
+        val passwordHash = at.favre.lib.crypto.bcrypt.BCrypt.withDefaults()
+            .hashToString(12, "SecurePassword123!".toCharArray())
+
+        val (account, _) = auth.signupWithVerifiedPhone(
+            phoneNumber = "0712345678",
+            passwordHash = passwordHash,
+            learnerProfileId = "learner-phone-profile"
+        ).getOrThrow()
+
+        assertEquals("LEARNER", account.role)
+        assertEquals("+254712345678", account.phoneNumber)
+        assertEquals("", account.email)
+        assertTrue(auth.login("+254712345678", "SecurePassword123!").isSuccess)
+        assertTrue(auth.login("0712345678", "SecurePassword123!").isSuccess)
+    }
+
+    @Test
     fun sessionValidationEnforcesExpiration() {
         val users = FakeUserStore()
         val sessions = FakeSessionStore()
