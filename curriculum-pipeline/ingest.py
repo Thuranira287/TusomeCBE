@@ -136,6 +136,26 @@ def dedup_check(unit: dict, existing_hashes: set[str]) -> bool:
     return unit["content_hash"] in existing_hashes
 
 
+def is_publishable_unit(unit: dict) -> bool:
+    """Require human approval, provenance and a matching semantic SHA-256 before distribution."""
+    if not isinstance(unit, dict):
+        return False
+    review = unit.get("review_status")
+    provenance = unit.get("provenance")
+    if not isinstance(review, dict) or review.get("approved") is not True:
+        return False
+    if not str(review.get("reviewed_by", "")).strip():
+        return False
+    if not isinstance(provenance, dict):
+        return False
+    if not all(str(provenance.get(key, "")).strip() for key in ("source_title", "source_url", "publisher", "page_range")):
+        return False
+    supplied_hash = unit.get("content_hash")
+    if not isinstance(supplied_hash, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", supplied_hash):
+        return False
+    return content_hash(unit).lower() == supplied_hash.lower()
+
+
 # ---------------------------------------------------------------------------
 # STAGE 3: REVIEW QUEUE
 # ---------------------------------------------------------------------------
@@ -200,13 +220,15 @@ def approve_unit(unit_id: str, reviewer: str, staging_glob: str = "*-structured.
 def build_index():
     entries = []
     for f in sorted(CORPUS_DIR.glob("*.json")):
-        # These are corpus-level metadata documents, not lesson units.
-        # Never index them as curriculum records.
+        # Corpus-level metadata is not a curriculum unit.
         if f.name in {"index.json", "manifest.json"}:
             continue
-        unit = json.loads(f.read_text())
+        unit = json.loads(f.read_text(encoding="utf-8"))
         if not isinstance(unit, dict) or not unit.get("unit_id"):
             raise ValueError(f"{f}: missing required unit_id; refusing to build an incomplete index")
+        if not is_publishable_unit(unit):
+            print(f"[build-index] SKIP unapproved, incomplete, or hash-invalid unit: {f.name}")
+            continue
         required = ("grade", "learning_area", "strand", "sub_strand")
         missing = [key for key in required if key not in unit]
         if missing:
@@ -220,11 +242,10 @@ def build_index():
             "keywords": unit.get("learning_outcomes", [])[:3],
             "file": f.name,
         })
-    INDEX_PATH.write_text(json.dumps(entries, indent=2, ensure_ascii=False))
-    print(f"[build-index] wrote {len(entries)} entries -> {INDEX_PATH}")
+    INDEX_PATH.write_text(json.dumps(entries, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"[build-index] wrote {len(entries)} approved, integrity-checked entries -> {INDEX_PATH}")
 
 
-# ---------------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser(description="Tusome CBE curriculum ingestion pipeline")
     sub = ap.add_subparsers(dest="cmd", required=True)
