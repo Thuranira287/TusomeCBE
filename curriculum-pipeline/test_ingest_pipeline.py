@@ -42,7 +42,9 @@ class BuildIndexTests(unittest.TestCase):
                 "reviewed_by": "Independent source reviewer",
             }],
         }
-        path = root / "approved_sources.json"
+        registry_dir = root / "registry"
+        registry_dir.mkdir(exist_ok=True)
+        path = registry_dir / "approved_sources.json"
         path.write_text(json.dumps(registry), encoding="utf-8")
         return path
 
@@ -85,7 +87,7 @@ class BuildIndexTests(unittest.TestCase):
             unit = self.make_unit()
             (root / "unit.json").write_text(json.dumps(unit), encoding="utf-8")
             output = root / "index.json"
-            missing_registry = root / "missing-approved-sources.json"
+            missing_registry = root / "registry" / "missing-approved-sources.json"
             with patch.object(ingest, "CORPUS_DIR", root), patch.object(ingest, "INDEX_PATH", output), patch.object(ingest, "APPROVED_SOURCES_PATH", missing_registry):
                 ingest.build_index()
             self.assertEqual([], json.loads(output.read_text(encoding="utf-8")))
