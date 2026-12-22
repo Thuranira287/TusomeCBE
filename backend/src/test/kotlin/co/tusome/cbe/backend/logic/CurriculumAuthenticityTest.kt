@@ -45,6 +45,18 @@ class CurriculumAuthenticityTest {
     """.trimIndent()
 
     @Test
+    fun canonicalJsonPreservesUnicodeForPythonUtf8HashCompatibility() {
+        val raw = """{"z":"café —","a":"東京","content_hash":"ignored"}"""
+        val canonical = CurriculumVerifier.canonicalJson(raw)
+
+        assertEquals("""{"a": "東京", "z": "café —"}""", canonical)
+        assertEquals(
+            "162fed2c31fdf8be862dcf8dd04d987748e50c37ac2c35044e44ce448912b73a",
+            CurriculumVerifier.sha256Hex(canonical)
+        )
+    }
+
+    @Test
     fun testCanonicalHashInvariants() {
         val unit = json.decodeFromString(CurriculumUnit.serializer(), rawJsonSample)
 
