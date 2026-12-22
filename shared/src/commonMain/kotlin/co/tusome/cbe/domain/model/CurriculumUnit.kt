@@ -3,13 +3,6 @@ package co.tusome.cbe.domain.model
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-/**
- * Field names here are mapped via @SerialName to schema.json's actual snake_case keys
- * (unit_id, learning_area, etc.) — the corpus JSON files written by ingest.py use that
- * convention throughout, and this model previously assumed camelCase with no mapping,
- * which would have silently failed to deserialize any real corpus content the first
- * time ContentSyncService actually ran against it.
- */
 @Serializable
 data class CurriculumUnit(
     @SerialName("unit_id") val unitId: String,
@@ -27,7 +20,32 @@ data class CurriculumUnit(
     @SerialName("senior_school_pathway") val seniorSchoolPathway: String? = null,
     @SerialName("senior_school_compulsory_core") val seniorSchoolCompulsoryCore: Boolean = false,
     val provenance: Provenance,
-    @SerialName("content_hash") val contentHash: String
+    @SerialName("content_hash") val contentHash: String,
+    @SerialName("review_status") val reviewStatus: ReviewStatus? = null
+) {
+    fun verifyHashFormat(): Boolean {
+        if (contentHash.isBlank() || contentHash.startsWith("hash-")) return false
+        return contentHash.length == 64 && contentHash.all { it in "0123456789abcdefABCDEF" }
+    }
+
+    fun isPublishedEligible(): Boolean {
+        if (!verifyHashFormat()) return false
+        if (provenance.sourceTitle.isBlank() || provenance.publisher.isBlank() || provenance.sourceUrl.isBlank()) return false
+        val status = reviewStatus ?: return false
+        if (!status.approved || status.revoked) return false
+        if (status.contentHash != null && status.contentHash != contentHash) return false
+        if (status.reviewedBy.isNullOrBlank()) return false
+        return true
+    }
+}
+
+@Serializable
+data class ReviewStatus(
+    val approved: Boolean = false,
+    @SerialName("content_hash") val contentHash: String? = null,
+    @SerialName("reviewed_by") val reviewedBy: String? = null,
+    @SerialName("reviewed_at") val reviewedAt: String? = null,
+    val revoked: Boolean = false
 )
 
 @Serializable

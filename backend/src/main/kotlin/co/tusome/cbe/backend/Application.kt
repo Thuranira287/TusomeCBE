@@ -23,6 +23,10 @@ import io.ktor.server.routing.*
 import kotlinx.serialization.json.Json
 import java.io.File
 import java.util.UUID
+import org.jetbrains.exposed.sql.update
+import org.jetbrains.exposed.sql.insert
+import org.jetbrains.exposed.sql.deleteWhere
+import org.jetbrains.exposed.sql.SqlExpressionBuilder.eq
 
 private const val SUBSCRIPTION_PERIOD_MILLIS = 30L * 24 * 60 * 60 * 1000
 
@@ -675,9 +679,40 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (!call.requireLearnerOwnership(id)) return@post
                     val req = call.receive<SelectPathwayRequest>()
                     val existing = profiles.get(id) ?: return@post call.respond(HttpStatusCode.NotFound)
-                    val updated = existing.copy(pathway = req.pathway)
-                    profiles.put(id, updated)
-                    call.respond(updated)
+                    val profileUuid = runCatching { UUID.fromString(id) }.getOrNull() ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid profile id"))
+                    val now = System.currentTimeMillis()
+
+                    try {
+                        org.jetbrains.exposed.sql.transactions.transaction {
+                            LearnerProfilesTable.update({ LearnerProfilesTable.id eq profileUuid }) {
+                                it[pathway] = req.pathway
+                            }
+                            val selectionUpdated = LearnerPathwaySelectionsTable.update({ LearnerPathwaySelectionsTable.learnerProfileId eq profileUuid }) {
+                                it[pathway] = req.pathway
+                                it[updatedAt] = now
+                            }
+                            if (selectionUpdated == 0) {
+                                LearnerPathwaySelectionsTable.insert {
+                                    it[learnerProfileId] = profileUuid
+                                    it[pathway] = req.pathway
+                                    it[createdAt] = now
+                                    it[updatedAt] = now
+                                }
+                            }
+                            LearnerPathwaySubjectsTable.deleteWhere { LearnerPathwaySubjectsTable.learnerProfileId eq profileUuid }
+                            req.electiveSubjects.forEach { subId ->
+                                LearnerPathwaySubjectsTable.insert {
+                                    it[learnerProfileId] = profileUuid
+                                    it[subjectId] = subId
+                                    it[selectedAt] = now
+                                }
+                            }
+                        }
+                        val updated = existing.copy(pathway = req.pathway)
+                        call.respond(updated)
+                    } catch (e: Exception) {
+                        call.respond(HttpStatusCode.BadRequest, mapOf("error" to "failed to save pathway selection: ${e.message}"))
+                    }
                 }
             }
 
@@ -1150,6 +1185,36 @@ fun Application.module(corpusDir: File, port: Int) {
                         AuditLogEntryDto(it.logId, it.actorRole, it.action, it.targetId, it.createdAt)
                     })
                 }
+                post("/curriculum/publish") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val req = call.receive<PublishCurriculumRequest>()
+                    val publicationService = PublicationService()
+                    val result = publicationService.publishUnit(req.unitId, req.contentHash, req.corpusVersion, req.rawJsonText, admin)
+                    result.fold(
+                        onSuccess = {
+                            auditLogs.append(admin.userId, admin.role, "CURRICULUM_PUBLISHED", req.unitId)
+                            call.respond(mapOf("ok" to true, "message" to "Curriculum unit published successfully"))
+                        },
+                        onFailure = { err ->
+                            call.respond(HttpStatusCode.BadRequest, mapOf("error" to (err.message ?: "publication failed")))
+                        }
+                    )
+                }
+                post("/curriculum/revoke") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val req = call.receive<RevokeCurriculumRequest>()
+                    val publicationService = PublicationService()
+                    val result = publicationService.revokeUnit(req.unitId, req.reason, admin)
+                    result.fold(
+                        onSuccess = {
+                            auditLogs.append(admin.userId, admin.role, "CURRICULUM_REVOKED", req.unitId)
+                            call.respond(mapOf("ok" to true, "message" to "Curriculum unit revoked successfully"))
+                        },
+                        onFailure = { err ->
+                            call.respond(HttpStatusCode.BadRequest, mapOf("error" to (err.message ?: "revocation failed")))
+                        }
+                    )
+                }
             }
         }
 
@@ -1162,6 +1227,12 @@ data class StoredExam(val exam: ChallengeExam, val learnerProfileId: String, val
 
 @kotlinx.serialization.Serializable
 data class MessageAuthor(val messageId: String, val learnerProfileId: String)
+
+@kotlinx.serialization.Serializable
+data class PublishCurriculumRequest(val unitId: String, val contentHash: String, val corpusVersion: String, val rawJsonText: String)
+
+@kotlinx.serialization.Serializable
+data class RevokeCurriculumRequest(val unitId: String, val reason: String)
 
 @kotlinx.serialization.Serializable
 data class GuardianLink(val guardianProfileId: String, val learnerProfileId: String, val status: String = "PENDING", val updatedAt: Long = 0) {

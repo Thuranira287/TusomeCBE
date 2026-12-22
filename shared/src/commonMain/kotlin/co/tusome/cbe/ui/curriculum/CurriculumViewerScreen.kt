@@ -59,7 +59,9 @@ fun CurriculumViewerScreen(
                     kotlinx.serialization.json.Json.decodeFromString<CurriculumUnit>(entity.rawJson)
                 }.getOrNull()
             }.filter {
-                it.grade == cleanGrade && (it.learningArea.equals(subject, ignoreCase = true) || subject.isBlank())
+                it.grade == cleanGrade &&
+                (it.learningArea.equals(subject, ignoreCase = true) || subject.isBlank()) &&
+                it.isPublishedEligible()
             }
         } catch (e: Exception) {
             units = emptyList()
@@ -127,9 +129,7 @@ fun CurriculumViewerScreen(
                     }
                 } else if (units.isEmpty()) {
                     TusomeCard(modifier = Modifier.fillMaxWidth()) {
-                        Text("No official KICD curriculum units found offline for $subject in Grade $grade.", style = MaterialTheme.typography.bodyLarge)
-                        Spacer(Modifier.height(8.dp))
-                        Text("Ensure device is connected to sync curriculum or check content version.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("Learning materials for this subject are not yet available. Please check again later.", style = MaterialTheme.typography.bodyLarge)
                     }
                 } else {
                     Text("Select a Strand / Lesson Unit", style = MaterialTheme.typography.titleMedium)
@@ -186,7 +186,12 @@ private fun LessonDetailView(
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 TextButton(onClick = onBack) { Text("← Back to List") }
-                TusomeStatusPill(label = "KICD Verified", containerColor = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.primary)
+                val isVerified = unit.provenance.publisher.contains("KICD", ignoreCase = true)
+                TusomeStatusPill(
+                    label = if (isVerified) "KICD Verified" else "Development Seed (Unverified)",
+                    containerColor = if (isVerified) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.errorContainer,
+                    contentColor = if (isVerified) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onErrorContainer
+                )
             }
             Spacer(Modifier.height(8.dp))
             Text(text = unit.strand.title, style = MaterialTheme.typography.headlineSmall)

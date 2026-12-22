@@ -45,7 +45,11 @@ data class LearnerContext(
 ) {
     fun enrolledSubjects(): List<String> =
         if (SeniorSchoolCurriculum.isSeniorSchool(grade)) {
-            if (electives.isNotEmpty()) electives else SeniorSchoolCurriculum.coreSubjects.map { it.name }
+            val coreNames = SeniorSchoolCurriculum.coreSubjects.map { it.name }
+            val electiveNames = electives.map { idOrName ->
+                SeniorSchoolCurriculum.allSubjects().find { it.id == idOrName || it.name.equals(idOrName, ignoreCase = true) }?.name ?: idOrName
+            }
+            (coreNames + electiveNames).distinct()
         } else {
             emptyList()
         }

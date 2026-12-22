@@ -89,23 +89,117 @@ private fun GradePicker(onSelect: (String) -> Unit) {
 }
 
 @Composable
-private fun ChoosePathwayStep(onChoose: (SeniorSchoolPathway, List<String>) -> Unit) {
+private fun ChoosePathwayStep(
+    onChoose: (SeniorSchoolPathway, List<String>) -> Unit
+) {
     var searchQuery by remember { mutableStateOf("") }
     var selectedCategory by remember { mutableStateOf("All") }
-    val chosenSubjects = remember { mutableStateListOf<String>() }
+    var selectedPathway by remember { mutableStateOf<SeniorSchoolPathway?>(null) }
+
+    val chosenSubjectIds = remember { mutableStateListOf<String>() }
 
     val allCatalogue = SeniorSchoolCurriculum.allSubjects()
-    val categories = listOf("All", "Core", "Languages", "Sciences", "Humanities", "Arts", "Technical")
+    val categories = listOf(
+        "All",
+        "Core",
+        "Languages",
+        "Sciences",
+        "Humanities",
+        "Arts",
+        "Technical"
+    )
 
-    val filtered = allCatalogue.filter { subj ->
-        (selectedCategory == "All" || subj.category.equals(selectedCategory, ignoreCase = true)) &&
-        (searchQuery.isBlank() || subj.name.contains(searchQuery, ignoreCase = true) || subj.description.contains(searchQuery, ignoreCase = true))
+    val pathways = SeniorSchoolPathway.values().toList()
+
+    fun pathwayLabel(pathway: SeniorSchoolPathway): String =
+        when (pathway) {
+            SeniorSchoolPathway.STEM -> "STEM"
+            SeniorSchoolPathway.SOCIAL_SCIENCES -> "Social Sciences"
+            SeniorSchoolPathway.ARTS_AND_SPORTS_SCIENCE -> "Arts and Sports Science"
+            SeniorSchoolPathway.TECHNICAL -> "Technical Studies"
+            SeniorSchoolPathway.GENERAL -> "General"
+        }
+
+    val filtered = allCatalogue.filter { subject ->
+        (selectedCategory == "All" ||
+                subject.category.equals(selectedCategory, ignoreCase = true)) &&
+                (
+                        searchQuery.isBlank() ||
+                                subject.name.contains(searchQuery, ignoreCase = true) ||
+                                subject.description.contains(searchQuery, ignoreCase = true)
+                        )
     }
 
     Column(modifier = Modifier.fillMaxSize()) {
-        Text("Build Your Senior School Subject Combination", style = MaterialTheme.typography.titleMedium)
-        Text("Select your core and elective subjects manually from the complete KICD catalogue.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text(
+            "Build Your Senior School Subject Combination",
+            style = MaterialTheme.typography.titleMedium
+        )
+
         Spacer(Modifier.height(8.dp))
+
+        Text(
+            "First select your Senior School pathway, then choose the subjects you are taking.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+
+        Spacer(Modifier.height(12.dp))
+
+        Text(
+            "1. Select your pathway",
+            style = MaterialTheme.typography.titleSmall
+        )
+
+        Spacer(Modifier.height(6.dp))
+
+        pathways.forEach { pathway ->
+            val selected = selectedPathway == pathway
+
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 3.dp)
+                    .clickable {
+                        selectedPathway = pathway
+                    },
+                colors = CardDefaults.cardColors(
+                    containerColor = if (selected) {
+                        MaterialTheme.colorScheme.primaryContainer
+                    } else {
+                        MaterialTheme.colorScheme.surface
+                    }
+                )
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(10.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    RadioButton(
+                        selected = selected,
+                        onClick = {
+                            selectedPathway = pathway
+                        }
+                    )
+
+                    Text(
+                        pathwayLabel(pathway),
+                        style = MaterialTheme.typography.bodyLarge
+                    )
+                }
+            }
+        }
+
+        Spacer(Modifier.height(12.dp))
+
+        Text(
+            "2. Select your subjects",
+            style = MaterialTheme.typography.titleSmall
+        )
+
+        Spacer(Modifier.height(6.dp))
 
         OutlinedTextField(
             value = searchQuery,
@@ -114,77 +208,143 @@ private fun ChoosePathwayStep(onChoose: (SeniorSchoolPathway, List<String>) -> U
             singleLine = true,
             modifier = Modifier.fillMaxWidth()
         )
+
         Spacer(Modifier.height(8.dp))
 
-        // Category filter chips
         Row(
-            modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState()),
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            categories.forEach { cat ->
+            categories.forEach { category ->
                 FilterChip(
-                    selected = selectedCategory == cat,
-                    onClick = { selectedCategory = cat },
-                    label = { Text(cat) }
+                    selected = selectedCategory == category,
+                    onClick = {
+                        selectedCategory = category
+                    },
+                    label = { Text(category) }
                 )
             }
         }
 
         Spacer(Modifier.height(8.dp))
-        Text("Selected: ${chosenSubjects.size} subjects", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+
+        Text(
+            "Selected: ${chosenSubjectIds.size} subjects",
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.primary
+        )
+
         Spacer(Modifier.height(4.dp))
 
-        Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
+        Box(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxWidth()
+        ) {
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                items(filtered) { subj ->
-                    val checked = chosenSubjects.contains(subj.name)
+                items(filtered) { subject ->
+                    val checked = chosenSubjectIds.contains(subject.id)
+
                     Card(
                         modifier = Modifier
                             .fillMaxWidth()
                             .clickable {
-                                if (checked) chosenSubjects.remove(subj.name) else chosenSubjects.add(subj.name)
+                                if (checked) {
+                                    chosenSubjectIds.remove(subject.id)
+                                } else {
+                                    chosenSubjectIds.add(subject.id)
+                                }
                             },
                         colors = CardDefaults.cardColors(
-                            containerColor = if (checked) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface
+                            containerColor = if (checked) {
+                                MaterialTheme.colorScheme.primaryContainer
+                            } else {
+                                MaterialTheme.colorScheme.surface
+                            }
                         )
                     ) {
                         Row(
-                            modifier = Modifier.padding(12.dp).fillMaxWidth(),
+                            modifier = Modifier
+                                .padding(12.dp)
+                                .fillMaxWidth(),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
-                            Column(modifier = Modifier.weight(1f)) {
-                                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    Text(subj.name, style = MaterialTheme.typography.titleSmall)
+                            Column(
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Row(
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                ) {
+                                    Text(
+                                        subject.name,
+                                        style = MaterialTheme.typography.titleSmall
+                                    )
+
                                     Surface(
                                         shape = MaterialTheme.shapes.extraSmall,
-                                        color = if (subj.isCore) MaterialTheme.colorScheme.tertiaryContainer else MaterialTheme.colorScheme.secondaryContainer
+                                        color = if (subject.isCore) {
+                                            MaterialTheme.colorScheme.tertiaryContainer
+                                        } else {
+                                            MaterialTheme.colorScheme.secondaryContainer
+                                        }
                                     ) {
                                         Text(
-                                            text = if (subj.isCore) "Core" else subj.category,
+                                            text = if (subject.isCore) {
+                                                "Core"
+                                            } else {
+                                                subject.category
+                                            },
                                             style = MaterialTheme.typography.labelSmall,
-                                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                            modifier = Modifier.padding(
+                                                horizontal = 6.dp,
+                                                vertical = 2.dp
+                                            )
                                         )
                                     }
-                                    if (!subj.hasContent) {
-                                        Surface(shape = MaterialTheme.shapes.extraSmall, color = MaterialTheme.colorScheme.errorContainer) {
-                                            Text("Coming Soon", style = MaterialTheme.typography.labelSmall, modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp), color = MaterialTheme.colorScheme.onErrorContainer)
+
+                                    if (!subject.hasContent) {
+                                        Surface(
+                                            shape = MaterialTheme.shapes.extraSmall,
+                                            color = MaterialTheme.colorScheme.errorContainer
+                                        ) {
+                                            Text(
+                                                "Coming Soon",
+                                                style = MaterialTheme.typography.labelSmall,
+                                                modifier = Modifier.padding(
+                                                    horizontal = 6.dp,
+                                                    vertical = 2.dp
+                                                ),
+                                                color = MaterialTheme.colorScheme.onErrorContainer
+                                            )
                                         }
                                     }
                                 }
+
                                 Spacer(Modifier.height(2.dp))
-                                Text(subj.description, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+
+                                Text(
+                                    subject.description,
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
                             }
+
                             Checkbox(
                                 checked = checked,
                                 onCheckedChange = { isChecked ->
                                     if (isChecked) {
-                                        if (!chosenSubjects.contains(subj.name)) chosenSubjects.add(subj.name)
+                                        if (!chosenSubjectIds.contains(subject.id)) {
+                                            chosenSubjectIds.add(subject.id)
+                                        }
                                     } else {
-                                        chosenSubjects.remove(subj.name)
+                                        chosenSubjectIds.remove(subject.id)
                                     }
                                 }
                             )
@@ -195,14 +355,17 @@ private fun ChoosePathwayStep(onChoose: (SeniorSchoolPathway, List<String>) -> U
         }
 
         Spacer(Modifier.height(12.dp))
+
         Button(
-            enabled = chosenSubjects.isNotEmpty(),
+            enabled = selectedPathway != null && chosenSubjectIds.isNotEmpty(),
             onClick = {
-                onChoose(SeniorSchoolPathway.STEM, chosenSubjects.toList())
+                selectedPathway?.let { pathway ->
+                    onChoose(pathway, chosenSubjectIds.toList())
+                }
             },
             modifier = Modifier.fillMaxWidth()
         ) {
-            Text("Confirm Selection (${chosenSubjects.size} subjects)")
+            Text("Confirm Selection (${chosenSubjectIds.size} subjects)")
         }
     }
 }

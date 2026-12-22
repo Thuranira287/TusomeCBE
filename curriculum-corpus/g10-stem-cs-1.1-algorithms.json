@@ -1,7 +1,7 @@
 {
   "unit_id": "g10-stem-cs-1.1-algorithms",
   "grade": "10",
-  "learning_area": "Computer Science",
+  "learning_area": "Computer Studies",
   "strand": {
     "code": "1.0",
     "title": "Programming and Algorithms"
@@ -41,7 +41,7 @@
     ]
   },
   "provenance": {
-    "source_title": "Senior School Curriculum Designs — Computer Science Grade 10 (STEM Pathway)",
+    "source_title": "Senior School Curriculum Designs — Computer Studies Grade 10 (STEM Pathway)",
     "source_url": "https://kicd.ac.ke",
     "publisher": "Kenya Institute of Curriculum Development (KICD)",
     "page_range": "45-52"

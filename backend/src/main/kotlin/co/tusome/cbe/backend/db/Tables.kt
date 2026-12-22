@@ -150,3 +150,42 @@ object TutorFeedbackTable : Table("tutor_feedback") {
     val createdAt = long("created_at")
     override val primaryKey = PrimaryKey(id)
 }
+
+object PublishedUnitsTable : Table("published_curriculum_units") {
+    val unitId = varchar("unit_id", 120)
+    val contentHash = varchar("content_hash", 64)
+    val corpusVersion = varchar("corpus_version", 50)
+    val publisherUserId = uuid("publisher_user_id")
+    val publisherEmail = varchar("publisher_email", 255)
+    val publishedAt = long("published_at")
+    val revoked = bool("revoked")
+    val revokedAt = long("revoked_at").nullable()
+    val revokeReason = text("revoke_reason").nullable()
+    override val primaryKey = PrimaryKey(unitId)
+}
+
+object PublishedAuditTable : Table("published_curriculum_audit") {
+    val auditId = uuid("audit_id")
+    val unitId = varchar("unit_id", 120)
+    val action = varchar("action", 50)
+    val actorUserId = uuid("actor_user_id")
+    val actorEmail = varchar("actor_email", 255)
+    val timestamp = long("timestamp")
+    val details = text("details").nullable()
+    override val primaryKey = PrimaryKey(auditId)
+}
+
+object LearnerPathwaySelectionsTable : Table("learner_pathway_selections") {
+    val learnerProfileId = uuid("learner_profile_id")
+    val pathway = varchar("pathway", 50)
+    val createdAt = long("created_at")
+    val updatedAt = long("updated_at")
+    override val primaryKey = PrimaryKey(learnerProfileId)
+}
+
+object LearnerPathwaySubjectsTable : Table("learner_pathway_subjects") {
+    val learnerProfileId = uuid("learner_profile_id")
+    val subjectId = varchar("subject_id", 100)
+    val selectedAt = long("selected_at")
+    override val primaryKey = PrimaryKey(learnerProfileId, subjectId)
+}

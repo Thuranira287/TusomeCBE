@@ -38,7 +38,7 @@ SENIOR_SCHOOL_SUBJECTS = set(KNOWN_SENIOR_SCHOOL_SUBJECTS)
 def validate() -> list[str]:
     errors = []
     for f in CORPUS_DIR.glob("*.json"):
-        if f.name == "index.json":
+        if f.name in ("index.json", "manifest.json"):
             continue
         unit = json.loads(f.read_text())
         grade = unit.get("grade")

@@ -21,10 +21,11 @@ data class OnboardingUiState(
     val grade: String = "",
     val language: String = "en",
     val selectedPathway: SeniorSchoolPathway? = null,
-    val selectedElectives: List<String> = emptyList(),
+    val selectedElectives: List<String> = emptyList(), // subject IDs
     val isSubmitting: Boolean = false,
     val error: String? = null,
-    val completedProfileId: String? = null
+    val completedProfileId: String? = null,
+    val createdProfileId: String? = null
 )
 
 enum class OnboardingStep { CHOOSE_HANDLE, CHOOSE_GRADE, CHOOSE_PATHWAY, CONFIRM }
@@ -55,38 +56,43 @@ class OnboardingViewModel(
 
     fun submit() {
         val s = _state.value
-        if (s.completedProfileId != null) return // Idempotent: already completed successfully
+        if (s.completedProfileId != null) return
         _state.value = s.copy(isSubmitting = true, error = null)
         scope.launch {
             try {
-                val profile = apiClient.createLearnerProfile(
-                    CreateProfileRequest(displayHandle = s.displayHandle.ifBlank { "Learner" }, grade = s.grade, language = s.language)
-                )
-                apiClient.sessionToken = profile.sessionToken
+                val profileId = s.createdProfileId ?: run {
+                    val profile = apiClient.createLearnerProfile(
+                        CreateProfileRequest(displayHandle = s.displayHandle.ifBlank { "Learner" }, grade = s.grade, language = s.language)
+                    )
+                    apiClient.sessionToken = profile.sessionToken
+                    _state.value = _state.value.copy(createdProfileId = profile.learnerProfileId)
+                    profile.learnerProfileId
+                }
 
                 sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(
                     co.tusome.cbe.platform.SessionPayload(
-                        sessionToken = profile.sessionToken ?: "", learnerProfileId = profile.learnerProfileId,
+                        sessionToken = apiClient.sessionToken ?: "", learnerProfileId = profileId,
                         grade = s.grade, language = s.language,
                         pathway = s.selectedPathway?.name, electives = s.selectedElectives,
                         displayHandle = s.displayHandle.ifBlank { "Learner" }
                     )
                 ))
+
                 s.selectedPathway?.let { pathway ->
                     apiClient.selectPathway(
-                        profile.learnerProfileId,
+                        profileId,
                         SelectPathwayRequest(pathway.name, s.selectedElectives)
                     )
                     pathwaySelectionDao.upsert(
                         LearnerPathwaySelectionEntity(
-                            learnerProfileId = profile.learnerProfileId,
+                            learnerProfileId = profileId,
                             pathway = pathway.name,
                             electiveSubjectsCsv = s.selectedElectives.joinToString(","),
                             lockedAt = currentTimeMillis()
                         )
                     )
                 }
-                _state.value = s.copy(isSubmitting = false, completedProfileId = profile.learnerProfileId)
+                _state.value = s.copy(isSubmitting = false, completedProfileId = profileId)
             } catch (e: Exception) {
                 val msg = e.message ?: "Unknown network error"
                 val errorDetails = if (msg.contains("CLEARTEXT") || msg.contains("refused") || msg.contains("failed to connect")) {
