@@ -199,10 +199,18 @@ def approve_unit(unit_id: str, reviewer: str, staging_glob: str = "*-structured.
 # ---------------------------------------------------------------------------
 def build_index():
     entries = []
-    for f in CORPUS_DIR.glob("*.json"):
-        if f.name == "index.json":
+    for f in sorted(CORPUS_DIR.glob("*.json")):
+        # These are corpus-level metadata documents, not lesson units.
+        # Never index them as curriculum records.
+        if f.name in {"index.json", "manifest.json"}:
             continue
         unit = json.loads(f.read_text())
+        if not isinstance(unit, dict) or not unit.get("unit_id"):
+            raise ValueError(f"{f}: missing required unit_id; refusing to build an incomplete index")
+        required = ("grade", "learning_area", "strand", "sub_strand")
+        missing = [key for key in required if key not in unit]
+        if missing:
+            raise ValueError(f"{f}: missing required fields: {', '.join(missing)}")
         entries.append({
             "unit_id": unit["unit_id"],
             "grade": unit["grade"],
