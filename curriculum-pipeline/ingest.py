@@ -146,7 +146,11 @@ def is_verified_source_record(source: dict) -> bool:
         return False
     try:
         reviewed_at = datetime.fromisoformat(str(source.get("reviewed_at", "")).replace("Z", "+00:00"))
-        return reviewed_at.tzinfo is not None and reviewed_at.utcoffset() is not None
+        return (
+            reviewed_at.tzinfo is not None
+            and reviewed_at.utcoffset() is not None
+            and reviewed_at <= datetime.now(timezone.utc)
+        )
     except ValueError:
         return False
 
@@ -179,6 +183,8 @@ def is_publishable_unit(unit: dict) -> bool:
     try:
         review_time = datetime.fromisoformat(str(review.get("reviewed_at", "")).replace("Z", "+00:00"))
         if review_time.tzinfo is None or review_time.utcoffset() is None:
+            return False
+        if review_time > datetime.now(timezone.utc):
             return False
     except ValueError:
         return False
