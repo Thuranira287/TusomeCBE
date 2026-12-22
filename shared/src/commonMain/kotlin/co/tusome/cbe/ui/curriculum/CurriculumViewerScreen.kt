@@ -186,11 +186,13 @@ private fun LessonDetailView(
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 TextButton(onClick = onBack) { Text("← Back to List") }
-                val isVerified = unit.provenance.publisher.contains("KICD", ignoreCase = true)
+                // Publisher text is supplied by the curriculum payload and is not
+                // proof of official KICD verification. Show provenance without a
+                // trust badge until the API supplies a trusted publication attestation.
                 TusomeStatusPill(
-                    label = if (isVerified) "KICD Verified" else "Development Seed (Unverified)",
-                    containerColor = if (isVerified) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.errorContainer,
-                    contentColor = if (isVerified) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onErrorContainer
+                    label = "Source: ${unit.provenance.publisher.ifBlank { "Unspecified" }}",
+                    containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                    contentColor = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
             Spacer(Modifier.height(8.dp))
