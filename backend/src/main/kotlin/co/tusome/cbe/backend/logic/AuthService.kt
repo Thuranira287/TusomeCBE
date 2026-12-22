@@ -61,9 +61,41 @@ class AuthService(
         return Result.success(account to session)
     }
 
+    fun signupWithVerifiedPhone(
+        phoneNumber: String,
+        passwordHash: String,
+        learnerProfileId: String
+    ): Result<Pair<UserAccount, Session>> {
+        val normalizedPhone = runCatching { PhoneRegistrationService.normalizePhoneNumber(phoneNumber) }
+            .getOrElse { return Result.failure(IllegalArgumentException("Enter a valid phone number")) }
+        if (passwordHash.isBlank()) {
+            return Result.failure(IllegalArgumentException("A verified password is required"))
+        }
+        if (users.findByPhoneNumber(normalizedPhone) != null) {
+            return Result.failure(IllegalArgumentException("An account with this phone number already exists"))
+        }
+        val account = UserAccount(
+            userId = UUID.randomUUID().toString(),
+            email = "",
+            phoneNumber = normalizedPhone,
+            passwordHash = passwordHash,
+            role = "LEARNER",
+            learnerProfileId = learnerProfileId
+        )
+        try {
+            users.put(account.userId, account)
+        } catch (error: DuplicateKeyException) {
+            return Result.failure(IllegalArgumentException("An account with this phone number already exists"))
+        }
+        val session = createSession(account.userId)
+        return Result.success(account to session)
+    }
+
     fun login(email: String, password: String): Result<Pair<UserAccount, Session>> {
-        val account = users.findByEmail(email.trim().lowercase())
-            ?: return Result.failure(IllegalArgumentException("Invalid email or password"))
+        val identifier = email.trim()
+        val account = users.findByEmail(identifier.lowercase())
+            ?: runCatching { users.findByPhoneNumber(PhoneRegistrationService.normalizePhoneNumber(identifier)) }.getOrNull()
+            ?: return Result.failure(IllegalArgumentException("Invalid email or phone number, or password"))
         if (account.passwordHash.isBlank() || !verify(password, account.passwordHash)) {
             return Result.failure(IllegalArgumentException("Invalid email or password"))
         }
