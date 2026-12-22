@@ -65,7 +65,7 @@ object CurriculumVerifier {
                 '\r' -> sb.append("\\r")
                 '\t' -> sb.append("\\t")
                 else -> {
-                    if (c.code < 32 || c.code > 127) {
+                    if (c.code < 32) {
                         sb.append(String.format("\\u%04x", c.code))
                     } else {
                         sb.append(c)
