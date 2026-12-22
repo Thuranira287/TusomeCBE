@@ -188,6 +188,31 @@ fun AuthScreen(
                 Spacer(Modifier.height(8.dp))
             }
 
+            if (isSignupMode && role == "LEARNER" && usePhoneRegistration && phoneChallengeId != null) {
+                TextButton(
+                    enabled = !isSubmitting,
+                    onClick = {
+                        isSubmitting = true
+                        error = null
+                        scope.launch {
+                            try {
+                                val challenge = apiClient.requestLearnerPhoneOtp(
+                                    PhoneOtpRequest(phoneNumber, displayHandle, password)
+                                )
+                                phoneChallengeId = challenge.challengeId
+                                successMessage = "A new verification code has been sent."
+                            } catch (e: Exception) {
+                                error = e.message ?: "Unable to resend verification code."
+                            } finally {
+                                isSubmitting = false
+                            }
+                        }
+                    }
+                ) {
+                    Text("Resend verification code")
+                }
+            }
+
             Spacer(Modifier.height(TusomeSpacing.sm))
 
             TusomePrimaryButton(
@@ -246,7 +271,7 @@ fun AuthScreen(
                                 onAuthenticated(resp.userId, role)
                             }
                         } catch (e: Exception) {
-                            error = "Connection error: Unable to reach backend server. Please check your network or backend URL configuration (${e.message ?: "unknown error"})."
+                            error = e.message ?: "Unable to complete the request. Check your connection and try again."
                         } finally {
                             isSubmitting = false
                         }
