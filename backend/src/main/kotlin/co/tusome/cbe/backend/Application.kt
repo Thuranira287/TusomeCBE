@@ -7,6 +7,7 @@ import co.tusome.cbe.backend.logic.llm.OpenAiChatClient
 import co.tusome.cbe.backend.storage.Store
 import co.tusome.cbe.data.remote.*
 import co.tusome.cbe.domain.model.DifficultyBand
+import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
 import io.ktor.http.*
 import io.ktor.serialization.kotlinx.json.*
 import io.ktor.server.application.*
@@ -166,6 +167,43 @@ fun Application.module(corpusDir: File, port: Int) {
             return null
         }
         return account
+    }
+
+    /**
+     * Server-side curriculum boundary. Learners can only retrieve units for
+     * their persisted grade and, in Grades 10–12, their persisted pathway and
+     * selected subject IDs. Staff accounts retain their existing broader access.
+     */
+    fun ApplicationCall.accessibleCurriculumUnits(account: UserAccount, requestedGrade: String?): List<co.tusome.cbe.domain.model.CurriculumUnit> {
+        val all = corpus.loadAll()
+        if (account.role != "LEARNER") {
+            return all.filter { requestedGrade == null || it.grade == requestedGrade }
+        }
+
+        val profileId = account.learnerProfileId ?: return emptyList()
+        val profile = profiles.get(profileId) ?: return emptyList()
+        if (requestedGrade != null && requestedGrade != profile.grade) return emptyList()
+
+        val gradeUnits = all.filter { it.grade == profile.grade }
+        if (!SeniorSchoolCurriculum.isSeniorSchool(profile.grade)) return gradeUnits
+
+        val pathway = profile.pathway ?: return emptyList()
+        val profileUuid = runCatching { UUID.fromString(profileId) }.getOrNull() ?: return emptyList()
+        val selectedIds = org.jetbrains.exposed.sql.transactions.transaction {
+            LearnerPathwaySubjectsTable.selectAll()
+                .where { LearnerPathwaySubjectsTable.learnerProfileId eq profileUuid }
+                .map { it[LearnerPathwaySubjectsTable.subjectId] }
+                .toSet()
+        }
+        val selectedNames = SeniorSchoolCurriculum.allSubjects()
+            .filter { it.id in selectedIds }
+            .map { it.name.lowercase() }
+            .toSet()
+
+        return gradeUnits.filter { unit ->
+            unit.seniorSchoolCompulsoryCore ||
+                (unit.seniorSchoolPathway == pathway && unit.learningArea.lowercase() in selectedNames)
+        }
     }
 
     routing {
@@ -347,15 +385,12 @@ fun Application.module(corpusDir: File, port: Int) {
 
             route("/curriculum") {
                 get("/units") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val grade = call.request.queryParameters["grade"]
-                    val pathway = call.request.queryParameters["pathway"]
                     val subject = call.request.queryParameters["subject"]
-                    val all = corpus.loadAll()
-                    val filtered = all.filter { u ->
-                        (grade == null || u.grade == grade) &&
-                                (subject == null || u.learningArea.equals(subject, ignoreCase = true)) &&
-                                (pathway == null || u.seniorSchoolPathway == pathway || u.seniorSchoolCompulsoryCore)
-                    }
+                    val filtered = call.accessibleCurriculumUnits(account, grade)
+                        .filter { subject == null || it.learningArea.equals(subject, ignoreCase = true) }
                     call.respond(filtered)
                 }
             }
@@ -392,9 +427,13 @@ fun Application.module(corpusDir: File, port: Int) {
                     }
                     val unit = corpus.byUnitId(req.unitId)
                         ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this learner"))
+                    }
+                    val actualGrade = account.learnerProfileId?.let { profiles.get(it)?.grade } ?: req.learnerGrade
                     val band = runCatching { DifficultyBand.valueOf(req.difficultyBand) }.getOrDefault(DifficultyBand.MEETING)
                     val reply = tutorService.reply(
-                        unit = unit, grade = req.learnerGrade, learnerMessage = req.learnerMessage,
+                        unit = unit, grade = actualGrade, learnerMessage = req.learnerMessage,
                         recentTurns = req.recentTurns, band = band, language = req.language,
                         hasAttachedImage = req.attachedImageBase64 != null
                     )
@@ -420,10 +459,13 @@ fun Application.module(corpusDir: File, port: Int) {
                     call.respond(SimpleStatusResponse(ok = true, message = "Feedback recorded"))
                 }
                 post("/exercise") {
-                    if (call.requireActiveSubscription() == null) return@post
+                    val account = call.requireActiveSubscription() ?: return@post
                     val req = call.receive<ExerciseRequest>()
                     val unit = corpus.byUnitId(req.unitId)
                         ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this learner"))
+                    }
                     val band = runCatching { DifficultyBand.valueOf(req.difficultyBand) }.getOrDefault(DifficultyBand.MEETING)
                     call.respond(ExerciseResponse(ExerciseGenerator.generate(unit, band, req.count)))
                 }
@@ -431,8 +473,12 @@ fun Application.module(corpusDir: File, port: Int) {
                     val req = call.receive<ExerciseAnswerRequest>()
                     if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
                     if (call.requireActiveSubscription() == null) return@post
+                    val account = call.callerAccount() ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val unit = corpus.byUnitId(req.unitId)
                         ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this learner"))
+                    }
                     val feedback = ExerciseGenerator.checkAnswer(req.question, req.learnerAnswerText, unit)
                     gamification.recordActivity(req.learnerProfileId, "exercise", feedback.correct)
                     call.respond(ExerciseAnswerResponse(feedback.correct, feedback.message))
@@ -555,7 +601,8 @@ fun Application.module(corpusDir: File, port: Int) {
                     val req = call.receive<StartExamRequest>()
                     if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
                     if (call.requireActiveSubscription() == null) return@post
-                    val units = corpus.forGrade(req.grade)
+                    val account = call.callerAccount() ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val units = call.accessibleCurriculumUnits(account, req.grade)
                     if (units.isEmpty()) {
                         return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "no approved content for this grade yet"))
                     }
@@ -679,6 +726,17 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (!call.requireLearnerOwnership(id)) return@post
                     val req = call.receive<SelectPathwayRequest>()
                     val existing = profiles.get(id) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    val validationError = SeniorSchoolSelectionValidator.validate(
+                        grade = existing.grade,
+                        pathway = req.pathway,
+                        electiveSubjectIds = req.electiveSubjects
+                    )
+                    if (validationError != null) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to validationError))
+                    }
+                    if (req.electiveSubjects.size > 20) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "Too many elective subjects selected."))
+                    }
                     val profileUuid = runCatching { UUID.fromString(id) }.getOrNull() ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid profile id"))
                     val now = System.currentTimeMillis()
 
