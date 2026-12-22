@@ -150,6 +150,8 @@ def is_publishable_unit(unit: dict) -> bool:
         return False
     if not all(str(provenance.get(key, "")).strip() for key in ("source_title", "source_url", "publisher", "page_range")):
         return False
+    if provenance.get("publisher") != "Kenya Institute of Curriculum Development (KICD)":
+        return False
     supplied_hash = unit.get("content_hash")
     if not isinstance(supplied_hash, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", supplied_hash):
         return False
