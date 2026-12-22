@@ -735,9 +735,6 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (validationError != null) {
                         return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to validationError))
                     }
-                    if (req.electiveSubjects.size > 20) {
-                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "Too many elective subjects selected."))
-                    }
                     val profileUuid = runCatching { UUID.fromString(id) }.getOrNull() ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid profile id"))
                     val now = System.currentTimeMillis()
 
