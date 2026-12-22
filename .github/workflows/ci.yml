@@ -41,9 +41,9 @@ jobs:
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
       - name: Validate Gradle wrapper
-        run: ./gradlew --version
+        run: bash ./gradlew --version
       - name: Build and test backend
-        run: ./gradlew :backend:build --no-daemon
+        run: bash ./gradlew :backend:build --no-daemon
 
   curriculum:
     runs-on: ubuntu-latest
