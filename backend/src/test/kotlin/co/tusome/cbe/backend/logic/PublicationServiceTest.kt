@@ -141,6 +141,22 @@ class PublicationServiceTest {
         assertTrue(result.isFailure, "Mismatched hash must fail publication")
     }
     @Test
+    fun sourceRegistrationRejectsNonstandardHttpsPorts() {
+        val service = PublicationService()
+        val source = CurriculumSourceRegistration(
+            sourceUrl = "https://kicd.ac.ke:8443/test-sources/nonstandard-port.pdf",
+            sourceTitle = "Nonstandard port test",
+            sourceSha256 = "c".repeat(64),
+            publisher = "Kenya Institute of Curriculum Development (KICD)",
+            grade = "8",
+            learningArea = "Mathematics",
+            rightsEvidenceReference = "KICD rights record"
+        )
+
+        assertTrue(service.registerSource(source, sourceSubmitterAccount).isFailure)
+    }
+
+    @Test
     fun sourceApprovalRequiresASecondAdministrator() {
         val service = PublicationService()
         val source = CurriculumSourceRegistration(
