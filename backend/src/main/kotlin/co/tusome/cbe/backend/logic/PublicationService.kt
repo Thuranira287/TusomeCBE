@@ -68,7 +68,10 @@ class PublicationService {
             .where { UsersTable.role eq "ADMIN" }
             .toList()
         val activeAdminIds = activeAdmins.map { it[UsersTable.id] }.toSet()
-        val activeAdminEmails = activeAdmins.map { it[UsersTable.email].lowercase() }.toSet()
+        val activeAdminEmailsById = activeAdmins.associate {
+            it[UsersTable.id] to it[UsersTable.email].lowercase()
+        }
+        val activeAdminEmails = activeAdminEmailsById.values.toSet()
         val approvedSources = ApprovedCurriculumSourcesTable.selectAll().where {
             (ApprovedCurriculumSourcesTable.active eq true) and
                 ApprovedCurriculumSourcesTable.approvedAt.isNotNull() and
@@ -82,7 +85,13 @@ class PublicationService {
                 val publisherId = publication[PublishedUnitsTable.publisherUserId]
                 val submitterId = source[ApprovedCurriculumSourcesTable.submittedBy]
                 val approverId = source[ApprovedCurriculumSourcesTable.approvedBy] ?: return@mapNotNull null
-                if (publisherId !in activeAdminIds || submitterId !in activeAdminIds || approverId !in activeAdminIds) {
+                if (
+                    publisherId !in activeAdminIds ||
+                    submitterId !in activeAdminIds ||
+                    approverId !in activeAdminIds ||
+                    publisherId == submitterId ||
+                    publisherId == approverId
+                ) {
                     return@mapNotNull null
                 }
                 val rawJson = publication[PublishedUnitsTable.contentJson] ?: return@mapNotNull null
@@ -90,6 +99,8 @@ class PublicationService {
                     Json { ignoreUnknownKeys = true }.decodeFromString(CurriculumUnit.serializer(), rawJson)
                 }.getOrNull() ?: return@mapNotNull null
                 val reviewerEmail = unit.reviewStatus?.reviewedBy?.lowercase() ?: return@mapNotNull null
+                val publisherEmail = activeAdminEmailsById[publisherId] ?: return@mapNotNull null
+                if (reviewerEmail == publisherEmail) return@mapNotNull null
                 val provenance = unit.provenance
                 val sourceMatches = source[ApprovedCurriculumSourcesTable.sourceUrl] == provenance.sourceUrl &&
                     source[ApprovedCurriculumSourcesTable.sourceTitle] == provenance.sourceTitle &&
