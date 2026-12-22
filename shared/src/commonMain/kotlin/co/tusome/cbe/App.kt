@@ -123,7 +123,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
             val contentSync: co.tusome.cbe.data.remote.ContentSyncService = org.koin.compose.koinInject()
             val apiClient: co.tusome.cbe.data.remote.TusomeApiClient = org.koin.compose.koinInject()
             val sessionStorage: co.tusome.cbe.platform.SecureSessionStorage = org.koin.compose.koinInject()
-            LaunchedEffect(Unit) { contentSync.syncIfNeeded() }
+            val syncScope = rememberCoroutineScope()
 
             val backStack = remember { mutableStateListOf<Screen>(Screen.RoleSelect) }
             val currentScreen = backStack.lastOrNull() ?: Screen.RoleSelect
@@ -159,6 +159,10 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 isRestoringSession = false
             }
 
+            LaunchedEffect(isRestoringSession) {
+                if (!isRestoringSession) contentSync.syncIfNeeded(apiClient)
+            }
+
             if (isRestoringSession) {
                 Box(Modifier.fillMaxSize(), contentAlignment = androidx.compose.ui.Alignment.Center) { CircularProgressIndicator() }
                 return@TusomeTheme
@@ -181,7 +185,10 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 )
                 is Screen.TeacherAuth -> AuthScreen(
                     initialRole = "TEACHER",
-                    onAuthenticated = { _, _ -> backStack.add(Screen.TeacherHome) },
+                    onAuthenticated = { _, _ ->
+                        syncScope.launch { contentSync.syncIfNeeded(apiClient) }
+                        backStack.add(Screen.TeacherHome)
+                    },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.GuardianAuth -> AuthScreen(
@@ -191,7 +198,10 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 )
                 is Screen.AdminAuth -> AuthScreen(
                     initialRole = "ADMIN",
-                    onAuthenticated = { _, _ -> backStack.add(Screen.AdminDashboard) },
+                    onAuthenticated = { _, _ ->
+                        syncScope.launch { contentSync.syncIfNeeded(apiClient) }
+                        backStack.add(Screen.AdminDashboard)
+                    },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.AdminDashboard -> AdminDashboardScreen {
@@ -212,6 +222,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.Onboarding -> OnboardingScreen { profileId, grade, pathway, electives, language, handle ->
                     val ctx = LearnerContext(profileId, grade, pathway, electives, language, handle.ifBlank { "Learner" })
                     lastLearnerContext = ctx
+                    syncScope.launch { contentSync.syncIfNeeded(apiClient) }
                     backStack.add(Screen.Home(ctx))
                 }
                 is Screen.Home -> MainShellWithNav(screen.ctx, MainTab.HOME, backStack)
