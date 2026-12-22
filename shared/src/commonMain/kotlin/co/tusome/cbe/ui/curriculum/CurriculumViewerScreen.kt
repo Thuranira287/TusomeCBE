@@ -186,9 +186,6 @@ private fun LessonDetailView(
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 TextButton(onClick = onBack) { Text("← Back to List") }
-                // Publisher text is supplied by the curriculum payload and is not
-                // proof of official KICD verification. Show provenance without a
-                // trust badge until the API supplies a trusted publication attestation.
                 TusomeStatusPill(
                     label = "Source: ${unit.provenance.publisher.ifBlank { "Unspecified" }}",
                     containerColor = MaterialTheme.colorScheme.surfaceVariant,
