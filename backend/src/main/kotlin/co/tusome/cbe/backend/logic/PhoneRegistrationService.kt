@@ -27,6 +27,8 @@ import org.jetbrains.exposed.sql.transactions.transaction
 import org.jetbrains.exposed.sql.update
 import java.security.MessageDigest
 import java.security.SecureRandom
+import javax.crypto.Mac
+import javax.crypto.spec.SecretKeySpec
 import java.util.UUID
 
 private const val OTP_TTL_MILLIS = 5 * 60 * 1000L
@@ -90,6 +92,7 @@ class AfricaTalkingSmsGateway(
 class PhoneRegistrationService(
     private val users: UserStore,
     private val smsGateway: AfricaTalkingSmsGateway,
+    private val otpPepper: String,
     private val now: () -> Long = System::currentTimeMillis
 ) {
     private val random = SecureRandom()
@@ -100,6 +103,7 @@ class PhoneRegistrationService(
         password: String,
         grade: String?
     ): PhoneOtpChallenge {
+        check(otpPepper.isNotBlank()) { "Phone registration is temporarily unavailable" }
         val phoneNumber = normalizePhoneNumber(rawPhoneNumber)
         val normalizedName = displayName.trim()
         require(normalizedName.length in 1..100) { "Enter your full name" }
