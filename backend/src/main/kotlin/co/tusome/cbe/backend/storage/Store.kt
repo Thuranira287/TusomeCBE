@@ -20,6 +20,7 @@ interface Store<T> {
 
 interface UserStore : Store<co.tusome.cbe.backend.logic.UserAccount> {
     fun findByEmail(email: String): co.tusome.cbe.backend.logic.UserAccount?
+    fun findByPhoneNumber(phoneNumber: String): co.tusome.cbe.backend.logic.UserAccount?
     fun findByLearnerProfileId(learnerProfileId: String): co.tusome.cbe.backend.logic.UserAccount?
 }
 
