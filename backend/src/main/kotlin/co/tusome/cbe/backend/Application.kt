@@ -745,8 +745,7 @@ fun Application.module(corpusDir: File, port: Int) {
 
                     val bySubject = stored.exam.questions.groupBy { it.subject }
                     val subjectResults = bySubject.map { (_, questions) ->
-                        val unit = availableUnits[questions.first().unitId]
-                            ?: return@post call.respond(HttpStatusCode.Gone, mapOf("error" to "exam content is no longer available"))
+                        val unit = availableUnits.getValue(questions.first().unitId)
                         val answers = questions.mapNotNull { stored.answers[it.questionId] }
                         ExamGrader.gradeSubjectAnswers(unit, answers.ifEmpty { listOf("") })
                     }
