@@ -53,6 +53,7 @@ class BuildIndexTests(unittest.TestCase):
                 "grade_subject_match_verified": True,
                 "redistribution_authorized": True,
                 "reviewed_by": "source.reviewer@tusome.co.ke",
+                "reviewed_at": "2026-01-01T00:00:00Z",
             }],
         }
         registry_dir = root / "registry"
