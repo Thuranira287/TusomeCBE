@@ -187,5 +187,6 @@ class AuthService(
     companion object {
         private val ALLOWED_PUBLIC_ROLES = setOf("LEARNER", "TEACHER", "GUARDIAN")
         private val EMAIL_REGEX = Regex("^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$")
+        private val KENYAN_PHONE_REGEX = Regex("^\\+254[17][0-9]{8}$")
     }
 }
