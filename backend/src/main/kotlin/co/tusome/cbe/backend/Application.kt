@@ -27,6 +27,7 @@ import java.util.UUID
 import org.jetbrains.exposed.sql.update
 import org.jetbrains.exposed.sql.insert
 import org.jetbrains.exposed.sql.deleteWhere
+import org.jetbrains.exposed.sql.selectAll
 import org.jetbrains.exposed.sql.SqlExpressionBuilder.eq
 
 private const val SUBSCRIPTION_PERIOD_MILLIS = 30L * 24 * 60 * 60 * 1000
