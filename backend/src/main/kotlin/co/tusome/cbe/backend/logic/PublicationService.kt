@@ -69,7 +69,7 @@ class PublicationService {
             .toList()
         val activeAdminIds = activeAdmins.map { it[UsersTable.id] }.toSet()
         val activeAdminEmailsById = activeAdmins.associate {
-            it[UsersTable.id] to it[UsersTable.email].lowercase()
+            it[UsersTable.id] to it[UsersTable.email].orEmpty().lowercase()
         }
         val activeAdminEmails = activeAdminEmailsById.values.toSet()
         val approvedSources = ApprovedCurriculumSourcesTable.selectAll().where {
