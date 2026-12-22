@@ -41,6 +41,36 @@ class ContentSyncService(
     suspend fun syncIfNeeded(apiClient: TusomeApiClient? = null) {
         _status.value = ContentSyncStatus.Syncing
         try {
+            val backendResult = apiClient?.let { runCatching { it.listCurriculumUnits() } }
+            if (backendResult?.isSuccess == true) {
+                val publishedUnits = backendResult.getOrThrow().filter { it.isPublishedEligible() }
+                curriculumDao.clearAll()
+                if (publishedUnits.isNotEmpty()) {
+                    curriculumDao.upsertAll(
+                        publishedUnits.map { unit ->
+                            CurriculumUnitEntity(
+                                unitId = unit.unitId,
+                                grade = unit.grade,
+                                learningArea = unit.learningArea,
+                                strandTitle = unit.strand.title,
+                                subStrandTitle = unit.subStrand.title,
+                                pathway = unit.seniorSchoolPathway,
+                                isCompulsoryCore = unit.seniorSchoolCompulsoryCore,
+                                rawJson = json.encodeToString(CurriculumUnit.serializer(), unit),
+                                syncedAt = currentTimeMillis()
+                            )
+                        }
+                    )
+                }
+                _status.value = ContentSyncStatus.Complete(
+                    updatedCount = publishedUnits.size,
+                    totalCount = publishedUnits.size,
+                    lastSyncedAt = currentTimeMillis(),
+                    contentVersion = "backend-live"
+                )
+                return
+            }
+
             val manifest: ContentManifest = client.get("$contentBaseUrl/manifest.json").body()
             val activeUnitIds = manifest.units.map { it.unitId }.toSet()
             curriculumDao.getAll()
@@ -85,37 +115,11 @@ class ContentSyncService(
                 contentVersion = manifest.contentVersion
             )
         } catch (e: Exception) {
-            val fallbackResult = apiClient?.let { runCatching { it.listCurriculumUnits() } }
-            if (fallbackResult?.isSuccess == true) {
-                val fallbackUnits = fallbackResult.getOrThrow().filter { it.isPublishedEligible() }
-                curriculumDao.clearAll()
-                if (fallbackUnits.isNotEmpty()) {
-                    curriculumDao.upsertAll(
-                        fallbackUnits.map { unit ->
-                            CurriculumUnitEntity(
-                                unitId = unit.unitId,
-                                grade = unit.grade,
-                                learningArea = unit.learningArea,
-                                strandTitle = unit.strand.title,
-                                subStrandTitle = unit.subStrand.title,
-                                pathway = unit.seniorSchoolPathway,
-                                isCompulsoryCore = unit.seniorSchoolCompulsoryCore,
-                                rawJson = json.encodeToString(CurriculumUnit.serializer(), unit),
-                                syncedAt = currentTimeMillis()
-                            )
-                        }
-                    )
-                }
-                _status.value = ContentSyncStatus.Complete(
-                    updatedCount = fallbackUnits.size,
-                    totalCount = fallbackUnits.size,
-                    lastSyncedAt = currentTimeMillis(),
-                    contentVersion = "backend-live"
-                )
-                return
-            }
             val cached = curriculumDao.countAll()
-            _status.value = ContentSyncStatus.Failed(e.message ?: "Offline mode — using local cache", cachedCount = cached)
+            _status.value = ContentSyncStatus.Failed(
+                e.message ?: "Offline mode — using local cache",
+                cachedCount = cached
+            )
         }
     }
 
