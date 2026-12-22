@@ -72,6 +72,15 @@ fun Application.module(corpusDir: File, port: Int) {
     val users = PgUserStore()
     val sessions = PgSessionStore()
     val auth = AuthService(users, sessions)
+    val phoneRegistration = PhoneRegistrationService(
+        users = users,
+        smsGateway = AfricaTalkingSmsGateway(
+            username = System.getenv("AT_USERNAME").orEmpty(),
+            apiKey = System.getenv("AT_API_KEY").orEmpty(),
+            senderId = System.getenv("AT_SENDER_ID")
+        )
+    )
+    val phoneOtpRateLimiter = RateLimiter(maxAttempts = 5, windowMillis = 15 * 60 * 1000)
     auth.ensureAdminBootstrap(System.getenv("ADMIN_BOOTSTRAP_EMAIL"), System.getenv("ADMIN_BOOTSTRAP_PASSWORD"))
 
     val rateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 5 * 60 * 1000)
@@ -271,6 +280,59 @@ fun Application.module(corpusDir: File, port: Int) {
                         onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to it.message)) }
                     )
                 }
+                post("/phone/otp") {
+                    if (!phoneOtpRateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification requests. Try again later."))
+                    }
+                    val req = call.receive<PhoneOtpRequest>()
+                    try {
+                        val challenge = phoneRegistration.requestOtp(
+                            rawPhoneNumber = req.phoneNumber,
+                            displayName = req.displayName,
+                            password = req.password,
+                            grade = req.grade
+                        )
+                        call.respond(PhoneOtpResponse(
+                            challengeId = challenge.challengeId,
+                            expiresInSeconds = challenge.expiresInSeconds,
+                            resendAvailableInSeconds = challenge.resendAvailableInSeconds
+                        ))
+                    } catch (error: IllegalArgumentException) {
+                        call.respond(HttpStatusCode.BadRequest, mapOf("error" to (error.message ?: "Invalid registration details")))
+                    } catch (error: Throwable) {
+                        this@module.log.error("Phone OTP delivery failed", error)
+                        call.respond(HttpStatusCode.ServiceUnavailable, mapOf("error" to "Phone registration is temporarily unavailable"))
+                    }
+                }
+                post("/phone/verify") {
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification attempts. Try again later."))
+                    }
+                    val req = call.receive<VerifyPhoneOtpRequest>()
+                    val verified = try {
+                        phoneRegistration.verifyOtp(req.challengeId, req.otp)
+                    } catch (error: IllegalArgumentException) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to (error.message ?: "Phone verification failed")))
+                    }
+                    val learnerProfileId = UUID.randomUUID().toString()
+                    auth.signupWithVerifiedPhone(
+                        phoneNumber = verified.phoneNumber,
+                        passwordHash = verified.passwordHash,
+                        learnerProfileId = learnerProfileId
+                    ).fold(
+                        onSuccess = { (account, session) ->
+                            verified.grade?.let { grade ->
+                                profiles.put(
+                                    learnerProfileId,
+                                    LearnerProfileDto(learnerProfileId, verified.displayName, grade, "en")
+                                )
+                            }
+                            auditLogs.append(account.userId, account.role, "PHONE_SIGNUP", account.userId)
+                            call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
+                        },
+                        onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to (it.message ?: "Account registration failed"))) }
+                    )
+                }
                 post("/login") {
                     if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
                         return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again in a few minutes"))
@@ -292,6 +354,7 @@ fun Application.module(corpusDir: File, port: Int) {
                             userId = account.userId,
                             email = account.email,
                             role = account.role,
+                            phoneNumber = account.phoneNumber,
                             learnerProfileId = account.learnerProfileId,
                             displayHandle = profile?.displayHandle ?: account.email.substringBefore("@"),
                             grade = profile?.grade,
