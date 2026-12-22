@@ -883,7 +883,7 @@ fun Application.module(corpusDir: File, port: Int) {
                         }
                         val updated = existing.copy(pathway = req.pathway)
                         call.respond(updated)
-                    } catch (e: Exception) {
+                    } catch (_: Exception) {
                         call.respond(HttpStatusCode.InternalServerError, mapOf("error" to "pathway selection could not be saved"))
                     }
                 }
@@ -893,7 +893,7 @@ fun Application.module(corpusDir: File, port: Int) {
                 get("/{learnerProfileId}") {
                     val id = call.parameters["learnerProfileId"]!!
                     val account = call.callerAccount()
-                    val isSelf = account?.role == "LEARNER" && account.learnerProfileId == id
+                    val isSelf = account?.let { it.role == "LEARNER" && it.learnerProfileId == id } == true
                     val isLinkedGuardian = account?.role == "GUARDIAN" &&
                             guardianLinks.all().any { it.guardianProfileId == account.userId && it.learnerProfileId == id && it.status == GuardianLink.APPROVED }
                     if (!isSelf && !isLinkedGuardian) {
