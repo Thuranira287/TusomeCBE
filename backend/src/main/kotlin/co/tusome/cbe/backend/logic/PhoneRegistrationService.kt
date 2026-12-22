@@ -110,7 +110,7 @@ class PhoneRegistrationService(
         val currentTime = now()
         val challengeId = UUID.randomUUID()
         val otp = random.nextInt(1_000_000).toString().padStart(6, '0')
-        val salt = ByteArray(16).also(random::nextBytes).joinToString("") { "%02x".format(it) }
+        val salt = ByteArray(16).also(random::nextBytes).joinToString("") { "%02x".format(it.toInt() and 0xff) }
         val otpHash = hashOtp(salt, otp)
         val passwordHash = BCrypt.withDefaults().hashToString(12, password.toCharArray())
         val expiry = currentTime + OTP_TTL_MILLIS
