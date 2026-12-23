@@ -274,7 +274,7 @@ def discover_lower_primary_subjects(listing_html: str) -> dict[str, str]:
     discovered: dict[str, str] = {}
     url_owners: dict[str, list[str]] = {}
     for anchor in soup.find_all("a", href=True):
-        label = re.sub(r"\\s+", " ", anchor.get_text(" ", strip=True)).strip()
+        label = re.sub(r"\s+", " ", anchor.get_text(" ", strip=True)).strip()
         normalized = label.lower()
         if "grade 1-3" not in normalized:
             continue
