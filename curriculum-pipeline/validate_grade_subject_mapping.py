@@ -17,6 +17,7 @@ import sys
 from pathlib import Path
 
 from domain_subjects import KNOWN_SENIOR_SCHOOL_SUBJECTS
+from ingest import is_publishable_unit
 
 ROOT = Path(__file__).parent
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
@@ -48,6 +49,8 @@ def validate() -> list[str]:
         if f.name in ("index.json", "manifest.json"):
             continue
         unit = json.loads(f.read_text())
+        if not is_publishable_unit(unit):
+            continue  # only publication-eligible units can reach learners
         grade = unit.get("grade")
         subject = unit.get("learning_area")
         unit_id = unit.get("unit_id", f.name)
