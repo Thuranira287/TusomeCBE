@@ -13,20 +13,16 @@ What it does:
   2. Parses out each "### <Subject>" heading + its link. KICD hosts these as Google
      Drive preview links, not direct PDFs on kicd.ac.ke — this normalizes those into
      direct-download URLs.
-  3. Compares each subject's source against sync_state.json (by URL + content hash /
-     Last-Modified, whichever the server gives us). Unchanged subjects are skipped
-     entirely — this is a sync, not a re-download-everything script.
-  4. Downloads only new/changed PDFs into raw_pdfs/<grade>/<subject>.pdf.
-  5. Feeds each downloaded PDF straight into ingest.py's parse_pdf(), so one command
-     takes a grade from "nothing local" to "raw blocks staged for curriculum review" —
-     no manual per-file upload step.
+  3. Records official catalogue links and source metadata.
+  4. Does not download, reproduce, extract, or store KICD curriculum documents unless
+     a source-specific redistribution authorization is recorded in approved_sources.json.
+  5. After permission is verified, an authorized workflow may stage the exact licensed
+     document for curriculum review.
 
-Sandbox note: this container's network egress is restricted to a small allowlist
-(pypi, npm, github, etc.) and does not include kicd.ac.ke or drive.google.com, so this
-script cannot actually reach KICD from inside this chat session. It runs correctly in
-any normal environment (your CI, a dev machine, or a build server with open internet).
-Run `python sync.py discover --grade 5` there first to sanity-check the parse before
-downloading everything.
+Rights note: KICD curriculum PDFs state that reproduction or storage in a retrieval
+system requires prior written permission. Public online viewing is not a redistribution
+license. Until a source-specific permission record is verified, sync is metadata-only.
+Run `python sync.py discover --grade 5` to inspect catalogue links without downloading.
 """
 import argparse
 import hashlib
@@ -39,14 +35,34 @@ from urllib.parse import urlparse, parse_qs
 import requests
 from bs4 import BeautifulSoup
 
-from ingest import parse_pdf  # reuse the existing parse stage — sync feeds it directly
+from ingest import parse_pdf, is_verified_source_record
 
 ROOT = Path(__file__).parent
 SOURCES_PATH = ROOT / "sources.json"
 STATE_PATH = ROOT / "sync_state.json"
 RAW_DIR = ROOT / "raw_pdfs"
+APPROVED_SOURCES_PATH = ROOT / "approved_sources.json"
 
 HEADERS = {"User-Agent": "TusomeCBE-CurriculumSync/1.0 (contact: curriculum-team@tusome.example)"}
+
+
+def has_redistribution_authorization(source_url: str, grade: str, learning_area: str) -> bool:
+    """Fail closed unless written redistribution rights are independently recorded."""
+    registry = load_json(APPROVED_SOURCES_PATH, {"sources": []})
+    records = registry.get("sources", []) if isinstance(registry, dict) else []
+    return any(
+        is_verified_source_record(record)
+        and record.get("source_url") == source_url
+        and str(record.get("grade", "")) == str(grade)
+        and record.get("learning_area") == learning_area
+        and record.get("source_verified") is True
+        and record.get("grade_subject_match_verified") is True
+        and record.get("redistribution_authorized") is True
+        and isinstance(record.get("rights_evidence_reference"), str)
+        and bool(record["rights_evidence_reference"].strip())
+        and re.fullmatch(r"[0-9a-fA-F]{64}", str(record.get("source_sha256", "")))
+        for record in records
+    )
 
 
 def load_json(path: Path, default):
@@ -205,6 +221,9 @@ def sync_senior_school_grade(grade: str, known_subjects: list[str], dry_run: boo
     for category, urls in categories.items():
         for idx, url in enumerate(urls, start=1):
             key = f"{grade}:{category}:{idx}"
+            if not has_redistribution_authorization(url, grade, category):
+                print(f"  [rights required] {category} #{idx} — document download disabled")
+                continue
             resp = requests.get(url, headers=HEADERS, timeout=60, stream=True)
             resp.raise_for_status()
             body = resp.content
@@ -327,6 +346,9 @@ def sync_lower_primary_grade(grade: str, dry_run: bool = False):
         if dry_run:
             print(f"  [discover] {subject} -> {url}")
             continue
+        if not has_redistribution_authorization(url, grade, subject):
+            print(f"  [rights required] {subject} — catalogue link recorded; document download disabled")
+            continue
         volume_name = f"grade-1-3-{slugify(subject)}"
         if subject.startswith("Combined Learning Areas - "):
             print(f"  [MANUAL SUBJECT SEGMENTATION REQUIRED] {subject}")
@@ -363,6 +385,9 @@ def sync_grade(grade: str, dry_run: bool = False):
 
         if dry_run:
             print(f"  [discover] {subject} -> {url}")
+            continue
+        if not has_redistribution_authorization(url, grade, subject):
+            print(f"  [rights required] {subject} — catalogue link recorded; document download disabled")
             continue
 
         # HEAD first where possible to check for changes cheaply; Google Drive doesn't
