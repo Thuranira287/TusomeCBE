@@ -64,6 +64,8 @@ def is_publishable_lesson(lesson: dict) -> bool:
     author = str(lesson.get("provenance", {}).get("created_by") or "").strip()
     if not reviewer or reviewer.casefold() == author.casefold():
         return False
+    if review.get("reviewed_content_hash") != supplied_hash:
+        return False
     if not _valid_timestamp(review.get("reviewed_at")):
         return False
     if not _valid_timestamp(lesson.get("provenance", {}).get("created_at")):
