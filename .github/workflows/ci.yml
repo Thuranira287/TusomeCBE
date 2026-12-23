@@ -76,6 +76,6 @@ jobs:
       - name: Test curriculum ingestion and publication index
         run: python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
       - name: Validate original Tusome lesson packages
-        run: python curriculum-pipeline/validate_authored_lessons.py
+        run: python curriculum-pipeline/validate_authored_lessons.py --build-index
       - name: Build approved curriculum index
         run: python curriculum-pipeline/ingest.py build-index
