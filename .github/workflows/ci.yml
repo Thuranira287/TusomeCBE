@@ -44,7 +44,7 @@ jobs:
         options: >-
           --health-cmd "pg_isready -U tusome"
           --health-interval 5s
-          --health-timeout 5s
+          --timeout 5s
           --health-retries 10
     steps:
       - uses: actions/checkout@v4
@@ -75,5 +75,7 @@ jobs:
       - run: python curriculum-pipeline/validate_grade_subject_mapping.py
       - name: Test curriculum ingestion and publication index
         run: python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
+      - name: Validate original Tusome lesson packages
+        run: python curriculum-pipeline/validate_authored_lessons.py
       - name: Build approved curriculum index
         run: python curriculum-pipeline/ingest.py build-index
