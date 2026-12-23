@@ -119,6 +119,7 @@ def validate_directory(directory: Path) -> tuple[int, int]:
 def build_published_index(directory: Path = LESSON_ROOT, output: Path = PUBLISHED_ROOT) -> int:
     """Publish only independently approved, hash-valid original Tusome lessons."""
     entries = []
+    seen_lesson_ids = set()
     if output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -128,6 +129,9 @@ def build_published_index(directory: Path = LESSON_ROOT, output: Path = PUBLISHE
         errors = validate_lesson(lesson)
         if errors or not is_publishable_lesson(lesson):
             continue
+        if lesson["lesson_id"] in seen_lesson_ids:
+            raise ValueError(f"Duplicate authored lesson_id: {lesson['lesson_id']}")
+        seen_lesson_ids.add(lesson["lesson_id"])
         relative_path = Path(lesson["lesson_id"] + ".json")
         shutil.copyfile(path, output / relative_path)
         entries.append({
