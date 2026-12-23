@@ -198,8 +198,13 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 isRestoringSession = false
             }
 
-            LaunchedEffect(isRestoringSession) {
-                if (!isRestoringSession) contentSync.syncIfNeeded(apiClient)
+            LaunchedEffect(isRestoringSession, restoredLearnerContext) {
+                if (!isRestoringSession && restoredLearnerContext != null) {
+                    contentSync.syncIfNeeded(apiClient)
+                    if ((contentSync.status.value as? co.tusome.cbe.data.remote.ContentSyncStatus.Failed)?.accessDenied != true) {
+                        authoredLessonSync.sync()
+                    }
+                }
             }
 
             if (isRestoringSession) {
@@ -230,10 +235,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.TeacherAuth -> AuthScreen(
                     initialRole = "TEACHER",
                     onAuthenticated = { _, _ ->
-                        syncScope.launch {
-                        contentSync.syncIfNeeded(apiClient)
-                        authoredLessonSync.sync()
-                    }
+                        syncScope.launch { contentSync.syncIfNeeded(apiClient) }
                         backStack.add(Screen.TeacherHome)
                     },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
@@ -269,7 +271,12 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.Onboarding -> OnboardingScreen { profileId, grade, pathway, electives, language, handle ->
                     val ctx = LearnerContext(profileId, grade, pathway, electives, language, handle.ifBlank { "Learner" })
                     lastLearnerContext = ctx
-                    syncScope.launch { contentSync.syncIfNeeded(apiClient) }
+                    syncScope.launch {
+                        contentSync.syncIfNeeded(apiClient)
+                        if ((contentSync.status.value as? co.tusome.cbe.data.remote.ContentSyncStatus.Failed)?.accessDenied != true) {
+                            authoredLessonSync.sync()
+                        }
+                    }
                     backStack.add(Screen.Home(ctx))
                 }
                 is Screen.Home -> MainShellWithNav(screen.ctx, MainTab.HOME, backStack)
