@@ -72,7 +72,7 @@ fun OfflineDownloadsScreen(onBack: () -> Unit) {
                                 unitCount = curriculumDao.countAll()
                                 syncMessage = "Successfully synchronized corpus content!"
                             }.onFailure {
-                                syncMessage = "Sync finished using local offline cache."
+                                syncMessage = "Sync failed. Previously cached curriculum remains available."
                             }
                             isSyncing = false
                         }
