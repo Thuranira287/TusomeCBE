@@ -94,12 +94,7 @@ class AuthoredLessonSyncService(
                 )
             }
 
-            if (downloaded.isNotEmpty()) {
-                lessonDao.upsertAll(downloaded)
-                lessonDao.deleteExcept(downloaded.map { it.lessonId })
-            } else {
-                lessonDao.clearAll()
-            }
+            lessonDao.replaceAll(downloaded)
 
             AuthoredLessonSyncResult.Complete(
                 updatedCount = downloaded.size,
