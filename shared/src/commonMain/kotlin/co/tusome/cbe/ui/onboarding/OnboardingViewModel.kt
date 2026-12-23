@@ -56,12 +56,7 @@ class OnboardingViewModel(
                 val pathway = account.pathway?.let {
                     runCatching { SeniorSchoolPathway.valueOf(it) }.getOrNull()
                 }
-                val savedSelection = pathwaySelectionDao.get(profileId)
-                val electives = savedSelection?.electiveSubjectsCsv
-                    ?.split(",")
-                    ?.map(String::trim)
-                    ?.filter(String::isNotBlank)
-                    .orEmpty()
+                val electives = account.electiveSubjects
                 val language = account.language.takeIf { it in setOf("en", "sw") } ?: "en"
 
                 sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(
