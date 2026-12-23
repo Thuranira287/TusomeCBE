@@ -310,7 +310,8 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
     val displayHandle: String = "",
     val grade: String? = null,
     val language: String = "en",
-    val pathway: String? = null
+    val pathway: String? = null,
+    val electiveSubjects: List<String> = emptyList()
 )
 @Serializable data class ForgotPasswordRequest(val email: String)
 @Serializable data class ForgotPasswordResponse(val accepted: Boolean, val message: String, val resetTokenPreview: String? = null)
