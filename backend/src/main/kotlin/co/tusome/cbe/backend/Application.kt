@@ -360,6 +360,16 @@ fun Application.module(corpusDir: File, port: Int) {
                     val account = call.callerAccount()
                         ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val profile = account.learnerProfileId?.let { profiles.get(it) }
+                    val electiveSubjects = account.learnerProfileId
+                        ?.let { runCatching { UUID.fromString(it) }.getOrNull() }
+                        ?.let { profileUuid ->
+                            org.jetbrains.exposed.sql.transactions.transaction {
+                                LearnerPathwaySubjectsTable.selectAll()
+                                    .where { LearnerPathwaySubjectsTable.learnerProfileId eq profileUuid }
+                                    .map { it[LearnerPathwaySubjectsTable.subjectId] }
+                            }
+                        }
+                        .orEmpty()
                     call.respond(
                         AuthProfileSummary(
                             userId = account.userId,
@@ -370,7 +380,8 @@ fun Application.module(corpusDir: File, port: Int) {
                             displayHandle = profile?.displayHandle ?: account.displayName.ifBlank { account.email.substringBefore("@").ifBlank { account.phoneNumber.orEmpty() } },
                             grade = profile?.grade,
                             language = profile?.language ?: "en",
-                            pathway = profile?.pathway
+                            pathway = profile?.pathway,
+                            electiveSubjects = electiveSubjects
                         )
                     )
                 }
