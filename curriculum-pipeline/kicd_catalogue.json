@@ -146,5 +146,29 @@
     "After permission, record source URL, source hash, grade, learning area, reviewer, review timestamp, and rights evidence.",
     "Keep original Tusome-authored explanatory material separate from official KICD source text.",
     "Do not describe independently authored material as official KICD content."
-  ]
+  ],
+  "oer_platform": {
+    "publisher": "Kenya Institute of Curriculum Development (KICD)",
+    "catalogue_url": "https://oer.kec.ac.ke/courses/",
+    "about_url": "https://oer.kec.ac.ke/about/",
+    "terms_url": "https://oer.kec.ac.ke/terms-of-use/",
+    "terms_last_updated": "2025-02-25",
+    "access": "KICD describes these resources as free and openly licensed for educational purposes. Individual course pages may require learner registration/enrolment.",
+    "permitted_under_published_terms": [
+      "Download, modify and share with proper attribution to KICD for educational purposes."
+    ],
+    "restricted_under_published_terms": [
+      "Commercial use and resale are strictly prohibited.",
+      "All materials remain the property of KICD and their content creators."
+    ],
+    "tusome_integration_policy": "Tusome CBE includes paid subscriptions. Do not download, modify, embed, cache, index, redistribute, or serve OER course content inside Tusome until KICD confirms in writing that the proposed commercial/subscription model is permitted. Store catalogue metadata and link learners to the official KICD OER course pages instead.",
+    "known_course_links": [
+      {
+        "title": "Gredi ya 1 Shughuli za Kiswahili",
+        "grade": "1",
+        "learning_area": "Kiswahili",
+        "url": "https://oer.kec.ac.ke/courses/gredi-ya-1-shughuli-za-kiswahili/"
+      }
+    ]
+  }
 }
