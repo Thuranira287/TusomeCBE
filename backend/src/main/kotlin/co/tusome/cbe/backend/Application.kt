@@ -270,7 +270,7 @@ fun Application.module(corpusDir: File, port: Int) {
                     }
                     val learnerProfileId = if (req.role.equals("LEARNER", ignoreCase = true)) UUID.randomUUID().toString() else null
 
-                    auth.signup(req.email, req.password, req.role, learnerProfileId).fold(
+                    auth.signup(req.email, req.password, req.role, learnerProfileId, req.displayHandle).fold(
                         onSuccess = { (account, session) ->
                             if (learnerProfileId != null && requestedGrade != null) {
                                 profiles.put(learnerProfileId, LearnerProfileDto(learnerProfileId, req.displayHandle.trim(), requestedGrade, "en"))
@@ -319,7 +319,8 @@ fun Application.module(corpusDir: File, port: Int) {
                     auth.signupWithVerifiedPhone(
                         phoneNumber = verified.phoneNumber,
                         passwordHash = verified.passwordHash,
-                        learnerProfileId = learnerProfileId
+                        learnerProfileId = learnerProfileId,
+                        displayName = verified.displayName
                     ).fold(
                         onSuccess = { (account, session) ->
                             verified.grade?.let { grade ->
@@ -357,7 +358,7 @@ fun Application.module(corpusDir: File, port: Int) {
                             role = account.role,
                             phoneNumber = account.phoneNumber,
                             learnerProfileId = account.learnerProfileId,
-                            displayHandle = profile?.displayHandle ?: account.email.substringBefore("@").ifBlank { account.phoneNumber.orEmpty() },
+                            displayHandle = profile?.displayHandle ?: account.displayName.ifBlank { account.email.substringBefore("@").ifBlank { account.phoneNumber.orEmpty() } },
                             grade = profile?.grade,
                             language = profile?.language ?: "en",
                             pathway = profile?.pathway
