@@ -80,41 +80,18 @@ fun AuthScreen(
             TusomeBrandHeader(logoSize = 72.dp)
             Spacer(Modifier.height(TusomeSpacing.lg))
 
-            if (!isForgotPassword && isSignupMode) {
-                // Role selector
-                Text("Select Account Role", style = MaterialTheme.typography.titleSmall)
-                Spacer(Modifier.height(8.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    listOf("LEARNER", "TEACHER", "GUARDIAN").forEach { r ->
-                        FilterChip(
-                            selected = role == r,
-                            onClick = { role = r },
-                            label = { Text(r.lowercase().replaceFirstChar { it.uppercase() }) },
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-                }
-                if (initialRole == "ADMIN") {
-                    Spacer(Modifier.height(4.dp))
-                    Text("Administrators must sign in with pre-provisioned credentials.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error)
-                }
-                if (role == "LEARNER") {
-                    Spacer(Modifier.height(8.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        FilterChip(
-                            selected = !usePhoneRegistration,
-                            onClick = { usePhoneRegistration = false; phoneChallengeId = null; otpCode = "" },
-                            label = { Text("Email") }
-                        )
-                        FilterChip(
-                            selected = usePhoneRegistration,
-                            onClick = { usePhoneRegistration = true; phoneChallengeId = null; otpCode = "" },
-                            label = { Text("Phone number") }
-                        )
-                    }
+            if (!isForgotPassword && isSignupMode && role == "LEARNER") {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FilterChip(
+                        selected = !usePhoneRegistration,
+                        onClick = { usePhoneRegistration = false; phoneChallengeId = null; otpCode = "" },
+                        label = { Text("Email") }
+                    )
+                    FilterChip(
+                        selected = usePhoneRegistration,
+                        onClick = { usePhoneRegistration = true; phoneChallengeId = null; otpCode = "" },
+                        label = { Text("Phone number") }
+                    )
                 }
                 Spacer(Modifier.height(TusomeSpacing.md))
             }
