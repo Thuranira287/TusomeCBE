@@ -1,0 +1,31 @@
+# Original Tusome lesson publishing
+
+Original Tusome-authored lessons are stored separately from licensed curriculum-source records.
+
+## Authoring
+
+1. Add a JSON lesson under `authored-lessons/staging/`.
+2. Validate against `authored_lesson_schema.json`.
+3. Calculate `content_hash` as SHA-256 of canonical UTF-8 JSON: sort object keys, use compact separators, preserve Unicode, and exclude only `content_hash` and `review_status`.
+4. Set `review_status.state` to `PENDING_REVIEW` while awaiting review. Keep `reviewed_by`, `reviewed_at`, and `reviewed_content_hash` null.
+5. An independent academic reviewer must review the exact content and set `state=APPROVED`, their reviewer identity, an offset-aware timestamp, and `reviewed_content_hash` equal to the lesson's current `content_hash`.
+
+Any edit to lesson content changes the hash and invalidates the previous approval. The author cannot approve their own lesson.
+
+## Validation and publishing
+
+Run:
+
+```bash
+pip install -r curriculum-pipeline/requirements.txt
+python curriculum-pipeline/validate_authored_lessons.py --build-index
+python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
+```
+
+The publisher writes `curriculum-corpus/authored-lessons/manifest.json` and copies only independently approved, hash-valid lessons into that directory. Pending, rejected, revoked, malformed, third-party, or hash-mismatched content is excluded.
+
+CI uploads this directory as the `tusome-approved-authored-lessons` artifact. It must be deployed to the configured application content distribution origin under `/authored-lessons/` before clients can download it. The app does not expose links to third-party websites.
+
+## Learner delivery
+
+The app synchronises this package only after the authenticated curriculum endpoint confirms learner access. A denied entitlement clears the authored lesson cache; temporary network failure preserves previously downloaded content for offline study. The reader displays only approved lessons matching the learner's grade, learning area, and selected language.
