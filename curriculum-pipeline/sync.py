@@ -256,8 +256,8 @@ def discover_lower_primary_subjects(listing_html: str) -> dict[str, str]:
     Discovers Grade 1-3 combined learning-area documents from the official KICD
     Lower Primary catalogue. Each document covers Grades 1, 2 and 3; the dedicated
     volume splitter extracts the requested grade before any editor normalization.
-    Duplicate source URLs are excluded because they cannot be assigned safely to
-    two different learning areas without manual verification.
+    A URL shared by multiple learning-area labels is staged once under an explicit
+    combined-area label; a reviewer must split and tag its content before approval.
     """
     soup = BeautifulSoup(listing_html, "html.parser")
     expected = {
@@ -290,9 +290,14 @@ def discover_lower_primary_subjects(listing_html: str) -> dict[str, str]:
     ambiguous_urls = {url for url, owners in url_owners.items() if len(set(owners)) > 1}
     for url in ambiguous_urls:
         owners = sorted({subject for subject, source_url in discovered.items() if source_url == url})
-        print(f"  [NEEDS MANUAL SOURCE CHECK] shared KICD URL for: {', '.join(owners)}")
         for subject in owners:
             discovered.pop(subject, None)
+        combined_label = "Combined Learning Areas - " + " and ".join(owners)
+        discovered[combined_label] = url
+        print(
+            f"  [MANUAL SUBJECT SEGMENTATION REQUIRED] {combined_label} "
+            "shares one official source document"
+        )
 
     return discovered
 
@@ -323,6 +328,8 @@ def sync_lower_primary_grade(grade: str, dry_run: bool = False):
             print(f"  [discover] {subject} -> {url}")
             continue
         volume_name = f"grade-1-3-{slugify(subject)}"
+        if subject.startswith("Combined Learning Areas - "):
+            print(f"  [MANUAL SUBJECT SEGMENTATION REQUIRED] {subject}")
         split_volume_for_grade(url, volume_name, grade, subject)
 
 
