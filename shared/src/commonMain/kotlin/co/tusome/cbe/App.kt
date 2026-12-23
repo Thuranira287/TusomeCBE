@@ -13,6 +13,7 @@ import co.tusome.cbe.platform.BackPressHandler
 import co.tusome.cbe.ui.admin.AdminDashboardScreen
 import co.tusome.cbe.ui.auth.AuthScreen
 import co.tusome.cbe.ui.curriculum.CurriculumViewerScreen
+import co.tusome.cbe.ui.curriculum.AuthoredLessonScreen
 import co.tusome.cbe.ui.dashboard.DashboardScreen
 import co.tusome.cbe.ui.dashboard.GuardianLinkScreen
 import co.tusome.cbe.ui.dashboard.GuardianRequestsScreen
@@ -67,6 +68,7 @@ sealed class Screen {
     data class Home(val ctx: LearnerContext) : Screen()
     data class Tutor(val ctx: LearnerContext) : Screen()
     data class SubjectHub(val ctx: LearnerContext, val subjectName: String) : Screen()
+    data class AuthoredLessons(val ctx: LearnerContext, val learningArea: String) : Screen()
     data class Practice(val ctx: LearnerContext, val unitId: String) : Screen()
     data class DiscussionList(val ctx: LearnerContext) : Screen()
     data class Thread(val threadId: String, val grade: String) : Screen()
@@ -124,6 +126,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
         var currentLanguage by remember { mutableStateOf(AppLanguage.ENGLISH) }
         TusomeTheme(language = currentLanguage) {
             val contentSync: co.tusome.cbe.data.remote.ContentSyncService = org.koin.compose.koinInject()
+            val authoredLessonSync: co.tusome.cbe.data.remote.AuthoredLessonSyncService = org.koin.compose.koinInject()
             val apiClient: co.tusome.cbe.data.remote.TusomeApiClient = org.koin.compose.koinInject()
             val sessionStorage: co.tusome.cbe.platform.SecureSessionStorage = org.koin.compose.koinInject()
             val syncScope = rememberCoroutineScope()
@@ -227,7 +230,10 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.TeacherAuth -> AuthScreen(
                     initialRole = "TEACHER",
                     onAuthenticated = { _, _ ->
-                        syncScope.launch { contentSync.syncIfNeeded(apiClient) }
+                        syncScope.launch {
+                        contentSync.syncIfNeeded(apiClient)
+                        authoredLessonSync.sync()
+                    }
                         backStack.add(Screen.TeacherHome)
                     },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
@@ -274,7 +280,13 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     learnerProfileId = screen.ctx.learnerProfileId,
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
                     onStartPractice = { unitId -> backStack.add(Screen.Practice(screen.ctx, unitId)) },
-                    onAskAiTutor = { _ -> backStack.add(Screen.Tutor(screen.ctx)) }
+                    onAskAiTutor = { _ -> backStack.add(Screen.Tutor(screen.ctx)) },
+                    onOpenAuthoredLessons = { backStack.add(Screen.AuthoredLessons(screen.ctx, screen.subjectName)) }
+                )
+                is Screen.AuthoredLessons -> AuthoredLessonScreen(
+                    grade = screen.ctx.grade,
+                    learningArea = screen.learningArea,
+                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.Practice -> PracticeScreen(screen.unitId, screen.ctx.learnerProfileId) { _, _ ->
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
