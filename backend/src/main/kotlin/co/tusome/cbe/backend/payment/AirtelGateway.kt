@@ -102,15 +102,18 @@ class AirtelGateway(
  * field-name mismatch fails safe (transaction stays PENDING for manual reconciliation)
  * rather than crashing the callback handler.
  */
-data class AirtelCallbackResult(val transactionId: String, val success: Boolean, val statusMessage: String)
+data class AirtelCallbackResult(val transactionId: String, val success: Boolean, val statusMessage: String, val amountKes: Int?)
 
 fun parseAirtelCallback(json: JsonObject): AirtelCallbackResult? {
     val transaction = json["transaction"]?.jsonObject ?: return null
     val id = transaction["id"]?.jsonPrimitive?.content ?: return null
     val statusCode = transaction["status_code"]?.jsonPrimitive?.content ?: ""
     val message = transaction["message"]?.jsonPrimitive?.content ?: ""
+    val amountKes = transaction["amount"]?.jsonPrimitive?.content?.toBigDecimalOrNull()
+        ?.takeIf { it.stripTrailingZeros().scale() <= 0 }
+        ?.toInt()
     // "TS" (transaction successful) is Airtel's documented success code — verify this
     // against current docs too; treat anything else as failed rather than assume success.
     val success = statusCode.equals("TS", ignoreCase = true)
-    return AirtelCallbackResult(id, success, message)
+    return AirtelCallbackResult(id, success, message, amountKes)
 }
