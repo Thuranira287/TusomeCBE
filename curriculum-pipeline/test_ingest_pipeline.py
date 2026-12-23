@@ -68,6 +68,14 @@ class BuildIndexTests(unittest.TestCase):
             unit = self.make_unit()
             unit["grade"] = "1"
             unit["learning_area"] = "Mathematical Activities"
+            unit["strand"]["code"] = "1.0"
+            unit["sub_strand"].update({"code": "1.1", "suggested_lessons": 3})
+            unit["core_competencies"] = []
+            unit["values"] = []
+            unit["pcis"] = []
+            unit["key_inquiry_questions"] = []
+            unit["assessment"] = {}
+            unit["language"] = "en"
             unit["content_hash"] = ingest.content_hash(unit)
             registry = self.write_authorized_source_registry(root, unit)
             with patch.object(ingest, "APPROVED_SOURCES_PATH", registry):
