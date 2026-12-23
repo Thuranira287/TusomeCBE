@@ -79,7 +79,7 @@ fun Application.module(corpusDir: File, port: Int) {
             apiKey = System.getenv("AT_API_KEY").orEmpty(),
             senderId = System.getenv("AT_SENDER_ID")
         ),
-        otpPepper = System.getenv("AT_API_KEY").orEmpty()
+        otpPepper = System.getenv("OTP_HASH_PEPPER").orEmpty()
     )
     val phoneOtpRateLimiter = RateLimiter(maxAttempts = 5, windowMillis = 15 * 60 * 1000)
     auth.ensureAdminBootstrap(System.getenv("ADMIN_BOOTSTRAP_EMAIL"), System.getenv("ADMIN_BOOTSTRAP_PASSWORD"))
