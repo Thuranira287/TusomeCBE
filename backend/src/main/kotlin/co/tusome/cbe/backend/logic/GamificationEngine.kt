@@ -55,7 +55,7 @@ class GamificationEngine(private val store: Store<GamificationRecord>) {
 
     private fun updateStreak(existing: GamificationRecord, today: String): Triple<Int, Int, Int> {
         if (existing.lastActivityDate == today) return Triple(existing.currentStreakDays, existing.longestStreakDays, 0)
-        val yesterday = LocalDate.now(ZoneOffset.UTC).minusDays(1).toString()
+        val yesterday = LocalDate.parse(today).minusDays(1).toString()
         val newStreak = if (existing.lastActivityDate == yesterday) existing.currentStreakDays + 1 else 1
         val longest = maxOf(existing.longestStreakDays, newStreak)
         return Triple(newStreak, longest, PointRules.DAILY_STREAK_BONUS)
