@@ -293,6 +293,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.AuthoredLessons -> AuthoredLessonScreen(
                     grade = screen.ctx.grade,
                     learningArea = screen.learningArea,
+                    learnerProfileId = screen.ctx.learnerProfileId,
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.Practice -> PracticeScreen(screen.unitId, screen.ctx.learnerProfileId) { _, _ ->
