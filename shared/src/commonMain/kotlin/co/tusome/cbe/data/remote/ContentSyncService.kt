@@ -23,13 +23,14 @@ sealed class ContentSyncStatus {
     data object Idle : ContentSyncStatus()
     data object Syncing : ContentSyncStatus()
     data class Complete(val updatedCount: Int, val totalCount: Int, val lastSyncedAt: Long, val contentVersion: String = "") : ContentSyncStatus()
-    data class Failed(val message: String, val cachedCount: Int = 0) : ContentSyncStatus()
+    data class Failed(val message: String, val cachedCount: Int = 0, val accessDenied: Boolean = false) : ContentSyncStatus()
 }
 
 class ContentSyncService(
     private val contentBaseUrl: String,
     engine: HttpClientEngine,
-    private val curriculumDao: CurriculumDao
+    private val curriculumDao: CurriculumDao,
+    private val authoredLessonDao: co.tusome.cbe.data.local.AuthoredLessonDao
 ) {
     private val json = Json { ignoreUnknownKeys = true; isLenient = true }
     private val client = HttpClient(engine) {
@@ -77,13 +78,15 @@ class ContentSyncService(
                 val status = (failure as? ClientRequestException)?.response?.status?.value
                 if (status in setOf(401, 402, 403)) {
                     curriculumDao.clearAll()
+                    authoredLessonDao.clearAll()
                     _status.value = ContentSyncStatus.Failed(
                         message = when (status) {
                             401 -> "Sign in to access curriculum content."
                             402 -> "Your subscription is required to access curriculum content."
                             else -> "This account is not authorized to access curriculum content."
                         },
-                        cachedCount = 0
+                        cachedCount = 0,
+                        accessDenied = true
                     )
                     return
                 }
