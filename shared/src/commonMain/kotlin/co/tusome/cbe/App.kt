@@ -61,6 +61,7 @@ data class LearnerContext(
 
 sealed class Screen {
     data object RoleSelect : Screen()
+    data object LearnerAuth : Screen()
     data object Onboarding : Screen()
     data class Home(val ctx: LearnerContext) : Screen()
     data class Tutor(val ctx: LearnerContext) : Screen()
@@ -211,11 +212,16 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                             backStack.add(Screen.Home(ctx))
                         }
                     },
-                    onNewLearner = { backStack.add(Screen.Onboarding) },
+                    onNewLearner = { backStack.add(Screen.LearnerAuth) },
                     onTeacherSelected = { backStack.add(Screen.TeacherAuth) },
                     onGuardianSelected = { backStack.add(Screen.GuardianAuth) },
                     onAdminSelected = { backStack.add(Screen.AdminAuth) },
                     onLanguageChange = { lang -> currentLanguage = lang }
+                )
+                is Screen.LearnerAuth -> AuthScreen(
+                    initialRole = "LEARNER",
+                    onAuthenticated = { _, _ -> backStack.add(Screen.Onboarding) },
+                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.TeacherAuth -> AuthScreen(
                     initialRole = "TEACHER",
