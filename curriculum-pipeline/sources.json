@@ -3,30 +3,18 @@
   "grades": {
     "1": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
-      "page_layout": "lower_primary_combined_volume",
-      "note": "Grades 1-3 are represented in KICD's Lower Primary curriculum library. The official catalogue currently lists English, Kiswahili, Mathematical Activities, Environmental Activities, Creative Activities, CRE, HRE, IRE and Indigenous Languages. The legacy combined-volume PDFs and revised grade-specific designs must be versioned separately; do not ingest a legacy volume as the current design without verifying its revision status, grade-specific pages, source hash and redistribution authorization.",
-      "volume_urls": {
-        "volume_1": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue",
-        "volume_2": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue",
-        "volume_3": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue",
-        "volume_4": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue"
-      }
+      "page_layout": "lower_primary_grade_combined_subject_pdf",
+      "note": "KICD's Lower Primary catalogue lists one curriculum document per learning area, with Grades 1-3 covered in the same document. The sync pipeline downloads each unambiguous official learning-area link and extracts only the requested grade. Source identity, revision status, exact page ranges and redistribution authorization remain mandatory before approval."
     },
     "2": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
-      "page_layout": "lower_primary_combined_volume",
-      "note": "Grades 1-3 are covered by KICD's Lower Primary curriculum library. Legacy combined-volume PDFs and revised grade-specific designs must be versioned separately; confirm the exact grade pages and revision status before ingestion.",
-      "volume_urls": {
-        "volume_1_kiswahili_literacy_english": "UNVERIFIED — locate via https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/",
-        "volume_2_math_environmental_hygiene": "UNVERIFIED — same page",
-        "volume_3_religious_education": "UNVERIFIED — same page",
-        "volume_4_movement_creative": "https://kicd.ac.ke/wp-content/uploads/2018/02/Volume-4-curriculum-designs-final-Dec-2017C-min.pdf"
-      }
+      "page_layout": "lower_primary_grade_combined_subject_pdf",
+      "note": "KICD's Lower Primary catalogue lists one curriculum document per learning area, with Grades 1-3 covered in the same document. The sync pipeline downloads each unambiguous official learning-area link and extracts only the requested grade. Source identity, revision status, exact page ranges and redistribution authorization remain mandatory before approval."
     },
     "3": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
-      "page_layout": "lower_primary_combined_volume",
-      "note": "Grades 1-3 are covered by KICD's Lower Primary curriculum library. Legacy combined-volume PDFs and revised grade-specific designs must be versioned separately; confirm the exact grade pages and revision status before ingestion."
+      "page_layout": "lower_primary_grade_combined_subject_pdf",
+      "note": "KICD's Lower Primary catalogue lists one curriculum document per learning area, with Grades 1-3 covered in the same document. The sync pipeline downloads each unambiguous official learning-area link and extracts only the requested grade. Source identity, revision status, exact page ranges and redistribution authorization remain mandatory before approval."
     },
     "4": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/"
