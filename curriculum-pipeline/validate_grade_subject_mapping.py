@@ -34,8 +34,9 @@ UPPER_PRIMARY_JSS_SUBJECTS = {
 
 LOWER_PRIMARY_SUBJECTS = {
     "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
-    "Creative Activities", "Christian Religious Education", "Islamic Religious Education",
-    "Hindu Religious Education", "Indigenous Languages",
+    "Creative Activities", "CRE", "IRE", "HRE", "Christian Religious Education",
+    "Islamic Religious Education", "Hindu Religious Education",
+    "Indigenous Language", "Indigenous Languages",
 }
 
 SENIOR_SCHOOL_SUBJECTS = set(KNOWN_SENIOR_SCHOOL_SUBJECTS)
