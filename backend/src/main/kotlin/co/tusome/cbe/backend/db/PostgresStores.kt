@@ -51,6 +51,7 @@ class PgUserStore : UserStore {
     private fun UpdateBuilder<*>.fill(v: UserAccount) {
         this[UsersTable.email] = v.email.takeIf { it.isNotBlank() }
         this[UsersTable.phoneNumber] = v.phoneNumber
+        this[UsersTable.displayName] = v.displayName
         this[UsersTable.passwordHash] = v.passwordHash
         this[UsersTable.role] = v.role
         this[UsersTable.learnerProfileId] = v.learnerProfileId?.let { UUID.fromString(it) }
@@ -62,6 +63,7 @@ class PgUserStore : UserStore {
         userId = r[UsersTable.id].toString(),
         email = r[UsersTable.email].orEmpty(),
         phoneNumber = r[UsersTable.phoneNumber],
+        displayName = r[UsersTable.displayName],
         passwordHash = r[UsersTable.passwordHash],
         role = r[UsersTable.role],
         learnerProfileId = r[UsersTable.learnerProfileId]?.toString(),
