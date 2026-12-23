@@ -250,7 +250,86 @@ def content_signature(resp: requests.Response) -> str:
     return f"sha256:{hashlib.sha256(resp.content).hexdigest()}"
 
 
+
+def discover_lower_primary_subjects(listing_html: str) -> dict[str, str]:
+    """
+    Discovers Grade 1-3 combined learning-area documents from the official KICD
+    Lower Primary catalogue. Each document covers Grades 1, 2 and 3; the dedicated
+    volume splitter extracts the requested grade before any editor normalization.
+    Duplicate source URLs are excluded because they cannot be assigned safely to
+    two different learning areas without manual verification.
+    """
+    soup = BeautifulSoup(listing_html, "html.parser")
+    expected = {
+        "english": "English",
+        "kiswahili": "Kiswahili",
+        "mathematical activities": "Mathematical Activities",
+        "environmental activities": "Environmental Activities",
+        "creative activities": "Creative Activities",
+        "christian religious education": "Christian Religious Education",
+        "hindu religious education": "Hindu Religious Education",
+        "islamic religious education": "Islamic Religious Education",
+        "indigenous languages": "Indigenous Languages",
+    }
+    discovered: dict[str, str] = {}
+    url_owners: dict[str, list[str]] = {}
+    for anchor in soup.find_all("a", href=True):
+        label = re.sub(r"\\s+", " ", anchor.get_text(" ", strip=True)).strip()
+        normalized = label.lower()
+        if "grade 1-3" not in normalized:
+            continue
+        subject = next((area for key, area in expected.items() if key in normalized), None)
+        if not subject:
+            continue
+        url = normalize_drive_link(anchor["href"])
+        if "drive.google.com" not in url:
+            continue
+        discovered[subject] = url
+        url_owners.setdefault(url, []).append(subject)
+
+    ambiguous_urls = {url for url, owners in url_owners.items() if len(set(owners)) > 1}
+    for url in ambiguous_urls:
+        owners = sorted({subject for subject, source_url in discovered.items() if source_url == url})
+        print(f"  [NEEDS MANUAL SOURCE CHECK] shared KICD URL for: {', '.join(owners)}")
+        for subject in owners:
+            discovered.pop(subject, None)
+
+    return discovered
+
+
+def sync_lower_primary_grade(grade: str, dry_run: bool = False):
+    """
+    Grade 1-3 sync: discover combined learning-area PDFs from KICD's Lower Primary
+    catalogue, then split each document by the exact grade heading. Raw extracted
+    sections remain in staging for curriculum-editor normalization and approval.
+    """
+    sources = load_json(SOURCES_PATH, {"grades": {}})
+    grade_cfg = sources["grades"].get(grade)
+    if not grade_cfg:
+        print(f"[sync] no Lower Primary source configured for grade {grade}")
+        return
+
+    html = fetch_listing_page(grade_cfg["listing_url"])
+    subjects = discover_lower_primary_subjects(html)
+    print(f"[sync] Lower Primary grade {grade}: {len(subjects)} learning-area documents discovered")
+
+    if not subjects:
+        print("[sync] no unambiguous Grade 1-3 source links found; no files were downloaded")
+        return
+
+    from volume_splitter import split_volume_for_grade
+    for subject, url in subjects.items():
+        if dry_run:
+            print(f"  [discover] {subject} -> {url}")
+            continue
+        volume_name = f"grade-1-3-{slugify(subject)}"
+        split_volume_for_grade(url, volume_name, grade, subject)
+
+
 def sync_grade(grade: str, dry_run: bool = False):
+    if int(grade) <= 3:
+        sync_lower_primary_grade(grade, dry_run=dry_run)
+        return
     if int(grade) >= 10:
         from domain_subjects import KNOWN_SENIOR_SCHOOL_SUBJECTS  # kept in sync with SeniorSchoolPathway.kt
         sync_senior_school_grade(grade, KNOWN_SENIOR_SCHOOL_SUBJECTS, dry_run=dry_run)
