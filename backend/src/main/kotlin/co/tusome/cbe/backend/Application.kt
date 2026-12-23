@@ -1304,8 +1304,19 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.OK)
                     }
                     if (parsed.success) {
-                        transactions.completeAndExtendSubscription(tx.transactionId, null, SUBSCRIPTION_PERIOD_MILLIS)
-                        auditLogs.append(tx.accountUserId, "PAYMENT_WEBHOOK", "AIRTEL_COMPLETED", tx.transactionId)
+                        if (parsed.amountKes == null || parsed.amountKes != tx.amountKes) {
+                            call.application.log.error(
+                                "Airtel callback validation failed for transaction {} (amount missing or mismatched)",
+                                tx.transactionId
+                            )
+                            return@post call.respond(HttpStatusCode.OK)
+                        }
+                        val completed = transactions.completeAndExtendSubscription(
+                            tx.transactionId, null, SUBSCRIPTION_PERIOD_MILLIS
+                        )
+                        if (completed) {
+                            auditLogs.append(tx.accountUserId, "PAYMENT_WEBHOOK", "AIRTEL_COMPLETED", tx.transactionId)
+                        }
                     } else {
                         transactions.put(tx.transactionId, tx.copy(status = "FAILED", resolvedAt = System.currentTimeMillis()))
                     }
