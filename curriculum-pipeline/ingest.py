@@ -161,7 +161,7 @@ def is_publishable_unit(unit: dict) -> bool:
         return False
     if not isinstance(unit.get("unit_id"), str) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,119}", unit["unit_id"]):
         return False
-    if not isinstance(unit.get("grade"), str) or unit["grade"] not in {str(value) for value in range(2, 13)}:
+    if not isinstance(unit.get("grade"), str) or unit["grade"] not in {str(value) for value in range(1, 13)}:
         return False
     if not isinstance(unit.get("learning_area"), str):
         return False
