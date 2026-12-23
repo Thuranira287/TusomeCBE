@@ -10,7 +10,7 @@ import json
 import re
 import sys
 import shutil
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import jsonschema
@@ -38,7 +38,11 @@ def _valid_timestamp(value: object) -> bool:
         return False
     try:
         parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
-        return parsed.tzinfo is not None and parsed.utcoffset() is not None
+        return (
+            parsed.tzinfo is not None
+            and parsed.utcoffset() is not None
+            and parsed <= datetime.now(timezone.utc)
+        )
     except ValueError:
         return False
 
