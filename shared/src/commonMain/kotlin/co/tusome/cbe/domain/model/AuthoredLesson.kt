@@ -79,10 +79,11 @@ data class LessonReviewStatus(
 fun AuthoredLesson.isEligibleForLearner(): Boolean =
     schemaVersion == 1 &&
         lessonId.isNotBlank() &&
-        grade in (1..12).map(Int::toString) &&
+        grade in (1..12).map { it.toString() } &&
         learningArea.isNotBlank() &&
         contentHash.matches(Regex("[0-9a-f]{64}")) &&
         provenance.contentOrigin == "original_tusome" &&
         provenance.rightsOwner == "Tusome" &&
         !provenance.thirdPartyMaterialUsed &&
-        reviewStatus.isApproved()
+        reviewStatus.isApproved() &&
+        !reviewStatus.reviewedBy.equals(provenance.createdBy, ignoreCase = true)
