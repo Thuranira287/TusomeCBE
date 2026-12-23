@@ -1564,7 +1564,26 @@ fun Application.module(corpusDir: File, port: Int) {
             }
         }
 
-        get("/health") { call.respond(mapOf("status" to "ok")) }
+        get("/health/live") {
+            call.respond(mapOf("status" to "ok", "service" to "tusome-backend"))
+        }
+        get("/health/ready") {
+            val databaseReady = DatabaseFactory.isReady()
+            val status = if (databaseReady) HttpStatusCode.OK else HttpStatusCode.ServiceUnavailable
+            call.respond(status, mapOf(
+                "status" to if (databaseReady) "ready" else "not_ready",
+                "checks" to mapOf("database" to if (databaseReady) "up" else "down"),
+                "timestamp" to System.currentTimeMillis()
+            ))
+        }
+        get("/health") {
+            val databaseReady = DatabaseFactory.isReady()
+            val status = if (databaseReady) HttpStatusCode.OK else HttpStatusCode.ServiceUnavailable
+            call.respond(status, mapOf(
+                "status" to if (databaseReady) "ok" else "degraded",
+                "checks" to mapOf("database" to if (databaseReady) "up" else "down")
+            ))
+        }
     }
 }
 
