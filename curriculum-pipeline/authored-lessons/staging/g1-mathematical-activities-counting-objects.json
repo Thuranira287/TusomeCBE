@@ -134,6 +134,7 @@
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
     "reviewed_at": null,
+    "reviewed_content_hash": null,
     "notes": "Pending independent academic review before learner publication."
   }
 }
