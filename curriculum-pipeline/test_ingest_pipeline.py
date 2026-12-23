@@ -62,6 +62,19 @@ class BuildIndexTests(unittest.TestCase):
         path.write_text(json.dumps(registry), encoding="utf-8")
         return path
 
+    def test_grade_one_units_pass_publication_grade_validation(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            unit = self.make_unit()
+            unit["grade"] = "1"
+            unit["learning_area"] = "Mathematical Activities"
+            unit["content_hash"] = ingest.content_hash(unit)
+            registry = self.write_authorized_source_registry(root, unit)
+            with patch.object(ingest, "APPROVED_SOURCES_PATH", registry):
+                self.assertTrue(ingest.is_publishable_unit(unit))
+                errors = ingest.validate_unit(unit)
+                self.assertEqual([], errors)
+
     def test_build_index_ignores_manifest_and_index_metadata(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
