@@ -5,7 +5,7 @@ import co.tusome.cbe.domain.model.BadgeCatalog
 import co.tusome.cbe.domain.model.PointRules
 import kotlinx.serialization.Serializable
 import java.time.LocalDate
-import java.time.ZoneOffset
+import java.time.ZoneId
 
 @Serializable
 data class GamificationRecord(
@@ -28,7 +28,7 @@ class GamificationEngine(private val store: Store<GamificationRecord>) {
 
     fun recordActivity(learnerProfileId: String, activityType: String, correct: Boolean): GamificationRecord {
         val existing = store.get(learnerProfileId) ?: GamificationRecord(learnerProfileId)
-        val today = LocalDate.now(ZoneOffset.UTC).toString()
+        val today = LocalDate.now(ZoneId.of("Africa/Nairobi")).toString()
 
         val points = when (activityType) {
             "exercise" -> if (correct) PointRules.EXERCISE_CORRECT else PointRules.EXERCISE_ATTEMPTED
