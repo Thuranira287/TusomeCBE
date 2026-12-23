@@ -72,7 +72,7 @@ class CareerGuidanceViewModel(private val service: CareerGuidanceService) {
 fun CareerGuidanceScreen(learnerPathway: String?, learnerElectives: List<String> = emptyList()) {
     val viewModel: CareerGuidanceViewModel = koinInject()
     val state by viewModel.state.collectAsState()
-    LaunchedEffect(learnerPathway) { viewModel.load(learnerPathway, learnerElectives) }
+    LaunchedEffect(learnerPathway, learnerElectives) { viewModel.load(learnerPathway, learnerElectives) }
 
     Scaffold(topBar = { TopAppBar(title = { Text("Career Paths") }) }) { padding ->
         if (state.isLoading) {
