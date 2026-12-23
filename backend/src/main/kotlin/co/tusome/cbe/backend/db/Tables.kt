@@ -15,6 +15,7 @@ object UsersTable : Table("users") {
     val id = uuid("user_id")
     val email = varchar("email", 255).nullable()
     val phoneNumber = varchar("phone_number", 20).nullable()
+    val displayName = varchar("display_name", 100).default("")
     val passwordHash = varchar("password_hash", 255)
     val role = varchar("role", 20)
     val learnerProfileId = uuid("learner_profile_id").nullable()
