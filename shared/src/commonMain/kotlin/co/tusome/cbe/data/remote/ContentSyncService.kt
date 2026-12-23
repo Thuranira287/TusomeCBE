@@ -9,6 +9,7 @@ import io.ktor.client.*
 import io.ktor.client.call.*
 import io.ktor.client.engine.*
 import io.ktor.client.plugins.contentnegotiation.*
+import io.ktor.client.plugins.ClientRequestException
 import io.ktor.client.request.*
 import io.ktor.serialization.kotlinx.json.*
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -41,32 +42,55 @@ class ContentSyncService(
     suspend fun syncIfNeeded(apiClient: TusomeApiClient? = null) {
         _status.value = ContentSyncStatus.Syncing
         try {
-            val backendResult = apiClient?.let { runCatching { it.listCurriculumUnits() } }
-            if (backendResult?.isSuccess == true) {
-                val publishedUnits = backendResult.getOrThrow().filter { it.isPublishedEligible() }
-                curriculumDao.clearAll()
-                if (publishedUnits.isNotEmpty()) {
-                    curriculumDao.upsertAll(
-                        publishedUnits.map { unit ->
-                            CurriculumUnitEntity(
-                                unitId = unit.unitId,
-                                grade = unit.grade,
-                                learningArea = unit.learningArea,
-                                strandTitle = unit.strand.title,
-                                subStrandTitle = unit.subStrand.title,
-                                pathway = unit.seniorSchoolPathway,
-                                isCompulsoryCore = unit.seniorSchoolCompulsoryCore,
-                                rawJson = json.encodeToString(CurriculumUnit.serializer(), unit),
-                                syncedAt = currentTimeMillis()
-                            )
-                        }
+            if (apiClient != null) {
+                val backendResult = runCatching { apiClient.listCurriculumUnits() }
+                if (backendResult.isSuccess) {
+                    val publishedUnits = backendResult.getOrThrow().filter { it.isPublishedEligible() }
+                    curriculumDao.clearAll()
+                    if (publishedUnits.isNotEmpty()) {
+                        curriculumDao.upsertAll(
+                            publishedUnits.map { unit ->
+                                CurriculumUnitEntity(
+                                    unitId = unit.unitId,
+                                    grade = unit.grade,
+                                    learningArea = unit.learningArea,
+                                    strandTitle = unit.strand.title,
+                                    subStrandTitle = unit.subStrand.title,
+                                    pathway = unit.seniorSchoolPathway,
+                                    isCompulsoryCore = unit.seniorSchoolCompulsoryCore,
+                                    rawJson = json.encodeToString(CurriculumUnit.serializer(), unit),
+                                    syncedAt = currentTimeMillis()
+                                )
+                            }
+                        )
+                    }
+                    _status.value = ContentSyncStatus.Complete(
+                        updatedCount = publishedUnits.size,
+                        totalCount = publishedUnits.size,
+                        lastSyncedAt = currentTimeMillis(),
+                        contentVersion = "backend-live"
                     )
+                    return
                 }
-                _status.value = ContentSyncStatus.Complete(
-                    updatedCount = publishedUnits.size,
-                    totalCount = publishedUnits.size,
-                    lastSyncedAt = currentTimeMillis(),
-                    contentVersion = "backend-live"
+
+                val failure = backendResult.exceptionOrNull()
+                val status = (failure as? ClientRequestException)?.response?.status?.value
+                if (status in setOf(401, 402, 403)) {
+                    curriculumDao.clearAll()
+                    _status.value = ContentSyncStatus.Failed(
+                        message = when (status) {
+                            401 -> "Sign in to access curriculum content."
+                            402 -> "Your subscription is required to access curriculum content."
+                            else -> "This account is not authorized to access curriculum content."
+                        },
+                        cachedCount = 0
+                    )
+                    return
+                }
+
+                _status.value = ContentSyncStatus.Failed(
+                    message = "Curriculum sync is unavailable. Existing offline content has been preserved.",
+                    cachedCount = curriculumDao.countAll()
                 )
                 return
             }
