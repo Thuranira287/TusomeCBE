@@ -46,6 +46,24 @@ APPROVED_SOURCES_PATH = ROOT / "approved_sources.json"
 HEADERS = {"User-Agent": "TusomeCBE-CurriculumSync/1.0 (contact: curriculum-team@tusome.example)"}
 
 
+def has_source_redistribution_authorization(source_url: str, grade: str) -> bool:
+    """Check whether a source-specific permission record exists before fetching bytes."""
+    registry = load_json(APPROVED_SOURCES_PATH, {"sources": []})
+    records = registry.get("sources", []) if isinstance(registry, dict) else []
+    return any(
+        is_verified_source_record(record)
+        and record.get("source_url") == source_url
+        and str(record.get("grade", "")) == str(grade)
+        and record.get("source_verified") is True
+        and record.get("grade_subject_match_verified") is True
+        and record.get("redistribution_authorized") is True
+        and isinstance(record.get("rights_evidence_reference"), str)
+        and bool(record["rights_evidence_reference"].strip())
+        and re.fullmatch(r"[0-9a-fA-F]{64}", str(record.get("source_sha256", "")))
+        for record in records
+    )
+
+
 def has_redistribution_authorization(source_url: str, grade: str, learning_area: str) -> bool:
     """Fail closed unless written redistribution rights are independently recorded."""
     registry = load_json(APPROVED_SOURCES_PATH, {"sources": []})
@@ -221,7 +239,7 @@ def sync_senior_school_grade(grade: str, known_subjects: list[str], dry_run: boo
     for category, urls in categories.items():
         for idx, url in enumerate(urls, start=1):
             key = f"{grade}:{category}:{idx}"
-            if not has_redistribution_authorization(url, grade, category):
+            if not has_source_redistribution_authorization(url, grade):
                 print(f"  [rights required] {category} #{idx} — document download disabled")
                 continue
             resp = requests.get(url, headers=HEADERS, timeout=60, stream=True)
@@ -237,15 +255,18 @@ def sync_senior_school_grade(grade: str, known_subjects: list[str], dry_run: boo
             tmp_path.write_bytes(body)
 
             subject = identify_pdf_subject(tmp_path, known_subjects)
-            if subject:
+            if subject and has_redistribution_authorization(url, grade, subject):
                 dest = grade_dir / f"{slugify(subject)}.pdf"
                 tmp_path.rename(dest)
                 state[key] = {"url": url, "signature": sig, "local_path": str(dest), "subject": subject}
                 print(f"  [identified] {category} #{idx} -> {subject} -> {dest}")
                 parse_pdf(dest, grade=grade, learning_area=subject)
             else:
-                state[key] = {"url": url, "signature": sig, "local_path": str(tmp_path), "subject": None}
-                print(f"  [NEEDS MANUAL TAGGING] {category} #{idx} -> {tmp_path} (no confident subject match)")
+                tmp_path.unlink(missing_ok=True)
+                print(
+                    f"  [NOT STAGED] {category} #{idx} — subject identification or "
+                    "subject-specific redistribution authorization is missing"
+                )
 
     save_json(STATE_PATH, state)
     unidentified_remaining = list(unidentified_dir.glob("*.pdf"))
@@ -417,7 +438,7 @@ def main():
     ap = argparse.ArgumentParser(description="Sync KICD curriculum design PDFs by grade")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p_sync = sub.add_parser("sync", help="download changed PDFs and parse them")
+    p_sync = sub.add_parser("sync", help="sync only sources with verified redistribution authorization")
     p_sync.add_argument("--grade")
     p_sync.add_argument("--all", action="store_true")
 
