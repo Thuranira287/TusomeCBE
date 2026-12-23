@@ -1,10 +1,21 @@
 {
   "_comment": "Each grade page on kicd.ac.ke lists every subject's curriculum design as a Google Drive link on one page. sync.py crawls each URL below and discovers the per-subject links itself — we don't hand-maintain 60+ individual PDF URLs.",
   "grades": {
-    "2": {
-      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/",
+    "1": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
       "page_layout": "lower_primary_combined_volume",
-      "note": "CONFIRMED (fetched 2026-08-18) — Grades 1-3 ship as 4 combined PDFs, not one per subject: Volume 1 (Kiswahili, Literacy, English), Volume 2 (Mathematics, Environmental, Hygiene & Nutrition), Volume 3 (CRE, HRE, IRE), Volume 4 (Movement and Creative Activities — verified directly, e.g. kicd.ac.ke/wp-content/uploads/2018/02/Volume-4-curriculum-designs-final-Dec-2017C-min.pdf). Each volume PDF contains ALL THREE grades sequentially (confirmed via Volume 4's table of contents: Grade One p.2, Grade Two p.67, Grade Three p.127, repeated per subject within the volume) — sync.py's per-subject download model doesn't fit this; ingestion here means downloading 4 volume PDFs total (not per-subject) and splitting by grade+subject using each volume's table of contents page numbers. Not yet implemented in sync.py — needs a dedicated volume-splitting function, distinct from both the Grades 4-9 and Grade 10+ parsers.",
+      "note": "Grades 1-3 are represented in KICD's Lower Primary curriculum library. The official catalogue currently lists English, Kiswahili, Mathematical Activities, Environmental Activities, Creative Activities, CRE, HRE, IRE and Indigenous Languages. The legacy combined-volume PDFs and revised grade-specific designs must be versioned separately; do not ingest a legacy volume as the current design without verifying its revision status, grade-specific pages, source hash and redistribution authorization.",
+      "volume_urls": {
+        "volume_1": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue",
+        "volume_2": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue",
+        "volume_3": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue",
+        "volume_4": "UNVERIFIED — discover the current official source through the KICD Lower Primary catalogue"
+      }
+    },
+    "2": {
+      "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
+      "page_layout": "lower_primary_combined_volume",
+      "note": "Grades 1-3 are covered by KICD's Lower Primary curriculum library. Legacy combined-volume PDFs and revised grade-specific designs must be versioned separately; confirm the exact grade pages and revision status before ingestion.",
       "volume_urls": {
         "volume_1_kiswahili_literacy_english": "UNVERIFIED — locate via https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/",
         "volume_2_math_environmental_hygiene": "UNVERIFIED — same page",
@@ -13,18 +24,32 @@
       }
     },
     "3": {
-      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/regular-curriculum-designs/",
+      "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
       "page_layout": "lower_primary_combined_volume",
-      "note": "Same 4-volume structure as grade 2 — see grade 2's note. Grade Three content sits at page 127+ within Volume 4 (per its confirmed table of contents); other volumes' Grade Three offsets not yet checked."
+      "note": "Grades 1-3 are covered by KICD's Lower Primary curriculum library. Legacy combined-volume PDFs and revised grade-specific designs must be versioned separately; confirm the exact grade pages and revision status before ingestion."
     },
     "4": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/"
     },
     "5": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
-      "verified_subjects": ["Agriculture", "Arabic", "Creative Arts", "CRE", "English", "French",
-        "German", "HRE", "Indigenous Language", "IRE", "Kiswahili", "Mandarin",
-        "Mathematics", "Science and Technology", "Social Studies"]
+      "verified_subjects": [
+        "Agriculture",
+        "Arabic",
+        "Creative Arts",
+        "CRE",
+        "English",
+        "French",
+        "German",
+        "HRE",
+        "Indigenous Language",
+        "IRE",
+        "Kiswahili",
+        "Mandarin",
+        "Mathematics",
+        "Science and Technology",
+        "Social Studies"
+      ]
     },
     "6": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/"
@@ -43,9 +68,14 @@
       "page_layout": "senior_school_category",
       "note": "CONFIRMED (fetched 2026-08-17): this page groups links under 8 categories (Applied Sciences, Arts & Sports, Foreign Languages, Humanities, Languages, Pure Sciences, Religious Education, Technical Studies) with NO per-subject name in the page text — different layout from grades 4-9. sync.py routes grade>=10 through sync_senior_school_grade, which identifies each PDF from its own content via identify_pdf_subject().",
       "verified_category_link_counts": {
-        "Applied Sciences": 4, "Arts & Sports": 5, "Foreign Languages": 4,
-        "Humanities": 4, "Languages": 5, "Pure Sciences": 6,
-        "Religious Education": 3, "Technical Studies": 8
+        "Applied Sciences": 4,
+        "Arts & Sports": 5,
+        "Foreign Languages": 4,
+        "Humanities": 4,
+        "Languages": 5,
+        "Pure Sciences": 6,
+        "Religious Education": 3,
+        "Technical Studies": 8
       }
     },
     "11": {
