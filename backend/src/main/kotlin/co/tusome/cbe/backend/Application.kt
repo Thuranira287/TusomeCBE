@@ -1017,17 +1017,32 @@ fun Application.module(corpusDir: File, port: Int) {
                     val profile = profiles.get(id) ?: return@get call.respond(HttpStatusCode.NotFound)
                     val learnerExamResults = exams.all().filter { it.learnerProfileId == id }
                         .mapNotNull { stored -> examResults.get(stored.exam.examId)?.let { stored.term to it } }
+                    val completedUnitIds = syncedEvents.completedUnitIds(id).toSet()
+                    val completedUnitsBySubject = corpus.forGrade(profile.grade)
+                        .filter { it.unitId in completedUnitIds }
+                        .groupingBy { it.learningArea }
+                        .eachCount()
+                    val latestSubjectResults = learnerExamResults.lastOrNull()?.second?.subjectResults.orEmpty()
 
                     call.respond(
                         DashboardSummary(
-                            learnerProfileId = id, grade = profile.grade,
-                            overallProgressBand = learnerExamResults.lastOrNull()?.second?.overallBand ?: "MEETING",
-                            subjectBreakdown = learnerExamResults.lastOrNull()?.second?.subjectResults?.map {
-                                SubjectProgressSummary(it.subject, it.overallBand, exercisesCompleted = 0)
-                            } ?: emptyList(),
-                            recentExamResults = learnerExamResults.map { (term, r) -> ExamResultSummary(r.examId, term, r.overallScorePercent, r.overallBand) },
-                            recommendedFocusAreas = learnerExamResults.lastOrNull()?.second?.subjectResults
-                                ?.filter { it.overallBand in listOf("BELOW", "APPROACHING") }?.map { it.subject } ?: emptyList()
+                            learnerProfileId = id,
+                            grade = profile.grade,
+                            overallProgressBand = learnerExamResults.lastOrNull()?.second?.overallBand ?: "NOT_ASSESSED",
+                            subjectBreakdown = latestSubjectResults.map {
+                                SubjectProgressSummary(
+                                    subject = it.subject,
+                                    band = it.overallBand,
+                                    exercisesCompleted = completedUnitsBySubject[it.subject] ?: 0
+                                )
+                            },
+                            recentExamResults = learnerExamResults.map { (term, result) ->
+                                ExamResultSummary(result.examId, term, result.overallScorePercent, result.overallBand)
+                            },
+                            recommendedFocusAreas = latestSubjectResults
+                                .filter { it.overallBand in listOf("BELOW", "APPROACHING") }
+                                .map { it.subject },
+                            completedLessonsCount = completedUnitIds.size
                         )
                     )
                 }
