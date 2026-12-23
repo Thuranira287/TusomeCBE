@@ -69,6 +69,7 @@ data class LessonReviewStatus(
     val state: String,
     @SerialName("reviewed_by") val reviewedBy: String? = null,
     @SerialName("reviewed_at") val reviewedAt: String? = null,
+    @SerialName("reviewed_content_hash") val reviewedContentHash: String? = null,
     val notes: String = ""
 ) {
     fun isApproved(): Boolean = state == "APPROVED" &&
@@ -86,4 +87,5 @@ fun AuthoredLesson.isEligibleForLearner(): Boolean =
         provenance.rightsOwner == "Tusome" &&
         !provenance.thirdPartyMaterialUsed &&
         reviewStatus.isApproved() &&
-        !reviewStatus.reviewedBy.equals(provenance.createdBy, ignoreCase = true)
+        !reviewStatus.reviewedBy.equals(provenance.createdBy, ignoreCase = true) &&
+        reviewStatus.reviewedContentHash == contentHash
