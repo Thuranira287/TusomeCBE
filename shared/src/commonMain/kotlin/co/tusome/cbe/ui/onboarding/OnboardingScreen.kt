@@ -22,6 +22,8 @@ fun OnboardingScreen(onComplete: (learnerProfileId: String, grade: String, pathw
     val viewModel: OnboardingViewModel = koinInject()
     val state by viewModel.state.collectAsState()
 
+    LaunchedEffect(Unit) { viewModel.loadExistingProfile() }
+
     LaunchedEffect(state.completedProfileId) {
         state.completedProfileId?.let {
             onComplete(it, state.grade, state.selectedPathway?.name, state.selectedElectives, state.language, state.displayHandle)
