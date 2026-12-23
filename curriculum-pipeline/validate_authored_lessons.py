@@ -188,7 +188,7 @@ def approve_lesson(path: Path, reviewer: str) -> dict:
         raise ValueError("Lesson approval failed validation: " + "; ".join(errors))
 
     path.write_text(
-        json.dumps(lesson, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(lesson, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8"
     )
     return lesson
