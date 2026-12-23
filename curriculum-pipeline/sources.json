@@ -1,31 +1,32 @@
 {
-  "_comment": "KICD catalogue pages are public for online reference. Curriculum documents state that reproduction and storage in retrieval systems require prior written permission. The sync pipeline records source links only and refuses downloads unless a source-specific written redistribution authorization is verified in approved_sources.json.",
+  "_comment": "Official KICD curriculum catalogue metadata is recorded for online reference only. KEC resources are catalogued separately in kec_resource_catalogue.json. The pipeline must not download, parse, cache, index, or stage source content unless exact source, grade, learning area, intended use, and redistribution rights are verified in approved_sources.json.",
   "grades": {
     "1": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
       "page_layout": "lower_primary_grade_combined_subject_pdf",
-      "note": "KICD's Lower Primary catalogue lists one curriculum document per learning area, with Grades 1-3 covered in the same document. The sync pipeline downloads each unambiguous official learning-area link and extracts only the requested grade. Source identity, revision status, exact page ranges and redistribution authorization remain mandatory before approval. KICD currently links Creative Activities and Indigenous Languages to one combined PDF; sync stages it once under a combined-area label and requires manual subject segmentation before either area can be approved.",
+      "note": "KICD's Lower Primary catalogue lists combined Grades 1-3 learning-area documents. This source is recorded for online reference only. The sync pipeline must not download, parse, cache, index, or stage document content without verified source-specific redistribution authorization. Creative Activities and Indigenous Languages share one document; do not segment or ingest it without authorization.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     },
     "2": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
       "page_layout": "lower_primary_grade_combined_subject_pdf",
-      "note": "KICD's Lower Primary catalogue lists one curriculum document per learning area, with Grades 1-3 covered in the same document. The sync pipeline downloads each unambiguous official learning-area link and extracts only the requested grade. Source identity, revision status, exact page ranges and redistribution authorization remain mandatory before approval. KICD currently links Creative Activities and Indigenous Languages to one combined PDF; sync stages it once under a combined-area label and requires manual subject segmentation before either area can be approved.",
+      "note": "KICD's Lower Primary catalogue lists combined Grades 1-3 learning-area documents. This source is recorded for online reference only. The sync pipeline must not download, parse, cache, index, or stage document content without verified source-specific redistribution authorization. Creative Activities and Indigenous Languages share one document; do not segment or ingest it without authorization.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     },
     "3": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
       "page_layout": "lower_primary_grade_combined_subject_pdf",
-      "note": "KICD's Lower Primary catalogue lists one curriculum document per learning area, with Grades 1-3 covered in the same document. The sync pipeline downloads each unambiguous official learning-area link and extracts only the requested grade. Source identity, revision status, exact page ranges and redistribution authorization remain mandatory before approval. KICD currently links Creative Activities and Indigenous Languages to one combined PDF; sync stages it once under a combined-area label and requires manual subject segmentation before either area can be approved.",
+      "note": "KICD's Lower Primary catalogue lists combined Grades 1-3 learning-area documents. This source is recorded for online reference only. The sync pipeline must not download, parse, cache, index, or stage document content without verified source-specific redistribution authorization. Creative Activities and Indigenous Languages share one document; do not segment or ingest it without authorization.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     },
     "4": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
       "access_mode": "online_reference",
-      "redistribution_status": "permission_required"
+      "redistribution_status": "permission_required",
+      "note": "Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization."
     },
     "5": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
@@ -47,32 +48,37 @@
         "Social Studies"
       ],
       "access_mode": "online_reference",
-      "redistribution_status": "permission_required"
+      "redistribution_status": "permission_required",
+      "note": "Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization."
     },
     "6": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
       "access_mode": "online_reference",
-      "redistribution_status": "permission_required"
+      "redistribution_status": "permission_required",
+      "note": "Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization."
     },
     "7": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
       "access_mode": "online_reference",
-      "redistribution_status": "permission_required"
+      "redistribution_status": "permission_required",
+      "note": "Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization."
     },
     "8": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
       "access_mode": "online_reference",
-      "redistribution_status": "permission_required"
+      "redistribution_status": "permission_required",
+      "note": "Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization."
     },
     "9": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
       "access_mode": "online_reference",
-      "redistribution_status": "permission_required"
+      "redistribution_status": "permission_required",
+      "note": "Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization."
     },
     "10": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
       "page_layout": "senior_school_grade_sections",
-      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone.",
+      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone. Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization.",
       "verified_category_link_counts": {
         "Applied Sciences": 4,
         "Arts & Sports": 5,
@@ -89,14 +95,14 @@
     "11": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
       "page_layout": "senior_school_grade_sections",
-      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone.",
+      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone. Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     },
     "12": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
       "page_layout": "senior_school_grade_sections",
-      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone.",
+      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone. Catalogue metadata and canonical links only; no content download or retrieval-system storage without verified source-specific written authorization.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     }
