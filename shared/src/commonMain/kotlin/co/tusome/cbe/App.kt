@@ -146,7 +146,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 val payload = raw?.let { co.tusome.cbe.platform.SessionCodec.decode(it) }
                 if (payload != null) {
                     apiClient.sessionToken = payload.sessionToken
-                    val ctx = LearnerContext(
+                    val cachedContext = LearnerContext(
                         payload.learnerProfileId,
                         payload.grade,
                         payload.pathway,
@@ -154,8 +154,40 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                         payload.language,
                         payload.displayHandle.ifBlank { "Learner" }
                     )
-                    restoredLearnerContext = ctx
-                    lastLearnerContext = ctx
+                    try {
+                        val account = apiClient.getMe()
+                        val profileId = account.learnerProfileId
+                        val grade = account.grade
+                        if (
+                            account.role == "LEARNER" &&
+                            profileId == payload.learnerProfileId &&
+                            !grade.isNullOrBlank()
+                        ) {
+                            val verifiedContext = LearnerContext(
+                                learnerProfileId = profileId,
+                                grade = grade,
+                                pathway = account.pathway ?: payload.pathway,
+                                electives = payload.electives,
+                                language = account.language,
+                                displayHandle = account.displayHandle.ifBlank { payload.displayHandle.ifBlank { "Learner" } }
+                            )
+                            restoredLearnerContext = verifiedContext
+                            lastLearnerContext = verifiedContext
+                        } else {
+                            apiClient.logout()
+                            sessionStorage.clear()
+                        }
+                    } catch (error: Exception) {
+                        val unauthorized = (error as? io.ktor.client.plugins.ClientRequestException)
+                            ?.response?.status?.value == 401
+                        if (unauthorized) {
+                            apiClient.logout()
+                            sessionStorage.clear()
+                        } else {
+                            restoredLearnerContext = cachedContext
+                            lastLearnerContext = cachedContext
+                        }
+                    }
                 }
                 isRestoringSession = false
             }
