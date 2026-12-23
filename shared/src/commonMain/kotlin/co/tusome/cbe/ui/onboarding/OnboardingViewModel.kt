@@ -76,18 +76,16 @@ class OnboardingViewModel(
                     )
                 ))
 
+                val requiresPathwaySelection = SeniorSchoolCurriculum.isSeniorSchool(grade) && pathway == null
                 _state.value = OnboardingUiState(
-                    step = if (SeniorSchoolCurriculum.isSeniorSchool(grade) && pathway == null) {
-                        OnboardingStep.CHOOSE_PATHWAY
-                    } else {
-                        OnboardingStep.CONFIRM
-                    },
+                    step = if (requiresPathwaySelection) OnboardingStep.CHOOSE_PATHWAY else OnboardingStep.CONFIRM,
                     displayHandle = handle,
                     grade = grade,
                     language = language,
                     selectedPathway = pathway,
                     selectedElectives = electives,
-                    completedProfileId = profileId
+                    createdProfileId = profileId.takeIf { requiresPathwaySelection },
+                    completedProfileId = profileId.takeUnless { requiresPathwaySelection }
                 )
             } catch (_: Exception) {
                 _state.value = _state.value.copy(
