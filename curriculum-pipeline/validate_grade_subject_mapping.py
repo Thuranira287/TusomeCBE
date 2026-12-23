@@ -32,6 +32,12 @@ UPPER_PRIMARY_JSS_SUBJECTS = {
     "Science and Technology", "Social Studies",
 }
 
+LOWER_PRIMARY_SUBJECTS = {
+    "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
+    "Creative Activities", "Christian Religious Education", "Islamic Religious Education",
+    "Hindu Religious Education", "Indigenous Languages",
+}
+
 SENIOR_SCHOOL_SUBJECTS = set(KNOWN_SENIOR_SCHOOL_SUBJECTS)
 
 
@@ -51,7 +57,14 @@ def validate() -> list[str]:
 
         grade_num = int(grade)
 
-        if grade_num < 10:
+        if grade_num <= 3:
+            if subject not in LOWER_PRIMARY_SUBJECTS:
+                errors.append(
+                    f"{unit_id}: grade {grade} subject '{subject}' is not in the known "
+                    f"Grade 1-3 Lower Primary learning-area list — verify the exact "
+                    f"learning-area name against the grade-specific KICD source"
+                )
+        elif grade_num < 10:
             if subject not in UPPER_PRIMARY_JSS_SUBJECTS:
                 errors.append(
                     f"{unit_id}: grade {grade} subject '{subject}' is not in the known "
