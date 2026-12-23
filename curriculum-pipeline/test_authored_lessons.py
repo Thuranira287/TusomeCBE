@@ -2,6 +2,8 @@ import copy
 import hashlib
 import json
 import unittest
+import tempfile
+from pathlib import Path
 from datetime import datetime, timezone
 
 import validate_authored_lessons as lessons
@@ -108,6 +110,36 @@ class AuthoredLessonValidationTests(unittest.TestCase):
         lesson["assessment_questions"] = []
         lesson["content_hash"] = lessons.canonical_content_hash(lesson)
         self.assertTrue(lessons.validate_lesson(lesson))
+
+
+    def test_published_manifest_contains_only_independently_approved_lessons(self):
+        pending = make_lesson()
+        approved = make_lesson()
+        approved["lesson_id"] = "g1-mathematical-activities-counting-approved"
+        approved["review_status"] = {
+            "state": "APPROVED",
+            "reviewed_by": "independent-reviewer@tusome.example",
+            "reviewed_at": datetime.now(timezone.utc).isoformat(),
+            "notes": "Academic review completed."
+        }
+        approved["content_hash"] = lessons.canonical_content_hash(approved)
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            staging = root / "staging"
+            output = root / "published"
+            staging.mkdir()
+            (staging / "pending.json").write_text(json.dumps(pending), encoding="utf-8")
+            (staging / "approved.json").write_text(json.dumps(approved), encoding="utf-8")
+
+            count = lessons.build_published_index(staging, output)
+            manifest = json.loads((output / "manifest.json").read_text(encoding="utf-8"))
+
+            self.assertEqual(1, count)
+            self.assertEqual(1, len(manifest["lessons"]))
+            self.assertEqual(approved["lesson_id"], manifest["lessons"][0]["lesson_id"])
+            self.assertTrue((output / f"{approved['lesson_id']}.json").exists())
+            self.assertFalse((output / f"{pending['lesson_id']}.json").exists())
 
 
 if __name__ == "__main__":
