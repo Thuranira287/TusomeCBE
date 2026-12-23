@@ -157,6 +157,22 @@ class PublicationServiceTest {
     }
 
     @Test
+    fun gradeOneSourceRegistrationIsSupported() {
+        val service = PublicationService()
+        val source = CurriculumSourceRegistration(
+            sourceUrl = "https://kicd.ac.ke/test-sources/grade-one-${UUID.randomUUID()}.pdf",
+            sourceTitle = "Grade 1 English source",
+            sourceSha256 = "d".repeat(64),
+            publisher = "Kenya Institute of Curriculum Development (KICD)",
+            grade = "1",
+            learningArea = "English",
+            rightsEvidenceReference = "Verified Grade 1 rights record"
+        )
+
+        assertTrue(service.registerSource(source, sourceSubmitterAccount).isSuccess)
+    }
+
+    @Test
     fun sourceApprovalRequiresASecondAdministrator() {
         val service = PublicationService()
         val source = CurriculumSourceRegistration(
