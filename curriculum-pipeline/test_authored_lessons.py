@@ -119,6 +119,19 @@ class AuthoredLessonValidationTests(unittest.TestCase):
         self.assertFalse(lessons.is_publishable_lesson(lesson))
         self.assertTrue(lessons.validate_lesson(lesson))
 
+    def test_future_review_timestamp_is_rejected(self):
+        lesson = make_lesson()
+        lesson["review_status"] = {
+            "state": "APPROVED",
+            "reviewed_by": "independent-reviewer@tusome.example",
+            "reviewed_at": "2999-01-01T00:00:00Z",
+            "reviewed_content_hash": None,
+            "notes": "Invalid future review."
+        }
+        lesson["content_hash"] = lessons.canonical_content_hash(lesson)
+        lesson["review_status"]["reviewed_content_hash"] = lesson["content_hash"]
+        self.assertFalse(lessons.is_publishable_lesson(lesson))
+
     def test_review_state_does_not_change_content_hash(self):
         lesson = make_lesson()
         original_hash = lesson["content_hash"]
