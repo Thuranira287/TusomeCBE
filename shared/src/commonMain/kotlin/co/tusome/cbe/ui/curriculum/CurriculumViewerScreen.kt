@@ -33,7 +33,8 @@ fun CurriculumViewerScreen(
     learnerProfileId: String,
     onBack: () -> Unit,
     onStartPractice: (unitId: String) -> Unit,
-    onAskAiTutor: (unitTitle: String) -> Unit
+    onAskAiTutor: (unitTitle: String) -> Unit,
+    onOpenAuthoredLessons: () -> Unit
 ) {
     val curriculumDao: CurriculumDao = koinInject()
     val lessonCompletionDao: LessonCompletionDao = koinInject()
@@ -76,6 +77,9 @@ fun CurriculumViewerScreen(
                 title = { Text("$subject — Grade $grade") },
                 navigationIcon = {
                     TextButton(onClick = onBack) { Text("Back") }
+                },
+                actions = {
+                    TextButton(onClick = onOpenAuthoredLessons) { Text("Tusome Lessons") }
                 }
             )
         }
