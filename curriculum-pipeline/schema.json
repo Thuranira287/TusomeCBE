@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "TusomeCurriculumUnit",
-  "description": "One sub-strand of a KICD CBC curriculum design, normalized for AI grounding.",
+  "description": "One curriculum sub-strand normalized for learner delivery and AI grounding.",
   "type": "object",
   "required": [
     "unit_id",
@@ -56,12 +56,12 @@
         "ARTS_AND_SPORTS_SCIENCE",
         null
       ],
-      "description": "Required for grade 10-12 units; null for grades 2-9. A unit belongs to exactly one pathway (or none, if compulsory core) so the app can keep a learner inside their locked pathway."
+      "description": "Required for grade 10-12 units; null for grades 1-9. A Senior School unit must be tagged to its verified pathway or marked as compulsory core."
     },
     "senior_school_compulsory_core": {
       "type": "boolean",
       "default": false,
-      "description": "True for the ~4 subjects every Senior School learner takes regardless of pathway (English, Kiswahili, PE, Community Service Learning per KICD's published list — see SeniorSchoolPathway.kt doc comment for the compulsory-core verification caveat)."
+      "description": "True for a verified compulsory Senior School learning area. The Grade 10 addendum identifies English, Kiswahili/KSL, Core Mathematics or Essential Mathematics, and Community Service Learning as the four core learning areas. Mathematics is a pathway-dependent choice; do not mark both alternatives as compulsory for one learner."
     },
     "strand": {
       "type": "object",
