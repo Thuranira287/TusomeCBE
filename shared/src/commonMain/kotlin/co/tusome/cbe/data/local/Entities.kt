@@ -300,6 +300,16 @@ interface AuthoredLessonDao {
     @Query("SELECT COUNT(*) FROM authored_lessons WHERE reviewState = 'APPROVED'")
     suspend fun countAll(): Int
 
+    @Transaction
+    suspend fun replaceAll(lessons: List<AuthoredLessonEntity>) {
+        if (lessons.isEmpty()) {
+            clearAll()
+        } else {
+            upsertAll(lessons)
+            deleteExcept(lessons.map { it.lessonId })
+        }
+    }
+
     @Query("DELETE FROM authored_lessons")
     suspend fun clearAll()
 }
