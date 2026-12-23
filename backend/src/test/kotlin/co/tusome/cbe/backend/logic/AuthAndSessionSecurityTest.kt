@@ -67,6 +67,22 @@ class AuthAndSessionSecurityTest {
     }
 
     @Test
+    fun emailSignupPersistsLearnerDisplayName() {
+        val users = FakeUserStore()
+        val auth = AuthService(users, FakeSessionStore())
+
+        val (account, _) = auth.signup(
+            email = "learner@example.com",
+            password = "SecurePassword123!",
+            role = "LEARNER",
+            learnerProfileId = "learner-email-profile",
+            displayName = "Learner Example"
+        ).getOrThrow()
+
+        assertEquals("Learner Example", account.displayName)
+    }
+
+    @Test
     fun verifiedPhoneSignupCreatesLearnerAndSupportsPhoneLogin() {
         val users = FakeUserStore()
         val sessions = FakeSessionStore()
