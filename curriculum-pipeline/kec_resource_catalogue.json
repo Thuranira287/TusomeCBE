@@ -1,163 +1,147 @@
 {
-  "schema_version": 1,
-  "publisher": "Kenya Education Cloud (KEC)",
-  "checked_at": "2026-12-23",
-  "discovery_source": "https://lms.kec.ac.ke/",
-  "integration_policy": {
-    "default_access_mode": "external_link_only",
-    "default_content_handling": "metadata_only",
-    "download_allowed_by_default": false,
-    "embedding_allowed_by_default": false,
-    "caching_allowed_by_default": false,
-    "ai_ingestion_allowed_by_default": false,
-    "redistribution_allowed_by_default": false,
-    "commercial_use_requires": "A resource-specific licence that expressly permits commercial use, modification, hosting, and redistribution in a subscription product.",
-    "attribution_required": true,
-    "licence_evidence_registry": "approved_sources.json",
-    "rules": [
-      "Record resource title, grade, learning area, canonical KEC URL, content owner, resource type, and licence evidence only.",
-      "Link learners to KEC for resources whose terms prohibit downloading or do not grant reuse rights.",
-      "Do not scrape, download, extract, transcribe, cache, embed, index, train on, or redistribute KEC-hosted content unless the exact resource licence expressly authorizes the specific action.",
-      "A resource appearing in the KEC OER category is not sufficient evidence of a commercial reuse licence; verify the licence attached to the individual resource.",
-      "Do not treat KEC availability, KICD curation, or KEC platform branding as KICD endorsement of Tusome CBE.",
-      "Create Tusome-authored lessons, examples, exercises, assessments, explanations, and media independently; do not copy protected expression from KEC or KICD resources.",
-      "Do not describe Tusome-authored resources as official KICD or KEC content."
+  "schema_version": 2,
+  "source": {
+    "name": "Kenya Education Cloud",
+    "publisher": "Mixed: KICD, Ministry of Education, publishers and independent content creators",
+    "discovery_url": "https://lms.kec.ac.ke/",
+    "purpose": "Research inventory for identifying subject e-books and textbook resources. This file is not a learner-facing link catalogue."
+  },
+  "product_scope": {
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "content_types": [
+      "learner_textbooks",
+      "subject_ebooks",
+      "open_licensed_textbooks"
+    ],
+    "excluded_content_types": [
+      "video_lessons",
+      "radio_lessons",
+      "broadcasts",
+      "interactive_games",
+      "virtual_labs",
+      "teacher_training",
+      "parent_resources",
+      "general_supplementary_media"
+    ],
+    "learner_external_links": false,
+    "third_party_content_embedded_in_app": false,
+    "third_party_content_downloaded": false,
+    "original_tusome_content_required": true
+  },
+  "rights_policy": {
+    "default_status": "not_cleared",
+    "no_copying_or_ingestion_without_resource_specific_permission": true,
+    "no_external_linking_in_learner_app_without_product_decision": true,
+    "require_verification_of_rightsholder_and_license_for_each_book": true,
+    "commercial_subscription_reuse_requires_explicit_commercial_rights": true,
+    "permitted_work_before_clearance": [
+      "catalogue metadata research",
+      "subject and grade inventory",
+      "independent lesson authoring using original wording and examples",
+      "rights-holder identification",
+      "license request preparation"
+    ],
+    "prohibited_before_clearance": [
+      "download for Tusome hosting",
+      "OCR or text extraction for Tusome corpus",
+      "RAG indexing",
+      "in-app rendering",
+      "offline caching",
+      "redistribution",
+      "derivative reproduction of protected textbook text or illustrations"
     ]
   },
-  "grade_catalogues": [
+  "verified_ebook_inventory": [
     {
-      "grade": 1,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=74",
-      "categories": [
-        "Interactive Digital Content",
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "E-books"
-      ],
-      "access_mode": "external_link_only"
+      "grade": 2,
+      "learning_area": "English",
+      "title": "English Grade 2 Pupils Book",
+      "resource_type": "learner_textbook",
+      "source_page": "https://lms.kec.ac.ke/course/index.php?categoryid=319",
+      "availability": "listed",
+      "rights_status": "not_cleared",
+      "verification_note": "Listed in Grade 2 E-books category. Individual resource licence and download terms not yet verified."
     },
     {
       "grade": 2,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=80",
-      "categories": [
-        "Interactive Digital Content",
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "E-books"
-      ],
-      "access_mode": "external_link_only"
+      "learning_area": "Kiswahili",
+      "title": "Kiswahili Gredi la 2 Kitabu cha Mwanafunzi",
+      "resource_type": "learner_textbook",
+      "source_page": "https://lms.kec.ac.ke/course/index.php?categoryid=319",
+      "availability": "listed",
+      "rights_status": "not_cleared",
+      "verification_note": "Listed in Grade 2 E-books category. Individual resource licence and download terms not yet verified."
     },
     {
       "grade": 3,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=90",
-      "categories": [
-        "Interactive Digital Content",
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "E-books"
-      ],
-      "access_mode": "external_link_only"
+      "learning_area": "Kiswahili",
+      "title": "Kiswahili Gredi la 3 Kitabu cha Mwanafunzi",
+      "resource_type": "learner_textbook",
+      "source_page": "https://lms.kec.ac.ke/course/index.php?categoryid=320",
+      "availability": "listed",
+      "rights_status": "not_cleared",
+      "verification_note": "Listed in Grade 3 E-books category. Individual resource licence and download terms not yet verified."
     },
     {
-      "grade": 4,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=92",
-      "categories": [
-        "Interactive Digital Content",
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "E-books"
-      ],
-      "access_mode": "external_link_only"
+      "grade": 3,
+      "learning_area": "English",
+      "title": "English Grade 3 Pupils Book",
+      "resource_type": "learner_textbook",
+      "source_page": "https://lms.kec.ac.ke/course/index.php?categoryid=320",
+      "availability": "listed",
+      "rights_status": "not_cleared",
+      "verification_note": "Listed in Grade 3 E-books category. Individual resource licence and download terms not yet verified."
     },
     {
-      "grade": 5,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=94",
-      "categories": [
-        "Interactive Digital Content",
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "E-books"
-      ],
-      "access_mode": "external_link_only"
+      "grade": 3,
+      "learning_area": "Mathematical Activities",
+      "title": "Mathematical Activities Pupils Book 3",
+      "resource_type": "learner_textbook",
+      "source_page": "https://lms.kec.ac.ke/course/index.php?categoryid=320",
+      "availability": "listed",
+      "rights_status": "not_cleared",
+      "verification_note": "Listed in Grade 3 E-books category. Teacher guides and special-needs editions are excluded from the learner textbook inventory."
     },
     {
-      "grade": 6,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=151",
-      "categories": [
-        "Interactive Digital Content",
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "E-books"
-      ],
-      "access_mode": "external_link_only"
-    },
-    {
-      "grade": 7,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=102",
-      "categories": [
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "Interactive Digital Content"
-      ],
-      "access_mode": "external_link_only"
-    },
-    {
-      "grade": 8,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=107",
-      "categories": [
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "Interactive Digital Content"
-      ],
-      "access_mode": "external_link_only"
-    },
-    {
-      "grade": 9,
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=653",
-      "categories": [
-        "Educhannel TV Lessons",
-        "Radio Lessons",
-        "Interactive Digital Content"
-      ],
-      "access_mode": "external_link_only"
+      "grade": 1,
+      "learning_area": "Mathematical Activities",
+      "title": "Early Grade Mathematics learner books (Grades 1–3 series)",
+      "resource_type": "learner_textbook_series",
+      "source_page": "https://lms.kec.ac.ke/",
+      "availability": "identified_in_KEC_ebook_file_catalogue",
+      "rights_status": "not_cleared",
+      "verification_note": "KEC-hosted Grade 1–3 mathematics PDFs are discoverable; confirm the exact learner edition, grade split and rights record before any ingestion."
     }
   ],
-  "additional_catalogues": [
-    {
-      "title": "KEC Open Educational Resources catalogue",
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=304",
-      "access_mode": "resource_specific_license_review",
-      "note": "The catalogue describes OER as openly licensed; inspect and record each item's actual licence before any reuse, especially commercial reuse."
-    },
-    {
-      "title": "ABRACADABRA literacy resource for Grades 1-3",
-      "url": "https://lms.kec.ac.ke/mod/page/view.php?id=458",
-      "access_mode": "external_link_only",
-      "note": "KEC identifies LTK+ at Concordia University as developer and states that teacher professional development is required. No commercial redistribution licence verified."
-    },
-    {
-      "title": "Science and Mathematics virtual simulations",
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=492",
-      "access_mode": "external_link_only",
-      "note": "Review each simulation's owner and licence independently before reuse."
-    },
-    {
-      "title": "Accessible Digital Textbooks",
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=512",
-      "access_mode": "external_link_only",
-      "note": "Accessibility resource catalogue; individual rights must be checked."
-    },
-    {
-      "title": "Parental Resources",
-      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=493",
-      "access_mode": "external_link_only"
-    }
-  ],
-  "scope_notes": [
-    "KEC currently exposes grade-wise catalogue pages for Grades 1-9.",
-    "KEC's Secondary Education section lists Form 1-4 resources; these are not treated as Grade 10-12 Senior School curriculum equivalents.",
-    "The KEC portal describes resources as created by KICD, publishers, and content creators; rights may differ by resource.",
-    "The portal FAQ states that PDF resources are for readers only and identifies HTML, MP4, and MP3 as supported content formats.",
-    "Some individual KEC resource pages explicitly prohibit downloading; those resources remain external-link-only."
-  ]
+  "catalogue_coverage": {
+    "grade_1": "Some Grade 1–3 mathematics books are discoverable; complete Grade 1 subject e-book inventory not verified.",
+    "grade_2": "English and Kiswahili learner books are listed; complete subject coverage not verified.",
+    "grade_3": "English, Kiswahili and Mathematical Activities learner books are listed; complete subject coverage not verified.",
+    "grade_4": "No complete general learner e-book inventory verified. Search results include special-needs adapted EPUBs, which are not a substitute for the standard subject set.",
+    "grade_5": "No complete general learner e-book inventory verified.",
+    "grade_6": "No complete general learner e-book inventory verified.",
+    "grade_7": "No complete general learner e-book inventory verified.",
+    "grade_8": "No complete general learner e-book inventory verified.",
+    "grade_9": "No complete general learner e-book inventory verified.",
+    "grades_10_to_12": "KEC's secondary e-book section is organised around the legacy Form 1–4 curriculum and does not establish Grade 10–12 Senior School subject coverage."
+  },
+  "implementation_decision": {
+    "learner_experience": "Tusome's own native learning experience only. Do not send learners to KEC or other third-party websites as a substitute for in-app content.",
+    "content_strategy": "Build original Tusome-authored lessons, explanations, worked examples, practice questions, activities and assessments for every approved grade/subject combination.",
+    "third_party_strategy": "Use KEC e-books only as candidate sources for rights review. Incorporate a book only after the actual rightsholder grants the necessary written licence or the individual book carries a verified licence compatible with Tusome's commercial model.",
+    "curriculum_integrity": "Do not invent KICD learning outcomes, strands, subject availability or pathway rules. Keep source provenance and human academic review for all authored material."
+  }
 }
