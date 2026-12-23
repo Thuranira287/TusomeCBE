@@ -29,6 +29,7 @@ import co.tusome.cbe.ui.onboarding.OnboardingScreen
 import co.tusome.cbe.ui.practice.PracticeScreen
 import co.tusome.cbe.ui.subscription.PaywallSignal
 import co.tusome.cbe.ui.subscription.SubscriptionScreen
+import co.tusome.cbe.ui.teacher.TeacherDashboardScreen
 import co.tusome.cbe.ui.teacher.ModerationQueueScreen
 import co.tusome.cbe.ui.teacher.SchemeOfWorkScreen
 import co.tusome.cbe.ui.theme.TusomeTheme
@@ -240,7 +241,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.AdminDashboard -> AdminDashboardScreen {
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
                 }
-                is Screen.TeacherHome -> TeacherHomeScreen(
+                is Screen.TeacherHome -> TeacherDashboardScreen(
                     onSchemeOfWork = { backStack.add(Screen.TeacherScheme) },
                     onModerateGrade = { grade -> backStack.add(Screen.TeacherModeration(grade)) }
                 )
@@ -289,36 +290,6 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 )
             }
         }
-    }
-}
-
-@Composable
-private fun TeacherHomeScreen(onSchemeOfWork: () -> Unit, onModerateGrade: (grade: String) -> Unit) {
-    var showGradePicker by remember { mutableStateOf(false) }
-
-    Column(modifier = Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center) {
-        Text("Teacher Tools", style = MaterialTheme.typography.headlineMedium)
-        Spacer(Modifier.height(24.dp))
-        Button(onClick = onSchemeOfWork, modifier = Modifier.fillMaxWidth()) { Text("Scheme of Work Generator") }
-        Spacer(Modifier.height(12.dp))
-        OutlinedButton(onClick = { showGradePicker = true }, modifier = Modifier.fillMaxWidth()) { Text("Moderate Discussions") }
-    }
-
-    if (showGradePicker) {
-        AlertDialog(
-            onDismissRequest = { showGradePicker = false },
-            title = { Text("Which grade's discussions?") },
-            text = {
-                Column(Modifier.heightIn(max = 300.dp)) {
-                    (2..12).forEach { grade ->
-                        TextButton(onClick = { showGradePicker = false; onModerateGrade(grade.toString()) }) {
-                            Text("Grade $grade")
-                        }
-                    }
-                }
-            },
-            confirmButton = { TextButton(onClick = { showGradePicker = false }) { Text("Cancel") } }
-        )
     }
 }
 
