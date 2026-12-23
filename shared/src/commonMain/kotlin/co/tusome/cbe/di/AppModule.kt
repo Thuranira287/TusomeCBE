@@ -31,6 +31,8 @@ fun appModule(backendBaseUrl: String, contentBaseUrl: String) = module {
     single { get<TusomeDatabase>().examResultDao() }
     single { get<TusomeDatabase>().gamificationDao() }
     single { get<TusomeDatabase>().authoredLessonDao() }
+    single { get<TusomeDatabase>().lessonCompletionDao() }
+    single { get<TusomeDatabase>().pendingSyncDao() }
 
     factory { TutorViewModel(get()) }
     factory { co.tusome.cbe.ui.practice.PracticeViewModel(get()) }
