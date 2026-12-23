@@ -19,6 +19,7 @@ import co.tusome.cbe.ui.dashboard.GuardianRequestsScreen
 import co.tusome.cbe.ui.discussion.ThreadListScreen
 import co.tusome.cbe.ui.discussion.ThreadScreen
 import co.tusome.cbe.ui.entry.WelcomeScreen
+import co.tusome.cbe.ui.entry.AppLoadingScreen
 import co.tusome.cbe.ui.exam.ExamResultScreen
 import co.tusome.cbe.ui.exam.ExamTakingScreen
 import co.tusome.cbe.ui.gamification.CareerGuidanceScreen
@@ -199,7 +200,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
             }
 
             if (isRestoringSession) {
-                Box(Modifier.fillMaxSize(), contentAlignment = androidx.compose.ui.Alignment.Center) { CircularProgressIndicator() }
+                AppLoadingScreen()
                 return@TusomeTheme
             }
 
