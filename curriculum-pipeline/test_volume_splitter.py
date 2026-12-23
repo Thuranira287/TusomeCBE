@@ -30,7 +30,13 @@ class TestVolumeSplitter(unittest.TestCase):
         <a href="https://drive.google.com/file/d/shared-id/view">Grade 1-3 Creative Activities</a>
         <a href="https://drive.google.com/file/d/shared-id/view">Grade 1-3 Indigenous Languages</a>
         """
-        self.assertEqual({}, discover_lower_primary_subjects(html))
+        self.assertEqual(
+            {
+                "Combined Learning Areas - Creative Activities and Indigenous Languages":
+                    "https://drive.google.com/uc?export=download&id=shared-id"
+            },
+            discover_lower_primary_subjects(html),
+        )
 
     def test_grade_heading_regex(self):
         sample_text = """
