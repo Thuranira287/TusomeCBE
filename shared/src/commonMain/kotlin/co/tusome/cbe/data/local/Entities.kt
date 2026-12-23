@@ -263,6 +263,41 @@ interface AppPreferencesDao {
     suspend fun upsert(prefs: AppPreferencesEntity)
 }
 
+
+@Entity(tableName = "authored_lessons")
+data class AuthoredLessonEntity(
+    @PrimaryKey val lessonId: String,
+    val grade: String,
+    val learningArea: String,
+    val topic: String,
+    val language: String,
+    val contentHash: String,
+    val reviewState: String,
+    val contentJson: String,
+    val syncedAt: Long
+)
+
+@Dao
+interface AuthoredLessonDao {
+    @Query("SELECT * FROM authored_lessons WHERE grade = :grade AND learningArea = :learningArea AND reviewState = 'APPROVED' ORDER BY topic ASC")
+    suspend fun getForGradeAndLearningArea(grade: String, learningArea: String): List<AuthoredLessonEntity>
+
+    @Query("SELECT * FROM authored_lessons WHERE lessonId = :lessonId AND reviewState = 'APPROVED' LIMIT 1")
+    suspend fun getApprovedById(lessonId: String): AuthoredLessonEntity?
+
+    @Query("SELECT COUNT(*) FROM authored_lessons WHERE grade = :grade AND reviewState = 'APPROVED'")
+    suspend fun countApprovedForGrade(grade: String): Int
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertAll(lessons: List<AuthoredLessonEntity>)
+
+    @Query("DELETE FROM authored_lessons WHERE lessonId = :lessonId")
+    suspend fun deleteById(lessonId: String)
+
+    @Query("DELETE FROM authored_lessons")
+    suspend fun clearAll()
+}
+
 val MIGRATION_1_2 = object : Migration(1, 2) {
     override fun migrate(connection: SQLiteConnection) {
         connection.execSQL("ALTER TABLE curriculum_units ADD COLUMN pathway TEXT")
@@ -289,14 +324,21 @@ val MIGRATION_3_4 = object : Migration(3, 4) {
     }
 }
 
+val MIGRATION_4_5 = object : Migration(4, 5) {
+    override fun migrate(connection: SQLiteConnection) {
+        connection.execSQL("CREATE TABLE IF NOT EXISTS authored_lessons (lessonId TEXT NOT NULL PRIMARY KEY, grade TEXT NOT NULL, learningArea TEXT NOT NULL, topic TEXT NOT NULL, language TEXT NOT NULL, contentHash TEXT NOT NULL, reviewState TEXT NOT NULL, contentJson TEXT NOT NULL, syncedAt INTEGER NOT NULL)")
+        connection.execSQL("CREATE INDEX IF NOT EXISTS index_authored_lessons_grade_learningArea_reviewState ON authored_lessons (grade, learningArea, reviewState)")
+    }
+}
+
 @Database(
     entities = [
         CurriculumUnitEntity::class, LearnerProgressEntity::class, LearnerPathwaySelectionEntity::class,
         DiscussionThreadEntity::class, DiscussionMessageEntity::class, ExamResultEntity::class,
         GamificationEntity::class, LessonBookmarkEntity::class, LessonCompletionEntity::class,
-        PendingSyncEventEntity::class, AppPreferencesEntity::class
+        PendingSyncEventEntity::class, AppPreferencesEntity::class, AuthoredLessonEntity::class
     ],
-    version = 4
+    version = 5
 )
 @ConstructedBy(TusomeDatabaseConstructor::class)
 abstract class TusomeDatabase : RoomDatabase() {
@@ -310,6 +352,7 @@ abstract class TusomeDatabase : RoomDatabase() {
     abstract fun lessonCompletionDao(): LessonCompletionDao
     abstract fun pendingSyncDao(): PendingSyncDao
     abstract fun appPreferencesDao(): AppPreferencesDao
+    abstract fun authoredLessonDao(): AuthoredLessonDao
 }
 
 @Suppress("NO_ACTUAL_FOR_EXPECT")
