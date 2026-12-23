@@ -264,7 +264,7 @@ interface AppPreferencesDao {
 }
 
 
-@Entity(tableName = "authored_lessons")
+@Entity(tableName = "authored_lessons", indices = [Index(value = ["grade", "learningArea", "reviewState"])])
 data class AuthoredLessonEntity(
     @PrimaryKey val lessonId: String,
     val grade: String,
@@ -293,6 +293,12 @@ interface AuthoredLessonDao {
 
     @Query("DELETE FROM authored_lessons WHERE lessonId = :lessonId")
     suspend fun deleteById(lessonId: String)
+
+    @Query("DELETE FROM authored_lessons WHERE lessonId NOT IN (:activeLessonIds)")
+    suspend fun deleteExcept(activeLessonIds: List<String>)
+
+    @Query("SELECT COUNT(*) FROM authored_lessons WHERE reviewState = 'APPROVED'")
+    suspend fun countAll(): Int
 
     @Query("DELETE FROM authored_lessons")
     suspend fun clearAll()
