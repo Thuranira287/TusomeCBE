@@ -248,9 +248,12 @@ class PhoneRegistrationService(
         )
     }
 
-    private fun hashOtp(salt: String, otp: String): String =
-        MessageDigest.getInstance("SHA-256").digest("$salt:$otp".toByteArray())
-            .joinToString("") { "%02x".format(it) }
+    private fun hashOtp(salt: String, otp: String): String {
+        val mac = Mac.getInstance("HmacSHA256")
+        mac.init(SecretKeySpec(otpPepper.toByteArray(Charsets.UTF_8), "HmacSHA256"))
+        return mac.doFinal("$salt:$otp".toByteArray(Charsets.UTF_8))
+            .joinToString("") { "%02x".format(it.toInt() and 0xff) }
+    }
 
     companion object {
         fun normalizePhoneNumber(raw: String): String {
