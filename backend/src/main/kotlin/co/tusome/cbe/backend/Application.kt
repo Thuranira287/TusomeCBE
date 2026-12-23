@@ -1423,26 +1423,29 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (call.requireAdmin() == null) return@get
                     val paymentRecords = transactions.all()
                     val userRecords = users.all()
-                    call.respond(mapOf(
-                        "timestamp" to System.currentTimeMillis(),
-                        "databaseReady" to DatabaseFactory.isReady(),
-                        "databasePool" to DatabaseFactory.poolSnapshot(),
-                        "users" to mapOf(
-                            "total" to userRecords.size,
-                            "learners" to userRecords.count { it.role == "LEARNER" },
-                            "teachers" to userRecords.count { it.role == "TEACHER" },
-                            "guardians" to userRecords.count { it.role == "GUARDIAN" }
+                    call.respond(OperationalMetricsDto(
+                        timestamp = System.currentTimeMillis(),
+                        databaseReady = DatabaseFactory.isReady(),
+                        databasePool = DatabasePoolMetricsDto(
+                            active = DatabaseFactory.poolSnapshot()["active"] ?: 0,
+                            idle = DatabaseFactory.poolSnapshot()["idle"] ?: 0,
+                            total = DatabaseFactory.poolSnapshot()["total"] ?: 0,
+                            waiting = DatabaseFactory.poolSnapshot()["waiting"] ?: 0
                         ),
-                        "payments" to mapOf(
-                            "pending" to paymentRecords.count { it.status == "PENDING" },
-                            "completed" to paymentRecords.count { it.status == "COMPLETED" },
-                            "failed" to paymentRecords.count { it.status == "FAILED" },
-                            "cancelled" to paymentRecords.count { it.status == "CANCELLED" }
+                        users = OperationalUserMetricsDto(
+                            total = userRecords.size,
+                            learners = userRecords.count { it.role == "LEARNER" },
+                            teachers = userRecords.count { it.role == "TEACHER" },
+                            guardians = userRecords.count { it.role == "GUARDIAN" }
                         ),
-                        "moderation" to mapOf(
-                            "pending" to messages.all().count { it.moderationStatus == "pending" }
+                        payments = OperationalPaymentMetricsDto(
+                            pending = paymentRecords.count { it.status == "PENDING" },
+                            completed = paymentRecords.count { it.status == "COMPLETED" },
+                            failed = paymentRecords.count { it.status == "FAILED" },
+                            cancelled = paymentRecords.count { it.status == "CANCELLED" }
                         ),
-                        "curriculum" to mapOf("publishedUnits" to corpus.loadAll().size)
+                        pendingModeration = messages.all().count { it.moderationStatus == "pending" },
+                        publishedCurriculumUnits = corpus.loadAll().size
                     ))
                 }
                 get("/overview") {
@@ -1591,23 +1594,23 @@ fun Application.module(corpusDir: File, port: Int) {
         }
 
         get("/health/live") {
-            call.respond(mapOf("status" to "ok", "service" to "tusome-backend"))
+            call.respond(HealthResponseDto(status = "ok", service = "tusome-backend"))
         }
         get("/health/ready") {
             val databaseReady = DatabaseFactory.isReady()
             val status = if (databaseReady) HttpStatusCode.OK else HttpStatusCode.ServiceUnavailable
-            call.respond(status, mapOf(
-                "status" to if (databaseReady) "ready" else "not_ready",
-                "checks" to mapOf("database" to if (databaseReady) "up" else "down"),
-                "timestamp" to System.currentTimeMillis()
+            call.respond(status, HealthResponseDto(
+                status = if (databaseReady) "ready" else "not_ready",
+                checks = mapOf("database" to if (databaseReady) "up" else "down"),
+                timestamp = System.currentTimeMillis()
             ))
         }
         get("/health") {
             val databaseReady = DatabaseFactory.isReady()
             val status = if (databaseReady) HttpStatusCode.OK else HttpStatusCode.ServiceUnavailable
-            call.respond(status, mapOf(
-                "status" to if (databaseReady) "ok" else "degraded",
-                "checks" to mapOf("database" to if (databaseReady) "up" else "down")
+            call.respond(status, HealthResponseDto(
+                status = if (databaseReady) "ok" else "degraded",
+                checks = mapOf("database" to if (databaseReady) "up" else "down")
             ))
         }
     }
@@ -1667,3 +1670,47 @@ private fun computeRank(examResults: Store<ExamResult>, exams: Store<StoredExam>
     val rank = ranked.indexOfFirst { it.first == examId }
     return if (rank >= 0) (rank + 1) to ranked.size else null
 }
+
+
+@kotlinx.serialization.Serializable
+data class HealthResponseDto(
+    val status: String,
+    val service: String? = null,
+    val checks: Map<String, String> = emptyMap(),
+    val timestamp: Long? = null
+)
+
+@kotlinx.serialization.Serializable
+data class DatabasePoolMetricsDto(
+    val active: Int,
+    val idle: Int,
+    val total: Int,
+    val waiting: Int
+)
+
+@kotlinx.serialization.Serializable
+data class OperationalUserMetricsDto(
+    val total: Int,
+    val learners: Int,
+    val teachers: Int,
+    val guardians: Int
+)
+
+@kotlinx.serialization.Serializable
+data class OperationalPaymentMetricsDto(
+    val pending: Int,
+    val completed: Int,
+    val failed: Int,
+    val cancelled: Int
+)
+
+@kotlinx.serialization.Serializable
+data class OperationalMetricsDto(
+    val timestamp: Long,
+    val databaseReady: Boolean,
+    val databasePool: DatabasePoolMetricsDto,
+    val users: OperationalUserMetricsDto,
+    val payments: OperationalPaymentMetricsDto,
+    val pendingModeration: Int,
+    val publishedCurriculumUnits: Int
+)
