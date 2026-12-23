@@ -170,7 +170,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                                 learnerProfileId = profileId,
                                 grade = grade,
                                 pathway = account.pathway ?: payload.pathway,
-                                electives = payload.electives,
+                                electives = account.electiveSubjects,
                                 language = account.language,
                                 displayHandle = account.displayHandle.ifBlank { payload.displayHandle.ifBlank { "Learner" } }
                             )
