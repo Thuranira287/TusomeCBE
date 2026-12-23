@@ -201,7 +201,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
             LaunchedEffect(isRestoringSession, restoredLearnerContext) {
                 if (!isRestoringSession && restoredLearnerContext != null) {
                     contentSync.syncIfNeeded(apiClient)
-                    if ((contentSync.status.value as? co.tusome.cbe.data.remote.ContentSyncStatus.Failed)?.accessDenied != true) {
+                    if (contentSync.status.value is co.tusome.cbe.data.remote.ContentSyncStatus.Complete) {
                         authoredLessonSync.sync()
                     }
                 }
