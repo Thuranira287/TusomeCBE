@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "publisher": "Kenya Education Cloud (KEC)",
+  "checked_at": "2026-12-23",
+  "discovery_source": "https://lms.kec.ac.ke/",
+  "integration_policy": {
+    "default_access_mode": "external_link_only",
+    "default_content_handling": "metadata_only",
+    "download_allowed_by_default": false,
+    "embedding_allowed_by_default": false,
+    "caching_allowed_by_default": false,
+    "ai_ingestion_allowed_by_default": false,
+    "redistribution_allowed_by_default": false,
+    "commercial_use_requires": "A resource-specific licence that expressly permits commercial use, modification, hosting, and redistribution in a subscription product.",
+    "attribution_required": true,
+    "licence_evidence_registry": "approved_sources.json",
+    "rules": [
+      "Record resource title, grade, learning area, canonical KEC URL, content owner, resource type, and licence evidence only.",
+      "Link learners to KEC for resources whose terms prohibit downloading or do not grant reuse rights.",
+      "Do not scrape, download, extract, transcribe, cache, embed, index, train on, or redistribute KEC-hosted content unless the exact resource licence expressly authorizes the specific action.",
+      "A resource appearing in the KEC OER category is not sufficient evidence of a commercial reuse licence; verify the licence attached to the individual resource.",
+      "Do not treat KEC availability, KICD curation, or KEC platform branding as KICD endorsement of Tusome CBE.",
+      "Create Tusome-authored lessons, examples, exercises, assessments, explanations, and media independently; do not copy protected expression from KEC or KICD resources.",
+      "Do not describe Tusome-authored resources as official KICD or KEC content."
+    ]
+  },
+  "grade_catalogues": [
+    {
+      "grade": 1,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=74",
+      "categories": [
+        "Interactive Digital Content",
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "E-books"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 2,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=80",
+      "categories": [
+        "Interactive Digital Content",
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "E-books"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 3,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=90",
+      "categories": [
+        "Interactive Digital Content",
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "E-books"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 4,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=92",
+      "categories": [
+        "Interactive Digital Content",
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "E-books"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 5,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=94",
+      "categories": [
+        "Interactive Digital Content",
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "E-books"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 6,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=151",
+      "categories": [
+        "Interactive Digital Content",
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "E-books"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 7,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=102",
+      "categories": [
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "Interactive Digital Content"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 8,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=107",
+      "categories": [
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "Interactive Digital Content"
+      ],
+      "access_mode": "external_link_only"
+    },
+    {
+      "grade": 9,
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=653",
+      "categories": [
+        "Educhannel TV Lessons",
+        "Radio Lessons",
+        "Interactive Digital Content"
+      ],
+      "access_mode": "external_link_only"
+    }
+  ],
+  "additional_catalogues": [
+    {
+      "title": "KEC Open Educational Resources catalogue",
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=304",
+      "access_mode": "resource_specific_license_review",
+      "note": "The catalogue describes OER as openly licensed; inspect and record each item's actual licence before any reuse, especially commercial reuse."
+    },
+    {
+      "title": "ABRACADABRA literacy resource for Grades 1-3",
+      "url": "https://lms.kec.ac.ke/mod/page/view.php?id=458",
+      "access_mode": "external_link_only",
+      "note": "KEC identifies LTK+ at Concordia University as developer and states that teacher professional development is required. No commercial redistribution licence verified."
+    },
+    {
+      "title": "Science and Mathematics virtual simulations",
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=492",
+      "access_mode": "external_link_only",
+      "note": "Review each simulation's owner and licence independently before reuse."
+    },
+    {
+      "title": "Accessible Digital Textbooks",
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=512",
+      "access_mode": "external_link_only",
+      "note": "Accessibility resource catalogue; individual rights must be checked."
+    },
+    {
+      "title": "Parental Resources",
+      "url": "https://lms.kec.ac.ke/course/index.php?categoryid=493",
+      "access_mode": "external_link_only"
+    }
+  ],
+  "scope_notes": [
+    "KEC currently exposes grade-wise catalogue pages for Grades 1-9.",
+    "KEC's Secondary Education section lists Form 1-4 resources; these are not treated as Grade 10-12 Senior School curriculum equivalents.",
+    "The KEC portal describes resources as created by KICD, publishers, and content creators; rights may differ by resource.",
+    "The portal FAQ states that PDF resources are for readers only and identifies HTML, MP4, and MP3 as supported content formats.",
+    "Some individual KEC resource pages explicitly prohibit downloading; those resources remain external-link-only."
+  ]
+}
