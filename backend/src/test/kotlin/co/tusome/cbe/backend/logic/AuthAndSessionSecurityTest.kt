@@ -77,12 +77,14 @@ class AuthAndSessionSecurityTest {
         val (account, _) = auth.signupWithVerifiedPhone(
             phoneNumber = "0712345678",
             passwordHash = passwordHash,
-            learnerProfileId = "learner-phone-profile"
+            learnerProfileId = "learner-phone-profile",
+            displayName = "Test Learner"
         ).getOrThrow()
 
         assertEquals("LEARNER", account.role)
         assertEquals("+254712345678", account.phoneNumber)
         assertEquals("", account.email)
+        assertEquals("Test Learner", account.displayName)
         assertTrue(auth.login("+254712345678", "SecurePassword123!").isSuccess)
         assertTrue(auth.login("0712345678", "SecurePassword123!").isSuccess)
     }
