@@ -161,11 +161,51 @@ def build_published_index(directory: Path = LESSON_ROOT, output: Path = PUBLISHE
     return len(entries)
 
 
+
+def approve_lesson(path: Path, reviewer: str) -> dict:
+    """Record independent approval against the exact current lesson hash."""
+    lesson = json.loads(path.read_text(encoding="utf-8"))
+    errors = validate_lesson(lesson)
+    if errors:
+        raise ValueError("Lesson is not structurally valid: " + "; ".join(errors))
+
+    reviewer = reviewer.strip()
+    author = str(lesson.get("provenance", {}).get("created_by", "")).strip()
+    if not reviewer:
+        raise ValueError("Reviewer identity is required.")
+    if reviewer.casefold() == author.casefold():
+        raise ValueError("Lesson authors cannot approve their own content.")
+
+    lesson["review_status"] = {
+        "state": "APPROVED",
+        "reviewed_by": reviewer,
+        "reviewed_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "reviewed_content_hash": lesson["content_hash"],
+        "notes": "Approved independently against the recorded content hash."
+    }
+    errors = validate_lesson(lesson)
+    if errors or not is_publishable_lesson(lesson):
+        raise ValueError("Lesson approval failed validation: " + "; ".join(errors))
+
+    path.write_text(
+        json.dumps(lesson, ensure_ascii=False, indent=2) + "\\n",
+        encoding="utf-8"
+    )
+    return lesson
+
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--directory", type=Path, default=LESSON_ROOT)
     parser.add_argument("--build-index", action="store_true")
+    parser.add_argument("--approve", type=Path)
+    parser.add_argument("--reviewer")
     args = parser.parse_args()
+    if args.approve:
+        if not args.reviewer:
+            parser.error("--reviewer is required with --approve")
+        approve_lesson(args.approve, args.reviewer)
     _, failures = validate_directory(args.directory)
     if failures:
         sys.exit(1)
