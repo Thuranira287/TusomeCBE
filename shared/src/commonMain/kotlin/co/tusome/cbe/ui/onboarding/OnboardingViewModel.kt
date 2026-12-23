@@ -39,6 +39,64 @@ class OnboardingViewModel(
     private val _state = MutableStateFlow(OnboardingUiState())
     val state: StateFlow<OnboardingUiState> = _state.asStateFlow()
 
+    fun loadExistingProfile() {
+        if (apiClient.sessionToken.isNullOrBlank()) return
+        scope.launch {
+            try {
+                val account = apiClient.getMe()
+                if (account.role != "LEARNER") return@launch
+                val profileId = account.learnerProfileId ?: return@launch
+                val handle = account.displayHandle.ifBlank { "Learner" }
+                val grade = account.grade
+                if (grade.isNullOrBlank()) {
+                    _state.value = _state.value.copy(displayHandle = handle)
+                    return@launch
+                }
+
+                val pathway = account.pathway?.let {
+                    runCatching { SeniorSchoolPathway.valueOf(it) }.getOrNull()
+                }
+                val savedSelection = pathwaySelectionDao.get(profileId)
+                val electives = savedSelection?.electiveSubjectsCsv
+                    ?.split(",")
+                    ?.map(String::trim)
+                    ?.filter(String::isNotBlank)
+                    .orEmpty()
+                val language = account.language.takeIf { it in setOf("en", "sw") } ?: "en"
+
+                sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(
+                    co.tusome.cbe.platform.SessionPayload(
+                        sessionToken = apiClient.sessionToken.orEmpty(),
+                        learnerProfileId = profileId,
+                        grade = grade,
+                        language = language,
+                        pathway = pathway?.name,
+                        electives = electives,
+                        displayHandle = handle
+                    )
+                ))
+
+                _state.value = OnboardingUiState(
+                    step = if (SeniorSchoolCurriculum.isSeniorSchool(grade) && pathway == null) {
+                        OnboardingStep.CHOOSE_PATHWAY
+                    } else {
+                        OnboardingStep.CONFIRM
+                    },
+                    displayHandle = handle,
+                    grade = grade,
+                    language = language,
+                    selectedPathway = pathway,
+                    selectedElectives = electives,
+                    completedProfileId = profileId
+                )
+            } catch (_: Exception) {
+                _state.value = _state.value.copy(
+                    error = "We couldn't verify your learner account. Check your connection and try again."
+                )
+            }
+        }
+    }
+
     fun setHandle(handle: String) { _state.value = _state.value.copy(displayHandle = handle) }
 
     fun setGrade(grade: String) {
