@@ -21,7 +21,7 @@ import org.koin.dsl.module
  */
 fun appModule(backendBaseUrl: String, contentBaseUrl: String) = module {
     single { TusomeApiClient(baseUrl = backendBaseUrl, engine = co.tusome.cbe.platform.platformHttpEngine()) }
-    single { co.tusome.cbe.data.remote.ContentSyncService(contentBaseUrl, co.tusome.cbe.platform.platformHttpEngine(), get()) }
+    single { co.tusome.cbe.data.remote.ContentSyncService(contentBaseUrl, co.tusome.cbe.platform.platformHttpEngine(), get(), get()) }
     single { co.tusome.cbe.data.remote.AuthoredLessonSyncService(contentBaseUrl, co.tusome.cbe.platform.platformHttpEngine(), get()) }
     single { buildDatabase() }
     single { get<TusomeDatabase>().curriculumDao() }
