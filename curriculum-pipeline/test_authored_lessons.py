@@ -51,6 +51,7 @@ def make_lesson():
             "state": "PENDING_REVIEW",
             "reviewed_by": None,
             "reviewed_at": None,
+            "reviewed_content_hash": None,
             "notes": "Awaiting independent academic review."
         }
     }
@@ -81,9 +82,11 @@ class AuthoredLessonValidationTests(unittest.TestCase):
             "state": "APPROVED",
             "reviewed_by": "reviewer@tusome.example",
             "reviewed_at": datetime.now(timezone.utc).isoformat(),
+            "reviewed_content_hash": None,
             "notes": "Reviewed for accuracy and learner suitability."
         }
         lesson["content_hash"] = lessons.canonical_content_hash(lesson)
+        lesson["review_status"]["reviewed_content_hash"] = lesson["content_hash"]
         self.assertTrue(lessons.is_publishable_lesson(lesson))
 
     def test_author_cannot_approve_own_lesson(self):
@@ -95,6 +98,7 @@ class AuthoredLessonValidationTests(unittest.TestCase):
             "notes": "Self approval must be rejected."
         }
         lesson["content_hash"] = lessons.canonical_content_hash(lesson)
+        lesson["review_status"]["reviewed_content_hash"] = lesson["content_hash"]
         self.assertFalse(lessons.is_publishable_lesson(lesson))
         self.assertTrue(lessons.validate_lesson(lesson))
 
@@ -120,9 +124,11 @@ class AuthoredLessonValidationTests(unittest.TestCase):
             "state": "APPROVED",
             "reviewed_by": "independent-reviewer@tusome.example",
             "reviewed_at": datetime.now(timezone.utc).isoformat(),
+            "reviewed_content_hash": None,
             "notes": "Academic review completed."
         }
         approved["content_hash"] = lessons.canonical_content_hash(approved)
+        approved["review_status"]["reviewed_content_hash"] = approved["content_hash"]
 
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
