@@ -86,7 +86,6 @@ sealed class Screen {
 }
 
 private enum class MainTab { HOME, TUTOR, DISCUSS, EXAM, CAREERS }
-private const val CURRENT_TERM_PLACEHOLDER = "Term 2 2026"
 
 @Composable
 fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (String) -> Unit) {
@@ -277,7 +276,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
                 }
                 is Screen.DiscussionList -> MainShellWithNav(screen.ctx, MainTab.DISCUSS, backStack)
-                is Screen.ExamTaking -> MainShellWithNav(screen.ctx, MainTab.EXAM, backStack)
+                is Screen.ExamTaking -> MainShellWithNav(screen.ctx, MainTab.EXAM, backStack, examTerm = screen.term)
                 is Screen.CareerGuidance -> MainShellWithNav(screen.ctx, MainTab.CAREERS, backStack)
                 is Screen.Thread -> ThreadScreen(screen.threadId, screen.grade)
                 is Screen.ExamResult -> ExamResultScreen(screen.examId, screen.grade, screen.term, onOpenExternalUrl, screen.learnerProfileId)
@@ -324,7 +323,7 @@ private fun TeacherHomeScreen(onSchemeOfWork: () -> Unit, onModerateGrade: (grad
 }
 
 @Composable
-private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack: MutableList<Screen>) {
+private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack: MutableList<Screen>, examTerm: String? = null) {
     val lang = ctx.appLanguage()
     Column(modifier = Modifier.fillMaxSize()) {
         Box(modifier = Modifier.weight(1f)) {
@@ -333,7 +332,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                     ctx = ctx,
                     onOpenTutor = { backStack.add(Screen.Tutor(ctx)) },
                     onOpenSubject = { subjectName -> backStack.add(Screen.SubjectHub(ctx, subjectName)) },
-                    onOpenExam = { backStack.add(Screen.ExamTaking(ctx, CURRENT_TERM_PLACEHOLDER)) },
+                    onOpenExam = { term -> backStack.add(Screen.ExamTaking(ctx, term)) },
                     onOpenCareers = { backStack.add(Screen.CareerGuidance(ctx)) },
                     onOpenOfflineDownloads = { backStack.add(Screen.OfflineDownloads) }
                 )
@@ -343,8 +342,11 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 MainTab.DISCUSS -> ThreadListScreen(ctx.grade, ctx.enrolledSubjects()) { threadId ->
                     backStack.add(Screen.Thread(threadId, ctx.grade))
                 }
-                MainTab.EXAM -> ExamTakingScreen(ctx.learnerProfileId, ctx.grade, term = CURRENT_TERM_PLACEHOLDER) { examId ->
-                    backStack.add(Screen.ExamResult(examId, ctx.grade, CURRENT_TERM_PLACEHOLDER, ctx.learnerProfileId))
+                MainTab.EXAM -> {
+                    val selectedTerm = examTerm ?: "Practice Assessment"
+                    ExamTakingScreen(ctx.learnerProfileId, ctx.grade, term = selectedTerm) { examId ->
+                        backStack.add(Screen.ExamResult(examId, ctx.grade, selectedTerm, ctx.learnerProfileId))
+                    }
                 }
                 MainTab.CAREERS -> CareerGuidanceScreen(ctx.pathway, ctx.electives)
             }
