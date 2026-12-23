@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 import sys
+import shutil
 from datetime import datetime
 from pathlib import Path
 
@@ -17,6 +18,7 @@ import jsonschema
 ROOT = Path(__file__).parent
 SCHEMA_PATH = ROOT / "authored_lesson_schema.json"
 LESSON_ROOT = ROOT / "authored-lessons"
+PUBLISHED_ROOT = ROOT.parent / "curriculum-corpus" / "authored-lessons"
 
 
 def canonical_content_hash(lesson: dict) -> str:
@@ -111,9 +113,52 @@ def validate_directory(directory: Path) -> tuple[int, int]:
     return len(files), failures
 
 
+
+def build_published_index(directory: Path = LESSON_ROOT, output: Path = PUBLISHED_ROOT) -> int:
+    """Publish only independently approved, hash-valid original Tusome lessons."""
+    entries = []
+    if output.exists():
+        shutil.rmtree(output)
+    output.mkdir(parents=True, exist_ok=True)
+
+    for path in sorted(directory.rglob("*.json")):
+        lesson = json.loads(path.read_text(encoding="utf-8"))
+        errors = validate_lesson(lesson)
+        if errors or not is_publishable_lesson(lesson):
+            continue
+        relative_path = Path(lesson["lesson_id"] + ".json")
+        shutil.copyfile(path, output / relative_path)
+        entries.append({
+            "lesson_id": lesson["lesson_id"],
+            "grade": lesson["grade"],
+            "learning_area": lesson["learning_area"],
+            "content_hash": lesson["content_hash"],
+            "path": relative_path.as_posix()
+        })
+
+    manifest = {
+        "schema_version": 1,
+        "content_version": hashlib.sha256(
+            json.dumps(entries, sort_keys=True, separators=(",", ":")).encode("utf-8")
+        ).hexdigest(),
+        "lessons": entries
+    }
+    (output / "manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8"
+    )
+    print(f"Published {len(entries)} approved original lesson(s) to {output}")
+    return len(entries)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--directory", type=Path, default=LESSON_ROOT)
+    parser.add_argument("--build-index", action="store_true")
     args = parser.parse_args()
     _, failures = validate_directory(args.directory)
-    sys.exit(1 if failures else 0)
+    if failures:
+        sys.exit(1)
+    if args.build_index:
+        build_published_index(args.directory)
+    sys.exit(0)
