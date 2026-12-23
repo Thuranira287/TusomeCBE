@@ -82,6 +82,7 @@ fun Application.module(corpusDir: File, port: Int) {
         otpPepper = System.getenv("OTP_HASH_PEPPER").orEmpty()
     )
     val phoneOtpRateLimiter = RateLimiter(maxAttempts = 5, windowMillis = 15 * 60 * 1000)
+    val phoneOtpDestinationRateLimiter = RateLimiter(maxAttempts = 3, windowMillis = 15 * 60 * 1000)
     auth.ensureAdminBootstrap(System.getenv("ADMIN_BOOTSTRAP_EMAIL"), System.getenv("ADMIN_BOOTSTRAP_PASSWORD"))
 
     val rateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 5 * 60 * 1000)
@@ -286,6 +287,14 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification requests. Try again later."))
                     }
                     val req = call.receive<PhoneOtpRequest>()
+                    val normalizedPhone = try {
+                        PhoneRegistrationService.normalizePhoneNumber(req.phoneNumber)
+                    } catch (error: IllegalArgumentException) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to (error.message ?: "Invalid phone number")))
+                    }
+                    if (!phoneOtpDestinationRateLimiter.tryAcquire(normalizedPhone)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification messages requested for this number. Try again later."))
+                    }
                     try {
                         val challenge = phoneRegistration.requestOtp(
                             rawPhoneNumber = req.phoneNumber,
