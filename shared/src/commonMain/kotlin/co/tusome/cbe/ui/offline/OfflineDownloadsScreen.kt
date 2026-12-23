@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.data.local.CurriculumDao
 import co.tusome.cbe.data.remote.ContentSyncService
+import co.tusome.cbe.data.remote.ContentSyncStatus
 import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.TusomeCard
 import co.tusome.cbe.ui.components.TusomePrimaryButton
@@ -70,7 +71,11 @@ fun OfflineDownloadsScreen(onBack: () -> Unit) {
                             runCatching {
                                 contentSync.syncIfNeeded(apiClient)
                                 unitCount = curriculumDao.countAll()
-                                syncMessage = "Successfully synchronized corpus content!"
+                                syncMessage = when (val status = contentSync.status.value) {
+                                    is ContentSyncStatus.Complete -> "Curriculum sync complete: ${status.totalCount} published units available."
+                                    is ContentSyncStatus.Failed -> status.message
+                                    else -> "Curriculum sync status is unavailable."
+                                }
                             }.onFailure {
                                 syncMessage = "Sync failed. Previously cached curriculum remains available."
                             }
