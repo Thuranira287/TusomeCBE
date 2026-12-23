@@ -95,10 +95,27 @@ class AuthoredLessonValidationTests(unittest.TestCase):
             "state": "APPROVED",
             "reviewed_by": lesson["provenance"]["created_by"],
             "reviewed_at": datetime.now(timezone.utc).isoformat(),
+            "reviewed_content_hash": None,
             "notes": "Self approval must be rejected."
         }
         lesson["content_hash"] = lessons.canonical_content_hash(lesson)
         lesson["review_status"]["reviewed_content_hash"] = lesson["content_hash"]
+        self.assertFalse(lessons.is_publishable_lesson(lesson))
+        self.assertTrue(lessons.validate_lesson(lesson))
+
+    def test_approval_is_invalidated_when_lesson_content_changes(self):
+        lesson = make_lesson()
+        lesson["review_status"] = {
+            "state": "APPROVED",
+            "reviewed_by": "independent-reviewer@tusome.example",
+            "reviewed_at": datetime.now(timezone.utc).isoformat(),
+            "reviewed_content_hash": None,
+            "notes": "Approved original version."
+        }
+        lesson["content_hash"] = lessons.canonical_content_hash(lesson)
+        lesson["review_status"]["reviewed_content_hash"] = lesson["content_hash"]
+        lesson["sections"][0]["body"] += " Editorial change after approval."
+        lesson["content_hash"] = lessons.canonical_content_hash(lesson)
         self.assertFalse(lessons.is_publishable_lesson(lesson))
         self.assertTrue(lessons.validate_lesson(lesson))
 
