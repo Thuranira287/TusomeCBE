@@ -132,6 +132,24 @@ class AuthoredLessonValidationTests(unittest.TestCase):
         lesson["review_status"]["reviewed_content_hash"] = lesson["content_hash"]
         self.assertFalse(lessons.is_publishable_lesson(lesson))
 
+    def test_approval_command_records_independent_reviewer_and_exact_hash(self):
+        lesson = make_lesson()
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "lesson.json"
+            path.write_text(json.dumps(lesson), encoding="utf-8")
+            approved = lessons.approve_lesson(path, "academic-reviewer@tusome.example")
+            self.assertTrue(lessons.is_publishable_lesson(approved))
+            self.assertEqual(approved["content_hash"], approved["review_status"]["reviewed_content_hash"])
+            self.assertEqual("academic-reviewer@tusome.example", approved["review_status"]["reviewed_by"])
+
+    def test_approval_command_rejects_author_identity(self):
+        lesson = make_lesson()
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "lesson.json"
+            path.write_text(json.dumps(lesson), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                lessons.approve_lesson(path, lesson["provenance"]["created_by"])
+
     def test_review_state_does_not_change_content_hash(self):
         lesson = make_lesson()
         original_hash = lesson["content_hash"]
