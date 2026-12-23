@@ -24,12 +24,15 @@ fun LearnerHomeScreen(
     ctx: LearnerContext,
     onOpenTutor: () -> Unit,
     onOpenSubject: (subjectName: String) -> Unit,
-    onOpenExam: () -> Unit,
+    onOpenExam: (term: String) -> Unit,
     onOpenCareers: () -> Unit,
     onOpenOfflineDownloads: () -> Unit
 ) {
     val lang = ctx.appLanguage()
     var showAllSubjectsDialog by remember { mutableStateOf(false) }
+    var showExamTermPicker by remember { mutableStateOf(false) }
+    var selectedExamTerm by remember { mutableStateOf("Term 1") }
+    var academicYear by remember { mutableStateOf("2027") }
     val apiClient: TusomeApiClient = koinInject()
     var subjects by remember(ctx.learnerProfileId) { mutableStateOf(ctx.enrolledSubjects().distinct()) }
     var totalPoints by remember(ctx.learnerProfileId) { mutableStateOf<Int?>(null) }
@@ -147,7 +150,7 @@ fun LearnerHomeScreen(
             ) {
                 TusomeSecondaryButton(
                     text = "Exams & Terms",
-                    onClick = onOpenExam,
+                    onClick = { showExamTermPicker = true },
                     icon = Icons.Default.Assignment,
                     modifier = Modifier.weight(1f)
                 )
@@ -200,6 +203,45 @@ fun LearnerHomeScreen(
             }
             Spacer(Modifier.height(8.dp))
         }
+    }
+
+    if (showExamTermPicker) {
+        AlertDialog(
+            onDismissRequest = { showExamTermPicker = false },
+            title = { Text("Choose assessment term") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        listOf("Term 1", "Term 2", "Term 3").forEach { term ->
+                            FilterChip(
+                                selected = selectedExamTerm == term,
+                                onClick = { selectedExamTerm = term },
+                                label = { Text(term) }
+                            )
+                        }
+                    }
+                    OutlinedTextField(
+                        value = academicYear,
+                        onValueChange = { academicYear = it.filter(Char::isDigit).take(4) },
+                        label = { Text("Academic year") },
+                        singleLine = true
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = academicYear.toIntOrNull()?.let { it in 2020..2100 } == true,
+                    onClick = {
+                        val term = "$selectedExamTerm $academicYear"
+                        showExamTermPicker = false
+                        onOpenExam(term)
+                    }
+                ) { Text("Start assessment") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showExamTermPicker = false }) { Text("Cancel") }
+            }
+        )
     }
 
     if (showAllSubjectsDialog) {
