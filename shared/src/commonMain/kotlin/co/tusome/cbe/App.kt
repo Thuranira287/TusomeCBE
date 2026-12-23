@@ -285,6 +285,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     grade = screen.ctx.grade,
                     subject = screen.subjectName,
                     learnerProfileId = screen.ctx.learnerProfileId,
+                    language = screen.ctx.language,
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
                     onStartPractice = { unitId -> backStack.add(Screen.Practice(screen.ctx, unitId)) },
                     onAskAiTutor = { _ -> backStack.add(Screen.Tutor(screen.ctx)) },
