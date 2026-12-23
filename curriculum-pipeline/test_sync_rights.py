@@ -43,6 +43,19 @@ class KicdRedistributionRightsTests(unittest.TestCase):
                 self.assertFalse(sync.has_redistribution_authorization(source, "1", "Kiswahili"))
                 self.assertFalse(sync.has_redistribution_authorization(source + "-other", "1", "English"))
 
+    def test_source_preflight_requires_a_verified_exact_source_permission(self):
+        with tempfile.TemporaryDirectory() as directory:
+            registry = Path(directory) / "approved_sources.json"
+            record = self.record()
+            registry.write_text(json.dumps({"schema_version": 1, "sources": [record]}))
+            with patch.object(sync, "APPROVED_SOURCES_PATH", registry):
+                self.assertTrue(sync.has_source_redistribution_authorization(
+                    record["source_url"], "1"
+                ))
+                self.assertFalse(sync.has_source_redistribution_authorization(
+                    record["source_url"], "2"
+                ))
+
     def test_download_is_denied_without_redistribution_permission(self):
         with tempfile.TemporaryDirectory() as directory:
             registry = Path(directory) / "approved_sources.json"
