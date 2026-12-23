@@ -407,7 +407,8 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
     val overallProgressBand: String,
     val subjectBreakdown: List<SubjectProgressSummary>,
     val recentExamResults: List<ExamResultSummary>,
-    val recommendedFocusAreas: List<String>
+    val recommendedFocusAreas: List<String>,
+    val completedLessonsCount: Int = 0
 )
 @Serializable data class SubjectProgressSummary(val subject: String, val band: String, val exercisesCompleted: Int)
 @Serializable data class ExamResultSummary(val examId: String, val term: String, val overallScorePercent: Float, val overallBand: String)
