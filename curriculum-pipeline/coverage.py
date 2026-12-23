@@ -13,6 +13,8 @@ deliberately boring and literal — it doesn't try to guess or fill gaps, only r
 import json
 from pathlib import Path
 
+from ingest import is_publishable_unit
+
 ROOT = Path(__file__).parent
 SOURCES_PATH = ROOT / "sources.json"
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
@@ -27,8 +29,8 @@ def main():
         if f.name == "index.json":
             continue
         unit = json.loads(f.read_text())
-        if not unit.get("review_status", {}).get("approved"):
-            continue  # only counts if it actually cleared human review
+        if not is_publishable_unit(unit):
+            continue  # requires human approval, source authorization and integrity validation
         approved_by_grade.setdefault(unit["grade"], set()).add(unit["learning_area"])
 
     report = {"grades": {}}
