@@ -390,6 +390,6 @@ class PublicationService {
 
     companion object {
         private const val KICD_PUBLISHER = "Kenya Institute of Curriculum Development (KICD)"
-        private val SUPPORTED_GRADES = (2..12).map(Int::toString).toSet()
+        private val SUPPORTED_GRADES = (1..12).map(Int::toString).toSet()
     }
 }
