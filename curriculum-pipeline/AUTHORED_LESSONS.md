@@ -10,7 +10,13 @@ Original Tusome-authored lessons are stored separately from licensed curriculum-
 4. Set `review_status.state` to `PENDING_REVIEW` while awaiting review. Keep `reviewed_by`, `reviewed_at`, and `reviewed_content_hash` null.
 5. An independent academic reviewer must review the exact content and set `state=APPROVED`, their reviewer identity, an offset-aware timestamp, and `reviewed_content_hash` equal to the lesson's current `content_hash`.
 
-Any edit to lesson content changes the hash and invalidates the previous approval. The author cannot approve their own lesson.
+Any edit to lesson content changes the hash and invalidates the previous approval. The author cannot approve their own lesson. Use the explicit CLI approval command after independent review:
+
+```bash
+python curriculum-pipeline/validate_authored_lessons.py --approve curriculum-pipeline/authored-lessons/staging/lesson-file.json --reviewer reviewer@example.org
+```
+
+The command records the reviewer identity, UTC timestamp and exact reviewed content hash. It rejects self-approval and invalid lesson content.
 
 ## Validation and publishing
 
