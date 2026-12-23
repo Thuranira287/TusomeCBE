@@ -71,8 +71,8 @@
     },
     "10": {
       "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
-      "page_layout": "senior_school_category",
-      "note": "CONFIRMED (fetched 2026-08-17): this page groups links under 8 categories (Applied Sciences, Arts & Sports, Foreign Languages, Humanities, Languages, Pure Sciences, Religious Education, Technical Studies) with NO per-subject name in the page text — different layout from grades 4-9. sync.py routes grade>=10 through sync_senior_school_grade, which identifies each PDF from its own content via identify_pdf_subject().",
+      "page_layout": "senior_school_grade_sections",
+      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone.",
       "verified_category_link_counts": {
         "Applied Sciences": 4,
         "Arts & Sports": 5,
@@ -87,16 +87,16 @@
       "redistribution_status": "permission_required"
     },
     "11": {
-      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-eleven/",
-      "page_layout": "senior_school_category",
-      "note": "Assumed same category-based layout as grade 10 — NOT YET independently verified by fetching this specific page. Confirm before relying on it; if KICD hasn't published Grade 11 designs yet (they were still draft/feedback stage for Grade 10 as of mid-2024 per public records), this page may be sparse or empty.",
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
+      "page_layout": "senior_school_grade_sections",
+      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     },
     "12": {
-      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-twelve/",
-      "page_layout": "senior_school_category",
-      "note": "Same caveat as grade 11 — unverified, and Grade 12 designs are the least likely to be finalized given the 2026 rollout timeline (first Grade 10 cohort reaches Grade 12 around 2028).",
+      "listing_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
+      "page_layout": "senior_school_grade_sections",
+      "note": "KICD's current Senior School catalogue presents curriculum designs for Grades 10, 11 and 12 on this page, grouped by subject category. Subject availability must be read from the relevant grade section; do not infer pathway eligibility from the catalogue alone.",
       "access_mode": "online_reference",
       "redistribution_status": "permission_required"
     }
