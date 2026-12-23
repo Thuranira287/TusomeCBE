@@ -17,6 +17,7 @@ data class UserAccount(
     val role: String, // "LEARNER" | "TEACHER" | "GUARDIAN" | "ADMIN"
     val learnerProfileId: String? = null,
     val phoneNumber: String? = null,
+    val displayName: String = "",
     val createdAt: Long = System.currentTimeMillis(),
     val subscriptionExpiresAt: Long? = null
 )
@@ -30,7 +31,7 @@ class AuthService(
 ) {
     private val secureRandom = SecureRandom()
 
-    fun signup(email: String, password: String, role: String, learnerProfileId: String?): Result<Pair<UserAccount, Session>> {
+    fun signup(email: String, password: String, role: String, learnerProfileId: String?, displayName: String = ""): Result<Pair<UserAccount, Session>> {
         val normalizedRole = role.uppercase()
         if (normalizedRole !in ALLOWED_PUBLIC_ROLES) {
             return Result.failure(IllegalArgumentException("Unsupported role for public registration"))
@@ -50,7 +51,8 @@ class AuthService(
             email = normalizedEmail,
             passwordHash = hash(password),
             role = normalizedRole,
-            learnerProfileId = learnerProfileId
+            learnerProfileId = learnerProfileId,
+            displayName = displayName.trim().take(100)
         )
         try {
             users.put(account.userId, account)
@@ -64,7 +66,8 @@ class AuthService(
     fun signupWithVerifiedPhone(
         phoneNumber: String,
         passwordHash: String,
-        learnerProfileId: String
+        learnerProfileId: String,
+        displayName: String
     ): Result<Pair<UserAccount, Session>> {
         val normalizedPhone = runCatching { PhoneRegistrationService.normalizePhoneNumber(phoneNumber) }
             .getOrElse { return Result.failure(IllegalArgumentException("Enter a valid phone number")) }
@@ -80,7 +83,8 @@ class AuthService(
             phoneNumber = normalizedPhone,
             passwordHash = passwordHash,
             role = "LEARNER",
-            learnerProfileId = learnerProfileId
+            learnerProfileId = learnerProfileId,
+            displayName = displayName.trim().take(100)
         )
         try {
             users.put(account.userId, account)
