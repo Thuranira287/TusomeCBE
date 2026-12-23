@@ -55,6 +55,7 @@ fun AuthoredLessonScreen(
     grade: String,
     learningArea: String,
     learnerProfileId: String,
+    language: String,
     onBack: () -> Unit
 ) {
     val lessonDao: AuthoredLessonDao = koinInject()
@@ -67,14 +68,14 @@ fun AuthoredLessonScreen(
     var isSavingCompletion by remember { mutableStateOf(false) }
     var isLoading by remember { mutableStateOf(true) }
 
-    LaunchedEffect(grade, learningArea) {
+    LaunchedEffect(grade, learningArea, language) {
         isLoading = true
         lessons = runCatching {
             lessonDao.getForGradeAndLearningArea(grade.filter(Char::isDigit), learningArea)
                 .mapNotNull { entity ->
                     runCatching { Json.decodeFromString<AuthoredLesson>(entity.contentJson) }.getOrNull()
                 }
-                .filter { it.isEligibleForLearner() }
+                .filter { it.isEligibleForLearner() && it.language == language }
                 .sortedBy { it.sequence }
         }.getOrDefault(emptyList())
         isLoading = false
