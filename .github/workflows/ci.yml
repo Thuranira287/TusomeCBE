@@ -79,3 +79,10 @@ jobs:
         run: python curriculum-pipeline/validate_authored_lessons.py --build-index
       - name: Build approved curriculum index
         run: python curriculum-pipeline/ingest.py build-index
+      - name: Upload approved original lesson package
+        uses: actions/upload-artifact@v4
+        with:
+          name: tusome-approved-authored-lessons
+          path: curriculum-corpus/authored-lessons/
+          if-no-files-found: error
+          retention-days: 30
