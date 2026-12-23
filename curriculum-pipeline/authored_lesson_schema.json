@@ -302,6 +302,7 @@
         "state",
         "reviewed_by",
         "reviewed_at",
+        "reviewed_content_hash",
         "notes"
       ],
       "properties": {
@@ -326,6 +327,13 @@
             "string",
             "null"
           ]
+        },
+        "reviewed_content_hash": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
         },
         "notes": {
           "type": "string",
