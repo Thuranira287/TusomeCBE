@@ -1419,6 +1419,32 @@ fun Application.module(corpusDir: File, port: Int) {
             }
 
             route("/admin") {
+                get("/metrics") {
+                    if (call.requireAdmin() == null) return@get
+                    val paymentRecords = transactions.all()
+                    val userRecords = users.all()
+                    call.respond(mapOf(
+                        "timestamp" to System.currentTimeMillis(),
+                        "databaseReady" to DatabaseFactory.isReady(),
+                        "databasePool" to DatabaseFactory.poolSnapshot(),
+                        "users" to mapOf(
+                            "total" to userRecords.size,
+                            "learners" to userRecords.count { it.role == "LEARNER" },
+                            "teachers" to userRecords.count { it.role == "TEACHER" },
+                            "guardians" to userRecords.count { it.role == "GUARDIAN" }
+                        ),
+                        "payments" to mapOf(
+                            "pending" to paymentRecords.count { it.status == "PENDING" },
+                            "completed" to paymentRecords.count { it.status == "COMPLETED" },
+                            "failed" to paymentRecords.count { it.status == "FAILED" },
+                            "cancelled" to paymentRecords.count { it.status == "CANCELLED" }
+                        ),
+                        "moderation" to mapOf(
+                            "pending" to messages.all().count { it.moderationStatus == "pending" }
+                        ),
+                        "curriculum" to mapOf("publishedUnits" to corpus.loadAll().size)
+                    ))
+                }
                 get("/overview") {
                     if (call.requireAdmin() == null) return@get
                     val allUsers = users.all()
