@@ -159,7 +159,7 @@ fun Application.module(corpusDir: File, port: Int) {
     }
 
     fun isSupportedLearnerGrade(grade: String): Boolean =
-        grade.toIntOrNull()?.let { it in 2..12 } == true
+        grade.toIntOrNull()?.let { it in 1..12 } == true
 
     suspend fun ApplicationCall.requireAdmin(): UserAccount? {
         val account = callerAccount()
