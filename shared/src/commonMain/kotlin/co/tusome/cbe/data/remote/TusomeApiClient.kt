@@ -27,6 +27,11 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
     var sessionToken: String? = null
 
     private val client = (engine?.let { HttpClient(it) } ?: HttpClient()).config {
+        install(HttpTimeout) {
+            requestTimeoutMillis = 15_000
+            connectTimeoutMillis = 10_000
+            socketTimeoutMillis = 15_000
+        }
         install(ContentNegotiation) { json(Json { ignoreUnknownKeys = true; isLenient = true }) }
         install(Logging) { level = LogLevel.NONE }
         install(DefaultRequest) {
