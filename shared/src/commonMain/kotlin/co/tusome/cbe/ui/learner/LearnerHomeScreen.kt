@@ -12,9 +12,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.LearnerContext
+import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.*
 import co.tusome.cbe.ui.theme.TusomeSpacing
 import coil3.compose.AsyncImage
+import org.koin.compose.koinInject
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -28,11 +30,28 @@ fun LearnerHomeScreen(
 ) {
     val lang = ctx.appLanguage()
     var showAllSubjectsDialog by remember { mutableStateOf(false) }
+    val apiClient: TusomeApiClient = koinInject()
+    var subjects by remember(ctx.learnerProfileId) { mutableStateOf(ctx.enrolledSubjects().distinct()) }
+    var totalPoints by remember(ctx.learnerProfileId) { mutableStateOf<Int?>(null) }
+    var currentStreakDays by remember(ctx.learnerProfileId) { mutableStateOf<Int?>(null) }
+    var gamificationLoadFailed by remember(ctx.learnerProfileId) { mutableStateOf(false) }
 
-    val subjects = if (ctx.enrolledSubjects().isNotEmpty()) {
-        ctx.enrolledSubjects().distinct()
-    } else {
-        listOf("Mathematics", "English", "Kiswahili", "Integrated Science", "Social Studies", "Creative Arts").distinct()
+    LaunchedEffect(ctx.learnerProfileId, ctx.grade) {
+        try {
+            val units = apiClient.listCurriculumUnits(grade = ctx.grade)
+            val curriculumSubjects = units.map { it.learningArea.trim() }.filter { it.isNotEmpty() }.distinct()
+            if (curriculumSubjects.isNotEmpty()) subjects = curriculumSubjects
+        } catch (_: Exception) {
+            if (subjects.isEmpty()) subjects = emptyList()
+        }
+        try {
+            val state = apiClient.getGamificationState(ctx.learnerProfileId)
+            totalPoints = state.totalPoints
+            currentStreakDays = state.currentStreakDays
+            gamificationLoadFailed = false
+        } catch (_: Exception) {
+            gamificationLoadFailed = true
+        }
     }
 
     LazyColumn(
@@ -101,7 +120,7 @@ fun LearnerHomeScreen(
             ) {
                 TusomeMetricTile(
                     label = "Learning Streak",
-                    value = "🔥 5 Days",
+                    value = currentStreakDays?.let { "🔥 $it Days" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
                     icon = Icons.Default.LocalFireDepartment,
                     tint = MaterialTheme.colorScheme.tertiary,
                     containerColor = MaterialTheme.colorScheme.tertiaryContainer,
@@ -109,7 +128,7 @@ fun LearnerHomeScreen(
                 )
                 TusomeMetricTile(
                     label = "Total Points",
-                    value = "⭐ 340 XP",
+                    value = totalPoints?.let { "⭐ $it XP" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
                     icon = Icons.Default.Star,
                     tint = MaterialTheme.colorScheme.primary,
                     containerColor = MaterialTheme.colorScheme.primaryContainer,
@@ -149,6 +168,16 @@ fun LearnerHomeScreen(
                 onActionClick = { showAllSubjectsDialog = true }
             )
             Spacer(Modifier.height(TusomeSpacing.sm))
+        }
+
+        if (subjects.isEmpty()) {
+            item {
+                Text(
+                    text = "Your grade curriculum subjects will appear here when curriculum content is available.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
         }
 
         items(subjects.chunked(2)) { rowSubjects ->
