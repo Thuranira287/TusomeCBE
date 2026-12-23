@@ -160,6 +160,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                         val grade = account.grade
                         if (
                             account.role == "LEARNER" &&
+                            !profileId.isNullOrBlank() &&
                             profileId == payload.learnerProfileId &&
                             !grade.isNullOrBlank()
                         ) {
