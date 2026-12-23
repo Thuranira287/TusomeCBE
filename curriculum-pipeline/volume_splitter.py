@@ -1,5 +1,5 @@
 """
-Tusome CBE — Lower Primary (Grades 2-3) Volume Splitter
+Tusome CBE — Lower Primary (Grades 1-3) Volume Splitter
 ==========================================================
 Grades 1-3 ship as 4 combined volume PDFs, each containing multiple subjects AND all
 three grades sequentially inside one document — confirmed directly against
@@ -9,7 +9,7 @@ page 67, Grade Three at page 127, repeated per subject within the volume.
 This is a genuinely different extraction problem from sync.py's other two paths:
 - Grades 4-9: one PDF per subject (discover_subjects)
 - Grades 10-12: category-grouped, subject identified from each PDF's own content (discover_senior_school_links + identify_pdf_subject)
-- Grades 2-3 (this file): ONE PDF per volume, containing MULTIPLE subjects and MULTIPLE
+- Grades 1-3 (this file): ONE PDF per volume, containing MULTIPLE subjects and MULTIPLE
   grades, split by table-of-contents page ranges.
 
 Usage:
@@ -125,7 +125,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Split a Grade 1-3 combined volume PDF by grade")
     ap.add_argument("--volume-url", required=True)
     ap.add_argument("--volume-name", required=True, help='e.g. "Volume 4"')
-    ap.add_argument("--grade", required=True, choices=["2", "3"])
+    ap.add_argument("--grade", required=True, choices=["1", "2", "3"])
     ap.add_argument("--learning-area", required=True,
                      help="Subject name within this volume, e.g. 'Movement Activities' — "
                           "a volume PDF covers 2-3 subjects; run once per subject.")
