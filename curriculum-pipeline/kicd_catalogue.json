@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "publisher": "Kenya Institute of Curriculum Development (KICD)",
+  "checked_at": "2026-12-23",
+  "access_policy": {
+    "public_access": "Online reference through official KICD curriculum libraries",
+    "redistribution": "Prior written permission required before reproducing or storing curriculum designs in Tusome CBE retrieval systems",
+    "default_sync_mode": "metadata_only",
+    "approval_required": true,
+    "evidence_registry": "approved_sources.json"
+  },
+  "catalogues": [
+    {
+      "level": "Lower Primary",
+      "grades": [
+        "1",
+        "2",
+        "3"
+      ],
+      "url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
+      "catalogue_scope": "Combined Grades 1-3 learning-area documents"
+    },
+    {
+      "level": "Upper Primary",
+      "grades": [
+        "4",
+        "5",
+        "6"
+      ],
+      "url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "catalogue_scope": "Grade-specific learning-area designs"
+    },
+    {
+      "level": "Junior School",
+      "grades": [
+        "7",
+        "8",
+        "9"
+      ],
+      "url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "catalogue_scope": "Grade-specific learning-area designs"
+    },
+    {
+      "level": "Senior School",
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
+      "catalogue_scope": "Grade-specific subject designs grouped by subject category"
+    }
+  ],
+  "copyright_notice": "Individual KICD curriculum designs reviewed include an all-rights-reserved notice prohibiting reproduction or storage in a retrieval system without prior written permission. Confirm the exact rights statement and authorization scope for each source document.",
+  "implementation_rules": [
+    "Store catalogue metadata and canonical KICD links without copying document contents.",
+    "Do not download, parse, cache, index, or serve KICD PDFs until source-specific written permission is verified.",
+    "After permission, record source URL, source hash, grade, learning area, reviewer, review timestamp, and rights evidence.",
+    "Keep original Tusome-authored explanatory material separate from official KICD source text.",
+    "Do not describe independently authored material as official KICD content."
+  ]
+}
