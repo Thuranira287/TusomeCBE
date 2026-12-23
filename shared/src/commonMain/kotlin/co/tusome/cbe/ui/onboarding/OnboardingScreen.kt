@@ -80,7 +80,7 @@ private fun ChooseHandleStep(handle: String, onChange: (String) -> Unit, onNext:
 
 @Composable
 private fun GradePicker(onSelect: (String) -> Unit) {
-    val grades = (2..12).map { it.toString() }
+    val grades = (1..12).map { it.toString() }
     LazyColumn(Modifier.heightIn(max = 300.dp)) {
         items(grades) { grade ->
             OutlinedButton(onClick = { onSelect(grade) }, modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
