@@ -18,7 +18,95 @@
         "3"
       ],
       "url": "https://kicd.ac.ke/cbc-materials/lower-primary/",
-      "catalogue_scope": "Combined Grades 1-3 learning-area documents"
+      "catalogue_scope": "Combined Grades 1-3 learning-area documents",
+      "documents": [
+        {
+          "title": "Grade 1-3 English Activities - Revised September",
+          "learning_area": "English",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/10KIOCSmh7CyDbjElisPQeeMTLu8AJI9z/preview"
+        },
+        {
+          "title": "Grade 1-3 Kiswahili - Revised",
+          "learning_area": "Kiswahili",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1xVa-cvQ3jSlfR4yNEL3DIXGmU-U7tHXk/preview"
+        },
+        {
+          "title": "Grade 1-3 Mathematics - Revised",
+          "learning_area": "Mathematical Activities",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1YlwoCFAVxhjUo_V1A-89GRcho0r0Gq1u/preview"
+        },
+        {
+          "title": "Grade 1-3 Environmental Activities - Revised",
+          "learning_area": "Environmental Activities",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1aw6VOZadfc1cFTa0x4o4ztzdorLY8xUS/preview"
+        },
+        {
+          "title": "Creative Activities and Indigenous Languages - Revised",
+          "learning_area": [
+            "Creative Activities",
+            "Indigenous Languages"
+          ],
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1vrC5cJO2MpDm9v4u3-qwCze9yPa9HcEZ/preview",
+          "requires_manual_subject_segmentation": true
+        },
+        {
+          "title": "Grade 1-3 Christian Religious Education - Revised",
+          "learning_area": "Christian Religious Education",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1YSXfOr81O2bn5t0ILvqDYkz3GchE9M3i/preview"
+        },
+        {
+          "title": "Grade 1-3 Hindu Religious Education",
+          "learning_area": "Hindu Religious Education",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1iLmA5Hxzgscln94VzP0n5EhrH4I12iDQ/preview"
+        },
+        {
+          "title": "Grade 1-3 Islamic Religious Education - Revised",
+          "learning_area": "Islamic Religious Education",
+          "grades": [
+            "1",
+            "2",
+            "3"
+          ],
+          "url": "https://drive.google.com/file/d/1toUw1LJYL23CAdEl-tUJwjqn7wu89JIb/preview"
+        }
+      ],
+      "documents_verified_from_kicd_links": true,
+      "note": "KICD currently exposes eight linked Lower Primary documents. Creative Activities and Indigenous Languages share one PDF and must be separated by a curriculum reviewer. Links are recorded for reference only; do not download or persist the document content without written permission."
     },
     {
       "level": "Upper Primary",
