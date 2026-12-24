@@ -65,6 +65,39 @@ class CoverageReportTests(unittest.TestCase):
             self.assertEqual(1, area["curriculum_units"]["excluded_units"])
             self.assertFalse(area["learner_content_available"])
 
+    def test_published_manifest_requires_matching_identity_and_content_hash(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            published = root / "published"
+            published.mkdir()
+            lesson = {
+                "lesson_id": "g1-math-counting",
+                "grade": "1",
+                "learning_area": "Mathematical Activities",
+                "content_hash": "a" * 64,
+            }
+            (published / "lesson.json").write_text(json.dumps(lesson), encoding="utf-8")
+            (published / "manifest.json").write_text(json.dumps({
+                "lessons": [
+                    {
+                        "lesson_id": "g1-math-counting",
+                        "grade": "1",
+                        "learning_area": "Mathematical Activities",
+                        "content_hash": "b" * 64,
+                        "path": "lesson.json",
+                    },
+                    {
+                        "lesson_id": "g1-math-counting",
+                        "grade": "1",
+                        "learning_area": "Mathematical Activities",
+                        "content_hash": "a" * 64,
+                        "path": "../lesson.json",
+                    },
+                ]
+            }), encoding="utf-8")
+            with patch.object(coverage_report, "is_publishable_lesson", return_value=True):
+                self.assertEqual({}, coverage_report._published_authored_lessons(published))
+
     def test_grade_mapping_reference_is_explicitly_not_grade_specific(self):
         report = coverage_report.build_coverage_report({"grades": {}})
         self.assertEqual(
