@@ -38,9 +38,9 @@ jobs:
       - name: Rebuild the retrieval index
         working-directory: curriculum-pipeline
         run: |
-          pip install -r curriculum-pipeline/requirements.txt
-          python3 curriculum-pipeline/validate_authored_lessons.py --build-index
-          python3 curriculum-pipeline/ingest.py build-index
+          pip install -r requirements.txt
+          python3 validate_authored_lessons.py --build-index
+          python3 ingest.py build-index
 
       - name: Validate grade/subject mapping (blocks publish on failure)
         working-directory: curriculum-pipeline
