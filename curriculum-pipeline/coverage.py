@@ -1,68 +1,265 @@
-"""
-Tusome CBE — Coverage Report
-==============================
-Answers "is the curriculum actually populated yet?" truthfully, per grade and subject,
-instead of leaving that implicit. Run after any sync/approve cycle:
+"""Generate a rights-aware Grade 1–12 content coverage inventory.
 
-    python coverage.py
-
-Reads sources.json (what SHOULD exist, per KICD's own site) against curriculum-corpus/
-(what's actually been reviewed and approved) and prints/writes a gap report. This is
-deliberately boring and literal — it doesn't try to guess or fill gaps, only report them.
+The report deliberately separates catalogue references from confirmed grade-specific
+learning-area availability and separates authored lesson workflow states from
+publishable curriculum units. It never treats a catalogue candidate as an official
+grade mapping and never counts pending or unauthorized material as learner content.
 """
 import json
+from collections import defaultdict
 from pathlib import Path
 
+from domain_subjects import KNOWN_SENIOR_SCHOOL_SUBJECTS
 from ingest import is_publishable_unit
+from validate_authored_lessons import (
+    LESSON_ROOT,
+    PUBLISHED_ROOT,
+    is_publishable_lesson,
+    validate_lesson,
+)
 
 ROOT = Path(__file__).parent
 SOURCES_PATH = ROOT / "sources.json"
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
 REPORT_PATH = ROOT / "output" / "coverage_report.json"
 
+LOWER_PRIMARY_REFERENCE_AREAS = [
+    "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
+    "Creative Activities", "CRE", "IRE", "HRE", "Christian Religious Education",
+    "Islamic Religious Education", "Hindu Religious Education", "Indigenous Language",
+    "Indigenous Languages",
+]
+UPPER_PRIMARY_JSS_REFERENCE_AREAS = [
+    "Agriculture", "Arabic", "Creative Arts", "CRE", "English", "French", "German",
+    "HRE", "Indigenous Language", "IRE", "Kiswahili", "Mandarin", "Mathematics",
+    "Science and Technology", "Social Studies",
+]
 
-def main():
-    sources = json.loads(SOURCES_PATH.read_text())
-    approved_by_grade: dict[str, set[str]] = {}
 
-    for f in CORPUS_DIR.glob("*.json"):
-        if f.name == "index.json":
+def _grade_reference(grade: str) -> dict:
+    number = int(grade)
+    if number <= 3:
+        return {
+            "catalogue_group": "lower_primary_grades_1_3",
+            "learning_area_reference": LOWER_PRIMARY_REFERENCE_AREAS,
+            "mapping_confidence": "GROUP_REFERENCE_NOT_GRADE_SPECIFIC",
+        }
+    if number <= 9:
+        return {
+            "catalogue_group": "upper_primary_and_junior_school_grades_4_9",
+            "learning_area_reference": UPPER_PRIMARY_JSS_REFERENCE_AREAS,
+            "mapping_confidence": "MAXIMUM_SET_NOT_GRADE_SPECIFIC",
+        }
+    return {
+        "catalogue_group": "senior_school_catalogue",
+        "learning_area_reference": sorted(set(KNOWN_SENIOR_SCHOOL_SUBJECTS)),
+        "mapping_confidence": "CATALOGUE_CANDIDATES_NOT_GRADE_SPECIFIC",
+    }
+
+
+def _load_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _published_authored_lessons(published_dir: Path) -> dict[str, dict]:
+    manifest_path = published_dir / "manifest.json"
+    if not manifest_path.is_file():
+        return {}
+    manifest = _load_json(manifest_path)
+    published = {}
+    for entry in manifest.get("lessons", []):
+        relative = Path(str(entry.get("path", "")))
+        if relative.is_absolute() or ".." in relative.parts or not relative.parts:
             continue
-        unit = json.loads(f.read_text())
-        if not is_publishable_unit(unit):
-            continue  # requires human approval, source authorization and integrity validation
-        approved_by_grade.setdefault(unit["grade"], set()).add(unit["learning_area"])
+        lesson_path = published_dir / relative
+        if not lesson_path.is_file():
+            continue
+        try:
+            lesson = _load_json(lesson_path)
+        except (OSError, json.JSONDecodeError):
+            continue
+        if (
+            is_publishable_lesson(lesson)
+            and lesson.get("lesson_id") == entry.get("lesson_id")
+            and lesson.get("grade") == entry.get("grade")
+            and lesson.get("learning_area") == entry.get("learning_area")
+            and lesson.get("content_hash") == entry.get("content_hash")
+        ):
+            published[lesson["lesson_id"]] = lesson
+    return published
 
-    report = {"grades": {}}
-    total_approved = 0
-    for grade, cfg in sources["grades"].items():
-        approved_subjects = sorted(approved_by_grade.get(grade, set()))
-        total_approved += len(approved_subjects)
-        report["grades"][grade] = {
-            "listing_url": cfg["listing_url"],
-            "page_layout": cfg.get("page_layout", "grades_4_9_standard"),
-            "approved_subjects": approved_subjects,
-            "approved_count": len(approved_subjects),
-            "status": "NOT STARTED" if not approved_subjects else "PARTIAL — run sync.py and approve remaining units",
+
+def _authored_inventory(lesson_root: Path, published_dir: Path) -> dict:
+    counts = defaultdict(lambda: {
+        "authored_files": 0,
+        "structurally_valid": 0,
+        "pending_review": 0,
+        "approved_in_staging": 0,
+        "published": 0,
+        "invalid": 0,
+    })
+    seen_ids = set()
+    if lesson_root.exists():
+        for path in sorted(lesson_root.rglob("*.json")):
+            try:
+                lesson = _load_json(path)
+                grade = str(lesson.get("grade", ""))
+                area = str(lesson.get("learning_area", ""))
+                if grade not in {str(n) for n in range(1, 13)} or not area:
+                    continue
+                item = counts[(grade, area)]
+                item["authored_files"] += 1
+                errors = validate_lesson(lesson)
+                if errors:
+                    item["invalid"] += 1
+                    continue
+                item["structurally_valid"] += 1
+                state = lesson.get("review_status", {}).get("state")
+                if state == "PENDING_REVIEW":
+                    item["pending_review"] += 1
+                if state == "APPROVED" and is_publishable_lesson(lesson):
+                    item["approved_in_staging"] += 1
+                seen_ids.add(lesson.get("lesson_id"))
+            except (OSError, json.JSONDecodeError, TypeError, AttributeError):
+                continue
+
+    published = _published_authored_lessons(published_dir)
+    for lesson_id, lesson in published.items():
+        key = (str(lesson["grade"]), str(lesson["learning_area"]))
+        counts[key]["published"] += 1
+        if lesson_id not in seen_ids:
+            counts[key]["approved_in_staging"] += 0
+
+    return {
+        grade: {
+            area: dict(values)
+            for (item_grade, area), values in sorted(counts.items())
+            if item_grade == grade
+        }
+        for grade in (str(n) for n in range(1, 13))
+    }
+
+
+def _curriculum_unit_inventory(corpus_dir: Path) -> dict:
+    counts = defaultdict(lambda: {
+        "corpus_files": 0,
+        "rights_and_review_approved_units": 0,
+        "excluded_units": 0,
+    })
+    if not corpus_dir.exists():
+        return {}
+    for path in sorted(corpus_dir.glob("*.json")):
+        if path.name in {"index.json", "manifest.json"}:
+            continue
+        try:
+            unit = _load_json(path)
+            grade = str(unit.get("grade", ""))
+            area = str(unit.get("learning_area", ""))
+            if grade not in {str(n) for n in range(1, 13)} or not area:
+                continue
+            item = counts[(grade, area)]
+            item["corpus_files"] += 1
+            if is_publishable_unit(unit):
+                item["rights_and_review_approved_units"] += 1
+            else:
+                item["excluded_units"] += 1
+        except (OSError, json.JSONDecodeError, TypeError, AttributeError):
+            continue
+    return {
+        grade: {
+            area: dict(values)
+            for (item_grade, area), values in sorted(counts.items())
+            if item_grade == grade
+        }
+        for grade in (str(n) for n in range(1, 13))
+    }
+
+
+def build_coverage_report(
+    sources: dict,
+    lesson_root: Path = LESSON_ROOT,
+    published_dir: Path = PUBLISHED_ROOT,
+    corpus_dir: Path = CORPUS_DIR,
+) -> dict:
+    authored = _authored_inventory(lesson_root, published_dir)
+    curriculum_units = _curriculum_unit_inventory(corpus_dir)
+    grades = {}
+
+    for grade in (str(n) for n in range(1, 13)):
+        reference = _grade_reference(grade)
+        source = sources.get("grades", {}).get(grade, {})
+        authored_areas = authored.get(grade, {})
+        curriculum_areas = curriculum_units.get(grade, {})
+        area_names = sorted(set(authored_areas) | set(curriculum_areas))
+        content_by_area = {}
+        for area in area_names:
+            lesson_counts = authored_areas.get(area, {
+                "authored_files": 0, "structurally_valid": 0, "pending_review": 0,
+                "approved_in_staging": 0, "published": 0, "invalid": 0,
+            })
+            unit_counts = curriculum_areas.get(area, {
+                "corpus_files": 0, "rights_and_review_approved_units": 0,
+                "excluded_units": 0,
+            })
+            content_by_area[area] = {
+                "authored_lessons": lesson_counts,
+                "curriculum_units": unit_counts,
+                "learner_content_available": (
+                    lesson_counts["published"] > 0
+                    or unit_counts["rights_and_review_approved_units"] > 0
+                ),
+            }
+
+        grades[grade] = {
+            "source_catalogue": {
+                "listing_url": source.get("listing_url"),
+                "access_mode": source.get("access_mode", "not_recorded"),
+                "redistribution_status": source.get("redistribution_status", "not_recorded"),
+            },
+            **reference,
+            "grade_specific_learning_area_mapping_confirmed": False,
+            "content_by_learning_area": content_by_area,
+            "totals": {
+                "authored_lesson_files": sum(v["authored_lessons"]["authored_files"] for v in content_by_area.values()),
+                "pending_review_lessons": sum(v["authored_lessons"]["pending_review"] for v in content_by_area.values()),
+                "published_authored_lessons": sum(v["authored_lessons"]["published"] for v in content_by_area.values()),
+                "rights_and_review_approved_curriculum_units": sum(v["curriculum_units"]["rights_and_review_approved_units"] for v in content_by_area.values()),
+                "excluded_curriculum_units": sum(v["curriculum_units"]["excluded_units"] for v in content_by_area.values()),
+            },
         }
 
-    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    REPORT_PATH.write_text(json.dumps(report, indent=2, ensure_ascii=False))
+    return {
+        "schema_version": 2,
+        "report_scope": "internal_content_coverage_inventory",
+        "policy": {
+            "catalogue_references_are_not_grade_specific_subject_mappings": True,
+            "pending_or_unreviewed_lessons_are_not_learner_content": True,
+            "curriculum_units_require_verified_redistribution_rights_and_independent_review": True,
+            "no_missing_content_is_filled_with_placeholders": True,
+        },
+        "grades": grades,
+    }
 
-    print("=" * 70)
-    print("TUSOME CBE — CURRICULUM COVERAGE REPORT")
-    print("=" * 70)
-    for grade, data in report["grades"].items():
-        print(f"Grade {grade:>3}  [{data['status']}]")
-        if data["approved_subjects"]:
-            print(f"           approved: {', '.join(data['approved_subjects'])}")
-    print("-" * 70)
-    print(f"Total approved subject-units across all grades: {total_approved}")
-    print(f"Full report written to {REPORT_PATH}")
-    print()
-    print("This number should be near-zero until sync.py has been run against real")
-    print("network access and a curriculum reviewer has approved real content — a low")
-    print("count here is expected and correct at this stage, not a bug.")
+
+def main():
+    sources = _load_json(SOURCES_PATH)
+    report = build_coverage_report(sources)
+    REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    REPORT_PATH.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+
+    print("TUSOME CBE — GRADE 1–12 CONTENT COVERAGE")
+    print("=" * 72)
+    for grade, item in report["grades"].items():
+        totals = item["totals"]
+        print(
+            f"Grade {grade:>2}: published lessons={totals['published_authored_lessons']}, "
+            f"pending review={totals['pending_review_lessons']}, "
+            f"rights-cleared curriculum units={totals['rights_and_review_approved_curriculum_units']}, "
+            f"excluded legacy/unverified units={totals['excluded_curriculum_units']}"
+        )
+        print(f"          learning-area mapping: {item['mapping_confidence']}")
+    print("-" * 72)
+    print(f"Report: {REPORT_PATH}")
 
 
 if __name__ == "__main__":
