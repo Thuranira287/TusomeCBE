@@ -79,6 +79,15 @@ jobs:
         run: python curriculum-pipeline/validate_authored_lessons.py --build-index
       - name: Build approved curriculum index
         run: python curriculum-pipeline/ingest.py build-index
+      - name: Generate Grade 1-12 content coverage report
+        run: python curriculum-pipeline/coverage.py
+      - name: Upload Grade 1-12 coverage report
+        uses: actions/upload-artifact@v4
+        with:
+          name: tusome-grade-coverage-report
+          path: curriculum-pipeline/output/coverage_report.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Upload approved original lesson package
         uses: actions/upload-artifact@v4
         with:
