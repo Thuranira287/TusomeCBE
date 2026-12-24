@@ -14,6 +14,10 @@ on:
       - "curriculum-pipeline/approved_sources.json"
       - "curriculum-pipeline/ingest.py"
       - "curriculum-pipeline/schema.json"
+      - "curriculum-pipeline/authored-lessons/**"
+      - "curriculum-pipeline/authored_lesson_schema.json"
+      - "curriculum-pipeline/validate_authored_lessons.py"
+      - "curriculum-pipeline/requirements.txt"
   workflow_dispatch: {}
 
 permissions:
@@ -34,12 +38,18 @@ jobs:
       - name: Rebuild the retrieval index
         working-directory: curriculum-pipeline
         run: |
-          pip install jsonschema requests
-          python3 ingest.py build-index
+          pip install -r curriculum-pipeline/requirements.txt
+          python3 curriculum-pipeline/validate_authored_lessons.py --build-index
+          python3 curriculum-pipeline/ingest.py build-index
 
       - name: Validate grade/subject mapping (blocks publish on failure)
         working-directory: curriculum-pipeline
         run: python3 validate_grade_subject_mapping.py
+
+      - name: Assemble approved original Tusome lessons
+        run: |
+          mkdir -p _site/authored-lessons
+          cp -R curriculum-corpus/authored-lessons/. _site/authored-lessons/
 
       - name: Stamp a content version
         id: version
