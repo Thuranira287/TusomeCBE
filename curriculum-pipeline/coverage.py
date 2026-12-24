@@ -245,7 +245,7 @@ def main():
     sources = _load_json(SOURCES_PATH)
     report = build_coverage_report(sources)
     REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    REPORT_PATH.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    REPORT_PATH.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     print("TUSOME CBE — GRADE 1–12 CONTENT COVERAGE")
     print("=" * 72)
