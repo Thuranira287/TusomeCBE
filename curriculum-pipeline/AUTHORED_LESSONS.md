@@ -35,3 +35,21 @@ CI uploads this directory as the `tusome-approved-authored-lessons` artifact. It
 ## Learner delivery
 
 The app synchronises this package only after the authenticated curriculum endpoint confirms learner access. A denied entitlement clears the authored lesson cache; temporary network failure preserves previously downloaded content for offline study. The reader displays only approved lessons matching the learner's grade, learning area, and selected language.
+
+## Grade 1–12 coverage inventory
+
+Generate the internal coverage report with:
+
+```bash
+python curriculum-pipeline/coverage.py
+```
+
+The report is written to `curriculum-pipeline/output/coverage_report.json`. CI also uploads it as the `tusome-grade-coverage-report` artifact.
+
+The report keeps three evidence levels separate:
+
+- Catalogue learning-area references are candidates only. Lower Primary and Grades 4–9 reference lists are group-level lists, while Senior School entries are catalogue candidates. None is represented as a confirmed grade-specific offering or pathway eligibility rule.
+- Original Tusome lessons are counted separately by structural validity, review state, and verified publication manifest membership.
+- Curriculum units count as learner-available only when `is_publishable_unit` confirms source-specific redistribution authorization, independent review, provenance, and content integrity. Legacy or unverified corpus files are reported as excluded.
+
+A missing subject/grade content entry is a coverage gap, not a placeholder to be filled with generated or assumed curriculum. The report does not infer official learning outcomes, grade-specific subject availability, or Senior School pathway rules.
