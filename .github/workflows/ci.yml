@@ -81,6 +81,26 @@ jobs:
         run: python curriculum-pipeline/ingest.py build-index
       - name: Generate Grade 1-12 content coverage report
         run: python curriculum-pipeline/coverage.py
+      - name: Verify static authored lesson deployment package
+        run: |
+          mkdir -p _site/authored-lessons
+          cp -R curriculum-corpus/authored-lessons/. _site/authored-lessons/
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path("_site/authored-lessons")
+          manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+          assert manifest.get("schema_version") == 1
+          assert isinstance(manifest.get("lessons"), list)
+          assert manifest.get("content_version") == hashlib.sha256(
+              json.dumps(manifest["lessons"], sort_keys=True, separators=(",", ":")).encode("utf-8")
+          ).hexdigest()
+          for entry in manifest["lessons"]:
+              path = Path(entry["path"])
+              assert not path.is_absolute() and ".." not in path.parts
+              assert (root / path).is_file()
+          print(f"Validated {len(manifest['lessons'])} approved lesson deployment entries.")
+          PY
       - name: Upload Grade 1-12 coverage report
         uses: actions/upload-artifact@v4
         with:
