@@ -29,4 +29,4 @@ fun backendBaseUrlFromInfoPlist(): String =
 
 fun contentBaseUrlFromInfoPlist(): String =
     NSBundle.mainBundle.objectForInfoDictionaryKey("TUSOME_CONTENT_URL") as? String
-        ?: "https://REPLACE-WITH-YOUR-ORG.github.io/tusome-cbe"
+        ?: ""
