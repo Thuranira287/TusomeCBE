@@ -98,6 +98,14 @@ class ContentSyncService(
                 return
             }
 
+            if (contentBaseUrl.isBlank()) {
+                _status.value = ContentSyncStatus.Failed(
+                    message = "Static curriculum content distribution is not configured.",
+                    cachedCount = curriculumDao.countAll()
+                )
+                return
+            }
+
             val manifest: ContentManifest = client.get("$contentBaseUrl/manifest.json").body()
             val activeUnitIds = manifest.units.map { it.unitId }.toSet()
             curriculumDao.getAll()
