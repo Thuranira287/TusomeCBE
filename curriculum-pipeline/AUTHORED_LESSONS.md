@@ -30,7 +30,9 @@ python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
 
 The publisher writes `curriculum-corpus/authored-lessons/manifest.json` and copies only independently approved, hash-valid lessons into that directory. Pending, rejected, revoked, malformed, third-party, or hash-mismatched content is excluded.
 
-CI uploads this directory as the `tusome-approved-authored-lessons` artifact. It must be deployed to the configured application content distribution origin under `/authored-lessons/` before clients can download it. The app does not expose links to third-party websites.
+The CI workflow uploads this directory as the `tusome-approved-authored-lessons` artifact. The Pages publishing workflow rebuilds the approved package from the reviewed staging source and deploys it under `/authored-lessons/` alongside the approved curriculum package. It is triggered on the main branch when authored lesson sources or the publication validator change. The app does not expose links to third-party websites.
+
+The static content origin must be configured at application build/launch time. Android uses the Gradle `CONTENT_BASE_URL` property or `content.base.url` in `local.properties`; desktop uses `TUSOME_CONTENT_URL` or `-Dtusome.content.url`; iOS reads `TUSOME_CONTENT_URL` from Info.plist. The repository intentionally has no fabricated default origin: an empty value disables static content requests and reports that distribution is not configured. Set this value to the deployed GitHub Pages site root before distributing a client build.
 
 ## Learner delivery
 
