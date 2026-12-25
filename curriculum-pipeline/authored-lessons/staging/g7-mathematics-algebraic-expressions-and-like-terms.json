@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "Like terms contain the same variable raised to the same power. Add or subtract their coefficients. In 5x + 2x, both terms are like terms, so the expression becomes 7x. Unlike terms such as 3x and 4 cannot be combined.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "Simplify 4a + 2a + 3.",
+      "expected_answer": "6a + 3.",
+      "explanation": "4a and 2a are like terms; the constant 3 stays separate.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Simplify 3x + 4x − 2, 5m + 2 − m + 6 and 8p − 3p + p. Substitute a value to check one result.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Simplify 3x + 5x − 2.",
+      "expected_answer": "8x − 2.",
+      "explanation": "Add the coefficients 3 and 5; do not combine x with the constant.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "Write an expression for five more than twice n.",
+      "expected_answer": "2n + 5.",
+      "explanation": "Twice n is 2n; five more means add 5.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-assessment-1",
-      "prompt": "Explain the central idea in \"Algebraic expressions and like terms\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "Simplify 4a + 2a + 3.",
+      "expected_answer": "6a + 3.",
       "mark_allocation": 4
     },
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "Write an expression for five more than twice n.",
+      "expected_answer": "2n + 5.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "2dbba9124f8e594d330de239326ac7000084c581afaf66690c3a149c67b7f96a",
+  "content_hash": "b02f83bb76b1541f26cf5bdb43674689b17b6c1634b46604d3d9431564cc9c44",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
