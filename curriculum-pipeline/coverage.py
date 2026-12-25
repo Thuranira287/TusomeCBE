@@ -190,7 +190,8 @@ def build_coverage_report(
         source = sources.get("grades", {}).get(grade, {})
         authored_areas = authored.get(grade, {})
         curriculum_areas = curriculum_units.get(grade, {})
-        area_names = sorted(set(authored_areas) | set(curriculum_areas))
+        reference_areas = set(reference["learning_area_reference"])
+        area_names = sorted(reference_areas | set(authored_areas) | set(curriculum_areas))
         content_by_area = {}
         for area in area_names:
             lesson_counts = authored_areas.get(area, {
@@ -202,6 +203,8 @@ def build_coverage_report(
                 "excluded_units": 0,
             })
             content_by_area[area] = {
+                "catalogue_reference_only": area in reference_areas,
+                "mapping_confidence": reference["mapping_confidence"],
                 "authored_lessons": lesson_counts,
                 "curriculum_units": unit_counts,
                 "learner_content_available": (
