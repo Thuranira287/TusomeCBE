@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "Fractions are equivalent when they represent the same part of equal-sized wholes. Multiplying or dividing numerator and denominator by the same non-zero number preserves the value. The numerator counts selected parts; the denominator counts equal parts in the whole.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "Simplify 6/8 and state the common factor.",
+      "expected_answer": "3/4; divide numerator and denominator by 2.",
+      "explanation": "Dividing both parts by the same non-zero factor preserves the value.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Simplify 9/12, 10/15 and 12/16. State the common factor and draw one pair of equivalent fractions.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Write a fraction equivalent to 2/3 with denominator 6.",
+      "expected_answer": "4/6.",
+      "explanation": "Multiply numerator and denominator by 2.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "Simplify 9/12.",
+      "expected_answer": "3/4.",
+      "explanation": "Divide both numerator and denominator by 3.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-assessment-1",
-      "prompt": "Explain the central idea in \"Equivalent fractions and simplest form\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "Simplify 6/8 and state the common factor.",
+      "expected_answer": "3/4; divide numerator and denominator by 2.",
       "mark_allocation": 4
     },
     {
       "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "Simplify 9/12.",
+      "expected_answer": "3/4.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "3b50b08c86ddafc1dc9be269c8dd4fc3db97aeea2417a322696db267cb0cce2e",
+  "content_hash": "b3372225ee2d21ad0f2eff93db960bab57aaa37b600cff1b3dc0e26a7f8f2443",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
