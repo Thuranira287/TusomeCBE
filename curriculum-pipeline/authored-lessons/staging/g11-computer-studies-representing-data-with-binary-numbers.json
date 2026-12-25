@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "Binary is a base-two system using 0 and 1. From right to left, place values are 1, 2, 4, 8, 16 and so on. Each position is twice the value of the position to its right. Add the place values where the digit is 1.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "Convert binary 1011 to decimal.",
+      "expected_answer": "11.",
+      "explanation": "8 + 0 + 2 + 1 = 11.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Convert decimal 9 and 6 to binary. Convert binary 1001 and 1100 to decimal. Show the place-value expansion.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Convert decimal 13 to binary.",
+      "expected_answer": "1101.",
+      "explanation": "13 = 8 + 4 + 1, so the 8, 4 and 1 positions contain 1.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "Convert binary 1001 to decimal.",
+      "expected_answer": "9.",
+      "explanation": "8 + 0 + 0 + 1 = 9.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-computer-studies-representing-data-with-binary-numbers-assessment-1",
-      "prompt": "Explain the central idea in \"Representing data with binary numbers\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "Convert binary 1011 to decimal.",
+      "expected_answer": "11.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-computer-studies-representing-data-with-binary-numbers-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "Convert binary 1001 to decimal.",
+      "expected_answer": "9.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "18c9a98ff2e840ee9c0417cf38ac59ee714c676a458e0c1c3defb2bb3f58e1a4",
+  "content_hash": "5fcd3a97f77b9bbf85e4c0d3aa252eb4a12475fa2ca36a4884fa6dc442b2055c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
