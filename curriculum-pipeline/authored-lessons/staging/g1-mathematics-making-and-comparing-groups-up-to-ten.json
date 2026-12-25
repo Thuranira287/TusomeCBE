@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g1-mathematics-making-and-comparing-groups-up-to-ten",
+  "grade": "1",
+  "learning_area": "Mathematical Activities",
+  "topic": "Making and comparing groups up to ten",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 30,
+  "learning_intentions": [
+    "Count each object once; compare groups using more, fewer or equal."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in making and comparing groups up to ten.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "group",
+      "meaning": "A collection of objects considered together."
+    },
+    {
+      "term": "compare",
+      "meaning": "To describe how two groups are alike or different."
+    },
+    {
+      "term": "equal",
+      "meaning": "Having the same number or value."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to making and comparing groups up to ten. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Pair objects one-to-one to compare two groups. If objects remain unmatched in one group, that group has more. Count each object once to avoid missing or double-counting. The last number word gives the total."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "Make groups of four and six counters. Pair one counter from each group. Four pairs are made and two counters remain in the second group, so six is more than four."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Compare groups of three, five and five safe objects. Count each group, then explain why the two groups of five are equal."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Make two groups of up to ten objects. Count, compare, rearrange and count again. Explain how you know the comparison is correct."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in making and comparing groups up to ten. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-1",
+      "prompt": "State the main rule or idea taught in this lesson.",
+      "expected_answer": "Pair objects one-to-one to compare two groups. If objects remain unmatched in one group, that group has more. Count each object once to avoid missing or double-counting. The last number word gives the total.",
+      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-2",
+      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
+      "expected_answer": "Make two groups of up to ten objects. Count, compare, rearrange and count again. Explain how you know the comparison is correct.",
+      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-3",
+      "prompt": "Give one common error that could occur and explain how to avoid it.",
+      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
+      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "difficulty": "PROFICIENT"
+    },
+    {
+      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-4",
+      "prompt": "Create a new example and explain why your method works.",
+      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
+      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
+      "difficulty": "EXTENSION"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-assessment-1",
+      "prompt": "Explain the central idea in \"Making and comparing groups up to ten\" and demonstrate it using a worked example.",
+      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-assessment-2",
+      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
+      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "1765f360e2e4dafaf665960af9fc02ae1a7e1d5d169b4df505ed2b77f69eef96",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
