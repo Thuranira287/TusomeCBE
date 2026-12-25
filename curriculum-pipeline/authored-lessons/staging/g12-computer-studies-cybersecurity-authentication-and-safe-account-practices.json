@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices",
+  "grade": "12",
+  "learning_area": "Computer Studies",
+  "topic": "Cybersecurity: authentication and safe account practices",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Distinguish authentication from authorisation and choose safe responses to account threats."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in cybersecurity: authentication and safe account practices.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "authentication",
+      "meaning": "Checking that a person or system is who it claims to be."
+    },
+    {
+      "term": "authorisation",
+      "meaning": "Determining what an authenticated account may access or do."
+    },
+    {
+      "term": "phishing",
+      "meaning": "A deceptive attempt to obtain information by pretending to be trustworthy."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to cybersecurity: authentication and safe account practices. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Authentication verifies identity. Authorisation determines what an authenticated account may access or do. Multi-factor authentication uses more than one type of proof. Use unique passwords, protect one-time codes and verify unexpected requests through a trusted channel."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "A message threatens to close an account unless you enter your password on an unfamiliar page. Do not follow the link or share secrets. Open the service using its known official app or address, check alerts there and report the message through the official process."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "A learner signs in successfully but cannot open an administrator page. Authentication succeeded; authorisation correctly prevents access to a function the learner is not permitted to use."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "List five actions that protect an online account. Explain why a one-time code must not be shared with someone who contacts you unexpectedly."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in cybersecurity: authentication and safe account practices. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-1",
+      "prompt": "State the main rule or idea taught in this lesson.",
+      "expected_answer": "Authentication verifies identity. Authorisation determines what an authenticated account may access or do. Multi-factor authentication uses more than one type of proof. Use unique passwords, protect one-time codes and verify unexpected requests through a trusted channel.",
+      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-2",
+      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
+      "expected_answer": "List five actions that protect an online account. Explain why a one-time code must not be shared with someone who contacts you unexpectedly.",
+      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-3",
+      "prompt": "Give one common error that could occur and explain how to avoid it.",
+      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
+      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "difficulty": "PROFICIENT"
+    },
+    {
+      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-4",
+      "prompt": "Create a new example and explain why your method works.",
+      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
+      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
+      "difficulty": "EXTENSION"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-assessment-1",
+      "prompt": "Explain the central idea in \"Cybersecurity: authentication and safe account practices\" and demonstrate it using a worked example.",
+      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-assessment-2",
+      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
+      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "079e1898d323c941435d886f6233b751877228d80af350cf046f7eff8fa12267",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
