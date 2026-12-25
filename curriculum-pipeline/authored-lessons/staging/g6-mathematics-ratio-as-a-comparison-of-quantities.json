@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "A ratio compares quantities in a stated order. To make an equivalent ratio, multiply or divide both parts by the same non-zero factor. Changing only one part changes the comparison. Include units where needed.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "There are 4 red counters and 6 blue counters. Give red:blue in simplest form.",
+      "expected_answer": "4:6 = 2:3.",
+      "explanation": "Divide both parts by 2.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "A group has 4 pencil users and 6 pen users. Write and simplify the ratio of pencil users to pen users. Reverse the order and explain why it changes.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Write two ratios equivalent to 3:4.",
+      "expected_answer": "6:8 and 9:12.",
+      "explanation": "Multiply both parts by 2 and 3.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "A ratio of cats to dogs is 5:2. What is the ratio of dogs to cats?",
+      "expected_answer": "2:5.",
+      "explanation": "Reversing the order reverses the comparison.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-assessment-1",
-      "prompt": "Explain the central idea in \"Ratio as a comparison of quantities\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "There are 4 red counters and 6 blue counters. Give red:blue in simplest form.",
+      "expected_answer": "4:6 = 2:3.",
       "mark_allocation": 4
     },
     {
       "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "A ratio of cats to dogs is 5:2. What is the ratio of dogs to cats?",
+      "expected_answer": "2:5.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "29278e648bb0c6844aa2da6652dd9742479463461ade011c7a8fd24a91a30c18",
+  "content_hash": "7cc4dc7bdab26b476440e7d32527bb106eaebde3c8f711b967279713903825c4",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
