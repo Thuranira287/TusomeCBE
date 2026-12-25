@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "The first digit after the decimal point represents tenths; the second represents hundredths. In 0.37, 3 means three tenths and 7 means seven hundredths. A zero placeholder matters: 0.07 is seven hundredths.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "Which is greater: 0.4 or 0.35? Explain using hundredths.",
+      "expected_answer": "0.4 is greater because 0.40 is 40 hundredths and 0.35 is 35 hundredths.",
+      "explanation": "Writing equal decimal places makes the place-value comparison clear.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Write 0.8, 0.08, 0.80 and 0.18 in words. Order them and explain why 0.8 and 0.80 have equal value.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Order 0.6, 0.56 and 0.65 from smallest to largest.",
+      "expected_answer": "0.56, 0.60, 0.65.",
+      "explanation": "Compare 56, 60 and 65 hundredths.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "Which is greater, 0.07 or 0.7?",
+      "expected_answer": "0.7 is greater; it is 7 tenths while 0.07 is 7 hundredths.",
+      "explanation": "One tenth is ten times one hundredth.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g5-mathematics-decimals-tenths-and-hundredths-assessment-1",
-      "prompt": "Explain the central idea in \"Decimals: tenths and hundredths\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "Which is greater: 0.4 or 0.35? Explain using hundredths.",
+      "expected_answer": "0.4 is greater because 0.40 is 40 hundredths and 0.35 is 35 hundredths.",
       "mark_allocation": 4
     },
     {
       "question_id": "g5-mathematics-decimals-tenths-and-hundredths-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "Which is greater, 0.07 or 0.7?",
+      "expected_answer": "0.7 is greater; it is 7 tenths while 0.07 is 7 hundredths.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "cfffd8af84ef83be90ba20448a25209cb3a044826a75aa2cba33777dd3748813",
+  "content_hash": "cfb9b922898338956c395e40476adeadcdd26e33856a85ed0e700e55ef9d8fe3",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
