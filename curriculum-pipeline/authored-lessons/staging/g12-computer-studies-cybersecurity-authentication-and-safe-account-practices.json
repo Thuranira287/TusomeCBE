@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "Authentication verifies identity. Authorisation determines what an authenticated account may access or do. Multi-factor authentication uses more than one type of proof. Use unique passwords, protect one-time codes and verify unexpected requests through a trusted channel.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
+      "expected_answer": "Authorisation.",
+      "explanation": "Authentication verified identity; authorisation controls permitted actions.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "List five actions that protect an online account. Explain why a one-time code must not be shared with someone who contacts you unexpectedly.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "A message asks for a one-time login code and threatens immediate account closure. What should you do?",
+      "expected_answer": "Do not share the code or follow the link; verify through the official app or address and report the message.",
+      "explanation": "Unexpected urgency and requests for credentials are phishing warning signs.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "Name two different factor types that can be used in multi-factor authentication.",
+      "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
+      "explanation": "Two factors from different categories provide layered identity verification.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-assessment-1",
-      "prompt": "Explain the central idea in \"Cybersecurity: authentication and safe account practices\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
+      "expected_answer": "Authorisation.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "Name two different factor types that can be used in multi-factor authentication.",
+      "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "079e1898d323c941435d886f6233b751877228d80af350cf046f7eff8fa12267",
+  "content_hash": "66c989b15eaea2eae87cc8579624348c8842f6d463985e2e40ed902f2f9508eb",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
