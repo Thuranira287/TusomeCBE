@@ -62,21 +62,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-1",
+      "question_id": "g12-cyber-p1",
       "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
       "expected_answer": "Authorisation.",
       "explanation": "Authentication verified identity; authorisation controls permitted actions.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-2",
+      "question_id": "g12-cyber-p2",
       "prompt": "A message asks for a one-time login code and threatens immediate account closure. What should you do?",
       "expected_answer": "Do not share the code or follow the link; verify through the official app or address and report the message.",
       "explanation": "Unexpected urgency and requests for credentials are phishing warning signs.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-practice-3",
+      "question_id": "g12-cyber-p3",
       "prompt": "Name two different factor types that can be used in multi-factor authentication.",
       "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
       "explanation": "Two factors from different categories provide layered identity verification.",
@@ -85,13 +85,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-assessment-1",
+      "question_id": "g12-cyber-a1",
       "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
       "expected_answer": "Authorisation.",
       "mark_allocation": 4
     },
     {
-      "question_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices-assessment-2",
+      "question_id": "g12-cyber-a2",
       "prompt": "Name two different factor types that can be used in multi-factor authentication.",
       "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
       "mark_allocation": 4
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "66c989b15eaea2eae87cc8579624348c8842f6d463985e2e40ed902f2f9508eb",
+  "content_hash": "7d8bc9efdb6fd739e72d5552d99bf00264f96456794a8c91a847bd89ba099f33",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
