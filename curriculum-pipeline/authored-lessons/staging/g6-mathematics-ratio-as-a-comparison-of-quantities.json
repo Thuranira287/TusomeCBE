@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-mathematics-ratio-as-a-comparison-of-quantities",
+  "grade": "6",
+  "learning_area": "Mathematics",
+  "topic": "Ratio as a comparison of quantities",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Write ratios in a stated order and generate equivalent ratios by scaling both parts."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in ratio as a comparison of quantities.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "concept",
+      "meaning": "The main idea being studied."
+    },
+    {
+      "term": "method",
+      "meaning": "An ordered way of solving a problem."
+    },
+    {
+      "term": "verify",
+      "meaning": "To check that a result or statement is correct."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to ratio as a comparison of quantities. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "A ratio compares quantities in a stated order. To make an equivalent ratio, multiply or divide both parts by the same non-zero factor. Changing only one part changes the comparison. Include units where needed."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "A mixture uses 2 cups of one ingredient for every 5 cups of another. Doubling both gives 4:10. These are equivalent because both parts were multiplied by 2."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Start with 3:4. Multiply both parts by 2, 3 and 4 to obtain 6:8, 9:12 and 12:16. Divide 12:16 by 4 to return to 3:4."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "A group has 4 pencil users and 6 pen users. Write and simplify the ratio of pencil users to pen users. Reverse the order and explain why it changes."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in ratio as a comparison of quantities. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-1",
+      "prompt": "There are 4 red counters and 6 blue counters. Give red:blue in simplest form.",
+      "expected_answer": "4:6 = 2:3.",
+      "explanation": "Divide both parts by 2.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-2",
+      "prompt": "Write two ratios equivalent to 3:4.",
+      "expected_answer": "6:8 and 9:12.",
+      "explanation": "Multiply both parts by 2 and 3.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-practice-3",
+      "prompt": "A ratio of cats to dogs is 5:2. What is the ratio of dogs to cats?",
+      "expected_answer": "2:5.",
+      "explanation": "Reversing the order reverses the comparison.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-assessment-1",
+      "prompt": "There are 4 red counters and 6 blue counters. Give red:blue in simplest form.",
+      "expected_answer": "4:6 = 2:3.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g6-mathematics-ratio-as-a-comparison-of-quantities-assessment-2",
+      "prompt": "A ratio of cats to dogs is 5:2. What is the ratio of dogs to cats?",
+      "expected_answer": "2:5.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "7cc4dc7bdab26b476440e7d32527bb106eaebde3c8f711b967279713903825c4",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

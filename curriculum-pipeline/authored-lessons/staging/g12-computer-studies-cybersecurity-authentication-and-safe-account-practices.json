@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices",
+  "grade": "12",
+  "learning_area": "Computer Studies",
+  "topic": "Cybersecurity: authentication and safe account practices",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Distinguish authentication from authorisation and choose safe responses to account threats."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in cybersecurity: authentication and safe account practices.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "authentication",
+      "meaning": "Checking that a person or system is who it claims to be."
+    },
+    {
+      "term": "authorisation",
+      "meaning": "Determining what an authenticated account may access or do."
+    },
+    {
+      "term": "phishing",
+      "meaning": "A deceptive attempt to obtain information by pretending to be trustworthy."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to cybersecurity: authentication and safe account practices. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Authentication verifies identity. Authorisation determines what an authenticated account may access or do. Multi-factor authentication uses more than one type of proof. Use unique passwords, protect one-time codes and verify unexpected requests through a trusted channel."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "A message threatens to close an account unless you enter your password on an unfamiliar page. Do not follow the link or share secrets. Open the service using its known official app or address, check alerts there and report the message through the official process."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "A learner signs in successfully but cannot open an administrator page. Authentication succeeded; authorisation correctly prevents access to a function the learner is not permitted to use."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "List five actions that protect an online account. Explain why a one-time code must not be shared with someone who contacts you unexpectedly."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in cybersecurity: authentication and safe account practices. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-cyber-p1",
+      "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
+      "expected_answer": "Authorisation.",
+      "explanation": "Authentication verified identity; authorisation controls permitted actions.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-cyber-p2",
+      "prompt": "A message asks for a one-time login code and threatens immediate account closure. What should you do?",
+      "expected_answer": "Do not share the code or follow the link; verify through the official app or address and report the message.",
+      "explanation": "Unexpected urgency and requests for credentials are phishing warning signs.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-cyber-p3",
+      "prompt": "Name two different factor types that can be used in multi-factor authentication.",
+      "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
+      "explanation": "Two factors from different categories provide layered identity verification.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-cyber-a1",
+      "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
+      "expected_answer": "Authorisation.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-cyber-a2",
+      "prompt": "Name two different factor types that can be used in multi-factor authentication.",
+      "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "7d8bc9efdb6fd739e72d5552d99bf00264f96456794a8c91a847bd89ba099f33",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

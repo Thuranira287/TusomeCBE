@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-mathematics-equivalent-fractions-and-simplest-form",
+  "grade": "4",
+  "learning_area": "Mathematics",
+  "topic": "Equivalent fractions and simplest form",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Recognise equivalent fractions and simplify fractions using common factors."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in equivalent fractions and simplest form.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "concept",
+      "meaning": "The main idea being studied."
+    },
+    {
+      "term": "method",
+      "meaning": "An ordered way of solving a problem."
+    },
+    {
+      "term": "verify",
+      "meaning": "To check that a result or statement is correct."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to equivalent fractions and simplest form. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Fractions are equivalent when they represent the same part of equal-sized wholes. Multiplying or dividing numerator and denominator by the same non-zero number preserves the value. The numerator counts selected parts; the denominator counts equal parts in the whole."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "Simplify 6/8 by dividing numerator and denominator by 2: 6 ÷ 2 = 3 and 8 ÷ 2 = 4. Thus 6/8 = 3/4. A drawing should show the same shaded amount."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Show that 2/3 and 4/6 are equivalent by drawing equal-sized wholes. Then simplify 8/12 by dividing both numbers by 4."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Simplify 9/12, 10/15 and 12/16. State the common factor and draw one pair of equivalent fractions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in equivalent fractions and simplest form. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-1",
+      "prompt": "Simplify 6/8 and state the common factor.",
+      "expected_answer": "3/4; divide numerator and denominator by 2.",
+      "explanation": "Dividing both parts by the same non-zero factor preserves the value.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-2",
+      "prompt": "Write a fraction equivalent to 2/3 with denominator 6.",
+      "expected_answer": "4/6.",
+      "explanation": "Multiply numerator and denominator by 2.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-practice-3",
+      "prompt": "Simplify 9/12.",
+      "expected_answer": "3/4.",
+      "explanation": "Divide both numerator and denominator by 3.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-assessment-1",
+      "prompt": "Simplify 6/8 and state the common factor.",
+      "expected_answer": "3/4; divide numerator and denominator by 2.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g4-mathematics-equivalent-fractions-and-simplest-form-assessment-2",
+      "prompt": "Simplify 9/12.",
+      "expected_answer": "3/4.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "b3372225ee2d21ad0f2eff93db960bab57aaa37b600cff1b3dc0e26a7f8f2443",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

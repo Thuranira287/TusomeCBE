@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles",
+  "grade": "9",
+  "learning_area": "Mathematics",
+  "topic": "Pythagoras' theorem in right-angled triangles",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify the hypotenuse and calculate a missing side using Pythagoras' theorem."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in pythagoras' theorem in right-angled triangles.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "concept",
+      "meaning": "The main idea being studied."
+    },
+    {
+      "term": "method",
+      "meaning": "An ordered way of solving a problem."
+    },
+    {
+      "term": "verify",
+      "meaning": "To check that a result or statement is correct."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to pythagoras' theorem in right-angled triangles. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "For a right-angled triangle with shorter sides a and b and hypotenuse c, a² + b² = c². To find c, add the squares and take the square root. To find a shorter side, subtract the known shorter-side square from c² before taking the square root."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "If the shorter sides are 3 cm and 4 cm, c² = 9 + 16 = 25, so c = 5 cm. The hypotenuse is opposite the right angle and is the longest side."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "If the hypotenuse is 13 m and one shorter side is 5 m, the other side squared is 169 − 25 = 144. The missing side is 12 m."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Find the hypotenuse for shorter sides 6 cm and 8 cm. Then find the missing shorter side when the hypotenuse is 10 cm and the other shorter side is 6 cm."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in pythagoras' theorem in right-angled triangles. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-practice-1",
+      "prompt": "A right triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse.",
+      "expected_answer": "10 cm.",
+      "explanation": "c² = 6² + 8² = 36 + 64 = 100, so c = 10.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-practice-2",
+      "prompt": "The hypotenuse is 13 m and one shorter side is 5 m. Find the other side.",
+      "expected_answer": "12 m.",
+      "explanation": "b² = 13² − 5² = 169 − 25 = 144, so b = 12.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-practice-3",
+      "prompt": "A right triangle has hypotenuse 10 cm and one shorter side 6 cm. Find the remaining side.",
+      "expected_answer": "8 cm.",
+      "explanation": "b² = 100 − 36 = 64, so b = 8.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-assessment-1",
+      "prompt": "A right triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse.",
+      "expected_answer": "10 cm.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-assessment-2",
+      "prompt": "A right triangle has hypotenuse 10 cm and one shorter side 6 cm. Find the remaining side.",
+      "expected_answer": "8 cm.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4f2a8170e85a82603a0024f433040a5a75dedfb4e0cd75b4f58e21ed5084f9a5",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

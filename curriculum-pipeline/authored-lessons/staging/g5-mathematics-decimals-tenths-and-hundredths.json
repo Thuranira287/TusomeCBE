@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-mathematics-decimals-tenths-and-hundredths",
+  "grade": "5",
+  "learning_area": "Mathematics",
+  "topic": "Decimals: tenths and hundredths",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Represent tenths and hundredths and compare decimals to two decimal places."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in decimals: tenths and hundredths.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "concept",
+      "meaning": "The main idea being studied."
+    },
+    {
+      "term": "method",
+      "meaning": "An ordered way of solving a problem."
+    },
+    {
+      "term": "verify",
+      "meaning": "To check that a result or statement is correct."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to decimals: tenths and hundredths. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "The first digit after the decimal point represents tenths; the second represents hundredths. In 0.37, 3 means three tenths and 7 means seven hundredths. A zero placeholder matters: 0.07 is seven hundredths."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "Compare 0.4 and 0.35. Write 0.4 as 0.40. Since 40 hundredths is greater than 35 hundredths, 0.40 > 0.35."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Order 0.6, 0.56 and 0.65. Write them as 0.60, 0.56 and 0.65, then order from smallest to largest."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Write 0.8, 0.08, 0.80 and 0.18 in words. Order them and explain why 0.8 and 0.80 have equal value."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in decimals: tenths and hundredths. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-1",
+      "prompt": "Which is greater: 0.4 or 0.35? Explain using hundredths.",
+      "expected_answer": "0.4 is greater because 0.40 is 40 hundredths and 0.35 is 35 hundredths.",
+      "explanation": "Writing equal decimal places makes the place-value comparison clear.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-2",
+      "prompt": "Order 0.6, 0.56 and 0.65 from smallest to largest.",
+      "expected_answer": "0.56, 0.60, 0.65.",
+      "explanation": "Compare 56, 60 and 65 hundredths.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-mathematics-decimals-tenths-and-hundredths-practice-3",
+      "prompt": "Which is greater, 0.07 or 0.7?",
+      "expected_answer": "0.7 is greater; it is 7 tenths while 0.07 is 7 hundredths.",
+      "explanation": "One tenth is ten times one hundredth.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-mathematics-decimals-tenths-and-hundredths-assessment-1",
+      "prompt": "Which is greater: 0.4 or 0.35? Explain using hundredths.",
+      "expected_answer": "0.4 is greater because 0.40 is 40 hundredths and 0.35 is 35 hundredths.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g5-mathematics-decimals-tenths-and-hundredths-assessment-2",
+      "prompt": "Which is greater, 0.07 or 0.7?",
+      "expected_answer": "0.7 is greater; it is 7 tenths while 0.07 is 7 hundredths.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "cfb9b922898338956c395e40476adeadcdd26e33856a85ed0e700e55ef9d8fe3",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

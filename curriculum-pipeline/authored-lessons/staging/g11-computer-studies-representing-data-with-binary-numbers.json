@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-computer-studies-representing-data-with-binary-numbers",
+  "grade": "11",
+  "learning_area": "Computer Studies",
+  "topic": "Representing data with binary numbers",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain binary representation and convert small whole numbers between decimal and binary."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in representing data with binary numbers.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "bit",
+      "meaning": "A binary digit that is either 0 or 1."
+    },
+    {
+      "term": "binary",
+      "meaning": "A base-two number system using 0 and 1."
+    },
+    {
+      "term": "place value",
+      "meaning": "The value assigned to a digit by its position."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to representing data with binary numbers. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Binary is a base-two system using 0 and 1. From right to left, place values are 1, 2, 4, 8, 16 and so on. Each position is twice the value of the position to its right. Add the place values where the digit is 1."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "Binary 1011 means 1×8 + 0×4 + 1×2 + 1×1 = 11 in decimal."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Convert binary 1010: 1×8 + 0×4 + 1×2 + 0×1 = 10. Repeat for 0110 and 1111."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Convert decimal 9 and 6 to binary. Convert binary 1001 and 1100 to decimal. Show the place-value expansion."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in representing data with binary numbers. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-1",
+      "prompt": "Convert binary 1011 to decimal.",
+      "expected_answer": "11.",
+      "explanation": "8 + 0 + 2 + 1 = 11.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-2",
+      "prompt": "Convert decimal 13 to binary.",
+      "expected_answer": "1101.",
+      "explanation": "13 = 8 + 4 + 1, so the 8, 4 and 1 positions contain 1.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-computer-studies-representing-data-with-binary-numbers-practice-3",
+      "prompt": "Convert binary 1001 to decimal.",
+      "expected_answer": "9.",
+      "explanation": "8 + 0 + 0 + 1 = 9.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-computer-studies-representing-data-with-binary-numbers-assessment-1",
+      "prompt": "Convert binary 1011 to decimal.",
+      "expected_answer": "11.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-computer-studies-representing-data-with-binary-numbers-assessment-2",
+      "prompt": "Convert binary 1001 to decimal.",
+      "expected_answer": "9.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "5fcd3a97f77b9bbf85e4c0d3aa252eb4a12475fa2ca36a4884fa6dc442b2055c",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

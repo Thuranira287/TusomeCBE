@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-computer-studies-algorithms-using-sequence-and-selection",
+  "grade": "10",
+  "learning_area": "Computer Studies",
+  "topic": "Algorithms using sequence and selection",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Write precise ordered instructions and express a decision using a condition."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in algorithms using sequence and selection.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "algorithm",
+      "meaning": "A finite, ordered set of unambiguous instructions."
+    },
+    {
+      "term": "sequence",
+      "meaning": "Instructions carried out in a specified order."
+    },
+    {
+      "term": "selection",
+      "meaning": "Choosing a path based on a condition."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to algorithms using sequence and selection. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "An algorithm is a finite set of clear instructions for solving a problem. Sequence sets the order of steps. Selection chooses a path based on a condition that is true or false. Identify inputs, processing and outputs."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "Read a score. If score is at least 50, display “Meets threshold”; otherwise display “Below threshold”. Test 50 and 49. The first follows the true path; the second follows the false path."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Write an algorithm that reads a temperature and displays “Warm” when it is above 25, otherwise “Not above 25”. Test 26, 25 and 18. Exactly 25 follows the false path."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Write steps for adding the prices of three items. Add a selection that labels a total of at least 1,000 as a “Large purchase”. Identify input, processing and output."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in algorithms using sequence and selection. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-1",
+      "prompt": "A programme should display “Pass” when a score is at least 50. What condition should it test?",
+      "expected_answer": "score >= 50.",
+      "explanation": "The phrase “at least” includes 50, so use greater-than-or-equal.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-2",
+      "prompt": "A temperature rule says display “Warm” only when temperature is above 25. What happens at exactly 25?",
+      "expected_answer": "The false branch runs; it is not above 25.",
+      "explanation": "Above 25 excludes the boundary value 25.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-3",
+      "prompt": "List the main stages for calculating the total cost of three items.",
+      "expected_answer": "Read three prices, add them, display the total.",
+      "explanation": "The algorithm identifies inputs, processing and output in a clear sequence.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-1",
+      "prompt": "A programme should display “Pass” when a score is at least 50. What condition should it test?",
+      "expected_answer": "score >= 50.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-2",
+      "prompt": "List the main stages for calculating the total cost of three items.",
+      "expected_answer": "Read three prices, add them, display the total.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "89445d0e2d3ff7c717c0cd02bb526cf13246c575afd121eeb19bcd5dac73b922",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

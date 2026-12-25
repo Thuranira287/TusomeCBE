@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g3-mathematics-addition-and-subtraction-with-regrouping",
+  "grade": "3",
+  "learning_area": "Mathematical Activities",
+  "topic": "Addition and subtraction with regrouping",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Add two-digit numbers and subtract by exchanging one ten for ten ones when needed."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in addition and subtraction with regrouping.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "concept",
+      "meaning": "The main idea being studied."
+    },
+    {
+      "term": "method",
+      "meaning": "An ordered way of solving a problem."
+    },
+    {
+      "term": "verify",
+      "meaning": "To check that a result or statement is correct."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to addition and subtraction with regrouping. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "When adding, combine ones first. Ten or more ones can be exchanged for one ten. When subtracting and there are not enough ones, exchange one ten for ten ones. The total value does not change during an exchange."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "For 28 + 17, combine 8 and 7 ones to make 15 ones. Exchange 10 ones for one ten, leaving 5 ones. Two tens plus one ten plus the exchanged ten make four tens. The answer is 45."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "For 42 − 17, exchange one ten to make 3 tens and 12 ones. Remove 7 ones, leaving 5; remove one ten, leaving 2 tens. The answer is 25."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Solve 36 + 27 and 53 − 28 using drawings or objects. Show each exchange and check using the opposite operation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in addition and subtraction with regrouping. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-1",
+      "prompt": "Calculate 28 + 17. Show the exchange of ten ones.",
+      "expected_answer": "45.",
+      "explanation": "8 + 7 = 15 ones; exchange ten for one ten, leaving 5 ones and 4 tens.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-2",
+      "prompt": "Calculate 42 − 17 using regrouping.",
+      "expected_answer": "25.",
+      "explanation": "Exchange one ten to make 12 ones; 12 − 7 = 5 and 3 tens − 1 ten = 2 tens.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-3",
+      "prompt": "Calculate 36 + 27 and check by subtraction.",
+      "expected_answer": "63; 63 − 27 = 36.",
+      "explanation": "The inverse operation returns the starting number.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-assessment-1",
+      "prompt": "Calculate 28 + 17. Show the exchange of ten ones.",
+      "expected_answer": "45.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-assessment-2",
+      "prompt": "Calculate 36 + 27 and check by subtraction.",
+      "expected_answer": "63; 63 − 27 = 36.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "dec6c89c5a70eab9f300aada53441b5e358c92b914df0d8e0375cd2784e7e582",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

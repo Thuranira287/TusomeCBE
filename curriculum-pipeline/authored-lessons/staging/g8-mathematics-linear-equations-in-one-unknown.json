@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-mathematics-linear-equations-in-one-unknown",
+  "grade": "8",
+  "learning_area": "Mathematics",
+  "topic": "Linear equations in one unknown",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Solve one-step and two-step linear equations using inverse operations and verify solutions."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in linear equations in one unknown.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "concept",
+      "meaning": "The main idea being studied."
+    },
+    {
+      "term": "method",
+      "meaning": "An ordered way of solving a problem."
+    },
+    {
+      "term": "verify",
+      "meaning": "To check that a result or statement is correct."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to linear equations in one unknown. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "An equation remains balanced when the same operation is performed on both sides. Use inverse operations in reverse order. For 2x + 5 = 17, subtract 5 from both sides, then divide by 2."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "2x + 5 = 17. Subtract 5: 2x = 12. Divide by 2: x = 6. Check: 2(6) + 5 = 17, so both sides are equal."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Solve y − 4 = 9 by adding 4 to both sides. Solve 5a = 35 by dividing both sides by 5. Substitute each answer to check."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Solve 3x + 4 = 19, 4m − 6 = 18 and 2p + 7 = 25. Show each operation and verify each solution."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in linear equations in one unknown. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-mathematics-linear-equations-in-one-unknown-practice-1",
+      "prompt": "Solve 3x + 4 = 19.",
+      "expected_answer": "x = 5.",
+      "explanation": "Subtract 4 to get 3x = 15, then divide by 3.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-mathematics-linear-equations-in-one-unknown-practice-2",
+      "prompt": "Solve 4m − 6 = 18.",
+      "expected_answer": "m = 6.",
+      "explanation": "Add 6 to get 4m = 24, then divide by 4.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-mathematics-linear-equations-in-one-unknown-practice-3",
+      "prompt": "Solve 2p + 7 = 25 and check.",
+      "expected_answer": "p = 9; 2(9) + 7 = 25.",
+      "explanation": "Subtract 7 and divide by 2, then substitute into the original equation.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-mathematics-linear-equations-in-one-unknown-assessment-1",
+      "prompt": "Solve 3x + 4 = 19.",
+      "expected_answer": "x = 5.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-mathematics-linear-equations-in-one-unknown-assessment-2",
+      "prompt": "Solve 2p + 7 = 25 and check.",
+      "expected_answer": "p = 9; 2(9) + 7 = 25.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4b813b7dc10f78bdab6e03f50c4f92c735b6ba4ba4ec13fc89f35404759ece97",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

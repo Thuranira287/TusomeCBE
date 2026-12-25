@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g2-mathematics-place-value-in-two-digit-numbers",
+  "grade": "2",
+  "learning_area": "Mathematical Activities",
+  "topic": "Place value in two-digit numbers",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 30,
+  "learning_intentions": [
+    "Represent two-digit numbers using tens and ones; explain the value of each digit."
+  ],
+  "success_criteria": [
+    "I can explain the main idea in place value in two-digit numbers.",
+    "I can complete a new example and explain how I checked my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "digit",
+      "meaning": "A symbol used to write a number."
+    },
+    {
+      "term": "place value",
+      "meaning": "The value a digit has because of its position."
+    },
+    {
+      "term": "tens",
+      "meaning": "Groups of ten ones."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Begin with a familiar, low-risk example connected to place value in two-digit numbers. State what is known, what needs to be found or explained, and why careful reasoning matters. Learners should first predict an answer or describe what they already know. This activates prior knowledge without assuming that every learner has seen the same example."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "The left digit shows tens and the right digit shows ones. In 34, the 3 means three tens (30) and the 4 means four ones. Therefore 34 = 30 + 4. Zero in the ones place means there are no extra ones."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Follow a worked example",
+      "body": "Build 26 with two bundles of ten and six single counters. The bundles show 20 and the singles show 6, so the total is 26."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with support",
+      "body": "Represent 41, 18 and 30 with tens and ones. State each expanded form: 40 + 1, 10 + 8 and 30 + 0."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Try it independently",
+      "body": "Write three two-digit numbers, draw tens and ones for each, and explain the value of each digit."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain and check",
+      "body": "In your own words, explain the key idea in place value in two-digit numbers. Identify one step where an error could occur and describe how you would check it. Compare your reasoning with the worked example, but do not copy the example without understanding why each step is valid."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g2-mathematics-place-value-in-two-digit-numbers-practice-1",
+      "prompt": "In 34, what is the value of the digit 3 and the digit 4?",
+      "expected_answer": "3 represents 30; 4 represents 4.",
+      "explanation": "The 3 is in the tens place and the 4 is in the ones place.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g2-mathematics-place-value-in-two-digit-numbers-practice-2",
+      "prompt": "How many tens and ones are in 50?",
+      "expected_answer": "5 tens and 0 ones.",
+      "explanation": "The zero shows there are no extra ones.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g2-mathematics-place-value-in-two-digit-numbers-practice-3",
+      "prompt": "Write 47 in expanded form.",
+      "expected_answer": "40 + 7.",
+      "explanation": "Four tens are 40 and seven ones are 7.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g2-mathematics-place-value-in-two-digit-numbers-assessment-1",
+      "prompt": "In 34, what is the value of the digit 3 and the digit 4?",
+      "expected_answer": "3 represents 30; 4 represents 4.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g2-mathematics-place-value-in-two-digit-numbers-assessment-2",
+      "prompt": "Write 47 in expanded form.",
+      "expected_answer": "40 + 7.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is an original Tusome supplementary lesson, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Check learner readiness and invite learners to explain their reasoning before revealing expected answers.",
+    "Adapt pace and examples to learner needs; this single lesson does not represent complete subject or grade coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-25T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4d0f5d61e9daa044f7c662539618ca1b05eeec5960fb053b692a393762094455",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
