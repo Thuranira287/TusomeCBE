@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "An algorithm is a finite set of clear instructions for solving a problem. Sequence sets the order of steps. Selection chooses a path based on a condition that is true or false. Identify inputs, processing and outputs.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "A programme should display “Pass” when a score is at least 50. What condition should it test?",
+      "expected_answer": "score >= 50.",
+      "explanation": "The phrase “at least” includes 50, so use greater-than-or-equal.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Write steps for adding the prices of three items. Add a selection that labels a total of at least 1,000 as a “Large purchase”. Identify input, processing and output.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "A temperature rule says display “Warm” only when temperature is above 25. What happens at exactly 25?",
+      "expected_answer": "The false branch runs; it is not above 25.",
+      "explanation": "Above 25 excludes the boundary value 25.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "List the main stages for calculating the total cost of three items.",
+      "expected_answer": "Read three prices, add them, display the total.",
+      "explanation": "The algorithm identifies inputs, processing and output in a clear sequence.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-1",
-      "prompt": "Explain the central idea in \"Algorithms using sequence and selection\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "A programme should display “Pass” when a score is at least 50. What condition should it test?",
+      "expected_answer": "score >= 50.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "List the main stages for calculating the total cost of three items.",
+      "expected_answer": "Read three prices, add them, display the total.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1bc1f419e910ec55ee84ef4cbf76632be270adb7ff8bf50c4c9cd8e4584d90cd",
+  "content_hash": "89445d0e2d3ff7c717c0cd02bb526cf13246c575afd121eeb19bcd5dac73b922",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
