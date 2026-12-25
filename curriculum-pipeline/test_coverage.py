@@ -98,6 +98,16 @@ class CoverageReportTests(unittest.TestCase):
             with patch.object(coverage_report, "is_publishable_lesson", return_value=True):
                 self.assertEqual({}, coverage_report._published_authored_lessons(published))
 
+    def test_catalogue_reference_areas_are_visible_as_missing_content(self):
+        report = coverage_report.build_coverage_report({"grades": {}})
+        grade_one = report["grades"]["1"]["content_by_learning_area"]
+        self.assertIn("Mathematical Activities", grade_one)
+        area = grade_one["Mathematical Activities"]
+        self.assertTrue(area["catalogue_reference_only"])
+        self.assertFalse(area["learner_content_available"])
+        self.assertEqual(0, area["authored_lessons"]["published"])
+        self.assertEqual(0, area["curriculum_units"]["rights_and_review_approved_units"])
+
     def test_grade_mapping_reference_is_explicitly_not_grade_specific(self):
         report = coverage_report.build_coverage_report({"grades": {}})
         self.assertEqual(
