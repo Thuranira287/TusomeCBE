@@ -12,9 +12,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.LearnerContext
+import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.*
 import co.tusome.cbe.ui.theme.TusomeSpacing
 import coil3.compose.AsyncImage
+import org.koin.compose.koinInject
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -22,17 +24,37 @@ fun LearnerHomeScreen(
     ctx: LearnerContext,
     onOpenTutor: () -> Unit,
     onOpenSubject: (subjectName: String) -> Unit,
-    onOpenExam: () -> Unit,
+    onOpenExam: (term: String) -> Unit,
     onOpenCareers: () -> Unit,
     onOpenOfflineDownloads: () -> Unit
 ) {
     val lang = ctx.appLanguage()
     var showAllSubjectsDialog by remember { mutableStateOf(false) }
+    var showExamTermPicker by remember { mutableStateOf(false) }
+    var selectedExamTerm by remember { mutableStateOf("Term 1") }
+    var academicYear by remember { mutableStateOf("2027") }
+    val apiClient: TusomeApiClient = koinInject()
+    var subjects by remember(ctx.learnerProfileId) { mutableStateOf(ctx.enrolledSubjects().distinct()) }
+    var totalPoints by remember(ctx.learnerProfileId) { mutableStateOf<Int?>(null) }
+    var currentStreakDays by remember(ctx.learnerProfileId) { mutableStateOf<Int?>(null) }
+    var gamificationLoadFailed by remember(ctx.learnerProfileId) { mutableStateOf(false) }
 
-    val subjects = if (ctx.enrolledSubjects().isNotEmpty()) {
-        ctx.enrolledSubjects().distinct()
-    } else {
-        listOf("Mathematics", "English", "Kiswahili", "Integrated Science", "Social Studies", "Creative Arts").distinct()
+    LaunchedEffect(ctx.learnerProfileId, ctx.grade) {
+        try {
+            val units = apiClient.listCurriculumUnits(grade = ctx.grade)
+            val curriculumSubjects = units.map { it.learningArea.trim() }.filter { it.isNotEmpty() }.distinct()
+            if (curriculumSubjects.isNotEmpty()) subjects = curriculumSubjects
+        } catch (_: Exception) {
+            if (subjects.isEmpty()) subjects = emptyList()
+        }
+        try {
+            val state = apiClient.getGamificationState(ctx.learnerProfileId)
+            totalPoints = state.totalPoints
+            currentStreakDays = state.currentStreakDays
+            gamificationLoadFailed = false
+        } catch (_: Exception) {
+            gamificationLoadFailed = true
+        }
     }
 
     LazyColumn(
@@ -101,7 +123,7 @@ fun LearnerHomeScreen(
             ) {
                 TusomeMetricTile(
                     label = "Learning Streak",
-                    value = "🔥 5 Days",
+                    value = currentStreakDays?.let { "🔥 $it Days" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
                     icon = Icons.Default.LocalFireDepartment,
                     tint = MaterialTheme.colorScheme.tertiary,
                     containerColor = MaterialTheme.colorScheme.tertiaryContainer,
@@ -109,7 +131,7 @@ fun LearnerHomeScreen(
                 )
                 TusomeMetricTile(
                     label = "Total Points",
-                    value = "⭐ 340 XP",
+                    value = totalPoints?.let { "⭐ $it XP" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
                     icon = Icons.Default.Star,
                     tint = MaterialTheme.colorScheme.primary,
                     containerColor = MaterialTheme.colorScheme.primaryContainer,
@@ -128,7 +150,7 @@ fun LearnerHomeScreen(
             ) {
                 TusomeSecondaryButton(
                     text = "Exams & Terms",
-                    onClick = onOpenExam,
+                    onClick = { showExamTermPicker = true },
                     icon = Icons.Default.Assignment,
                     modifier = Modifier.weight(1f)
                 )
@@ -151,6 +173,16 @@ fun LearnerHomeScreen(
             Spacer(Modifier.height(TusomeSpacing.sm))
         }
 
+        if (subjects.isEmpty()) {
+            item {
+                Text(
+                    text = "Your grade curriculum subjects will appear here when curriculum content is available.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
+
         items(subjects.chunked(2)) { rowSubjects ->
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -171,6 +203,45 @@ fun LearnerHomeScreen(
             }
             Spacer(Modifier.height(8.dp))
         }
+    }
+
+    if (showExamTermPicker) {
+        AlertDialog(
+            onDismissRequest = { showExamTermPicker = false },
+            title = { Text("Choose assessment term") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        listOf("Term 1", "Term 2", "Term 3").forEach { term ->
+                            FilterChip(
+                                selected = selectedExamTerm == term,
+                                onClick = { selectedExamTerm = term },
+                                label = { Text(term) }
+                            )
+                        }
+                    }
+                    OutlinedTextField(
+                        value = academicYear,
+                        onValueChange = { academicYear = it.filter(Char::isDigit).take(4) },
+                        label = { Text("Academic year") },
+                        singleLine = true
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = academicYear.toIntOrNull()?.let { it in 2020..2100 } == true,
+                    onClick = {
+                        val term = "$selectedExamTerm $academicYear"
+                        showExamTermPicker = false
+                        onOpenExam(term)
+                    }
+                ) { Text("Start assessment") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showExamTermPicker = false }) { Text("Cancel") }
+            }
+        )
     }
 
     if (showAllSubjectsDialog) {

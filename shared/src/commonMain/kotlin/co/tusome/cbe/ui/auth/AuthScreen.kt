@@ -18,6 +18,8 @@ import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.data.remote.ForgotPasswordRequest
 import co.tusome.cbe.data.remote.LoginRequest
+import co.tusome.cbe.data.remote.PhoneOtpRequest
+import co.tusome.cbe.data.remote.VerifyPhoneOtpRequest
 import co.tusome.cbe.data.remote.SignupRequest
 import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.TusomeBrandHeader
@@ -41,6 +43,10 @@ fun AuthScreen(
     var isForgotPassword by remember { mutableStateOf(false) }
     var role by remember { mutableStateOf(initialRole) }
     var email by remember { mutableStateOf("") }
+    var phoneNumber by remember { mutableStateOf("") }
+    var otpCode by remember { mutableStateOf("") }
+    var phoneChallengeId by remember { mutableStateOf<String?>(null) }
+    var usePhoneRegistration by remember { mutableStateOf(false) }
     var password by remember { mutableStateOf("") }
     var displayHandle by remember { mutableStateOf("") }
     var passwordVisible by remember { mutableStateOf(false) }
@@ -74,35 +80,33 @@ fun AuthScreen(
             TusomeBrandHeader(logoSize = 72.dp)
             Spacer(Modifier.height(TusomeSpacing.lg))
 
-            if (!isForgotPassword && isSignupMode) {
-                // Role selector
-                Text("Select Account Role", style = MaterialTheme.typography.titleSmall)
-                Spacer(Modifier.height(8.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    listOf("LEARNER", "TEACHER", "GUARDIAN").forEach { r ->
-                        FilterChip(
-                            selected = role == r,
-                            onClick = { role = r },
-                            label = { Text(r.lowercase().replaceFirstChar { it.uppercase() }) },
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-                }
-                if (initialRole == "ADMIN") {
-                    Spacer(Modifier.height(4.dp))
-                    Text("Administrators must sign in with pre-provisioned credentials.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error)
+            if (!isForgotPassword && isSignupMode && role == "LEARNER") {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FilterChip(
+                        selected = !usePhoneRegistration,
+                        onClick = { usePhoneRegistration = false; phoneChallengeId = null; otpCode = "" },
+                        label = { Text("Email") }
+                    )
+                    FilterChip(
+                        selected = usePhoneRegistration,
+                        onClick = { usePhoneRegistration = true; phoneChallengeId = null; otpCode = "" },
+                        label = { Text("Phone number") }
+                    )
                 }
                 Spacer(Modifier.height(TusomeSpacing.md))
             }
 
+            val phoneSignup = isSignupMode && role == "LEARNER" && usePhoneRegistration
             OutlinedTextField(
-                value = email,
-                onValueChange = { email = it },
-                label = { Text("Email Address") },
-                leadingIcon = { Icon(Icons.Default.Mail, contentDescription = null) },
+                value = if (phoneSignup) phoneNumber else email,
+                onValueChange = { if (phoneSignup) phoneNumber = it else email = it },
+                label = { Text(when {
+                    phoneSignup -> "Phone Number"
+                    isForgotPassword -> "Email Address"
+                    isSignupMode -> "Email Address"
+                    else -> "Email or Phone Number"
+                }) },
+                leadingIcon = { Icon(if (phoneSignup) Icons.Default.Person else Icons.Default.Mail, contentDescription = null) },
                 singleLine = true,
                 modifier = Modifier.fillMaxWidth()
             )
@@ -139,6 +143,16 @@ fun AuthScreen(
                     modifier = Modifier.fillMaxWidth()
                 )
                 Spacer(Modifier.height(TusomeSpacing.md))
+                if (role == "LEARNER" && usePhoneRegistration && phoneChallengeId != null) {
+                    OutlinedTextField(
+                        value = otpCode,
+                        onValueChange = { otpCode = it.filter(Char::isDigit).take(6) },
+                        label = { Text("Six-digit verification code") },
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    Spacer(Modifier.height(TusomeSpacing.md))
+                }
             }
 
             error?.let {
@@ -151,11 +165,38 @@ fun AuthScreen(
                 Spacer(Modifier.height(8.dp))
             }
 
+            if (isSignupMode && role == "LEARNER" && usePhoneRegistration && phoneChallengeId != null) {
+                TextButton(
+                    enabled = !isSubmitting,
+                    onClick = {
+                        isSubmitting = true
+                        error = null
+                        scope.launch {
+                            try {
+                                val challenge = apiClient.requestLearnerPhoneOtp(
+                                    PhoneOtpRequest(phoneNumber, displayHandle, password)
+                                )
+                                phoneChallengeId = challenge.challengeId
+                                successMessage = "A new verification code has been sent."
+                            } catch (e: Exception) {
+                                error = e.message ?: "Unable to resend verification code."
+                            } finally {
+                                isSubmitting = false
+                            }
+                        }
+                    }
+                ) {
+                    Text("Resend verification code")
+                }
+            }
+
             Spacer(Modifier.height(TusomeSpacing.sm))
 
             TusomePrimaryButton(
                 text = when {
                     isForgotPassword -> "Send Recovery Instructions"
+                    isSignupMode && role == "LEARNER" && usePhoneRegistration && phoneChallengeId != null -> "Verify & Create Account"
+                    isSignupMode && role == "LEARNER" && usePhoneRegistration -> "Send Verification Code"
                     isSignupMode -> "Create Account"
                     else -> "Sign In"
                 },
@@ -171,8 +212,28 @@ fun AuthScreen(
                     scope.launch {
                         try {
                             if (isForgotPassword) {
+                                if (!email.contains("@")) {
+                                    throw IllegalArgumentException("Enter the email address associated with your account for password recovery.")
+                                }
                                 apiClient.forgotPassword(ForgotPasswordRequest(email))
-                                successMessage = "Password reset instructions sent to $email."
+                                successMessage = "If an account exists for that email, recovery instructions have been issued."
+                            } else if (isSignupMode && role == "LEARNER" && usePhoneRegistration) {
+                                if (phoneChallengeId == null) {
+                                    val challenge = apiClient.requestLearnerPhoneOtp(
+                                        PhoneOtpRequest(
+                                            phoneNumber = phoneNumber,
+                                            displayName = displayHandle,
+                                            password = password
+                                        )
+                                    )
+                                    phoneChallengeId = challenge.challengeId
+                                    successMessage = "Verification code sent. Enter the six-digit code to finish creating your account."
+                                } else {
+                                    val resp = apiClient.verifyLearnerPhoneOtp(
+                                        VerifyPhoneOtpRequest(phoneChallengeId!!, otpCode)
+                                    )
+                                    onAuthenticated(resp.userId, "LEARNER")
+                                }
                             } else if (isSignupMode) {
                                 val resp = apiClient.signup(
                                     SignupRequest(
@@ -190,7 +251,7 @@ fun AuthScreen(
                                 onAuthenticated(resp.userId, role)
                             }
                         } catch (e: Exception) {
-                            error = "Connection error: Unable to reach backend server. Please check your network or backend URL configuration (${e.message ?: "unknown error"})."
+                            error = e.message ?: "Unable to complete the request. Check your connection and try again."
                         } finally {
                             isSubmitting = false
                         }
@@ -206,12 +267,14 @@ fun AuthScreen(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                TextButton(onClick = {
-                    isForgotPassword = !isForgotPassword
-                    error = null
-                    successMessage = null
-                }) {
-                    Text(if (isForgotPassword) "Back to Sign In" else "Forgot password?")
+                if (isForgotPassword || email.contains("@")) {
+                    TextButton(onClick = {
+                        isForgotPassword = !isForgotPassword
+                        error = null
+                        successMessage = null
+                    }) {
+                        Text(if (isForgotPassword) "Back to Sign In" else "Forgot password?")
+                    }
                 }
 
                 if (!isForgotPassword && initialRole != "ADMIN") {

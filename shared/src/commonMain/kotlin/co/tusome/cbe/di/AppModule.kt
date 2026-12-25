@@ -21,7 +21,8 @@ import org.koin.dsl.module
  */
 fun appModule(backendBaseUrl: String, contentBaseUrl: String) = module {
     single { TusomeApiClient(baseUrl = backendBaseUrl, engine = co.tusome.cbe.platform.platformHttpEngine()) }
-    single { co.tusome.cbe.data.remote.ContentSyncService(contentBaseUrl, co.tusome.cbe.platform.platformHttpEngine(), get()) }
+    single { co.tusome.cbe.data.remote.ContentSyncService(contentBaseUrl, co.tusome.cbe.platform.platformHttpEngine(), get(), get()) }
+    single { co.tusome.cbe.data.remote.AuthoredLessonSyncService(contentBaseUrl, co.tusome.cbe.platform.platformHttpEngine(), get()) }
     single { buildDatabase() }
     single { get<TusomeDatabase>().curriculumDao() }
     single { get<TusomeDatabase>().progressDao() }
@@ -29,6 +30,9 @@ fun appModule(backendBaseUrl: String, contentBaseUrl: String) = module {
     single { get<TusomeDatabase>().discussionCacheDao() }
     single { get<TusomeDatabase>().examResultDao() }
     single { get<TusomeDatabase>().gamificationDao() }
+    single { get<TusomeDatabase>().authoredLessonDao() }
+    single { get<TusomeDatabase>().lessonCompletionDao() }
+    single { get<TusomeDatabase>().pendingSyncDao() }
 
     factory { TutorViewModel(get()) }
     factory { co.tusome.cbe.ui.practice.PracticeViewModel(get()) }

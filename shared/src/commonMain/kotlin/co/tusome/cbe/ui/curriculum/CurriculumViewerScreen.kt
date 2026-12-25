@@ -33,7 +33,8 @@ fun CurriculumViewerScreen(
     learnerProfileId: String,
     onBack: () -> Unit,
     onStartPractice: (unitId: String) -> Unit,
-    onAskAiTutor: (unitTitle: String) -> Unit
+    onAskAiTutor: (unitTitle: String) -> Unit,
+    onOpenAuthoredLessons: () -> Unit
 ) {
     val curriculumDao: CurriculumDao = koinInject()
     val lessonCompletionDao: LessonCompletionDao = koinInject()
@@ -76,6 +77,9 @@ fun CurriculumViewerScreen(
                 title = { Text("$subject — Grade $grade") },
                 navigationIcon = {
                     TextButton(onClick = onBack) { Text("Back") }
+                },
+                actions = {
+                    TextButton(onClick = onOpenAuthoredLessons) { Text("Tusome Lessons") }
                 }
             )
         }
@@ -186,11 +190,10 @@ private fun LessonDetailView(
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 TextButton(onClick = onBack) { Text("← Back to List") }
-                val isVerified = unit.provenance.publisher.contains("KICD", ignoreCase = true)
                 TusomeStatusPill(
-                    label = if (isVerified) "KICD Verified" else "Development Seed (Unverified)",
-                    containerColor = if (isVerified) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.errorContainer,
-                    contentColor = if (isVerified) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onErrorContainer
+                    label = "Source: ${unit.provenance.publisher.ifBlank { "Unspecified" }}",
+                    containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                    contentColor = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
             Spacer(Modifier.height(8.dp))

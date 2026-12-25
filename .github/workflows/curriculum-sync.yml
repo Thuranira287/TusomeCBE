@@ -12,7 +12,7 @@ on:
   workflow_dispatch:        # manual "run now" button in the Actions tab
     inputs:
       grade:
-        description: "Sync a single grade (2-12), or leave blank for all"
+        description: "Sync a single grade (1-12), or leave blank for all"
         required: false
 
 jobs:

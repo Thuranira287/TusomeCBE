@@ -15,7 +15,7 @@ fun main() = application {
         ?: ""
     val contentUrl = System.getenv("TUSOME_CONTENT_URL")
         ?: System.getProperty("tusome.content.url")
-        ?: "https://REPLACE-WITH-YOUR-ORG.github.io/tusome-cbe"
+        ?: ""
 
     Window(onCloseRequest = ::exitApplication, title = "Tusome CBE") {
         if (backendUrl.isBlank()) {

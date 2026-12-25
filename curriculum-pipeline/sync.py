@@ -13,20 +13,16 @@ What it does:
   2. Parses out each "### <Subject>" heading + its link. KICD hosts these as Google
      Drive preview links, not direct PDFs on kicd.ac.ke — this normalizes those into
      direct-download URLs.
-  3. Compares each subject's source against sync_state.json (by URL + content hash /
-     Last-Modified, whichever the server gives us). Unchanged subjects are skipped
-     entirely — this is a sync, not a re-download-everything script.
-  4. Downloads only new/changed PDFs into raw_pdfs/<grade>/<subject>.pdf.
-  5. Feeds each downloaded PDF straight into ingest.py's parse_pdf(), so one command
-     takes a grade from "nothing local" to "raw blocks staged for curriculum review" —
-     no manual per-file upload step.
+  3. Records official catalogue links and source metadata.
+  4. Does not download, reproduce, extract, or store KICD curriculum documents unless
+     a source-specific redistribution authorization is recorded in approved_sources.json.
+  5. After permission is verified, an authorized workflow may stage the exact licensed
+     document for curriculum review.
 
-Sandbox note: this container's network egress is restricted to a small allowlist
-(pypi, npm, github, etc.) and does not include kicd.ac.ke or drive.google.com, so this
-script cannot actually reach KICD from inside this chat session. It runs correctly in
-any normal environment (your CI, a dev machine, or a build server with open internet).
-Run `python sync.py discover --grade 5` there first to sanity-check the parse before
-downloading everything.
+Rights note: KICD curriculum PDFs state that reproduction or storage in a retrieval
+system requires prior written permission. Public online viewing is not a redistribution
+license. Until a source-specific permission record is verified, sync is metadata-only.
+Run `python sync.py discover --grade 5` to inspect catalogue links without downloading.
 """
 import argparse
 import hashlib
@@ -39,14 +35,52 @@ from urllib.parse import urlparse, parse_qs
 import requests
 from bs4 import BeautifulSoup
 
-from ingest import parse_pdf  # reuse the existing parse stage — sync feeds it directly
+from ingest import parse_pdf, is_verified_source_record
 
 ROOT = Path(__file__).parent
 SOURCES_PATH = ROOT / "sources.json"
 STATE_PATH = ROOT / "sync_state.json"
 RAW_DIR = ROOT / "raw_pdfs"
+APPROVED_SOURCES_PATH = ROOT / "approved_sources.json"
 
 HEADERS = {"User-Agent": "TusomeCBE-CurriculumSync/1.0 (contact: curriculum-team@tusome.example)"}
+
+
+def has_source_redistribution_authorization(source_url: str, grade: str) -> bool:
+    """Check whether a source-specific permission record exists before fetching bytes."""
+    registry = load_json(APPROVED_SOURCES_PATH, {"sources": []})
+    records = registry.get("sources", []) if isinstance(registry, dict) else []
+    return any(
+        is_verified_source_record(record)
+        and record.get("source_url") == source_url
+        and str(record.get("grade", "")) == str(grade)
+        and record.get("source_verified") is True
+        and record.get("grade_subject_match_verified") is True
+        and record.get("redistribution_authorized") is True
+        and isinstance(record.get("rights_evidence_reference"), str)
+        and bool(record["rights_evidence_reference"].strip())
+        and re.fullmatch(r"[0-9a-fA-F]{64}", str(record.get("source_sha256", "")))
+        for record in records
+    )
+
+
+def has_redistribution_authorization(source_url: str, grade: str, learning_area: str) -> bool:
+    """Fail closed unless written redistribution rights are independently recorded."""
+    registry = load_json(APPROVED_SOURCES_PATH, {"sources": []})
+    records = registry.get("sources", []) if isinstance(registry, dict) else []
+    return any(
+        is_verified_source_record(record)
+        and record.get("source_url") == source_url
+        and str(record.get("grade", "")) == str(grade)
+        and record.get("learning_area") == learning_area
+        and record.get("source_verified") is True
+        and record.get("grade_subject_match_verified") is True
+        and record.get("redistribution_authorized") is True
+        and isinstance(record.get("rights_evidence_reference"), str)
+        and bool(record["rights_evidence_reference"].strip())
+        and re.fullmatch(r"[0-9a-fA-F]{64}", str(record.get("source_sha256", "")))
+        for record in records
+    )
 
 
 def load_json(path: Path, default):
@@ -205,6 +239,9 @@ def sync_senior_school_grade(grade: str, known_subjects: list[str], dry_run: boo
     for category, urls in categories.items():
         for idx, url in enumerate(urls, start=1):
             key = f"{grade}:{category}:{idx}"
+            if not has_source_redistribution_authorization(url, grade):
+                print(f"  [rights required] {category} #{idx} — document download disabled")
+                continue
             resp = requests.get(url, headers=HEADERS, timeout=60, stream=True)
             resp.raise_for_status()
             body = resp.content
@@ -218,15 +255,18 @@ def sync_senior_school_grade(grade: str, known_subjects: list[str], dry_run: boo
             tmp_path.write_bytes(body)
 
             subject = identify_pdf_subject(tmp_path, known_subjects)
-            if subject:
+            if subject and has_redistribution_authorization(url, grade, subject):
                 dest = grade_dir / f"{slugify(subject)}.pdf"
                 tmp_path.rename(dest)
                 state[key] = {"url": url, "signature": sig, "local_path": str(dest), "subject": subject}
                 print(f"  [identified] {category} #{idx} -> {subject} -> {dest}")
                 parse_pdf(dest, grade=grade, learning_area=subject)
             else:
-                state[key] = {"url": url, "signature": sig, "local_path": str(tmp_path), "subject": None}
-                print(f"  [NEEDS MANUAL TAGGING] {category} #{idx} -> {tmp_path} (no confident subject match)")
+                tmp_path.unlink(missing_ok=True)
+                print(
+                    f"  [NOT STAGED] {category} #{idx} — subject identification or "
+                    "subject-specific redistribution authorization is missing"
+                )
 
     save_json(STATE_PATH, state)
     unidentified_remaining = list(unidentified_dir.glob("*.pdf"))
@@ -250,7 +290,96 @@ def content_signature(resp: requests.Response) -> str:
     return f"sha256:{hashlib.sha256(resp.content).hexdigest()}"
 
 
+
+def discover_lower_primary_subjects(listing_html: str) -> dict[str, str]:
+    """
+    Discovers Grade 1-3 combined learning-area documents from the official KICD
+    Lower Primary catalogue. Each document covers Grades 1, 2 and 3; the dedicated
+    volume splitter extracts the requested grade before any editor normalization.
+    A URL shared by multiple learning-area labels is staged once under an explicit
+    combined-area label; a reviewer must split and tag its content before approval.
+    """
+    soup = BeautifulSoup(listing_html, "html.parser")
+    expected = {
+        "english": "English",
+        "kiswahili": "Kiswahili",
+        "mathematical activities": "Mathematical Activities",
+        "environmental activities": "Environmental Activities",
+        "creative activities": "Creative Activities",
+        "christian religious education": "Christian Religious Education",
+        "hindu religious education": "Hindu Religious Education",
+        "islamic religious education": "Islamic Religious Education",
+        "indigenous languages": "Indigenous Languages",
+    }
+    discovered: dict[str, str] = {}
+    url_owners: dict[str, list[str]] = {}
+    for anchor in soup.find_all("a", href=True):
+        label = re.sub(r"\s+", " ", anchor.get_text(" ", strip=True)).strip()
+        normalized = label.lower()
+        if "grade 1-3" not in normalized:
+            continue
+        subject = next((area for key, area in expected.items() if key in normalized), None)
+        if not subject:
+            continue
+        url = normalize_drive_link(anchor["href"])
+        if "drive.google.com" not in url:
+            continue
+        discovered[subject] = url
+        url_owners.setdefault(url, []).append(subject)
+
+    ambiguous_urls = {url for url, owners in url_owners.items() if len(set(owners)) > 1}
+    for url in ambiguous_urls:
+        owners = sorted({subject for subject, source_url in discovered.items() if source_url == url})
+        for subject in owners:
+            discovered.pop(subject, None)
+        combined_label = "Combined Learning Areas - " + " and ".join(owners)
+        discovered[combined_label] = url
+        print(
+            f"  [MANUAL SUBJECT SEGMENTATION REQUIRED] {combined_label} "
+            "shares one official source document"
+        )
+
+    return discovered
+
+
+def sync_lower_primary_grade(grade: str, dry_run: bool = False):
+    """
+    Grade 1-3 sync: discover combined learning-area PDFs from KICD's Lower Primary
+    catalogue, then split each document by the exact grade heading. Raw extracted
+    sections remain in staging for curriculum-editor normalization and approval.
+    """
+    sources = load_json(SOURCES_PATH, {"grades": {}})
+    grade_cfg = sources["grades"].get(grade)
+    if not grade_cfg:
+        print(f"[sync] no Lower Primary source configured for grade {grade}")
+        return
+
+    html = fetch_listing_page(grade_cfg["listing_url"])
+    subjects = discover_lower_primary_subjects(html)
+    print(f"[sync] Lower Primary grade {grade}: {len(subjects)} learning-area documents discovered")
+
+    if not subjects:
+        print("[sync] no unambiguous Grade 1-3 source links found; no files were downloaded")
+        return
+
+    from volume_splitter import split_volume_for_grade
+    for subject, url in subjects.items():
+        if dry_run:
+            print(f"  [discover] {subject} -> {url}")
+            continue
+        if not has_redistribution_authorization(url, grade, subject):
+            print(f"  [rights required] {subject} — catalogue link recorded; document download disabled")
+            continue
+        volume_name = f"grade-1-3-{slugify(subject)}"
+        if subject.startswith("Combined Learning Areas - "):
+            print(f"  [MANUAL SUBJECT SEGMENTATION REQUIRED] {subject}")
+        split_volume_for_grade(url, volume_name, grade, subject)
+
+
 def sync_grade(grade: str, dry_run: bool = False):
+    if int(grade) <= 3:
+        sync_lower_primary_grade(grade, dry_run=dry_run)
+        return
     if int(grade) >= 10:
         from domain_subjects import KNOWN_SENIOR_SCHOOL_SUBJECTS  # kept in sync with SeniorSchoolPathway.kt
         sync_senior_school_grade(grade, KNOWN_SENIOR_SCHOOL_SUBJECTS, dry_run=dry_run)
@@ -277,6 +406,9 @@ def sync_grade(grade: str, dry_run: bool = False):
 
         if dry_run:
             print(f"  [discover] {subject} -> {url}")
+            continue
+        if not has_redistribution_authorization(url, grade, subject):
+            print(f"  [rights required] {subject} — catalogue link recorded; document download disabled")
             continue
 
         # HEAD first where possible to check for changes cheaply; Google Drive doesn't
@@ -306,7 +438,7 @@ def main():
     ap = argparse.ArgumentParser(description="Sync KICD curriculum design PDFs by grade")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p_sync = sub.add_parser("sync", help="download changed PDFs and parse them")
+    p_sync = sub.add_parser("sync", help="sync only sources with verified redistribution authorization")
     p_sync.add_argument("--grade")
     p_sync.add_argument("--all", action="store_true")
 

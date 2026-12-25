@@ -13,12 +13,14 @@ import co.tusome.cbe.platform.BackPressHandler
 import co.tusome.cbe.ui.admin.AdminDashboardScreen
 import co.tusome.cbe.ui.auth.AuthScreen
 import co.tusome.cbe.ui.curriculum.CurriculumViewerScreen
+import co.tusome.cbe.ui.curriculum.AuthoredLessonScreen
 import co.tusome.cbe.ui.dashboard.DashboardScreen
 import co.tusome.cbe.ui.dashboard.GuardianLinkScreen
 import co.tusome.cbe.ui.dashboard.GuardianRequestsScreen
 import co.tusome.cbe.ui.discussion.ThreadListScreen
 import co.tusome.cbe.ui.discussion.ThreadScreen
 import co.tusome.cbe.ui.entry.WelcomeScreen
+import co.tusome.cbe.ui.entry.AppLoadingScreen
 import co.tusome.cbe.ui.exam.ExamResultScreen
 import co.tusome.cbe.ui.exam.ExamTakingScreen
 import co.tusome.cbe.ui.gamification.CareerGuidanceScreen
@@ -29,10 +31,12 @@ import co.tusome.cbe.ui.onboarding.OnboardingScreen
 import co.tusome.cbe.ui.practice.PracticeScreen
 import co.tusome.cbe.ui.subscription.PaywallSignal
 import co.tusome.cbe.ui.subscription.SubscriptionScreen
+import co.tusome.cbe.ui.teacher.TeacherDashboardScreen
 import co.tusome.cbe.ui.teacher.ModerationQueueScreen
 import co.tusome.cbe.ui.teacher.SchemeOfWorkScreen
 import co.tusome.cbe.ui.theme.TusomeTheme
 import co.tusome.cbe.ui.tutor.TutorScreen
+import kotlinx.coroutines.launch
 import org.koin.compose.KoinApplication
 
 data class LearnerContext(
@@ -59,10 +63,12 @@ data class LearnerContext(
 
 sealed class Screen {
     data object RoleSelect : Screen()
+    data object LearnerAuth : Screen()
     data object Onboarding : Screen()
     data class Home(val ctx: LearnerContext) : Screen()
     data class Tutor(val ctx: LearnerContext) : Screen()
     data class SubjectHub(val ctx: LearnerContext, val subjectName: String) : Screen()
+    data class AuthoredLessons(val ctx: LearnerContext, val learningArea: String) : Screen()
     data class Practice(val ctx: LearnerContext, val unitId: String) : Screen()
     data class DiscussionList(val ctx: LearnerContext) : Screen()
     data class Thread(val threadId: String, val grade: String) : Screen()
@@ -85,7 +91,6 @@ sealed class Screen {
 }
 
 private enum class MainTab { HOME, TUTOR, DISCUSS, EXAM, CAREERS }
-private const val CURRENT_TERM_PLACEHOLDER = "Term 2 2026"
 
 @Composable
 fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (String) -> Unit) {
@@ -121,9 +126,10 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
         var currentLanguage by remember { mutableStateOf(AppLanguage.ENGLISH) }
         TusomeTheme(language = currentLanguage) {
             val contentSync: co.tusome.cbe.data.remote.ContentSyncService = org.koin.compose.koinInject()
+            val authoredLessonSync: co.tusome.cbe.data.remote.AuthoredLessonSyncService = org.koin.compose.koinInject()
             val apiClient: co.tusome.cbe.data.remote.TusomeApiClient = org.koin.compose.koinInject()
             val sessionStorage: co.tusome.cbe.platform.SecureSessionStorage = org.koin.compose.koinInject()
-            LaunchedEffect(Unit) { contentSync.syncIfNeeded() }
+            val syncScope = rememberCoroutineScope()
 
             val backStack = remember { mutableStateListOf<Screen>(Screen.RoleSelect) }
             val currentScreen = backStack.lastOrNull() ?: Screen.RoleSelect
@@ -145,7 +151,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 val payload = raw?.let { co.tusome.cbe.platform.SessionCodec.decode(it) }
                 if (payload != null) {
                     apiClient.sessionToken = payload.sessionToken
-                    val ctx = LearnerContext(
+                    val cachedContext = LearnerContext(
                         payload.learnerProfileId,
                         payload.grade,
                         payload.pathway,
@@ -153,14 +159,56 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                         payload.language,
                         payload.displayHandle.ifBlank { "Learner" }
                     )
-                    restoredLearnerContext = ctx
-                    lastLearnerContext = ctx
+                    try {
+                        val account = apiClient.getMe()
+                        val profileId = account.learnerProfileId
+                        val grade = account.grade
+                        if (
+                            account.role == "LEARNER" &&
+                            !profileId.isNullOrBlank() &&
+                            profileId == payload.learnerProfileId &&
+                            !grade.isNullOrBlank()
+                        ) {
+                            val verifiedContext = LearnerContext(
+                                learnerProfileId = profileId,
+                                grade = grade,
+                                pathway = account.pathway ?: payload.pathway,
+                                electives = account.electiveSubjects,
+                                language = account.language,
+                                displayHandle = account.displayHandle.ifBlank { payload.displayHandle.ifBlank { "Learner" } }
+                            )
+                            restoredLearnerContext = verifiedContext
+                            lastLearnerContext = verifiedContext
+                        } else {
+                            apiClient.logout()
+                            sessionStorage.clear()
+                        }
+                    } catch (error: Exception) {
+                        val unauthorized = (error as? io.ktor.client.plugins.ClientRequestException)
+                            ?.response?.status?.value == 401
+                        if (unauthorized) {
+                            apiClient.logout()
+                            sessionStorage.clear()
+                        } else {
+                            restoredLearnerContext = cachedContext
+                            lastLearnerContext = cachedContext
+                        }
+                    }
                 }
                 isRestoringSession = false
             }
 
+            LaunchedEffect(isRestoringSession, restoredLearnerContext) {
+                if (!isRestoringSession && restoredLearnerContext != null) {
+                    contentSync.syncIfNeeded(apiClient)
+                    if (contentSync.status.value is co.tusome.cbe.data.remote.ContentSyncStatus.Complete) {
+                        authoredLessonSync.sync()
+                    }
+                }
+            }
+
             if (isRestoringSession) {
-                Box(Modifier.fillMaxSize(), contentAlignment = androidx.compose.ui.Alignment.Center) { CircularProgressIndicator() }
+                AppLoadingScreen()
                 return@TusomeTheme
             }
 
@@ -173,15 +221,23 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                             backStack.add(Screen.Home(ctx))
                         }
                     },
-                    onNewLearner = { backStack.add(Screen.Onboarding) },
+                    onNewLearner = { backStack.add(Screen.LearnerAuth) },
                     onTeacherSelected = { backStack.add(Screen.TeacherAuth) },
                     onGuardianSelected = { backStack.add(Screen.GuardianAuth) },
                     onAdminSelected = { backStack.add(Screen.AdminAuth) },
                     onLanguageChange = { lang -> currentLanguage = lang }
                 )
+                is Screen.LearnerAuth -> AuthScreen(
+                    initialRole = "LEARNER",
+                    onAuthenticated = { _, _ -> backStack.add(Screen.Onboarding) },
+                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
+                )
                 is Screen.TeacherAuth -> AuthScreen(
                     initialRole = "TEACHER",
-                    onAuthenticated = { _, _ -> backStack.add(Screen.TeacherHome) },
+                    onAuthenticated = { _, _ ->
+                        syncScope.launch { contentSync.syncIfNeeded(apiClient) }
+                        backStack.add(Screen.TeacherHome)
+                    },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.GuardianAuth -> AuthScreen(
@@ -191,13 +247,16 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 )
                 is Screen.AdminAuth -> AuthScreen(
                     initialRole = "ADMIN",
-                    onAuthenticated = { _, _ -> backStack.add(Screen.AdminDashboard) },
+                    onAuthenticated = { _, _ ->
+                        syncScope.launch { contentSync.syncIfNeeded(apiClient) }
+                        backStack.add(Screen.AdminDashboard)
+                    },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.AdminDashboard -> AdminDashboardScreen {
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
                 }
-                is Screen.TeacherHome -> TeacherHomeScreen(
+                is Screen.TeacherHome -> TeacherDashboardScreen(
                     onSchemeOfWork = { backStack.add(Screen.TeacherScheme) },
                     onModerateGrade = { grade -> backStack.add(Screen.TeacherModeration(grade)) }
                 )
@@ -212,6 +271,12 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 is Screen.Onboarding -> OnboardingScreen { profileId, grade, pathway, electives, language, handle ->
                     val ctx = LearnerContext(profileId, grade, pathway, electives, language, handle.ifBlank { "Learner" })
                     lastLearnerContext = ctx
+                    syncScope.launch {
+                        contentSync.syncIfNeeded(apiClient)
+                        if ((contentSync.status.value as? co.tusome.cbe.data.remote.ContentSyncStatus.Failed)?.accessDenied != true) {
+                            authoredLessonSync.sync()
+                        }
+                    }
                     backStack.add(Screen.Home(ctx))
                 }
                 is Screen.Home -> MainShellWithNav(screen.ctx, MainTab.HOME, backStack)
@@ -222,7 +287,15 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     learnerProfileId = screen.ctx.learnerProfileId,
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
                     onStartPractice = { unitId -> backStack.add(Screen.Practice(screen.ctx, unitId)) },
-                    onAskAiTutor = { _ -> backStack.add(Screen.Tutor(screen.ctx)) }
+                    onAskAiTutor = { _ -> backStack.add(Screen.Tutor(screen.ctx)) },
+                    onOpenAuthoredLessons = { backStack.add(Screen.AuthoredLessons(screen.ctx, screen.subjectName)) }
+                )
+                is Screen.AuthoredLessons -> AuthoredLessonScreen(
+                    grade = screen.ctx.grade,
+                    learningArea = screen.learningArea,
+                    learnerProfileId = screen.ctx.learnerProfileId,
+                    language = screen.ctx.language,
+                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.Practice -> PracticeScreen(screen.unitId, screen.ctx.learnerProfileId) { _, _ ->
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
@@ -232,7 +305,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
                 }
                 is Screen.DiscussionList -> MainShellWithNav(screen.ctx, MainTab.DISCUSS, backStack)
-                is Screen.ExamTaking -> MainShellWithNav(screen.ctx, MainTab.EXAM, backStack)
+                is Screen.ExamTaking -> MainShellWithNav(screen.ctx, MainTab.EXAM, backStack, examTerm = screen.term)
                 is Screen.CareerGuidance -> MainShellWithNav(screen.ctx, MainTab.CAREERS, backStack)
                 is Screen.Thread -> ThreadScreen(screen.threadId, screen.grade)
                 is Screen.ExamResult -> ExamResultScreen(screen.examId, screen.grade, screen.term, onOpenExternalUrl, screen.learnerProfileId)
@@ -249,37 +322,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
 }
 
 @Composable
-private fun TeacherHomeScreen(onSchemeOfWork: () -> Unit, onModerateGrade: (grade: String) -> Unit) {
-    var showGradePicker by remember { mutableStateOf(false) }
-
-    Column(modifier = Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center) {
-        Text("Teacher Tools", style = MaterialTheme.typography.headlineMedium)
-        Spacer(Modifier.height(24.dp))
-        Button(onClick = onSchemeOfWork, modifier = Modifier.fillMaxWidth()) { Text("Scheme of Work Generator") }
-        Spacer(Modifier.height(12.dp))
-        OutlinedButton(onClick = { showGradePicker = true }, modifier = Modifier.fillMaxWidth()) { Text("Moderate Discussions") }
-    }
-
-    if (showGradePicker) {
-        AlertDialog(
-            onDismissRequest = { showGradePicker = false },
-            title = { Text("Which grade's discussions?") },
-            text = {
-                Column(Modifier.heightIn(max = 300.dp)) {
-                    (2..12).forEach { grade ->
-                        TextButton(onClick = { showGradePicker = false; onModerateGrade(grade.toString()) }) {
-                            Text("Grade $grade")
-                        }
-                    }
-                }
-            },
-            confirmButton = { TextButton(onClick = { showGradePicker = false }) { Text("Cancel") } }
-        )
-    }
-}
-
-@Composable
-private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack: MutableList<Screen>) {
+private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack: MutableList<Screen>, examTerm: String? = null) {
     val lang = ctx.appLanguage()
     Column(modifier = Modifier.fillMaxSize()) {
         Box(modifier = Modifier.weight(1f)) {
@@ -288,7 +331,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                     ctx = ctx,
                     onOpenTutor = { backStack.add(Screen.Tutor(ctx)) },
                     onOpenSubject = { subjectName -> backStack.add(Screen.SubjectHub(ctx, subjectName)) },
-                    onOpenExam = { backStack.add(Screen.ExamTaking(ctx, CURRENT_TERM_PLACEHOLDER)) },
+                    onOpenExam = { term -> backStack.add(Screen.ExamTaking(ctx, term)) },
                     onOpenCareers = { backStack.add(Screen.CareerGuidance(ctx)) },
                     onOpenOfflineDownloads = { backStack.add(Screen.OfflineDownloads) }
                 )
@@ -298,8 +341,11 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 MainTab.DISCUSS -> ThreadListScreen(ctx.grade, ctx.enrolledSubjects()) { threadId ->
                     backStack.add(Screen.Thread(threadId, ctx.grade))
                 }
-                MainTab.EXAM -> ExamTakingScreen(ctx.learnerProfileId, ctx.grade, term = CURRENT_TERM_PLACEHOLDER) { examId ->
-                    backStack.add(Screen.ExamResult(examId, ctx.grade, CURRENT_TERM_PLACEHOLDER, ctx.learnerProfileId))
+                MainTab.EXAM -> {
+                    val selectedTerm = examTerm ?: "Practice Assessment"
+                    ExamTakingScreen(ctx.learnerProfileId, ctx.grade, term = selectedTerm) { examId ->
+                        backStack.add(Screen.ExamResult(examId, ctx.grade, selectedTerm, ctx.learnerProfileId))
+                    }
                 }
                 MainTab.CAREERS -> CareerGuidanceScreen(ctx.pathway, ctx.electives)
             }

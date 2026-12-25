@@ -32,7 +32,7 @@ android {
         val contentUrl = project.findProperty("CONTENT_BASE_URL") as? String
             ?: localProperties.getProperty("content.base.url")
             ?: localProperties.getProperty("CONTENT_BASE_URL")
-            ?: "https://REPLACE-WITH-YOUR-ORG.github.io/tusome-cbe"
+            ?: ""
 
         buildConfigField("String", "TUTOR_BACKEND_BASE_URL", "\"$backendUrl\"")
         buildConfigField("String", "CONTENT_BASE_URL", "\"$contentUrl\"")

@@ -7,6 +7,7 @@ import co.tusome.cbe.backend.logic.llm.OpenAiChatClient
 import co.tusome.cbe.backend.storage.Store
 import co.tusome.cbe.data.remote.*
 import co.tusome.cbe.domain.model.DifficultyBand
+import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
 import io.ktor.http.*
 import io.ktor.serialization.kotlinx.json.*
 import io.ktor.server.application.*
@@ -26,6 +27,7 @@ import java.util.UUID
 import org.jetbrains.exposed.sql.update
 import org.jetbrains.exposed.sql.insert
 import org.jetbrains.exposed.sql.deleteWhere
+import org.jetbrains.exposed.sql.selectAll
 import org.jetbrains.exposed.sql.SqlExpressionBuilder.eq
 
 private const val SUBSCRIPTION_PERIOD_MILLIS = 30L * 24 * 60 * 60 * 1000
@@ -53,7 +55,7 @@ fun Application.module(corpusDir: File, port: Int) {
         allowOrigins { origin -> origin in allowedOrigins }
         allowHeader(HttpHeaders.ContentType)
         allowHeader(HttpHeaders.Authorization)
-        allowMethod(HttpMethod.Get); allowMethod(HttpMethod.Post); allowMethod(HttpMethod.Delete)
+        allowMethod(HttpMethod.Get); allowMethod(HttpMethod.Post); allowMethod(HttpMethod.Put); allowMethod(HttpMethod.Delete)
     }
     install(StatusPages) {
         exception<IllegalArgumentException> { call, cause ->
@@ -70,10 +72,20 @@ fun Application.module(corpusDir: File, port: Int) {
     val users = PgUserStore()
     val sessions = PgSessionStore()
     val auth = AuthService(users, sessions)
+    val phoneRegistration = PhoneRegistrationService(
+        users = users,
+        smsGateway = AfricaTalkingSmsGateway(
+            username = System.getenv("AT_USERNAME").orEmpty(),
+            apiKey = System.getenv("AT_API_KEY").orEmpty(),
+            senderId = System.getenv("AT_SENDER_ID")
+        ),
+        otpPepper = System.getenv("OTP_HASH_PEPPER").orEmpty()
+    )
+    val phoneOtpRateLimiter = RateLimiter(maxAttempts = 5, windowMillis = 15 * 60 * 1000)
+    val phoneOtpDestinationRateLimiter = RateLimiter(maxAttempts = 3, windowMillis = 15 * 60 * 1000)
     auth.ensureAdminBootstrap(System.getenv("ADMIN_BOOTSTRAP_EMAIL"), System.getenv("ADMIN_BOOTSTRAP_PASSWORD"))
 
     val rateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 5 * 60 * 1000)
-    val profileCreationRateLimiter = RateLimiter(maxAttempts = 60, windowMillis = 10 * 60 * 1000)
 
     val gamStore = PgGamificationStore()
     val gamification = GamificationEngine(gamStore)
@@ -125,6 +137,8 @@ fun Application.module(corpusDir: File, port: Int) {
     }
     val tutorService = TutorService(tutorLlm, this@module.log)
     val tutorRateLimiter = RateLimiter(maxAttempts = 30, windowMillis = 60 * 1000)
+    val discussionReportRateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 60 * 1000)
+    val discussionWriteRateLimiter = RateLimiter(maxAttempts = 10, windowMillis = 60 * 1000)
 
     fun ApplicationCall.bearerToken(): String? =
         request.headers[HttpHeaders.Authorization]?.removePrefix("Bearer ")?.trim()?.takeIf { it.isNotBlank() }
@@ -136,12 +150,16 @@ fun Application.module(corpusDir: File, port: Int) {
 
     suspend fun ApplicationCall.requireLearnerOwnership(learnerProfileId: String): Boolean {
         val account = callerAccount()
-        if (account?.learnerProfileId != learnerProfileId) {
+            ?: run { respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required")); return false }
+        if (account.role != "LEARNER" || account.learnerProfileId != learnerProfileId) {
             respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized for this learner profile"))
             return false
         }
         return true
     }
+
+    fun isSupportedLearnerGrade(grade: String): Boolean =
+        grade.toIntOrNull()?.let { it in 1..12 } == true
 
     suspend fun ApplicationCall.requireAdmin(): UserAccount? {
         val account = callerAccount()
@@ -151,6 +169,14 @@ fun Application.module(corpusDir: File, port: Int) {
             return null
         }
         return account
+    }
+
+    suspend fun ApplicationCall.respondPublicationFailure(error: Throwable) {
+        val clientError = error is IllegalArgumentException
+        respond(
+            if (clientError) HttpStatusCode.BadRequest else HttpStatusCode.InternalServerError,
+            mapOf("error" to if (clientError) error.message.orEmpty() else "Request could not be processed")
+        )
     }
 
     suspend fun ApplicationCall.requireActiveSubscription(): UserAccount? {
@@ -168,6 +194,60 @@ fun Application.module(corpusDir: File, port: Int) {
         return account
     }
 
+    fun ApplicationCall.canAccessSubject(account: UserAccount, grade: String, subject: String): Boolean {
+        if (account.role in setOf("TEACHER", "MODERATOR", "ADMIN")) return true
+        if (account.role != "LEARNER") return false
+        val profileId = account.learnerProfileId ?: return false
+        val profile = profiles.get(profileId) ?: return false
+        if (profile.grade != grade) return false
+        if (!SeniorSchoolCurriculum.isSeniorSchool(grade)) return true
+        if (profile.pathway.isNullOrBlank()) return false
+        val profileUuid = runCatching { UUID.fromString(profileId) }.getOrNull() ?: return false
+        val selectedIds = org.jetbrains.exposed.sql.transactions.transaction {
+            LearnerPathwaySubjectsTable.selectAll()
+                .where { LearnerPathwaySubjectsTable.learnerProfileId eq profileUuid }
+                .map { it[LearnerPathwaySubjectsTable.subjectId] }
+                .toSet()
+        }
+        val allowedIds = SeniorSchoolCurriculum.coreSubjects.map { it.id }.toSet() + selectedIds
+        return SeniorSchoolCurriculum.allSubjects().any {
+            it.id in allowedIds && (it.id.equals(subject, true) || it.name.equals(subject, true))
+        }
+    }
+
+    fun ApplicationCall.accessibleCurriculumUnits(account: UserAccount, requestedGrade: String?): List<co.tusome.cbe.domain.model.CurriculumUnit> {
+        val all = corpus.loadAll()
+        if (account.role in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+            return all.filter { requestedGrade == null || it.grade == requestedGrade }
+        }
+        if (account.role != "LEARNER") return emptyList()
+
+        val profileId = account.learnerProfileId ?: return emptyList()
+        val profile = profiles.get(profileId) ?: return emptyList()
+        if (requestedGrade != null && requestedGrade != profile.grade) return emptyList()
+
+        val gradeUnits = all.filter { it.grade == profile.grade }
+        if (!SeniorSchoolCurriculum.isSeniorSchool(profile.grade)) return gradeUnits
+
+        val pathway = profile.pathway ?: return emptyList()
+        val profileUuid = runCatching { UUID.fromString(profileId) }.getOrNull() ?: return emptyList()
+        val selectedIds = org.jetbrains.exposed.sql.transactions.transaction {
+            LearnerPathwaySubjectsTable.selectAll()
+                .where { LearnerPathwaySubjectsTable.learnerProfileId eq profileUuid }
+                .map { it[LearnerPathwaySubjectsTable.subjectId] }
+                .toSet()
+        }
+        val selectedNames = SeniorSchoolCurriculum.allSubjects()
+            .filter { it.id in selectedIds }
+            .map { it.name.lowercase() }
+            .toSet()
+
+        return gradeUnits.filter { unit ->
+            unit.seniorSchoolCompulsoryCore ||
+                (unit.seniorSchoolPathway == pathway && unit.learningArea.lowercase() in selectedNames)
+        }
+    }
+
     routing {
         route("/v1") {
 
@@ -177,21 +257,91 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many attempts — try again in a few minutes"))
                     }
                     val req = call.receive<SignupRequest>()
+                    val requestedGrade = req.grade
                     if (req.role.uppercase() !in setOf("LEARNER", "TEACHER", "GUARDIAN")) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "cannot self-register privileged role"))
                     }
-                    val learnerProfileId = if (req.role.uppercase() == "LEARNER") {
-                        val id = UUID.randomUUID().toString()
-                        profiles.put(id, LearnerProfileDto(id, req.displayHandle, req.grade ?: "", "en"))
-                        id
-                    } else null
+                    if (req.role.equals("LEARNER", ignoreCase = true)) {
+                        if (req.displayHandle.isBlank() || req.displayHandle.length > 100) {
+                            return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "displayHandle must contain 1 to 100 characters"))
+                        }
+                        if (requestedGrade != null && !isSupportedLearnerGrade(requestedGrade)) {
+                            return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "unsupported learner grade"))
+                        }
+                    }
+                    val learnerProfileId = if (req.role.equals("LEARNER", ignoreCase = true)) UUID.randomUUID().toString() else null
 
-                    auth.signup(req.email, req.password, req.role, learnerProfileId).fold(
+                    auth.signup(req.email, req.password, req.role, learnerProfileId, req.displayHandle).fold(
                         onSuccess = { (account, session) ->
+                            if (learnerProfileId != null && requestedGrade != null) {
+                                profiles.put(learnerProfileId, LearnerProfileDto(learnerProfileId, req.displayHandle.trim(), requestedGrade, "en"))
+                            }
                             auditLogs.append(account.userId, account.role, "SIGNUP", account.userId)
                             call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
                         },
                         onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to it.message)) }
+                    )
+                }
+                post("/phone/otp") {
+                    if (!phoneOtpRateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification requests. Try again later."))
+                    }
+                    val req = call.receive<PhoneOtpRequest>()
+                    val normalizedPhone = try {
+                        PhoneRegistrationService.normalizePhoneNumber(req.phoneNumber)
+                    } catch (error: IllegalArgumentException) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to (error.message ?: "Invalid phone number")))
+                    }
+                    if (!phoneOtpDestinationRateLimiter.tryAcquire(normalizedPhone)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification messages requested for this number. Try again later."))
+                    }
+                    try {
+                        val challenge = phoneRegistration.requestOtp(
+                            rawPhoneNumber = req.phoneNumber,
+                            displayName = req.displayName,
+                            password = req.password,
+                            grade = req.grade
+                        )
+                        call.respond(PhoneOtpResponse(
+                            challengeId = challenge.challengeId,
+                            expiresInSeconds = challenge.expiresInSeconds,
+                            resendAvailableInSeconds = challenge.resendAvailableInSeconds
+                        ))
+                    } catch (error: IllegalArgumentException) {
+                        call.respond(HttpStatusCode.BadRequest, mapOf("error" to (error.message ?: "Invalid registration details")))
+                    } catch (error: Throwable) {
+                        this@module.log.error("Phone OTP delivery failed", error)
+                        call.respond(HttpStatusCode.ServiceUnavailable, mapOf("error" to "Phone registration is temporarily unavailable"))
+                    }
+                }
+                post("/phone/verify") {
+                    if (!rateLimiter.tryAcquire(call.request.origin.remoteHost)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "Too many verification attempts. Try again later."))
+                    }
+                    val req = call.receive<VerifyPhoneOtpRequest>()
+                    val verified = try {
+                        phoneRegistration.verifyOtp(req.challengeId, req.otp)
+                    } catch (error: IllegalArgumentException) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to (error.message ?: "Phone verification failed")))
+                    }
+                    val learnerProfileId = UUID.randomUUID().toString()
+                    auth.signupWithVerifiedPhone(
+                        phoneNumber = verified.phoneNumber,
+                        passwordHash = verified.passwordHash,
+                        learnerProfileId = learnerProfileId,
+                        displayName = verified.displayName
+                    ).fold(
+                        onSuccess = { (account, session) ->
+                            verified.grade?.let { grade ->
+                                profiles.put(
+                                    learnerProfileId,
+                                    LearnerProfileDto(learnerProfileId, verified.displayName, grade, "en")
+                                )
+                            }
+                            auditLogs.append(account.userId, account.role, "PHONE_SIGNUP", account.userId)
+                            call.respond(AuthResponse(session.token, account.userId, account.role, account.learnerProfileId))
+                        },
+                        onFailure = { call.respond(HttpStatusCode.BadRequest, mapOf("error" to (it.message ?: "Account registration failed"))) }
                     )
                 }
                 post("/login") {
@@ -210,16 +360,28 @@ fun Application.module(corpusDir: File, port: Int) {
                     val account = call.callerAccount()
                         ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val profile = account.learnerProfileId?.let { profiles.get(it) }
+                    val electiveSubjects = account.learnerProfileId
+                        ?.let { runCatching { UUID.fromString(it) }.getOrNull() }
+                        ?.let { profileUuid ->
+                            org.jetbrains.exposed.sql.transactions.transaction {
+                                LearnerPathwaySubjectsTable.selectAll()
+                                    .where { LearnerPathwaySubjectsTable.learnerProfileId eq profileUuid }
+                                    .map { it[LearnerPathwaySubjectsTable.subjectId] }
+                            }
+                        }
+                        .orEmpty()
                     call.respond(
                         AuthProfileSummary(
                             userId = account.userId,
                             email = account.email,
                             role = account.role,
+                            phoneNumber = account.phoneNumber,
                             learnerProfileId = account.learnerProfileId,
-                            displayHandle = profile?.displayHandle ?: account.email.substringBefore("@"),
+                            displayHandle = profile?.displayHandle ?: account.displayName.ifBlank { account.email.substringBefore("@").ifBlank { account.phoneNumber.orEmpty() } },
                             grade = profile?.grade,
                             language = profile?.language ?: "en",
-                            pathway = profile?.pathway
+                            pathway = profile?.pathway,
+                            electiveSubjects = electiveSubjects
                         )
                     )
                 }
@@ -347,15 +509,12 @@ fun Application.module(corpusDir: File, port: Int) {
 
             route("/curriculum") {
                 get("/units") {
+                    val account = call.callerAccount()
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val grade = call.request.queryParameters["grade"]
-                    val pathway = call.request.queryParameters["pathway"]
                     val subject = call.request.queryParameters["subject"]
-                    val all = corpus.loadAll()
-                    val filtered = all.filter { u ->
-                        (grade == null || u.grade == grade) &&
-                                (subject == null || u.learningArea.equals(subject, ignoreCase = true)) &&
-                                (pathway == null || u.seniorSchoolPathway == pathway || u.seniorSchoolCompulsoryCore)
-                    }
+                    val filtered = call.accessibleCurriculumUnits(account, grade)
+                        .filter { subject == null || it.learningArea.equals(subject, ignoreCase = true) }
                     call.respond(filtered)
                 }
             }
@@ -364,12 +523,25 @@ fun Application.module(corpusDir: File, port: Int) {
                 post("/events") {
                     val account = call.callerAccount()
                         ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role != "LEARNER" || account.learnerProfileId == null) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "learner account required"))
+                    }
                     val req = call.receive<SyncEventsRequest>()
+                    if (req.events.size > 100) {
+                        return@post call.respond(HttpStatusCode.PayloadTooLarge, mapOf("error" to "sync batch exceeds 100 events"))
+                    }
                     val accepted = mutableListOf<String>()
                     val skipped = mutableListOf<String>()
-                    for (event in req.events.take(100)) {
+                    for (event in req.events) {
                         if (account.learnerProfileId != event.learnerProfileId) continue
-                        val inserted = syncedEvents.recordIfNew(event.eventId, event.learnerProfileId, event.eventType, event.unitId)
+                        if (event.eventId.isBlank() || event.eventId.length > 120 || event.createdAt > System.currentTimeMillis()) continue
+                        val unitId = event.unitId
+                        if (unitId != null) {
+                            val unit = corpus.byUnitId(unitId) ?: continue
+                            if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) continue
+                        }
+                        if (event.eventType != "LESSON_COMPLETION" || unitId == null) continue
+                        val inserted = syncedEvents.recordIfNew(event.eventId, event.learnerProfileId, event.eventType, unitId)
                         if (inserted) {
                             accepted += event.eventId
                         } else {
@@ -392,9 +564,21 @@ fun Application.module(corpusDir: File, port: Int) {
                     }
                     val unit = corpus.byUnitId(req.unitId)
                         ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this learner"))
+                    }
+                    val actualGrade = when (account.role) {
+                        "LEARNER" -> account.learnerProfileId?.let { profiles.get(it)?.grade }
+                            ?: return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "learner profile is required"))
+                        "TEACHER" -> req.learnerGrade
+                        else -> return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "tutor access denied"))
+                    }
+                    if (actualGrade != unit.grade) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "requested grade does not match curriculum unit"))
+                    }
                     val band = runCatching { DifficultyBand.valueOf(req.difficultyBand) }.getOrDefault(DifficultyBand.MEETING)
                     val reply = tutorService.reply(
-                        unit = unit, grade = req.learnerGrade, learnerMessage = req.learnerMessage,
+                        unit = unit, grade = actualGrade, learnerMessage = req.learnerMessage,
                         recentTurns = req.recentTurns, band = band, language = req.language,
                         hasAttachedImage = req.attachedImageBase64 != null
                     )
@@ -414,16 +598,28 @@ fun Application.module(corpusDir: File, port: Int) {
                     )
                 }
                 post("/feedback") {
-                    call.callerAccount() ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val req = call.receive<TutorFeedbackRequest>()
+                    val unit = corpus.byUnitId(req.unitId)
+                        ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this account"))
+                    }
+                    if (req.rating.isBlank() || req.rating.length > 30 || req.comment.length > 2000) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid feedback"))
+                    }
                     tutorFeedback.record(req.unitId, req.rating, req.reportUnsafe, req.comment)
                     call.respond(SimpleStatusResponse(ok = true, message = "Feedback recorded"))
                 }
                 post("/exercise") {
-                    if (call.requireActiveSubscription() == null) return@post
+                    val account = call.requireActiveSubscription() ?: return@post
                     val req = call.receive<ExerciseRequest>()
                     val unit = corpus.byUnitId(req.unitId)
                         ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this learner"))
+                    }
                     val band = runCatching { DifficultyBand.valueOf(req.difficultyBand) }.getOrDefault(DifficultyBand.MEETING)
                     call.respond(ExerciseResponse(ExerciseGenerator.generate(unit, band, req.count)))
                 }
@@ -431,8 +627,12 @@ fun Application.module(corpusDir: File, port: Int) {
                     val req = call.receive<ExerciseAnswerRequest>()
                     if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
                     if (call.requireActiveSubscription() == null) return@post
+                    val account = call.callerAccount() ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
                     val unit = corpus.byUnitId(req.unitId)
                         ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "unknown unitId"))
+                    if (unit !in call.accessibleCurriculumUnits(account, unit.grade)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "curriculum unit is not available to this learner"))
+                    }
                     val feedback = ExerciseGenerator.checkAnswer(req.question, req.learnerAnswerText, unit)
                     gamification.recordActivity(req.learnerProfileId, "exercise", feedback.correct)
                     call.respond(ExerciseAnswerResponse(feedback.correct, feedback.message))
@@ -444,58 +644,90 @@ fun Application.module(corpusDir: File, port: Int) {
                     val grade = call.parameters["grade"]!!
                     val account = call.callerAccount()
                         ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
-                    val callerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
-                    if (callerGrade != null && callerGrade != grade) {
-                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not your grade"))
+                    if (account.role !in setOf("LEARNER", "TEACHER", "MODERATOR", "ADMIN")) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "discussion access denied"))
                     }
                     val subject = call.request.queryParameters["subject"]
-                    val result = threads.all().filter { it.grade == grade && (subject == null || it.subject == subject) }
+                    val result = threads.all().filter {
+                        it.grade == grade &&
+                            (subject == null || it.subject.equals(subject, ignoreCase = true)) &&
+                            call.canAccessSubject(account, it.grade, it.subject)
+                    }
                     call.respond(result)
                 }
                 post("/{grade}/threads") {
                     val grade = call.parameters["grade"]!!
-                    if (call.requireActiveSubscription() == null) return@post
+                    val account = call.requireActiveSubscription() ?: return@post
+                    if (!discussionWriteRateLimiter.tryAcquire(account.userId)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "discussion write limit reached"))
+                    }
                     val req = call.receive<CreateThreadRequest>()
-                    val account = call.callerAccount()
-                    val handle = account?.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
+                    if (!call.canAccessSubject(account, grade, req.subject)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "subject is not available to this learner"))
+                    }
+                    if (req.title.isBlank() || req.title.length > 200 || req.openingMessage.isBlank() || req.openingMessage.length > 5000) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid discussion content"))
+                    }
+                    val titleModeration = ModerationFilter.review(req.title)
+                    if (titleModeration.status != "approved") {
+                        return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "discussion title requires moderation"))
+                    }
+                    val handle = account.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
                     val threadId = UUID.randomUUID().toString()
-                    val thread = DiscussionThread(threadId, grade, req.subject, req.title, handle, messageCount = 0, createdAt = System.currentTimeMillis())
+                    val thread = DiscussionThread(threadId, grade, req.subject, req.title.trim(), handle, messageCount = 1, createdAt = System.currentTimeMillis())
                     threads.put(threadId, thread)
-
                     val moderation = ModerationFilter.review(req.openingMessage)
                     val messageId = UUID.randomUUID().toString()
-                    messages.put(messageId, DiscussionMessage(messageId, threadId, handle, req.openingMessage, System.currentTimeMillis(), moderation.status))
+                    messages.put(messageId, DiscussionMessage(messageId, threadId, handle, req.openingMessage.trim(), System.currentTimeMillis(), moderation.status))
                     call.respond(thread)
                 }
                 get("/threads/{threadId}/messages") {
                     val threadId = call.parameters["threadId"]!!
                     val account = call.callerAccount()
                         ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
-                    val threadGrade = threads.get(threadId)?.grade
-                    val callerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
-                    if (threadGrade != null && callerGrade != null && threadGrade != callerGrade) {
-                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not your grade's discussion"))
+                    val thread = threads.get(threadId) ?: return@get call.respond(HttpStatusCode.NotFound, mapOf("error" to "thread not found"))
+                    if (!call.canAccessSubject(account, thread.grade, thread.subject)) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "discussion is not available to this learner"))
                     }
-                    call.respond(messages.all().filter { it.threadId == threadId })
+                    call.respond(messages.all().filter { it.threadId == threadId && it.moderationStatus == "approved" })
                 }
                 post("/threads/{threadId}/messages") {
                     val threadId = call.parameters["threadId"]!!
-                    if (call.requireActiveSubscription() == null) return@post
-                    if (threads.get(threadId) == null) return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "thread not found"))
+                    val account = call.requireActiveSubscription() ?: return@post
+                    if (!discussionWriteRateLimiter.tryAcquire(account.userId)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "discussion write limit reached"))
+                    }
+                    val thread = threads.get(threadId) ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "thread not found"))
+                    if (!call.canAccessSubject(account, thread.grade, thread.subject)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "discussion is not available to this learner"))
+                    }
                     val req = call.receive<PostMessageRequest>()
-                    val account = call.callerAccount()
-                    val handle = account?.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
+                    if (req.text.isBlank() || req.text.length > 5000) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid message content"))
+                    }
+                    val handle = account.learnerProfileId?.let { profiles.get(it)?.displayHandle } ?: "Anonymous"
                     val moderation = ModerationFilter.review(req.text)
                     val messageId = UUID.randomUUID().toString()
-                    val message = DiscussionMessage(messageId, threadId, handle, req.text, System.currentTimeMillis(), moderation.status)
+                    val message = DiscussionMessage(messageId, threadId, handle, req.text.trim(), System.currentTimeMillis(), moderation.status)
                     messages.put(messageId, message)
-                    account?.learnerProfileId?.let { messageAuthors.put(messageId, MessageAuthor(messageId, it)) }
+                    threads.put(threadId, thread.copy(messageCount = thread.messageCount + 1))
+                    account.learnerProfileId?.let { messageAuthors.put(messageId, MessageAuthor(messageId, it)) }
                     call.respond(message)
                 }
                 post("/messages/{messageId}/report") {
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (!discussionReportRateLimiter.tryAcquire(account.userId)) {
+                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "report limit reached"))
+                    }
                     val messageId = call.parameters["messageId"]!!
                     call.receive<ReportRequest>()
-                    messages.get(messageId)?.let { messages.put(messageId, it.copy(moderationStatus = "pending")) }
+                    val message = messages.get(messageId) ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "message not found"))
+                    val thread = threads.get(message.threadId) ?: return@post call.respond(HttpStatusCode.NotFound, mapOf("error" to "thread not found"))
+                    if (!call.canAccessSubject(account, thread.grade, thread.subject)) {
+                        return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "discussion is not available to this account"))
+                    }
+                    messages.put(messageId, message.copy(moderationStatus = "pending"))
                     call.respond(ReportResponse(received = true, referenceId = UUID.randomUUID().toString()))
                 }
             }
@@ -503,7 +735,8 @@ fun Application.module(corpusDir: File, port: Int) {
             route("/moderation") {
                 get("/{grade}/pending") {
                     val account = call.callerAccount()
-                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role !in setOf("MODERATOR", "ADMIN")) {
                         return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
                     }
                     val grade = call.parameters["grade"]!!
@@ -513,7 +746,8 @@ fun Application.module(corpusDir: File, port: Int) {
                 }
                 get("/{grade}/history") {
                     val account = call.callerAccount()
-                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role !in setOf("MODERATOR", "ADMIN")) {
                         return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
                     }
                     val grade = call.parameters["grade"]!!
@@ -523,14 +757,16 @@ fun Application.module(corpusDir: File, port: Int) {
                 }
                 post("/messages/{messageId}/approve") {
                     val account = call.callerAccount()
-                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role !in setOf("MODERATOR", "ADMIN")) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
                     }
                     val messageId = call.parameters["messageId"]!!
                     val message = messages.get(messageId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    if (threads.get(message.threadId) == null) return@post call.respond(HttpStatusCode.NotFound)
                     val approved = message.copy(moderationStatus = "approved")
                     messages.put(messageId, approved)
-                    auditLogs.append(account?.userId, account?.role ?: "TEACHER", "MODERATE_APPROVE", messageId)
+                    auditLogs.append(account.userId, account.role, "MODERATE_APPROVE", messageId)
                     messageAuthors.get(messageId)?.learnerProfileId?.let {
                         gamification.recordActivity(it, "discussion_post_approved", true)
                     }
@@ -538,14 +774,16 @@ fun Application.module(corpusDir: File, port: Int) {
                 }
                 post("/messages/{messageId}/reject") {
                     val account = call.callerAccount()
-                    if (account?.role !in setOf("TEACHER", "MODERATOR", "ADMIN")) {
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role !in setOf("MODERATOR", "ADMIN")) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "moderator role required"))
                     }
                     val messageId = call.parameters["messageId"]!!
                     val message = messages.get(messageId) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    if (threads.get(message.threadId) == null) return@post call.respond(HttpStatusCode.NotFound)
                     val rejected = message.copy(moderationStatus = "removed")
                     messages.put(messageId, rejected)
-                    auditLogs.append(account?.userId, account?.role ?: "TEACHER", "MODERATE_REJECT", messageId)
+                    auditLogs.append(account.userId, account.role, "MODERATE_REJECT", messageId)
                     call.respond(rejected)
                 }
             }
@@ -555,7 +793,8 @@ fun Application.module(corpusDir: File, port: Int) {
                     val req = call.receive<StartExamRequest>()
                     if (!call.requireLearnerOwnership(req.learnerProfileId)) return@post
                     if (call.requireActiveSubscription() == null) return@post
-                    val units = corpus.forGrade(req.grade)
+                    val account = call.callerAccount() ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val units = call.accessibleCurriculumUnits(account, req.grade)
                     if (units.isEmpty()) {
                         return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "no approved content for this grade yet"))
                     }
@@ -578,6 +817,14 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (examResults.get(examId) != null) {
                         return@post call.respond(HttpStatusCode.Conflict, mapOf("error" to "exam already submitted"))
                     }
+                    val question = stored.exam.questions.firstOrNull { it.questionId == req.questionId }
+                        ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "question does not belong to this exam"))
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val availableUnits = call.accessibleCurriculumUnits(account, stored.exam.grade)
+                    if (availableUnits.none { it.unitId == question.unitId }) {
+                        return@post call.respond(HttpStatusCode.Gone, mapOf("error" to "exam content is no longer available"))
+                    }
                     exams.put(examId, stored.copy(answers = stored.answers + (req.questionId to req.learnerAnswerText)))
                     call.respond(AnswerReceipt(req.questionId, received = true))
                 }
@@ -586,10 +833,16 @@ fun Application.module(corpusDir: File, port: Int) {
                     val stored = exams.get(examId) ?: return@post call.respond(HttpStatusCode.NotFound)
                     if (!call.requireLearnerOwnership(stored.learnerProfileId)) return@post
                     examResults.get(examId)?.let { return@post call.respond(it) }
+                    val account = call.callerAccount()
+                        ?: return@post call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    val availableUnits = call.accessibleCurriculumUnits(account, stored.exam.grade).associateBy { it.unitId }
+                    if (stored.exam.questions.any { it.unitId !in availableUnits }) {
+                        return@post call.respond(HttpStatusCode.Gone, mapOf("error" to "exam content is no longer available"))
+                    }
 
                     val bySubject = stored.exam.questions.groupBy { it.subject }
-                    val subjectResults = bySubject.map { (subject, questions) ->
-                        val unit = corpus.byUnitId(questions.first().unitId)!!
+                    val subjectResults = bySubject.map { (_, questions) ->
+                        val unit = availableUnits.getValue(questions.first().unitId)
                         val answers = questions.mapNotNull { stored.answers[it.questionId] }
                         ExamGrader.gradeSubjectAnswers(unit, answers.ifEmpty { listOf("") })
                     }
@@ -620,8 +873,11 @@ fun Application.module(corpusDir: File, port: Int) {
                     val grade = call.parameters["grade"]!!
                     val account = call.callerAccount()
                         ?: return@get call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role !in setOf("LEARNER", "TEACHER", "MODERATOR", "ADMIN")) {
+                        return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "leaderboard access denied"))
+                    }
                     val callerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
-                    if (callerGrade != null && callerGrade != grade) {
+                    if (account.role == "LEARNER" && (callerGrade == null || callerGrade != grade)) {
                         return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not your grade's leaderboard"))
                     }
                     val term = call.request.queryParameters["term"] ?: ""
@@ -657,16 +913,28 @@ fun Application.module(corpusDir: File, port: Int) {
             }
 
             route("/profiles") {
-                post {
-                    if (!profileCreationRateLimiter.tryAcquire(call.request.origin.remoteHost)) {
-                        return@post call.respond(HttpStatusCode.TooManyRequests, mapOf("error" to "too many attempts, try again shortly"))
+                put("/me") {
+                    val account = call.callerAccount()
+                        ?: return@put call.respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required"))
+                    if (account.role != "LEARNER") {
+                        return@put call.respond(HttpStatusCode.Forbidden, mapOf("error" to "learner account required"))
                     }
+                    val id = account.learnerProfileId
+                        ?: return@put call.respond(HttpStatusCode.Conflict, mapOf("error" to "learner profile is not provisioned"))
                     val req = call.receive<CreateProfileRequest>()
-                    val id = UUID.randomUUID().toString()
-                    val profile = LearnerProfileDto(id, req.displayHandle, req.grade, req.language)
-                    profiles.put(id, profile)
-                    val session = auth.createDeviceSessionForLearner(id)
-                    call.respond(profile.copy(sessionToken = session.token))
+                    if (!isSupportedLearnerGrade(req.grade)) {
+                        return@put call.respond(HttpStatusCode.BadRequest, mapOf("error" to "a supported learner grade is required"))
+                    }
+                    if (req.displayHandle.isBlank() || req.displayHandle.length > 100 || req.language !in setOf("en", "sw")) {
+                        return@put call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid learner profile details"))
+                    }
+                    val existing = profiles.get(id)
+                    if (existing == null) {
+                        profiles.put(id, LearnerProfileDto(id, req.displayHandle.trim(), req.grade, req.language))
+                    } else {
+                        return@put call.respond(HttpStatusCode.Conflict, mapOf("error" to "learner profile has already been completed"))
+                    }
+                    call.respond(profiles.get(id)!!)
                 }
                 get("/{id}") {
                     val id = call.parameters["id"]!!
@@ -679,6 +947,14 @@ fun Application.module(corpusDir: File, port: Int) {
                     if (!call.requireLearnerOwnership(id)) return@post
                     val req = call.receive<SelectPathwayRequest>()
                     val existing = profiles.get(id) ?: return@post call.respond(HttpStatusCode.NotFound)
+                    val validationError = SeniorSchoolSelectionValidator.validate(
+                        grade = existing.grade,
+                        pathway = req.pathway,
+                        electiveSubjectIds = req.electiveSubjects
+                    )
+                    if (validationError != null) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to validationError))
+                    }
                     val profileUuid = runCatching { UUID.fromString(id) }.getOrNull() ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid profile id"))
                     val now = System.currentTimeMillis()
 
@@ -710,8 +986,8 @@ fun Application.module(corpusDir: File, port: Int) {
                         }
                         val updated = existing.copy(pathway = req.pathway)
                         call.respond(updated)
-                    } catch (e: Exception) {
-                        call.respond(HttpStatusCode.BadRequest, mapOf("error" to "failed to save pathway selection: ${e.message}"))
+                    } catch (_: Exception) {
+                        call.respond(HttpStatusCode.InternalServerError, mapOf("error" to "pathway selection could not be saved"))
                     }
                 }
             }
@@ -720,7 +996,7 @@ fun Application.module(corpusDir: File, port: Int) {
                 get("/{learnerProfileId}") {
                     val id = call.parameters["learnerProfileId"]!!
                     val account = call.callerAccount()
-                    val isSelf = account?.learnerProfileId == id
+                    val isSelf = account?.let { it.role == "LEARNER" && it.learnerProfileId == id } == true
                     val isLinkedGuardian = account?.role == "GUARDIAN" &&
                             guardianLinks.all().any { it.guardianProfileId == account.userId && it.learnerProfileId == id && it.status == GuardianLink.APPROVED }
                     if (!isSelf && !isLinkedGuardian) {
@@ -741,17 +1017,32 @@ fun Application.module(corpusDir: File, port: Int) {
                     val profile = profiles.get(id) ?: return@get call.respond(HttpStatusCode.NotFound)
                     val learnerExamResults = exams.all().filter { it.learnerProfileId == id }
                         .mapNotNull { stored -> examResults.get(stored.exam.examId)?.let { stored.term to it } }
+                    val completedUnitIds = syncedEvents.completedUnitIds(id).toSet()
+                    val completedUnitsBySubject = corpus.forGrade(profile.grade)
+                        .filter { it.unitId in completedUnitIds }
+                        .groupingBy { it.learningArea }
+                        .eachCount()
+                    val latestSubjectResults = learnerExamResults.lastOrNull()?.second?.subjectResults.orEmpty()
 
                     call.respond(
                         DashboardSummary(
-                            learnerProfileId = id, grade = profile.grade,
-                            overallProgressBand = learnerExamResults.lastOrNull()?.second?.overallBand ?: "MEETING",
-                            subjectBreakdown = learnerExamResults.lastOrNull()?.second?.subjectResults?.map {
-                                SubjectProgressSummary(it.subject, it.overallBand, exercisesCompleted = 0)
-                            } ?: emptyList(),
-                            recentExamResults = learnerExamResults.map { (term, r) -> ExamResultSummary(r.examId, term, r.overallScorePercent, r.overallBand) },
-                            recommendedFocusAreas = learnerExamResults.lastOrNull()?.second?.subjectResults
-                                ?.filter { it.overallBand in listOf("BELOW", "APPROACHING") }?.map { it.subject } ?: emptyList()
+                            learnerProfileId = id,
+                            grade = profile.grade,
+                            overallProgressBand = learnerExamResults.lastOrNull()?.second?.overallBand ?: "NOT_ASSESSED",
+                            subjectBreakdown = latestSubjectResults.map {
+                                SubjectProgressSummary(
+                                    subject = it.subject,
+                                    band = it.overallBand,
+                                    exercisesCompleted = completedUnitsBySubject[it.subject] ?: 0
+                                )
+                            },
+                            recentExamResults = learnerExamResults.map { (term, result) ->
+                                ExamResultSummary(result.examId, term, result.overallScorePercent, result.overallBand)
+                            },
+                            recommendedFocusAreas = latestSubjectResults
+                                .filter { it.overallBand in listOf("BELOW", "APPROACHING") }
+                                .map { it.subject },
+                            completedLessonsCount = completedUnitIds.size
                         )
                     )
                 }
@@ -1028,8 +1319,19 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.OK)
                     }
                     if (parsed.success) {
-                        transactions.completeAndExtendSubscription(tx.transactionId, null, SUBSCRIPTION_PERIOD_MILLIS)
-                        auditLogs.append(tx.accountUserId, "PAYMENT_WEBHOOK", "AIRTEL_COMPLETED", tx.transactionId)
+                        if (parsed.amountKes == null || parsed.amountKes != tx.amountKes) {
+                            call.application.log.error(
+                                "Airtel callback validation failed for transaction {} (amount missing or mismatched)",
+                                tx.transactionId
+                            )
+                            return@post call.respond(HttpStatusCode.OK)
+                        }
+                        val completed = transactions.completeAndExtendSubscription(
+                            tx.transactionId, null, SUBSCRIPTION_PERIOD_MILLIS
+                        )
+                        if (completed) {
+                            auditLogs.append(tx.accountUserId, "PAYMENT_WEBHOOK", "AIRTEL_COMPLETED", tx.transactionId)
+                        }
                     } else {
                         transactions.put(tx.transactionId, tx.copy(status = "FAILED", resolvedAt = System.currentTimeMillis()))
                     }
@@ -1065,7 +1367,10 @@ fun Application.module(corpusDir: File, port: Int) {
                         "TEACHER" -> assignments.all().filter { it.teacherUserId == account.userId && (grade == null || it.grade == grade) }
                         "LEARNER" -> {
                             val learnerGrade = account.learnerProfileId?.let { profiles.get(it)?.grade }
-                            assignments.all().filter { it.grade == learnerGrade }
+                                ?: return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "learner profile is required"))
+                            assignments.all().filter {
+                                it.grade == learnerGrade && call.canAccessSubject(account, it.grade, it.subject)
+                            }
                         }
                         else -> return@get call.respond(HttpStatusCode.Forbidden, mapOf("error" to "not authorized"))
                     }
@@ -1080,6 +1385,14 @@ fun Application.module(corpusDir: File, port: Int) {
                         return@post call.respond(HttpStatusCode.Forbidden, mapOf("error" to "teacher account required"))
                     }
                     val req = call.receive<CreateAssignmentRequest>()
+                    val unit = corpus.byUnitId(req.unitId)
+                        ?: return@post call.respond(HttpStatusCode.UnprocessableEntity, mapOf("error" to "assignment must reference published curriculum"))
+                    if (unit.grade != req.grade || !unit.learningArea.equals(req.subject, ignoreCase = true)) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "assignment grade and subject must match the curriculum unit"))
+                    }
+                    if (req.title.isBlank() || req.title.length > 200 || req.dueDateText.length > 80) {
+                        return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "invalid assignment details"))
+                    }
                     val id = UUID.randomUUID().toString()
                     val stored = StoredAssignment(
                         assignmentId = id,
@@ -1121,6 +1434,35 @@ fun Application.module(corpusDir: File, port: Int) {
             }
 
             route("/admin") {
+                get("/metrics") {
+                    if (call.requireAdmin() == null) return@get
+                    val paymentRecords = transactions.all()
+                    val userRecords = users.all()
+                    call.respond(OperationalMetricsDto(
+                        timestamp = System.currentTimeMillis(),
+                        databaseReady = DatabaseFactory.isReady(),
+                        databasePool = DatabasePoolMetricsDto(
+                            active = DatabaseFactory.poolSnapshot()["active"] ?: 0,
+                            idle = DatabaseFactory.poolSnapshot()["idle"] ?: 0,
+                            total = DatabaseFactory.poolSnapshot()["total"] ?: 0,
+                            waiting = DatabaseFactory.poolSnapshot()["waiting"] ?: 0
+                        ),
+                        users = OperationalUserMetricsDto(
+                            total = userRecords.size,
+                            learners = userRecords.count { it.role == "LEARNER" },
+                            teachers = userRecords.count { it.role == "TEACHER" },
+                            guardians = userRecords.count { it.role == "GUARDIAN" }
+                        ),
+                        payments = OperationalPaymentMetricsDto(
+                            pending = paymentRecords.count { it.status == "PENDING" },
+                            completed = paymentRecords.count { it.status == "COMPLETED" },
+                            failed = paymentRecords.count { it.status == "FAILED" },
+                            cancelled = paymentRecords.count { it.status == "CANCELLED" }
+                        ),
+                        pendingModeration = messages.all().count { it.moderationStatus == "pending" },
+                        publishedCurriculumUnits = corpus.loadAll().size
+                    ))
+                }
                 get("/overview") {
                     if (call.requireAdmin() == null) return@get
                     val allUsers = users.all()
@@ -1185,6 +1527,54 @@ fun Application.module(corpusDir: File, port: Int) {
                         AuditLogEntryDto(it.logId, it.actorRole, it.action, it.targetId, it.createdAt)
                     })
                 }
+                get("/curriculum/sources") {
+                    if (call.requireAdmin() == null) return@get
+                    call.respond(PublicationService().listSources())
+                }
+                post("/curriculum/sources") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val req = call.receive<RegisterCurriculumSourceRequest>()
+                    val source = CurriculumSourceRegistration(
+                        sourceUrl = req.sourceUrl,
+                        sourceTitle = req.sourceTitle,
+                        sourceSha256 = req.sourceSha256,
+                        publisher = req.publisher,
+                        grade = req.grade,
+                        learningArea = req.learningArea,
+                        rightsEvidenceReference = req.rightsEvidenceReference
+                    )
+                    PublicationService().registerSource(source, admin).fold(
+                        onSuccess = { sourceId ->
+                            call.respond(HttpStatusCode.Created, mapOf("sourceId" to sourceId, "status" to "PENDING_APPROVAL"))
+                        },
+                        onFailure = { error ->
+                            call.respondPublicationFailure(error)
+                        }
+                    )
+                }
+                post("/curriculum/sources/{sourceId}/approve") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val sourceId = call.parameters["sourceId"]
+                        ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "sourceId is required"))
+                    PublicationService().approveSource(sourceId, admin).fold(
+                        onSuccess = { call.respond(mapOf("sourceId" to sourceId, "status" to "APPROVED")) },
+                        onFailure = { error ->
+                            call.respondPublicationFailure(error)
+                        }
+                    )
+                }
+                post("/curriculum/sources/{sourceId}/deactivate") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val sourceId = call.parameters["sourceId"]
+                        ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "sourceId is required"))
+                    val req = call.receive<DeactivateCurriculumSourceRequest>()
+                    PublicationService().deactivateSource(sourceId, req.reason, admin).fold(
+                        onSuccess = { call.respond(mapOf("sourceId" to sourceId, "status" to "INACTIVE")) },
+                        onFailure = { error ->
+                            call.respondPublicationFailure(error)
+                        }
+                    )
+                }
                 post("/curriculum/publish") {
                     val admin = call.requireAdmin() ?: return@post
                     val req = call.receive<PublishCurriculumRequest>()
@@ -1196,7 +1586,7 @@ fun Application.module(corpusDir: File, port: Int) {
                             call.respond(mapOf("ok" to true, "message" to "Curriculum unit published successfully"))
                         },
                         onFailure = { err ->
-                            call.respond(HttpStatusCode.BadRequest, mapOf("error" to (err.message ?: "publication failed")))
+                            call.respondPublicationFailure(err)
                         }
                     )
                 }
@@ -1211,14 +1601,33 @@ fun Application.module(corpusDir: File, port: Int) {
                             call.respond(mapOf("ok" to true, "message" to "Curriculum unit revoked successfully"))
                         },
                         onFailure = { err ->
-                            call.respond(HttpStatusCode.BadRequest, mapOf("error" to (err.message ?: "revocation failed")))
+                            call.respondPublicationFailure(err)
                         }
                     )
                 }
             }
         }
 
-        get("/health") { call.respond(mapOf("status" to "ok")) }
+        get("/health/live") {
+            call.respond(HealthResponseDto(status = "ok", service = "tusome-backend"))
+        }
+        get("/health/ready") {
+            val databaseReady = DatabaseFactory.isReady()
+            val status = if (databaseReady) HttpStatusCode.OK else HttpStatusCode.ServiceUnavailable
+            call.respond(status, HealthResponseDto(
+                status = if (databaseReady) "ready" else "not_ready",
+                checks = mapOf("database" to if (databaseReady) "up" else "down"),
+                timestamp = System.currentTimeMillis()
+            ))
+        }
+        get("/health") {
+            val databaseReady = DatabaseFactory.isReady()
+            val status = if (databaseReady) HttpStatusCode.OK else HttpStatusCode.ServiceUnavailable
+            call.respond(status, HealthResponseDto(
+                status = if (databaseReady) "ok" else "degraded",
+                checks = mapOf("database" to if (databaseReady) "up" else "down")
+            ))
+        }
     }
 }
 
@@ -1227,6 +1636,20 @@ data class StoredExam(val exam: ChallengeExam, val learnerProfileId: String, val
 
 @kotlinx.serialization.Serializable
 data class MessageAuthor(val messageId: String, val learnerProfileId: String)
+
+@kotlinx.serialization.Serializable
+data class RegisterCurriculumSourceRequest(
+    val sourceUrl: String,
+    val sourceTitle: String,
+    val sourceSha256: String,
+    val publisher: String,
+    val grade: String,
+    val learningArea: String,
+    val rightsEvidenceReference: String
+)
+
+@kotlinx.serialization.Serializable
+data class DeactivateCurriculumSourceRequest(val reason: String)
 
 @kotlinx.serialization.Serializable
 data class PublishCurriculumRequest(val unitId: String, val contentHash: String, val corpusVersion: String, val rawJsonText: String)
@@ -1262,3 +1685,47 @@ private fun computeRank(examResults: Store<ExamResult>, exams: Store<StoredExam>
     val rank = ranked.indexOfFirst { it.first == examId }
     return if (rank >= 0) (rank + 1) to ranked.size else null
 }
+
+
+@kotlinx.serialization.Serializable
+data class HealthResponseDto(
+    val status: String,
+    val service: String? = null,
+    val checks: Map<String, String> = emptyMap(),
+    val timestamp: Long? = null
+)
+
+@kotlinx.serialization.Serializable
+data class DatabasePoolMetricsDto(
+    val active: Int,
+    val idle: Int,
+    val total: Int,
+    val waiting: Int
+)
+
+@kotlinx.serialization.Serializable
+data class OperationalUserMetricsDto(
+    val total: Int,
+    val learners: Int,
+    val teachers: Int,
+    val guardians: Int
+)
+
+@kotlinx.serialization.Serializable
+data class OperationalPaymentMetricsDto(
+    val pending: Int,
+    val completed: Int,
+    val failed: Int,
+    val cancelled: Int
+)
+
+@kotlinx.serialization.Serializable
+data class OperationalMetricsDto(
+    val timestamp: Long,
+    val databaseReady: Boolean,
+    val databasePool: DatabasePoolMetricsDto,
+    val users: OperationalUserMetricsDto,
+    val payments: OperationalPaymentMetricsDto,
+    val pendingModeration: Int,
+    val publishedCurriculumUnits: Int
+)

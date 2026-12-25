@@ -13,7 +13,9 @@ object LearnerProfilesTable : Table("learner_profiles") {
 
 object UsersTable : Table("users") {
     val id = uuid("user_id")
-    val email = varchar("email", 255)
+    val email = varchar("email", 255).nullable()
+    val phoneNumber = varchar("phone_number", 20).nullable()
+    val displayName = varchar("display_name", 100).default("")
     val passwordHash = varchar("password_hash", 255)
     val role = varchar("role", 20)
     val learnerProfileId = uuid("learner_profile_id").nullable()
@@ -151,9 +153,28 @@ object TutorFeedbackTable : Table("tutor_feedback") {
     override val primaryKey = PrimaryKey(id)
 }
 
+object ApprovedCurriculumSourcesTable : Table("approved_curriculum_sources") {
+    val sourceId = uuid("source_id")
+    val sourceUrl = varchar("source_url", 2048)
+    val sourceTitle = varchar("source_title", 500)
+    val sourceSha256 = varchar("source_sha256", 64)
+    val publisher = varchar("publisher", 255)
+    val grade = varchar("grade", 10)
+    val learningArea = varchar("learning_area", 150)
+    val rightsEvidenceReference = text("rights_evidence_reference")
+    val submittedBy = uuid("submitted_by")
+    val submittedAt = long("submitted_at")
+    val approvedBy = uuid("approved_by").nullable()
+    val approvedAt = long("approved_at").nullable()
+    val active = bool("active")
+    override val primaryKey = PrimaryKey(sourceId)
+}
+
 object PublishedUnitsTable : Table("published_curriculum_units") {
     val unitId = varchar("unit_id", 120)
     val contentHash = varchar("content_hash", 64)
+    val sourceId = uuid("source_id").nullable()
+    val contentJson = text("content_json").nullable()
     val corpusVersion = varchar("corpus_version", 50)
     val publisherUserId = uuid("publisher_user_id")
     val publisherEmail = varchar("publisher_email", 255)
@@ -188,4 +209,21 @@ object LearnerPathwaySubjectsTable : Table("learner_pathway_subjects") {
     val subjectId = varchar("subject_id", 100)
     val selectedAt = long("selected_at")
     override val primaryKey = PrimaryKey(learnerProfileId, subjectId)
+}
+
+
+object LearnerPhoneVerificationsTable : Table("learner_phone_verifications") {
+    val challengeId = uuid("challenge_id")
+    val phoneNumber = varchar("phone_number", 20)
+    val displayName = varchar("display_name", 100)
+    val grade = varchar("grade", 10)
+    val passwordHash = varchar("password_hash", 255)
+    val otpHash = varchar("otp_hash", 64)
+    val otpSalt = varchar("otp_salt", 32)
+    val expiresAt = long("expires_at")
+    val resendAvailableAt = long("resend_available_at")
+    val attempts = integer("attempts")
+    val createdAt = long("created_at")
+    val consumedAt = long("consumed_at").nullable()
+    override val primaryKey = PrimaryKey(challengeId)
 }

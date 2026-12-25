@@ -16,6 +16,8 @@ data class UserAccount(
     val passwordHash: String,
     val role: String, // "LEARNER" | "TEACHER" | "GUARDIAN" | "ADMIN"
     val learnerProfileId: String? = null,
+    val phoneNumber: String? = null,
+    val displayName: String = "",
     val createdAt: Long = System.currentTimeMillis(),
     val subscriptionExpiresAt: Long? = null
 )
@@ -29,7 +31,7 @@ class AuthService(
 ) {
     private val secureRandom = SecureRandom()
 
-    fun signup(email: String, password: String, role: String, learnerProfileId: String?): Result<Pair<UserAccount, Session>> {
+    fun signup(email: String, password: String, role: String, learnerProfileId: String?, displayName: String = ""): Result<Pair<UserAccount, Session>> {
         val normalizedRole = role.uppercase()
         if (normalizedRole !in ALLOWED_PUBLIC_ROLES) {
             return Result.failure(IllegalArgumentException("Unsupported role for public registration"))
@@ -49,7 +51,8 @@ class AuthService(
             email = normalizedEmail,
             passwordHash = hash(password),
             role = normalizedRole,
-            learnerProfileId = learnerProfileId
+            learnerProfileId = learnerProfileId,
+            displayName = displayName.trim().take(100)
         )
         try {
             users.put(account.userId, account)
@@ -60,9 +63,43 @@ class AuthService(
         return Result.success(account to session)
     }
 
+    fun signupWithVerifiedPhone(
+        phoneNumber: String,
+        passwordHash: String,
+        learnerProfileId: String,
+        displayName: String
+    ): Result<Pair<UserAccount, Session>> {
+        val normalizedPhone = runCatching { PhoneRegistrationService.normalizePhoneNumber(phoneNumber) }
+            .getOrElse { return Result.failure(IllegalArgumentException("Enter a valid phone number")) }
+        if (passwordHash.isBlank()) {
+            return Result.failure(IllegalArgumentException("A verified password is required"))
+        }
+        if (users.findByPhoneNumber(normalizedPhone) != null) {
+            return Result.failure(IllegalArgumentException("An account with this phone number already exists"))
+        }
+        val account = UserAccount(
+            userId = UUID.randomUUID().toString(),
+            email = "",
+            phoneNumber = normalizedPhone,
+            passwordHash = passwordHash,
+            role = "LEARNER",
+            learnerProfileId = learnerProfileId,
+            displayName = displayName.trim().take(100)
+        )
+        try {
+            users.put(account.userId, account)
+        } catch (error: DuplicateKeyException) {
+            return Result.failure(IllegalArgumentException("An account with this phone number already exists"))
+        }
+        val session = createSession(account.userId)
+        return Result.success(account to session)
+    }
+
     fun login(email: String, password: String): Result<Pair<UserAccount, Session>> {
-        val account = users.findByEmail(email.trim().lowercase())
-            ?: return Result.failure(IllegalArgumentException("Invalid email or password"))
+        val identifier = email.trim()
+        val account = users.findByEmail(identifier.lowercase())
+            ?: runCatching { users.findByPhoneNumber(PhoneRegistrationService.normalizePhoneNumber(identifier)) }.getOrNull()
+            ?: return Result.failure(IllegalArgumentException("Invalid email or phone number, or password"))
         if (account.passwordHash.isBlank() || !verify(password, account.passwordHash)) {
             return Result.failure(IllegalArgumentException("Invalid email or password"))
         }
@@ -130,18 +167,6 @@ class AuthService(
         runCatching { users.put(account.userId, account) }
     }
 
-    fun createDeviceSessionForLearner(learnerProfileId: String): Session {
-        val account = UserAccount(
-            userId = UUID.randomUUID().toString(),
-            email = "device-learner-$learnerProfileId@local.invalid",
-            passwordHash = "",
-            role = "LEARNER",
-            learnerProfileId = learnerProfileId
-        )
-        users.put(account.userId, account)
-        return createSession(account.userId)
-    }
-
     private fun createSession(userId: String): Session {
         val bytes = ByteArray(32)
         secureRandom.nextBytes(bytes)
@@ -159,5 +184,6 @@ class AuthService(
     companion object {
         private val ALLOWED_PUBLIC_ROLES = setOf("LEARNER", "TEACHER", "GUARDIAN")
         private val EMAIL_REGEX = Regex("^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$")
+        private val KENYAN_PHONE_REGEX = Regex("^\\+254[17][0-9]{8}$")
     }
 }

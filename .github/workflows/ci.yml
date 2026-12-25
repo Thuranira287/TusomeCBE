@@ -33,6 +33,19 @@ jobs:
 
   backend:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: tusome
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: tusome
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U tusome"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -40,10 +53,16 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: "8.9"
+      - name: Validate Gradle wrapper
+        run: bash ./gradlew --version
       - name: Build and test backend
-        run: gradle :backend:build --no-daemon
+        env:
+          DATABASE_URL: jdbc:postgresql://localhost:5432/tusome
+          DATABASE_USER: tusome
+          DATABASE_PASSWORD: test
+        run: bash ./gradlew :backend:build --no-daemon
+      - name: Build Android debug APK
+        run: bash ./gradlew :androidApp:assembleDebug --no-daemon
 
   curriculum:
     runs-on: ubuntu-latest
@@ -54,3 +73,45 @@ jobs:
           python-version: "3.12"
       - run: pip install -r curriculum-pipeline/requirements.txt
       - run: python curriculum-pipeline/validate_grade_subject_mapping.py
+      - name: Test curriculum ingestion and publication index
+        run: python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
+      - name: Validate original Tusome lesson packages
+        run: python curriculum-pipeline/validate_authored_lessons.py --build-index
+      - name: Build approved curriculum index
+        run: python curriculum-pipeline/ingest.py build-index
+      - name: Generate Grade 1-12 content coverage report
+        run: python curriculum-pipeline/coverage.py
+      - name: Verify static authored lesson deployment package
+        run: |
+          mkdir -p _site/authored-lessons
+          cp -R curriculum-corpus/authored-lessons/. _site/authored-lessons/
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path("_site/authored-lessons")
+          manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+          assert manifest.get("schema_version") == 1
+          assert isinstance(manifest.get("lessons"), list)
+          assert manifest.get("content_version") == hashlib.sha256(
+              json.dumps(manifest["lessons"], sort_keys=True, separators=(",", ":")).encode("utf-8")
+          ).hexdigest()
+          for entry in manifest["lessons"]:
+              path = Path(entry["path"])
+              assert not path.is_absolute() and ".." not in path.parts
+              assert (root / path).is_file()
+          print(f"Validated {len(manifest['lessons'])} approved lesson deployment entries.")
+          PY
+      - name: Upload Grade 1-12 coverage report
+        uses: actions/upload-artifact@v4
+        with:
+          name: tusome-grade-coverage-report
+          path: curriculum-pipeline/output/coverage_report.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload approved original lesson package
+        uses: actions/upload-artifact@v4
+        with:
+          name: tusome-approved-authored-lessons
+          path: curriculum-corpus/authored-lessons/
+          if-no-files-found: error
+          retention-days: 30

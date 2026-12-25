@@ -12,6 +12,8 @@ class FakeUserStore : UserStore {
         map.values.firstOrNull { it.learnerProfileId == learnerProfileId }
     override fun findByEmail(email: String): UserAccount? =
         map.values.firstOrNull { it.email.equals(email, ignoreCase = true) }
+    override fun findByPhoneNumber(phoneNumber: String): UserAccount? =
+        map.values.firstOrNull { it.phoneNumber == phoneNumber }
     override fun put(id: String, value: UserAccount) { map[id] = value }
     override fun delete(id: String) { map.remove(id) }
 }
@@ -62,6 +64,45 @@ class AuthAndSessionSecurityTest {
 
         val loginFail = auth.login("test@example.com", "WrongPassword")
         assertTrue(loginFail.isFailure)
+    }
+
+    @Test
+    fun emailSignupPersistsLearnerDisplayName() {
+        val users = FakeUserStore()
+        val auth = AuthService(users, FakeSessionStore())
+
+        val (account, _) = auth.signup(
+            email = "learner@example.com",
+            password = "SecurePassword123!",
+            role = "LEARNER",
+            learnerProfileId = "learner-email-profile",
+            displayName = "Learner Example"
+        ).getOrThrow()
+
+        assertEquals("Learner Example", account.displayName)
+    }
+
+    @Test
+    fun verifiedPhoneSignupCreatesLearnerAndSupportsPhoneLogin() {
+        val users = FakeUserStore()
+        val sessions = FakeSessionStore()
+        val auth = AuthService(users, sessions)
+        val passwordHash = at.favre.lib.crypto.bcrypt.BCrypt.withDefaults()
+            .hashToString(12, "SecurePassword123!".toCharArray())
+
+        val (account, _) = auth.signupWithVerifiedPhone(
+            phoneNumber = "0712345678",
+            passwordHash = passwordHash,
+            learnerProfileId = "learner-phone-profile",
+            displayName = "Test Learner"
+        ).getOrThrow()
+
+        assertEquals("LEARNER", account.role)
+        assertEquals("+254712345678", account.phoneNumber)
+        assertEquals("", account.email)
+        assertEquals("Test Learner", account.displayName)
+        assertTrue(auth.login("+254712345678", "SecurePassword123!").isSuccess)
+        assertTrue(auth.login("0712345678", "SecurePassword123!").isSuccess)
     }
 
     @Test

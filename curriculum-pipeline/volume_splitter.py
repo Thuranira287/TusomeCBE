@@ -1,16 +1,15 @@
 """
-Tusome CBE — Lower Primary (Grades 2-3) Volume Splitter
-==========================================================
-Grades 1-3 ship as 4 combined volume PDFs, each containing multiple subjects AND all
-three grades sequentially inside one document — confirmed directly against
-Volume 4 (Movement and Creative Activities): Grade One starts at page 2, Grade Two at
-page 67, Grade Three at page 127, repeated per subject within the volume.
+Tusome CBE — Lower Primary (Grades 1-3) Document Splitter
+=========================================================
+KICD's Lower Primary catalogue provides learning-area documents covering Grades 1-3.
+The splitter scans each document for grade headings and stages only the requested
+grade's page sections. It does not infer subject names or auto-approve extracted text.
 
-This is a genuinely different extraction problem from sync.py's other two paths:
-- Grades 4-9: one PDF per subject (discover_subjects)
-- Grades 10-12: category-grouped, subject identified from each PDF's own content (discover_senior_school_links + identify_pdf_subject)
-- Grades 2-3 (this file): ONE PDF per volume, containing MULTIPLE subjects and MULTIPLE
-  grades, split by table-of-contents page ranges.
+This is a distinct extraction path from the other grade ranges:
+- Grades 1-3: one combined-grade document per learning area, split by grade headings.
+- Grades 4-9: grade-level listings with learning-area documents.
+- Grades 10-12: category-grouped listings; subject identification is based on each PDF's
+  own content and remains subject to manual review when ambiguous.
 
 Usage:
     python volume_splitter.py --volume-url <url> --volume-name "Volume 4" --grade 2
@@ -125,7 +124,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Split a Grade 1-3 combined volume PDF by grade")
     ap.add_argument("--volume-url", required=True)
     ap.add_argument("--volume-name", required=True, help='e.g. "Volume 4"')
-    ap.add_argument("--grade", required=True, choices=["2", "3"])
+    ap.add_argument("--grade", required=True, choices=["1", "2", "3"])
     ap.add_argument("--learning-area", required=True,
                      help="Subject name within this volume, e.g. 'Movement Activities' — "
                           "a volume PDF covers 2-3 subjects; run once per subject.")

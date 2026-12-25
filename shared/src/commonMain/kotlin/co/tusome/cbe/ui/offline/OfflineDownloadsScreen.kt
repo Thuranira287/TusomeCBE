@@ -13,6 +13,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.data.local.CurriculumDao
 import co.tusome.cbe.data.remote.ContentSyncService
+import co.tusome.cbe.data.remote.ContentSyncStatus
+import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.TusomeCard
 import co.tusome.cbe.ui.components.TusomePrimaryButton
 import co.tusome.cbe.ui.theme.TusomeSpacing
@@ -24,6 +26,7 @@ import org.koin.compose.koinInject
 fun OfflineDownloadsScreen(onBack: () -> Unit) {
     val curriculumDao: CurriculumDao = koinInject()
     val contentSync: ContentSyncService = koinInject()
+    val apiClient: TusomeApiClient = koinInject()
     val scope = rememberCoroutineScope()
     var unitCount by remember { mutableStateOf(0) }
     var isSyncing by remember { mutableStateOf(false) }
@@ -66,11 +69,15 @@ fun OfflineDownloadsScreen(onBack: () -> Unit) {
                         syncMessage = null
                         scope.launch {
                             runCatching {
-                                contentSync.syncIfNeeded()
+                                contentSync.syncIfNeeded(apiClient)
                                 unitCount = curriculumDao.countAll()
-                                syncMessage = "Successfully synchronized corpus content!"
+                                syncMessage = when (val status = contentSync.status.value) {
+                                    is ContentSyncStatus.Complete -> "Curriculum sync complete: ${status.totalCount} published units available."
+                                    is ContentSyncStatus.Failed -> status.message
+                                    else -> "Curriculum sync status is unavailable."
+                                }
                             }.onFailure {
-                                syncMessage = "Sync finished using local offline cache."
+                                syncMessage = "Sync failed. Previously cached curriculum remains available."
                             }
                             isSyncing = false
                         }

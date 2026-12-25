@@ -1,12 +1,22 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "TusomeCurriculumUnit",
-  "description": "One sub-strand of a KICD CBC curriculum design, normalized for AI grounding.",
+  "description": "One curriculum sub-strand normalized for learner delivery and AI grounding.",
   "type": "object",
   "required": [
-    "unit_id", "grade", "learning_area", "strand", "sub_strand",
-    "learning_outcomes", "core_competencies", "values", "pcis",
-    "key_inquiry_questions", "assessment", "provenance", "content_hash",
+    "unit_id",
+    "grade",
+    "learning_area",
+    "strand",
+    "sub_strand",
+    "learning_outcomes",
+    "core_competencies",
+    "values",
+    "pcis",
+    "key_inquiry_questions",
+    "assessment",
+    "provenance",
+    "content_hash",
     "review_status"
   ],
   "properties": {
@@ -14,70 +24,156 @@
       "type": "string",
       "description": "Deterministic slug, e.g. g4-math-1.6-fractions"
     },
-    "grade": { "type": "string", "enum": ["2","3","4","5","6","7","8","9","10","11","12"] },
-    "learning_area": { "type": "string", "description": "e.g. Mathematics, English, Science and Technology, Kiswahili, Social Studies, Agriculture, Home Science, CRE/IRE/HRE, Creative Arts. For grades 10-12, this is a Senior School subject name (e.g. Physics, Sports Coaching and Officiating)." },
+    "grade": {
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "learning_area": {
+      "type": "string",
+      "description": "Grades 1-3 use the applicable Lower Primary learning areas; Grades 4-9 use the applicable Primary and Junior School learning areas; Grades 10-12 use the verified Senior School subject name. Grade availability must be checked against the source registry for the exact grade."
+    },
     "senior_school_pathway": {
-      "type": ["string", "null"],
-      "enum": ["STEM", "SOCIAL_SCIENCES", "ARTS_AND_SPORTS_SCIENCE", null],
-      "description": "Required for grade 10-12 units; null for grades 2-9. A unit belongs to exactly one pathway (or none, if compulsory core) so the app can keep a learner inside their locked pathway."
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "STEM",
+        "SOCIAL_SCIENCES",
+        "ARTS_AND_SPORTS_SCIENCE",
+        null
+      ],
+      "description": "Required for grade 10-12 units; null for grades 1-9. A Senior School unit must be tagged to its verified pathway or marked as compulsory core."
     },
     "senior_school_compulsory_core": {
       "type": "boolean",
       "default": false,
-      "description": "True for the ~4 subjects every Senior School learner takes regardless of pathway (English, Kiswahili, PE, Community Service Learning per KICD's published list — see SeniorSchoolPathway.kt doc comment for the compulsory-core verification caveat)."
+      "description": "True for a verified compulsory Senior School learning area. The Grade 10 addendum identifies English, Kiswahili/KSL, Core Mathematics or Essential Mathematics, and Community Service Learning as the four core learning areas. Mathematics is a pathway-dependent choice; do not mark both alternatives as compulsory for one learner."
     },
     "strand": {
       "type": "object",
-      "required": ["code", "title"],
+      "required": [
+        "code",
+        "title"
+      ],
       "properties": {
-        "code": { "type": "string" },
-        "title": { "type": "string" }
+        "code": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        }
       }
     },
     "sub_strand": {
       "type": "object",
-      "required": ["code", "title", "suggested_lessons"],
+      "required": [
+        "code",
+        "title",
+        "suggested_lessons"
+      ],
       "properties": {
-        "code": { "type": "string" },
-        "title": { "type": "string" },
-        "suggested_lessons": { "type": "integer" }
+        "code": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "suggested_lessons": {
+          "type": "integer"
+        }
       }
     },
     "learning_outcomes": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "description": "Specific learning outcomes, paraphrased into learner-facing 'can do' statements"
     },
     "key_inquiry_questions": {
       "type": "array",
-      "items": { "type": "string" }
+      "items": {
+        "type": "string"
+      }
     },
     "core_competencies": {
       "type": "array",
-      "items": { "type": "string", "enum": [
-        "Communication and Collaboration", "Critical Thinking and Problem Solving",
-        "Creativity and Imagination", "Citizenship", "Digital Literacy",
-        "Learning to Learn", "Self-Efficacy"
-      ]}
+      "items": {
+        "type": "string",
+        "enum": [
+          "Communication and Collaboration",
+          "Critical Thinking and Problem Solving",
+          "Creativity and Imagination",
+          "Citizenship",
+          "Digital Literacy",
+          "Learning to Learn",
+          "Self-Efficacy"
+        ]
+      }
     },
-    "values": { "type": "array", "items": { "type": "string" } },
+    "values": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "pcis": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "description": "Pertinent and Contemporary Issues touched by this sub-strand"
     },
-    "links_to_other_learning_areas": { "type": "array", "items": { "type": "string" } },
+    "links_to_other_learning_areas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
     "tutor_grounding": {
       "type": "object",
       "description": "What the AI tutor is actually allowed to say/generate for this unit — derived FROM the design, not copied from it",
       "properties": {
-        "plain_explanation_seed": { "type": "string" },
-        "worked_example_templates": { "type": "array", "items": { "type": "string" } },
-        "exercise_generation_rules": { "type": "array", "items": { "type": "string" } },
-        "common_misconceptions": { "type": "array", "items": { "type": "string" } },
+        "plain_explanation_seed": {
+          "type": "string"
+        },
+        "worked_example_templates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exercise_generation_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "common_misconceptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "difficulty_ladder": {
           "type": "array",
-          "items": { "type": "string" },
+          "items": {
+            "type": "string"
+          },
           "description": "Mirrors the rubric's 4 bands: below/approaching/meeting/exceeding expectations, restated as adaptive-question difficulty tiers"
         }
       }
@@ -85,44 +181,113 @@
     "assessment": {
       "type": "object",
       "properties": {
-        "modes": { "type": "array", "items": { "type": "string" } },
+        "modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "rubric_bands": {
           "type": "array",
           "items": {
             "type": "object",
             "properties": {
-              "indicator": { "type": "string" },
-              "below_expectation": { "type": "string" },
-              "approaching_expectation": { "type": "string" },
-              "meeting_expectation": { "type": "string" },
-              "exceeding_expectation": { "type": "string" }
+              "indicator": {
+                "type": "string"
+              },
+              "below_expectation": {
+                "type": "string"
+              },
+              "approaching_expectation": {
+                "type": "string"
+              },
+              "meeting_expectation": {
+                "type": "string"
+              },
+              "exceeding_expectation": {
+                "type": "string"
+              }
             }
           }
         }
       }
     },
-    "language": { "type": "string", "enum": ["en", "sw"] },
+    "language": {
+      "type": "string",
+      "enum": [
+        "en",
+        "sw"
+      ]
+    },
     "provenance": {
       "type": "object",
-      "required": ["source_title", "source_url", "publisher", "page_range", "extracted_at"],
+      "required": [
+        "source_title",
+        "source_url",
+        "publisher",
+        "page_range",
+        "extracted_at",
+        "source_sha256",
+        "rights_evidence_reference"
+      ],
       "properties": {
-        "source_title": { "type": "string" },
-        "source_url": { "type": "string" },
-        "publisher": { "type": "string", "const": "Kenya Institute of Curriculum Development (KICD)" },
-        "page_range": { "type": "string" },
-        "extracted_at": { "type": "string", "format": "date-time" },
-        "isbn": { "type": "string" }
+        "source_title": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string",
+          "const": "Kenya Institute of Curriculum Development (KICD)"
+        },
+        "page_range": {
+          "type": "string"
+        },
+        "extracted_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "rights_evidence_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "isbn": {
+          "type": "string"
+        }
       }
     },
-    "content_hash": { "type": "string", "description": "SHA-256 of normalized unit content, for dedup/conflict detection" },
+    "content_hash": {
+      "type": "string",
+      "description": "SHA-256 of normalized unit content, for dedup/conflict detection"
+    },
     "review_status": {
       "type": "object",
-      "required": ["approved"],
+      "required": [
+        "approved",
+        "revoked",
+        "reviewed_by",
+        "reviewed_at"
+      ],
       "properties": {
-        "approved": { "type": "boolean" },
-        "reviewed_by": { "type": "string" },
-        "reviewed_at": { "type": "string", "format": "date-time" },
-        "notes": { "type": "string" }
+        "approved": {
+          "type": "boolean"
+        },
+        "reviewed_by": {
+          "type": "string",
+          "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "notes": {
+          "type": "string"
+        }
       }
     }
   }

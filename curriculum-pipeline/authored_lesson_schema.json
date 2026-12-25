@@ -1,0 +1,345 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TusomeAuthoredLesson",
+  "description": "Original Tusome-authored learner lesson. This contract is separate from licensed curriculum-source records and does not claim KICD endorsement or reproduce protected textbook content.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "lesson_id",
+    "grade",
+    "learning_area",
+    "topic",
+    "sequence",
+    "language",
+    "estimated_minutes",
+    "learning_intentions",
+    "success_criteria",
+    "sections",
+    "practice_questions",
+    "assessment_questions",
+    "provenance",
+    "content_hash",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "lesson_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{2,119}$"
+    },
+    "grade": {
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "learning_area": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 160
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "en",
+        "sw"
+      ]
+    },
+    "estimated_minutes": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 90
+    },
+    "learning_intentions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 300
+      }
+    },
+    "success_criteria": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 300
+      }
+    },
+    "key_vocabulary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "term",
+          "meaning"
+        ],
+        "properties": {
+          "term": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "section_type",
+          "heading",
+          "body"
+        ],
+        "properties": {
+          "section_type": {
+            "type": "string",
+            "enum": [
+              "introduction",
+              "explanation",
+              "worked_example",
+              "guided_practice",
+              "independent_practice",
+              "reflection",
+              "real_world_application"
+            ]
+          },
+          "heading": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 120
+          },
+          "body": {
+            "type": "string",
+            "minLength": 40,
+            "maxLength": 12000
+          },
+          "illustration_brief": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      }
+    },
+    "practice_questions": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "question_id",
+          "prompt",
+          "expected_answer",
+          "explanation",
+          "difficulty"
+        ],
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{1,79}$"
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 1200
+          },
+          "expected_answer": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1200
+          },
+          "explanation": {
+            "type": "string",
+            "minLength": 12,
+            "maxLength": 2000
+          },
+          "difficulty": {
+            "type": "string",
+            "enum": [
+              "FOUNDATION",
+              "DEVELOPING",
+              "PROFICIENT",
+              "EXTENSION"
+            ]
+          }
+        }
+      }
+    },
+    "assessment_questions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "question_id",
+          "prompt",
+          "expected_answer",
+          "mark_allocation"
+        ],
+        "properties": {
+          "question_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{1,79}$"
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 1200
+          },
+          "expected_answer": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1200
+          },
+          "mark_allocation": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          }
+        }
+      }
+    },
+    "teacher_notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 1000
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content_origin",
+        "authorship_statement",
+        "created_by",
+        "created_at",
+        "rights_owner",
+        "third_party_material_used"
+      ],
+      "properties": {
+        "content_origin": {
+          "type": "string",
+          "const": "original_tusome"
+        },
+        "authorship_statement": {
+          "type": "string",
+          "minLength": 30,
+          "maxLength": 1000
+        },
+        "created_by": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "rights_owner": {
+          "type": "string",
+          "const": "Tusome"
+        },
+        "third_party_material_used": {
+          "type": "boolean",
+          "const": false
+        },
+        "internal_references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 500
+          }
+        }
+      }
+    },
+    "content_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "review_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "reviewed_by",
+        "reviewed_at",
+        "reviewed_content_hash",
+        "notes"
+      ],
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "PENDING_REVIEW",
+            "APPROVED",
+            "REJECTED",
+            "REVOKED"
+          ]
+        },
+        "reviewed_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_content_hash": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 2000
+        }
+      }
+    }
+  }
+}

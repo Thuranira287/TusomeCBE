@@ -5,7 +5,7 @@ import co.tusome.cbe.domain.model.BadgeCatalog
 import co.tusome.cbe.domain.model.PointRules
 import kotlinx.serialization.Serializable
 import java.time.LocalDate
-import java.time.ZoneOffset
+import java.time.ZoneId
 
 @Serializable
 data class GamificationRecord(
@@ -28,7 +28,7 @@ class GamificationEngine(private val store: Store<GamificationRecord>) {
 
     fun recordActivity(learnerProfileId: String, activityType: String, correct: Boolean): GamificationRecord {
         val existing = store.get(learnerProfileId) ?: GamificationRecord(learnerProfileId)
-        val today = LocalDate.now(ZoneOffset.UTC).toString()
+        val today = LocalDate.now(ZoneId.of("Africa/Nairobi")).toString()
 
         val points = when (activityType) {
             "exercise" -> if (correct) PointRules.EXERCISE_CORRECT else PointRules.EXERCISE_ATTEMPTED
@@ -55,7 +55,7 @@ class GamificationEngine(private val store: Store<GamificationRecord>) {
 
     private fun updateStreak(existing: GamificationRecord, today: String): Triple<Int, Int, Int> {
         if (existing.lastActivityDate == today) return Triple(existing.currentStreakDays, existing.longestStreakDays, 0)
-        val yesterday = LocalDate.now(ZoneOffset.UTC).minusDays(1).toString()
+        val yesterday = LocalDate.parse(today).minusDays(1).toString()
         val newStreak = if (existing.lastActivityDate == yesterday) existing.currentStreakDays + 1 else 1
         val longest = maxOf(existing.longestStreakDays, newStreak)
         return Triple(newStreak, longest, PointRules.DAILY_STREAK_BONUS)

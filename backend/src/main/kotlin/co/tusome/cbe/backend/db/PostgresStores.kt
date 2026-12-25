@@ -49,7 +49,9 @@ private fun <T> upsert(duplicateMessage: String, block: () -> T): T =
 
 class PgUserStore : UserStore {
     private fun UpdateBuilder<*>.fill(v: UserAccount) {
-        this[UsersTable.email] = v.email
+        this[UsersTable.email] = v.email.takeIf { it.isNotBlank() }
+        this[UsersTable.phoneNumber] = v.phoneNumber
+        this[UsersTable.displayName] = v.displayName
         this[UsersTable.passwordHash] = v.passwordHash
         this[UsersTable.role] = v.role
         this[UsersTable.learnerProfileId] = v.learnerProfileId?.let { UUID.fromString(it) }
@@ -59,7 +61,9 @@ class PgUserStore : UserStore {
 
     private fun toModel(r: ResultRow) = UserAccount(
         userId = r[UsersTable.id].toString(),
-        email = r[UsersTable.email],
+        email = r[UsersTable.email].orEmpty(),
+        phoneNumber = r[UsersTable.phoneNumber],
+        displayName = r[UsersTable.displayName],
         passwordHash = r[UsersTable.passwordHash],
         role = r[UsersTable.role],
         learnerProfileId = r[UsersTable.learnerProfileId]?.toString(),
@@ -81,6 +85,9 @@ class PgUserStore : UserStore {
 
     override fun findByEmail(email: String): UserAccount? =
         transaction { UsersTable.selectAll().where { UsersTable.email.lowerCase() eq email.lowercase() }.singleOrNull()?.let(::toModel) }
+
+    override fun findByPhoneNumber(phoneNumber: String): UserAccount? =
+        transaction { UsersTable.selectAll().where { UsersTable.phoneNumber eq phoneNumber }.singleOrNull()?.let(::toModel) }
 
     override fun put(id: String, value: UserAccount) {
         val key = UUID.fromString(id)

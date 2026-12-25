@@ -11,6 +11,13 @@ on:
     branches: [main]
     paths:
       - "curriculum-corpus/**"
+      - "curriculum-pipeline/approved_sources.json"
+      - "curriculum-pipeline/ingest.py"
+      - "curriculum-pipeline/schema.json"
+      - "curriculum-pipeline/authored-lessons/**"
+      - "curriculum-pipeline/authored_lesson_schema.json"
+      - "curriculum-pipeline/validate_authored_lessons.py"
+      - "curriculum-pipeline/requirements.txt"
   workflow_dispatch: {}
 
 permissions:
@@ -31,12 +38,18 @@ jobs:
       - name: Rebuild the retrieval index
         working-directory: curriculum-pipeline
         run: |
-          pip install jsonschema requests
+          pip install -r requirements.txt
+          python3 validate_authored_lessons.py --build-index
           python3 ingest.py build-index
 
       - name: Validate grade/subject mapping (blocks publish on failure)
         working-directory: curriculum-pipeline
         run: python3 validate_grade_subject_mapping.py
+
+      - name: Assemble approved original Tusome lessons
+        run: |
+          mkdir -p _site/authored-lessons
+          cp -R curriculum-corpus/authored-lessons/. _site/authored-lessons/
 
       - name: Stamp a content version
         id: version
@@ -48,33 +61,43 @@ jobs:
       - name: Assemble the publish directory
         run: |
           mkdir -p _site
-          cp curriculum-corpus/*.json _site/
           mkdir -p _site/career-guidance
           cp curriculum-corpus/career-guidance/*.json _site/career-guidance/
-          # manifest.json is what the app actually polls — a flat list of {unitId,
-          # contentHash, path} so the client can diff against its local Room cache
-          # without downloading anything it already has.
           python3 - << 'PYEOF'
-          import json, os, datetime
+          import datetime, json, shutil, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path("curriculum-pipeline").resolve()))
+          from ingest import is_publishable_unit
+
+          corpus = Path("curriculum-corpus")
+          site = Path("_site")
           entries = []
-          for f in os.listdir("curriculum-corpus"):
-              if f == "index.json" or not f.endswith(".json"):
+          for source in sorted(corpus.glob("*.json")):
+              if source.name in {"index.json", "manifest.json"}:
                   continue
-              unit = json.load(open(f"curriculum-corpus/{f}"))
+              unit = json.loads(source.read_text(encoding="utf-8"))
+              if not is_publishable_unit(unit):
+                  print(f"SKIP not approved or integrity-verified: {source.name}")
+                  continue
+              shutil.copy2(source, site / source.name)
               entries.append({
-                  "unitId": unit.get("unit_id"),
-                  "grade": unit.get("grade"),
-                  "learningArea": unit.get("learning_area"),
-                  "contentHash": unit.get("content_hash"),
-                  "path": f,
+                  "unitId": unit["unit_id"],
+                  "grade": unit["grade"],
+                  "learningArea": unit["learning_area"],
+                  "contentHash": unit["content_hash"],
+                  "path": source.name,
               })
+
+          index_path = corpus / "index.json"
+          if index_path.exists():
+              shutil.copy2(index_path, site / "index.json")
           manifest = {
               "contentVersion": "${{ steps.version.outputs.sha }}",
               "publishedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "units": entries,
           }
-          json.dump(manifest, open("_site/manifest.json", "w"), indent=2)
-          print(f"Published manifest with {len(entries)} units")
+          (site / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+          print(f"Published manifest with {len(entries)} approved units")
           PYEOF
 
       - uses: actions/upload-pages-artifact@v3

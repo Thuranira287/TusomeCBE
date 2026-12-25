@@ -22,6 +22,8 @@ fun OnboardingScreen(onComplete: (learnerProfileId: String, grade: String, pathw
     val viewModel: OnboardingViewModel = koinInject()
     val state by viewModel.state.collectAsState()
 
+    LaunchedEffect(Unit) { viewModel.loadExistingProfile() }
+
     LaunchedEffect(state.completedProfileId) {
         state.completedProfileId?.let {
             onComplete(it, state.grade, state.selectedPathway?.name, state.selectedElectives, state.language, state.displayHandle)
@@ -78,7 +80,7 @@ private fun ChooseHandleStep(handle: String, onChange: (String) -> Unit, onNext:
 
 @Composable
 private fun GradePicker(onSelect: (String) -> Unit) {
-    val grades = (2..12).map { it.toString() }
+    val grades = (1..12).map { it.toString() }
     LazyColumn(Modifier.heightIn(max = 300.dp)) {
         items(grades) { grade ->
             OutlinedButton(onClick = { onSelect(grade) }, modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp)) {

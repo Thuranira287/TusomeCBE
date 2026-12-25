@@ -39,6 +39,57 @@ class OnboardingViewModel(
     private val _state = MutableStateFlow(OnboardingUiState())
     val state: StateFlow<OnboardingUiState> = _state.asStateFlow()
 
+    fun loadExistingProfile() {
+        if (apiClient.sessionToken.isNullOrBlank()) return
+        scope.launch {
+            try {
+                val account = apiClient.getMe()
+                if (account.role != "LEARNER") return@launch
+                val profileId = account.learnerProfileId ?: return@launch
+                val handle = account.displayHandle.ifBlank { "Learner" }
+                val grade = account.grade
+                if (grade.isNullOrBlank()) {
+                    _state.value = _state.value.copy(displayHandle = handle)
+                    return@launch
+                }
+
+                val pathway = account.pathway?.let {
+                    runCatching { SeniorSchoolPathway.valueOf(it) }.getOrNull()
+                }
+                val electives = account.electiveSubjects
+                val language = account.language.takeIf { it in setOf("en", "sw") } ?: "en"
+
+                sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(
+                    co.tusome.cbe.platform.SessionPayload(
+                        sessionToken = apiClient.sessionToken.orEmpty(),
+                        learnerProfileId = profileId,
+                        grade = grade,
+                        language = language,
+                        pathway = pathway?.name,
+                        electives = electives,
+                        displayHandle = handle
+                    )
+                ))
+
+                val requiresPathwaySelection = SeniorSchoolCurriculum.isSeniorSchool(grade) && pathway == null
+                _state.value = OnboardingUiState(
+                    step = if (requiresPathwaySelection) OnboardingStep.CHOOSE_PATHWAY else OnboardingStep.CONFIRM,
+                    displayHandle = handle,
+                    grade = grade,
+                    language = language,
+                    selectedPathway = pathway,
+                    selectedElectives = electives,
+                    createdProfileId = profileId.takeIf { requiresPathwaySelection },
+                    completedProfileId = profileId.takeUnless { requiresPathwaySelection }
+                )
+            } catch (_: Exception) {
+                _state.value = _state.value.copy(
+                    error = "We couldn't verify your learner account. Check your connection and try again."
+                )
+            }
+        }
+    }
+
     fun setHandle(handle: String) { _state.value = _state.value.copy(displayHandle = handle) }
 
     fun setGrade(grade: String) {
@@ -61,12 +112,18 @@ class OnboardingViewModel(
         scope.launch {
             try {
                 val profileId = s.createdProfileId ?: run {
-                    val profile = apiClient.createLearnerProfile(
-                        CreateProfileRequest(displayHandle = s.displayHandle.ifBlank { "Learner" }, grade = s.grade, language = s.language)
+                    require(s.displayHandle.isNotBlank()) { "Enter your full name to continue" }
+                    require(apiClient.sessionToken != null) { "Sign in is required before learner setup" }
+                    val account = apiClient.getMe()
+                    require(account.role == "LEARNER" && !account.learnerProfileId.isNullOrBlank()) {
+                        "A registered learner account is required"
+                    }
+                    val id = account.learnerProfileId!!
+                    apiClient.completeLearnerProfile(
+                        CreateProfileRequest(displayHandle = s.displayHandle.trim(), grade = s.grade, language = s.language)
                     )
-                    apiClient.sessionToken = profile.sessionToken
-                    _state.value = _state.value.copy(createdProfileId = profile.learnerProfileId)
-                    profile.learnerProfileId
+                    _state.value = _state.value.copy(createdProfileId = id)
+                    id
                 }
 
                 sessionStorage.save(co.tusome.cbe.platform.SessionCodec.encode(

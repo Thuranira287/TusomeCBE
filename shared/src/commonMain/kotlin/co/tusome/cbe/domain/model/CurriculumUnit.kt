@@ -30,11 +30,13 @@ data class CurriculumUnit(
 
     fun isPublishedEligible(): Boolean {
         if (!verifyHashFormat()) return false
-        if (provenance.sourceTitle.isBlank() || provenance.publisher.isBlank() || provenance.sourceUrl.isBlank()) return false
+        if (provenance.sourceTitle.isBlank() || provenance.publisher.isBlank() || provenance.sourceUrl.isBlank() || provenance.pageRange.isBlank()) return false
+        if (provenance.sourceSha256?.matches(Regex("[0-9a-fA-F]{64}")) != true) return false
+        if (provenance.rightsEvidenceReference.isNullOrBlank()) return false
         val status = reviewStatus ?: return false
         if (!status.approved || status.revoked) return false
-        if (status.contentHash != null && status.contentHash != contentHash) return false
-        if (status.reviewedBy.isNullOrBlank()) return false
+        if (status.contentHash != null && !status.contentHash.equals(contentHash, ignoreCase = true)) return false
+        if (status.reviewedBy.isNullOrBlank() || status.reviewedAt.isNullOrBlank()) return false
         return true
     }
 }
@@ -68,7 +70,9 @@ data class Provenance(
     @SerialName("source_title") val sourceTitle: String,
     @SerialName("source_url") val sourceUrl: String,
     val publisher: String,
-    @SerialName("page_range") val pageRange: String
+    @SerialName("page_range") val pageRange: String,
+    @SerialName("source_sha256") val sourceSha256: String? = null,
+    @SerialName("rights_evidence_reference") val rightsEvidenceReference: String? = null
 )
 
 data class GroundedContext(

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g1-mathematical-activities-counting-objects",
+  "grade": "1",
+  "learning_area": "Mathematical Activities",
+  "topic": "Counting objects in a group",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 25,
+  "learning_intentions": [
+    "Count a group of objects by matching one number word to each object.",
+    "State how many objects are in a group after counting."
+  ],
+  "success_criteria": [
+    "I can point to or move each object once as I count.",
+    "I can say the total after counting the whole group."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "count",
+      "meaning": "To say number words in order while matching each word to one object."
+    },
+    {
+      "term": "total",
+      "meaning": "The number of objects in the whole group."
+    },
+    {
+      "term": "group",
+      "meaning": "A collection of objects considered together."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Look around and count",
+      "body": "Look at a small group of familiar objects, such as pencils, stones or bottle tops. Before you begin, make sure the objects are safe to handle. Spread them out so that you can see each one. What can you do to make sure that you do not miss an object or count one twice?",
+      "illustration_brief": "A small, clearly separated group of five classroom objects."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Give one number to each object",
+      "body": "Start with one object. Point to it or move it aside as you say “one”. Choose the next object and say “two”. Continue in order until every object has been counted. Do not point to the same object again. The last number you say tells the total number of objects in the group. Counting works even when the objects are arranged in a line, a circle or a scattered group. Organising the objects can make counting easier.",
+      "illustration_brief": "Five objects with a clear left-to-right counting sequence."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Count four bottle tops",
+      "body": "Place four bottle tops in a row. Touch the first and say “one”. Touch the second and say “two”. Touch the third and say “three”. Touch the fourth and say “four”. You counted four bottle tops. Now move the same bottle tops into a circle and count them again. You still have four because you have not added or removed any bottle top.",
+      "illustration_brief": "The same four bottle tops shown first in a row and then in a circle."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Count together",
+      "body": "Ask a partner or an adult to place five safe objects on a flat surface. Point to each object once while counting aloud from one to five. Move each counted object to another side so that you can see which ones you have counted. Count the objects again after they are rearranged. Explain why the total stays the same.",
+      "illustration_brief": "A learner moving counted objects into a second group."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Your counting activity",
+      "body": "Find a group of objects between one and ten. Arrange the objects so that you can see each one. Count them aloud, touching or moving each object once. Tell someone the total. Rearrange the same objects and count again to check your answer. If your two totals are different, slow down and check whether you missed or counted an object twice.",
+      "illustration_brief": "A learner counting a small set of safe objects independently."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Counting at home and school",
+      "body": "You can use counting when sharing cups, arranging books, collecting pencils or checking how many people are in a small group. Count each item once and say the total. Ask an adult for help when an object is sharp, hot, heavy or unsafe to handle."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check what you have learned",
+      "body": "Think about these questions: Did you count every object once? Did you say the number words in order? What did the last number tell you? Can you explain why moving the same objects does not change how many there are?"
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g1-count-01",
+      "prompt": "Count three objects. What number do you say last?",
+      "expected_answer": "3",
+      "explanation": "The last number word tells the total number of objects counted.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g1-count-02",
+      "prompt": "Why should you point to each object only once?",
+      "expected_answer": "So that no object is missed or counted twice.",
+      "explanation": "Matching one number word to one object helps you count accurately.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g1-count-03",
+      "prompt": "You count six objects. A friend moves them into a circle. How many objects are there now?",
+      "expected_answer": "6",
+      "explanation": "The arrangement changed, but no object was added or removed.",
+      "difficulty": "PROFICIENT"
+    },
+    {
+      "question_id": "g1-count-04",
+      "prompt": "You have eight objects. How can you check that you have counted all of them?",
+      "expected_answer": "Point to or move each object once and check that every object has one number word.",
+      "explanation": "Keeping track of counted objects prevents missing or double-counting.",
+      "difficulty": "EXTENSION"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g1-count-assess-01",
+      "prompt": "Arrange seven safe objects. Count each one once and state the total.",
+      "expected_answer": "The learner counts each object once and states seven.",
+      "mark_allocation": 2
+    },
+    {
+      "question_id": "g1-count-assess-02",
+      "prompt": "Explain whether changing the arrangement of the same objects changes the total.",
+      "expected_answer": "No. The total remains the same because no object was added or removed.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Use safe, familiar, locally available objects and supervise handling.",
+    "Observe one-to-one correspondence and stable order of number words; provide more concrete practice where needed.",
+    "This is an original Tusome learning resource and is not presented as a verbatim or officially endorsed KICD lesson."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Authored independently for Tusome using original explanations, examples, activities and questions. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-23T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "7a3f4835afbe91e21de67a0d6e2c6211f5d33f5772c05aa2b0d30bc06b08f9c1",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent academic review before learner publication."
+  }
+}

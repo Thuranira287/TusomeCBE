@@ -122,7 +122,15 @@ fun DashboardScreen(guardianProfileId: String, onPayForLearner: (learnerProfileI
 
             state.summary?.let { summary ->
                 Column(Modifier.padding(16.dp)) {
-                    Text("Grade ${summary.grade} — ${summary.overallProgressBand}", style = MaterialTheme.typography.headlineSmall)
+                    Text(
+                        "Grade ${summary.grade} — ${summary.overallProgressBand}",
+                        style = MaterialTheme.typography.headlineSmall
+                    )
+                    Text(
+                        "${summary.completedLessonsCount} approved curriculum lessons completed",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
 
                     Spacer(Modifier.height(16.dp))
                     Text("By subject", style = MaterialTheme.typography.titleMedium)
