@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "When adding, combine ones first. Ten or more ones can be exchanged for one ten. When subtracting and there are not enough ones, exchange one ten for ten ones. The total value does not change during an exchange.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "Calculate 28 + 17. Show the exchange of ten ones.",
+      "expected_answer": "45.",
+      "explanation": "8 + 7 = 15 ones; exchange ten for one ten, leaving 5 ones and 4 tens.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Solve 36 + 27 and 53 − 28 using drawings or objects. Show each exchange and check using the opposite operation.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Calculate 42 − 17 using regrouping.",
+      "expected_answer": "25.",
+      "explanation": "Exchange one ten to make 12 ones; 12 − 7 = 5 and 3 tens − 1 ten = 2 tens.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "Calculate 36 + 27 and check by subtraction.",
+      "expected_answer": "63; 63 − 27 = 36.",
+      "explanation": "The inverse operation returns the starting number.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-assessment-1",
-      "prompt": "Explain the central idea in \"Addition and subtraction with regrouping\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "Calculate 28 + 17. Show the exchange of ten ones.",
+      "expected_answer": "45.",
       "mark_allocation": 4
     },
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "Calculate 36 + 27 and check by subtraction.",
+      "expected_answer": "63; 63 − 27 = 36.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1bc5800e73d740395870c5142f6d7b8f87d1b8e3ef28aa369b404acf717f309d",
+  "content_hash": "dec6c89c5a70eab9f300aada53441b5e358c92b914df0d8e0375cd2784e7e582",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
