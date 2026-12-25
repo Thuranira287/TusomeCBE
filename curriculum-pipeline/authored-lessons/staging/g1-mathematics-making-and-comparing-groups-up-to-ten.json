@@ -63,44 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-1",
-      "prompt": "State the main rule or idea taught in this lesson.",
-      "expected_answer": "Pair objects one-to-one to compare two groups. If objects remain unmatched in one group, that group has more. Count each object once to avoid missing or double-counting. The last number word gives the total.",
-      "explanation": "A complete response states the rule accurately and connects it to the example.",
+      "prompt": "Mia has 4 counters and Kito has 6. Which learner has more, and how many more?",
+      "expected_answer": "Kito has 2 more counters.",
+      "explanation": "Pair four counters; two remain in Kito's group.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-2",
-      "prompt": "Describe the steps you would use to solve a new problem involving this concept.",
-      "expected_answer": "Make two groups of up to ten objects. Count, compare, rearrange and count again. Explain how you know the comparison is correct.",
-      "explanation": "The steps should be ordered, relevant and sufficiently clear for another learner to follow.",
+      "prompt": "Two groups each contain 5 counters. Compare them.",
+      "expected_answer": "They have the same number; the groups are equal.",
+      "explanation": "Both groups contain five objects.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-3",
-      "prompt": "Give one common error that could occur and explain how to avoid it.",
-      "expected_answer": "Answers vary. A strong response identifies a realistic error and a specific checking strategy.",
-      "explanation": "Error checking helps learners distinguish a correct method from a guessed answer.",
+      "prompt": "A group of 8 bottle tops is rearranged into a circle. How many are there now?",
+      "expected_answer": "8.",
+      "explanation": "Rearranging does not add or remove an object.",
       "difficulty": "PROFICIENT"
-    },
-    {
-      "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-practice-4",
-      "prompt": "Create a new example and explain why your method works.",
-      "expected_answer": "Answers vary; the example must correctly demonstrate the concept and include reasoning.",
-      "explanation": "Creating a new example tests whether the learner can transfer the idea to a different situation.",
-      "difficulty": "EXTENSION"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-assessment-1",
-      "prompt": "Explain the central idea in \"Making and comparing groups up to ten\" and demonstrate it using a worked example.",
-      "expected_answer": "A correct response explains the concept, applies the appropriate method and shows the important steps.",
+      "prompt": "Mia has 4 counters and Kito has 6. Which learner has more, and how many more?",
+      "expected_answer": "Kito has 2 more counters.",
       "mark_allocation": 4
     },
     {
       "question_id": "g1-mathematics-making-and-comparing-groups-up-to-ten-assessment-2",
-      "prompt": "Apply the concept to a new situation and explain how you verified your answer.",
-      "expected_answer": "A correct response chooses a suitable method, gives an accurate result and provides a valid check.",
+      "prompt": "A group of 8 bottle tops is rearranged into a circle. How many are there now?",
+      "expected_answer": "8.",
       "mark_allocation": 4
     }
   ],
@@ -118,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "c7979bdcc65cd475d35306510a9e315632c986d00418bcccf0b01a6faf1d68af",
+  "content_hash": "ea5f9ae0e6dd75dcfc50e633fc242419e186adf23adda1c498bb885c3dbc6a8c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
