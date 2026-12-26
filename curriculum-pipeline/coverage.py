@@ -22,6 +22,7 @@ ROOT = Path(__file__).parent
 SOURCES_PATH = ROOT / "sources.json"
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
 REPORT_PATH = ROOT / "output" / "coverage_report.json"
+KEC_CATALOGUE_PATH = ROOT / "kec_resource_catalogue.json"
 
 LOWER_PRIMARY_REFERENCE_AREAS = [
     "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
@@ -180,9 +181,13 @@ def build_coverage_report(
     lesson_root: Path = LESSON_ROOT,
     published_dir: Path = PUBLISHED_ROOT,
     corpus_dir: Path = CORPUS_DIR,
+    ebook_catalogue: dict | None = None,
 ) -> dict:
     authored = _authored_inventory(lesson_root, published_dir)
     curriculum_units = _curriculum_unit_inventory(corpus_dir)
+    if ebook_catalogue is None:
+        ebook_catalogue = _load_json(KEC_CATALOGUE_PATH) if KEC_CATALOGUE_PATH.is_file() else {}
+    ebook_entries = ebook_catalogue.get("verified_ebook_inventory", [])
     grades = {}
 
     for grade in (str(n) for n in range(1, 13)):
@@ -190,6 +195,14 @@ def build_coverage_report(
         source = sources.get("grades", {}).get(grade, {})
         authored_areas = authored.get(grade, {})
         curriculum_areas = curriculum_units.get(grade, {})
+        grade_ebooks = [
+            item for item in ebook_entries
+            if str(item.get("grade", "")) == grade
+        ]
+        rights_cleared_ebooks = [
+            item for item in grade_ebooks
+            if item.get("rights_status") in {"cleared", "licensed", "open_licence_verified"}
+        ]
         reference_areas = set(reference["learning_area_reference"])
         area_names = sorted(reference_areas | set(authored_areas) | set(curriculum_areas))
         content_by_area = {}
@@ -221,6 +234,16 @@ def build_coverage_report(
             },
             **reference,
             "grade_specific_learning_area_mapping_confirmed": False,
+            "ebook_inventory": {
+                "status": (
+                    "RIGHTS_CLEARED_RESOURCE_LISTED" if rights_cleared_ebooks
+                    else "LISTED_RIGHTS_NOT_CLEARED" if grade_ebooks
+                    else "NO_GRADE_SPECIFIC_LISTING_VERIFIED"
+                ),
+                "listed_resource_count": len(grade_ebooks),
+                "rights_cleared_resource_count": len(rights_cleared_ebooks),
+                "resources": grade_ebooks,
+            },
             "content_by_learning_area": content_by_area,
             "totals": {
                 "authored_lesson_files": sum(v["authored_lessons"]["authored_files"] for v in content_by_area.values()),
@@ -232,12 +255,13 @@ def build_coverage_report(
         }
 
     return {
-        "schema_version": 2,
+        "schema_version": 3,
         "report_scope": "internal_content_coverage_inventory",
         "policy": {
             "catalogue_references_are_not_grade_specific_subject_mappings": True,
             "pending_or_unreviewed_lessons_are_not_learner_content": True,
             "curriculum_units_require_verified_redistribution_rights_and_independent_review": True,
+            "ebook_catalogue_entries_are_metadata_only_until_resource_specific_rights_are_cleared": True,
             "no_missing_content_is_filled_with_placeholders": True,
         },
         "grades": grades,
