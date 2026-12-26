@@ -7,6 +7,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.di.appModule
 import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
+import co.tusome.cbe.domain.model.SeniorSchoolPathway
 import co.tusome.cbe.i18n.AppLanguage
 import co.tusome.cbe.i18n.Strings
 import co.tusome.cbe.platform.BackPressHandler
@@ -49,7 +50,10 @@ data class LearnerContext(
 ) {
     fun enrolledSubjects(): List<String> =
         if (SeniorSchoolCurriculum.isSeniorSchool(grade)) {
-            val coreNames = SeniorSchoolCurriculum.coreSubjects.map { it.name }
+            val coreNames = pathway?.let { value ->
+                runCatching { SeniorSchoolPathway.valueOf(value) }.getOrNull()
+                    ?.let { SeniorSchoolCurriculum.coreSubjectsFor(it).map { subject -> subject.name } }
+            } ?: listOf("English", "Kiswahili", "Community Service Learning")
             val electiveNames = electives.map { idOrName ->
                 SeniorSchoolCurriculum.allSubjects().find { it.id == idOrName || it.name.equals(idOrName, ignoreCase = true) }?.name ?: idOrName
             }
