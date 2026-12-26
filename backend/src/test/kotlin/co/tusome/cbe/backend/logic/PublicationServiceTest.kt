@@ -64,7 +64,7 @@ class PublicationServiceTest {
         val review = root.getValue("review_status").jsonObject.toMutableMap()
         review["approved"] = JsonPrimitive(true)
         review["revoked"] = JsonPrimitive(false)
-        review["reviewed_by"] = JsonPrimitive(sourceSubmitterAccount.email)
+        review["reviewed_by"] = JsonPrimitive(adminAccount.email)
         review["reviewed_at"] = JsonPrimitive(java.time.Instant.now().toString())
         root["review_status"] = JsonObject(review)
         provenance["source_title"] = JsonPrimitive("KICD verified curriculum source test fixture")
