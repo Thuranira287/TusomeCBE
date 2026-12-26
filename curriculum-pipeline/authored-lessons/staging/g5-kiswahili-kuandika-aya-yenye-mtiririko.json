@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko",
+  "grade": "5",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika aya yenye mtiririko",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kuandika aya yenye sentensi zinazohusiana na kufuata mpangilio unaoeleweka."
+  ],
+  "success_criteria": [
+    "Kuandika aya yenye sentensi zinazohusiana na kufuata mpangilio unaoeleweka."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "aya",
+      "meaning": "Kundi la sentensi zinazozungumzia wazo moja kuu."
+    },
+    {
+      "term": "kiunganishi",
+      "meaning": "Neno linalounganisha maneno, virai au sentensi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Wazo moja kuu",
+      "body": "Aya nzuri huzungumzia wazo moja kuu. Sentensi zake hutoa maelezo yanayosaidia kuelewa wazo hilo."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Mpangilio wa aya",
+      "body": "Anza kwa sentensi inayoanzisha wazo. Ongeza sentensi za maelezo kwa mpangilio. Tumia viunganishi kama kwanza, kisha, baadaye na hatimaye pale vinapofaa. Malizia kwa sentensi inayokamilisha ujumbe."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Kwanza, tulitayarisha eneo la bustani. Kisha, tulipanda mbegu kwenye mistari. Baadaye, tulimwagilia kwa kiasi kinachofaa. Aya hii inaeleza shughuli kwa mfuatano."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Panga sentensi",
+      "body": "Panga sentensi tatu kuhusu shughuli moja ya kila siku. Chagua kiunganishi kinachofaa kuonyesha mpangilio."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andika aya",
+      "body": "Andika aya ya sentensi nne hadi tano kuhusu jinsi ya kutunza kitabu. Hakikisha sentensi zote zinahusiana na wazo kuu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Kagua maandishi",
+      "body": "Soma aya yako tena. Ondoa sentensi isiyohusiana na urekebishe viunganishi vinavyojirudia bila sababu."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko-p1",
+      "prompt": "Aya huzungumzia mawazo mangapi makuu kwa kawaida?",
+      "expected_answer": "Wazo moja kuu.",
+      "explanation": "Sentensi zote katika aya zinapaswa kuunga mkono wazo hilo.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko-p2",
+      "prompt": "Taja viunganishi viwili vya kuonyesha mfuatano.",
+      "expected_answer": "Kwanza, kisha, baadaye au hatimaye.",
+      "explanation": "Viunganishi husaidia msomaji kufuata mpangilio.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko-p3",
+      "prompt": "Kwa nini sentensi isiyohusiana iondolewe?",
+      "expected_answer": "Kwa sababu inavuruga ujumbe mkuu wa aya.",
+      "explanation": "Aya yenye mshikamano huzingatia wazo moja.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko-a1",
+      "prompt": "Andika aya ya sentensi nne kuhusu shughuli unayoifahamu.",
+      "expected_answer": "Aya iwe na wazo kuu, sentensi zinazohusiana na mpangilio unaoeleweka.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "644a5f92fc841fb36a905051b30d74b3f0a95ea65b221931c850ff6cd739005e",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
