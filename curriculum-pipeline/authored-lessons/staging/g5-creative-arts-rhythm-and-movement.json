@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-creative-arts-rhythm-and-movement",
+  "grade": "5",
+  "learning_area": "Creative Arts",
+  "topic": "Creating a short rhythm and movement sequence",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Create and perform an original sequence using repeated rhythm patterns and safe movement."
+  ],
+  "success_criteria": [
+    "Create and perform an original sequence using repeated rhythm patterns and safe movement."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "rhythm",
+      "meaning": "A pattern of sounds and silences over time."
+    },
+    {
+      "term": "tempo",
+      "meaning": "The speed at which a rhythm is performed."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Listen for patterns",
+      "body": "Clap a repeated pattern and identify the sounds and pauses."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Build a sequence",
+      "body": "Use claps, taps on safe surfaces or spoken syllables to create rhythm. Repetition forms a pattern; tempo describes its speed. Leave enough space for safe movement."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A simple pattern",
+      "body": "Clap, clap, pause, tap knees. Repeat twice at a steady pace. Add two slow steps during the final repetition."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-creative-arts-rhythm-and-movement-p1",
+      "prompt": "What is rhythm?",
+      "expected_answer": "A pattern of sounds and silences over time.",
+      "explanation": "Rhythm organises sounds into a recognisable pattern.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-creative-arts-rhythm-and-movement-p2",
+      "prompt": "What does tempo describe?",
+      "expected_answer": "The speed of a rhythm or performance.",
+      "explanation": "Tempo may be slow, moderate or fast.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-creative-arts-rhythm-and-movement-p3",
+      "prompt": "Why leave space between performers?",
+      "expected_answer": "To move safely without colliding.",
+      "explanation": "Safe spacing reduces injury risk.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-creative-arts-rhythm-and-movement-a1",
+      "prompt": "Define rhythm and tempo.",
+      "expected_answer": "Rhythm is a pattern of sounds and silences; tempo is the speed of performance.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The catalogue confirms this learning-area label for Grade 5, but this lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review factual accuracy, language, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "ddfac62223fddf919bcbe2a116f7a3caaa4e9a0a8a8801745065fdbe607c8f0b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g3-kiswahili-kuandika-ujumbe-mfupi",
+  "grade": "3",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika ujumbe mfupi wa kirafiki",
+  "sequence": 3,
+  "language": "sw",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Kuandika ujumbe mfupi wa kirafiki wenye salamu, ujumbe mkuu na jina la mtumaji."
+  ],
+  "success_criteria": [
+    "Kuandika ujumbe mfupi wa kirafiki wenye salamu, ujumbe mkuu na jina la mtumaji."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "salamu",
+      "meaning": "Maneno ya kuanza mawasiliano kwa heshima."
+    },
+    {
+      "term": "mtumaji",
+      "meaning": "Mtu anayeandika au kutuma ujumbe."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Mawasiliano ya kila siku",
+      "body": "Ujumbe mfupi unaweza kumjulisha rafiki jambo muhimu kwa maneno machache. Tumia lugha ya heshima."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Sehemu za ujumbe",
+      "body": "Ujumbe wa kirafiki unaweza kuwa na salamu, taarifa muhimu na jina la mtumaji. Tumia sentensi zinazoeleweka. Usijumuishe taarifa za siri za mtu mwingine."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "“Habari Amina, nitakutana nawe maktaba baada ya masomo. Rafiki yako, Neema.” Ujumbe una salamu, taarifa ya mkutano na jina la mtumaji."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g3-kiswahili-kuandika-ujumbe-mfupi-p1",
+      "prompt": "Taja sehemu mbili za ujumbe mfupi.",
+      "expected_answer": "Salamu na ujumbe mkuu; jina la mtumaji pia linaweza kuongezwa.",
+      "explanation": "Sehemu hizi humsaidia msomaji kuelewa mawasiliano.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g3-kiswahili-kuandika-ujumbe-mfupi-p2",
+      "prompt": "Kwa nini tunatumia lugha ya heshima?",
+      "expected_answer": "Ili kuwasiliana kwa upole na kuheshimu anayesoma.",
+      "explanation": "Lugha ya heshima huimarisha mawasiliano mazuri.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g3-kiswahili-kuandika-ujumbe-mfupi-p3",
+      "prompt": "Ni taarifa gani haifai kuweka bila ruhusa?",
+      "expected_answer": "Taarifa binafsi au siri za mtu mwingine.",
+      "explanation": "Kulinda faragha ni sehemu ya mawasiliano salama.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g3-kiswahili-kuandika-ujumbe-mfupi-a1",
+      "prompt": "Taja sehemu tatu za ujumbe wa kirafiki.",
+      "expected_answer": "Salamu, ujumbe mkuu na jina la mtumaji.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Kubali majibu tofauti yenye maana; tathmini mpangilio na lugha ya heshima.",
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The KICD catalogue identifies a combined Grades 1–3 learning-area design. This lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review language accuracy, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "51c2e6ec79c44fcf1c387e25ee32ded30498fef6b972c93771a4e2ad8c889fad",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

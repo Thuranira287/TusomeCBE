@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-agriculture-soil-water-and-crop-growth",
+  "grade": "5",
+  "learning_area": "Agriculture",
+  "topic": "How soil and water support crop growth",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Describe how soil and water support plant growth and identify soil-conservation practices."
+  ],
+  "success_criteria": [
+    "Describe how soil and water support plant growth and identify soil-conservation practices."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "soil",
+      "meaning": "The upper layer of land in which many plants grow."
+    },
+    {
+      "term": "erosion",
+      "meaning": "Movement of soil by water, wind or other forces."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Observe soil",
+      "body": "Observe clean soil in a container. Describe its colour and texture without tasting it or breathing in dust."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Soil and plant growth",
+      "body": "Soil supports roots and can provide water and mineral nutrients. Different soils hold and drain water differently. Plants need suitable water, air and light. Ground cover can reduce raindrop impact and help limit erosion."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Protect a garden bed",
+      "body": "Suitable ground cover and mulch can reduce the direct impact of raindrops on a garden bed. Local agricultural guidance should inform site-specific practices."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-agriculture-soil-water-and-crop-growth-p1",
+      "prompt": "Name one way soil supports plants.",
+      "expected_answer": "It anchors roots and can provide water and mineral nutrients.",
+      "explanation": "Soil has physical and chemical roles in plant growth.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-agriculture-soil-water-and-crop-growth-p2",
+      "prompt": "How can mulch help protect soil?",
+      "expected_answer": "It covers the surface and reduces the direct impact of raindrops.",
+      "explanation": "Covering soil can help reduce erosion and water loss.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-agriculture-soil-water-and-crop-growth-p3",
+      "prompt": "Why can too much water harm some plants?",
+      "expected_answer": "Waterlogged soil may reduce the air available to roots.",
+      "explanation": "Roots need both water and air.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-agriculture-soil-water-and-crop-growth-a1",
+      "prompt": "State two ways soil supports plant growth.",
+      "expected_answer": "It anchors roots and provides water or mineral nutrients.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The catalogue confirms this learning-area label for Grade 5, but this lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review factual accuracy, language, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "581ac1a061f5e6e17198a60e480f1c9232e33e617cb8a6d75765946ea2d000ec",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

@@ -121,3 +121,28 @@ All authored lesson packages in the staging directory remain `PENDING_REVIEW` un
 2. Extend English and Kiswahili into coherent multi-lesson sequences for every verified grade/subject combination, then develop science and other learning areas.
 3. For Grades 10–12, create subject-specific packs only after official grade/pathway availability is verified.
 4. Review each lesson for factual accuracy, age appropriateness, language quality, accessibility and assessment validity before Admin approval.
+
+## Supplementary content wave 2 — December 2026
+
+The following eight original lessons extend the Lower Primary Kiswahili and Environmental Activities sequences and add initial Grade 5 samples for learning areas explicitly listed in the repository's Grade 5 KICD catalogue metadata.
+
+| Grade | Learning area | Sequence | Lesson |
+|---|---|---:|---|
+| 2 | Kiswahili | 3 | Kutaja na kueleza vitu vya kawaida |
+| 3 | Kiswahili | 3 | Kuandika ujumbe mfupi wa kirafiki |
+| 2 | Environmental Activities | 2 | Caring for plants in our surroundings |
+| 3 | Environmental Activities | 2 | Observing and recording daily weather |
+| 5 | Science and Technology | 1 | Separating mixtures using simple methods |
+| 5 | Social Studies | 1 | Reading simple maps and map symbols |
+| 5 | Creative Arts | 1 | Creating a short rhythm and movement sequence |
+| 5 | Agriculture | 1 | How soil and water support crop growth |
+
+All eight lessons are original supplementary materials with canonical content hashes and `PENDING_REVIEW` status. They are excluded from learner publication until the administrator approval workflow approves the exact hash.
+
+The KICD metadata currently records the above four Grade 5 learning-area labels in its verified-subject list. This catalogue-level evidence does not establish the exact Grade 5 strands, learning outcomes, lesson sequence or assessment criteria. No such alignment is claimed. The Lower Primary Kiswahili and Environmental Activities records refer to combined Grades 1–3 designs and are likewise not mapped to grade-specific strands or outcomes.
+
+The Grade 5 additions are initial samples, not complete courses. The Grade 5 catalogue also lists additional learning areas; those should be prioritised only after each exact source document and grade/subject mapping has been verified. Senior School content remains separate: compulsory core subjects must be represented independently from pathway-specific electives, and elective lesson packs must be created only for verified grade/pathway combinations.
+
+## Superseding coverage statement
+
+This wave 2 section supersedes earlier statements that Science and Technology, Social Studies, Creative Arts and Agriculture were not represented. Coverage remains partial in every listed learning area. The earlier inventory tables describe earlier waves and should not be interpreted as the complete current staging inventory.
