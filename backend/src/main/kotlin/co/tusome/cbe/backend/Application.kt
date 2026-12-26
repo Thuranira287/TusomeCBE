@@ -210,7 +210,7 @@ fun Application.module(corpusDir: File, port: Int) {
                 .map { it[LearnerPathwaySubjectsTable.subjectId] }
                 .toSet()
         }
-        val selectedPathway = runCatching { SeniorSchoolPathway.valueOf(profile.pathway) }.getOrNull() ?: return false
+        val selectedPathway = runCatching { SeniorSchoolPathway.valueOf(profile.pathway.orEmpty()) }.getOrNull() ?: return false
         val allowedIds = SeniorSchoolCurriculum.coreSubjectsFor(selectedPathway).map { it.id }.toSet() + selectedIds
         return SeniorSchoolCurriculum.allSubjects().any {
             it.id in allowedIds && (it.id.equals(subject, true) || it.name.equals(subject, true))
