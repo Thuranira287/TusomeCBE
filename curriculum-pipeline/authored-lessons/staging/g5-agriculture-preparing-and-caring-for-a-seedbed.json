@@ -4,7 +4,7 @@
   "grade": "5",
   "learning_area": "Agriculture",
   "topic": "Preparing and caring for a simple seedbed",
-  "sequence": 1,
+  "sequence": 2,
   "language": "en",
   "estimated_minutes": 40,
   "learning_intentions": [
@@ -101,7 +101,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "e1001c7b82b2c3dd6ea8a498705a033cbe39616315acc2e9e9bd1f3f1b65fe74",
+  "content_hash": "8a015f4af922ed0f76bf5c56da35e4967d62c60a3e3f615a212902c27e5b44b1",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
