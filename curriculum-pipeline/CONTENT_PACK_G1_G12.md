@@ -165,7 +165,7 @@ This audit confirms subject availability in the KICD online catalogue only. It d
 
 The Senior School model now follows the KICD Grade 10 addendum dated 16 December 2025:
 
-- Compulsory core: English, Kiswahili (or Kenya Sign Language where applicable), Community Service Learning, and one Mathematics option.
+- Compulsory core: English, Kiswahili, Community Service Learning, and one Mathematics option. The KICD addendum also records Kenya Sign Language as an alternative to Kiswahili where applicable; that alternative is documented in the catalogue registry but still requires learner accommodation/profile selection before it is wired into automatic enrolment.
 - Core Mathematics is the Mathematics option for STEM learners; Essential Mathematics is the option for non-STEM learners. They are mutually exclusive and must not both be assigned as a learner's core Mathematics subject.
 - Three additional subjects are selected as pathway electives. The standard combination contains at least two subjects from the selected pathway; one may be selected from another pathway. Exceptional combinations require the documented school/principal guidance and are not silently inferred by the app.
 - Physical Education, ICT skills, Pastoral Programme of Instruction and personal/group study are recorded as universal or transversal provision, not mixed into the three pathway elective selections.
