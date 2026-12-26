@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-mathematics-adding-and-subtracting-decimals",
+  "grade": "5",
+  "learning_area": "Mathematics",
+  "topic": "Adding and subtracting decimals",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Add and subtract decimal numbers by aligning place values.",
+    "Use estimation to check whether a decimal calculation is reasonable."
+  ],
+  "success_criteria": [
+    "I can explain the main idea and demonstrate the method accurately.",
+    "I can apply the learning to a new example and check my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "decimal point",
+      "meaning": "The mark separating whole units from fractional parts."
+    },
+    {
+      "term": "placeholder zero",
+      "meaning": "A zero that keeps digits in their correct place-value columns."
+    },
+    {
+      "term": "estimate",
+      "meaning": "A close value used to judge whether an answer is reasonable."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to prior learning",
+      "body": "A learner buys a pencil for KSh 12.50 and a ruler for KSh 8.25. Estimate the total before calculating. About KSh 13 plus KSh 8 is KSh 21, so the exact total should be close to that amount."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Align place values",
+      "body": "Write decimal numbers with decimal points directly below one another. Add hundredths to hundredths, tenths to tenths and whole units to whole units. Write 7.5 as 7.50 when hundredths are needed; the zero does not change its value. Use the same alignment when subtracting."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Add two decimal amounts",
+      "body": "Calculate 12.50 + 8.25. Add hundredths, then tenths, then whole-number parts. The result is 20.75. This is close to the estimate of 21."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Subtract with aligned columns",
+      "body": "Calculate 30.00 − 12.65. Align the decimal points and regroup where needed. Check by adding your answer to 12.65; the result should be 30.00."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Solve and check",
+      "body": "Calculate 6.4 + 2.35 and 15.00 − 7.80. Write 6.4 as 6.40 before adding. Estimate first, then compare each estimate with the exact answer."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain your method",
+      "body": "Explain why decimal points must be aligned. Describe one error caused by placing digits in the wrong columns and how estimation or an inverse operation can reveal it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-mathematics-adding-and-subtracting-decimals-practice-1",
+      "prompt": "What is 12.50 + 8.25?",
+      "expected_answer": "20.75.",
+      "explanation": "Align decimal points and add matching place values.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-mathematics-adding-and-subtracting-decimals-practice-2",
+      "prompt": "Calculate 6.4 + 2.35.",
+      "expected_answer": "8.75.",
+      "explanation": "Write 6.4 as 6.40 so the place-value columns match.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-mathematics-adding-and-subtracting-decimals-practice-3",
+      "prompt": "Calculate 15.00 − 7.80.",
+      "expected_answer": "7.20.",
+      "explanation": "Subtract aligned place values, regrouping where required.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-mathematics-adding-and-subtracting-decimals-assessment-1",
+      "prompt": "A book costs KSh 125.50 and a pen costs KSh 18.75. Find the total.",
+      "expected_answer": "KSh 144.25.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g5-mathematics-adding-and-subtracting-decimals-assessment-2",
+      "prompt": "A container holds 9.5 litres. If 2.75 litres are used, how much remains?",
+      "expected_answer": "6.75 litres.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to learner context and check understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "b9e21831bb7087d33c6ea5ea93c171c3f717e596f536b6e56c8922b241476686",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

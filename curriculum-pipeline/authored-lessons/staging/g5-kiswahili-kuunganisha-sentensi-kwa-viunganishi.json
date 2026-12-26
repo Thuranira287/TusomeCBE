@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-kiswahili-kuunganisha-sentensi-kwa-viunganishi",
+  "grade": "5",
+  "learning_area": "Kiswahili",
+  "topic": "Kuunganisha sentensi kwa kutumia viunganishi",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kutambua viunganishi vinavyoonyesha uhusiano wa mawazo.",
+    "Kuandika aya fupi yenye sentensi zinazofuatana kwa mantiki."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza wazo kuu na kutumia maarifa haya katika mfano mpya.",
+    "Ninaweza kukagua kazi yangu na kueleza sababu za jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "kiunganishi",
+      "meaning": "Neno linalounganisha maneno au sentensi."
+    },
+    {
+      "term": "mtiririko",
+      "meaning": "Mpangilio unaofanya mawazo yafuatane kwa kueleweka."
+    },
+    {
+      "term": "sababu",
+      "meaning": "Maelezo yanayoonyesha kwa nini jambo limetokea."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kueleza mawazo kwa mtiririko",
+      "body": "Sentensi katika aya zinapaswa kuhusiana. Viunganishi hutusaidia kuonyesha kama mawazo yanaongezwa, yanatofautiana, yanafuatana au yanaeleza sababu."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Aina za viunganishi",
+      "body": "“Na” huongeza wazo. “Lakini” huonyesha tofauti. “Kwa sababu” hueleza sababu. “Kisha” huonyesha hatua inayofuata. Chagua kiunganishi kinacholingana na uhusiano wa mawazo."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Kuunganisha sentensi",
+      "body": "Sentensi “Mvua ilinyesha. Tulibeba miavuli.” zinaweza kuunganishwa hivi: “Mvua ilinyesha, kwa hiyo tulibeba miavuli.” Maneno “kwa hiyo” yanaonyesha matokeo. “Nilisoma na nikafanya zoezi” hutumia “na” kuongeza tendo."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Chagua kiunganishi",
+      "body": "Unganisha mawazo kuhusu kumaliza kazi na kwenda kucheza. Tumia “kisha” kuonyesha mfuatano: “Nilimaliza kazi, kisha nilienda kucheza.” Jadili jinsi maana ingebadilika kwa kutumia kiunganishi kingine."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andika aya fupi",
+      "body": "Andika aya ya sentensi nne kuhusu shughuli za siku ya shule. Tumia angalau viunganishi vitatu tofauti na uhakikishe kila kimoja kinaonyesha uhusiano sahihi."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Soma na uhariri",
+      "body": "Soma aya yako kwa sauti. Angalia kama sentensi zinafuatana vizuri na kama kila kiunganishi kina maana inayofaa. Rekebisha sehemu isiyoeleweka."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-kiswahili-kuunganisha-sentensi-kwa-viunganishi-practice-1",
+      "prompt": "Kiunganishi “lakini” huonyesha uhusiano gani?",
+      "expected_answer": "Huonyesha tofauti au mawazo yanayokinzana.",
+      "explanation": "Hutumiwa kuonyesha kuwa mawazo mawili yana tofauti fulani.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-kiswahili-kuunganisha-sentensi-kwa-viunganishi-practice-2",
+      "prompt": "Unganisha sentensi kwa kutumia “kisha”: Nilimaliza kazi. Nilienda kucheza.",
+      "expected_answer": "Nilimaliza kazi, kisha nilienda kucheza.",
+      "explanation": "“Kisha” huonyesha hatua inayofuata katika mfuatano.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-kiswahili-kuunganisha-sentensi-kwa-viunganishi-practice-3",
+      "prompt": "Kwa nini ni muhimu kuchagua kiunganishi kinachofaa?",
+      "expected_answer": "Kwa sababu kiunganishi huonyesha uhusiano wa mawazo na kinaweza kubadilisha maana.",
+      "explanation": "Kiunganishi kisichofaa kinaweza kuonyesha uhusiano usio sahihi.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-kiswahili-kuunganisha-sentensi-kwa-viunganishi-assessment-1",
+      "prompt": "Andika aya ya sentensi nne kuhusu maandalizi ya kwenda shuleni. Tumia viunganishi vitatu kwa usahihi.",
+      "expected_answer": "Jibu liwe na mawazo yanayofuatana na viunganishi vitatu vinavyotumika kwa maana sahihi.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-kiswahili-kuunganisha-sentensi-kwa-viunganishi-assessment-2",
+      "prompt": "Eleza kazi ya viunganishi viwili ulivyotumia.",
+      "expected_answer": "Mwanafunzi ataje viunganishi na kueleza uhusiano vinavyoonyesha.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to learner context and check understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "773d7679a8a2b5cd48ad6f8860a1c066097fbbdad97f8f1486675cf243d2cbd6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
