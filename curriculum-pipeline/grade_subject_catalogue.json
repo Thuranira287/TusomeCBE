@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "publisher": "Kenya Institute of Curriculum Development (KICD)",
+  "snapshot_date": "2026-12-26",
+  "policy": {
+    "evidence_scope": "The records below establish that a learning area or subject is listed in the KICD online catalogue for the stated grade. They do not establish a specific strand, sub-strand, learning outcome, sequence, or assessment criterion.",
+    "access_mode": "metadata_only",
+    "redistribution_status": "permission_required",
+    "no_source_content_ingestion_without_written_permission": true
+  },
+  "grade_groups": {
+    "4": {
+      "level": "Upper Primary",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "source_title": "Grade 4 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Agriculture",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The catalogue lists Grade 4 separately. Religious Education options are separate learning areas; do not merge their content."
+      ]
+    },
+    "5": {
+      "level": "Upper Primary",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "source_title": "Grade 5 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Agriculture",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The catalogue lists Grade 5 separately. Grade 5 labels support subject eligibility only; lesson-level strand/outcome alignment still requires review of the relevant design."
+      ]
+    },
+    "6": {
+      "level": "Upper Primary",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "source_title": "Grade 6 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Agriculture",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The catalogue lists Grade 6 separately. Agriculture & Nutrition appears in some design time-allocation tables; the current online catalogue label is Agriculture."
+      ]
+    },
+    "7": {
+      "level": "Junior School",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "source_title": "Grade 7 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Agriculture",
+        "Pre-Technical Studies",
+        "Creative Arts and Sports"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The online Grade 7 catalogue lists the three Religious Education options separately."
+      ]
+    },
+    "8": {
+      "level": "Junior School",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "source_title": "Grade 8 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Agriculture",
+        "Pre-Technical Studies",
+        "Creative Arts and Sports"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The online Grade 8 catalogue lists the three Religious Education options separately."
+      ]
+    },
+    "9": {
+      "level": "Junior School",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "source_title": "Grade 9 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing_with_religious_education_gap",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Agriculture",
+        "Pre-Technical Studies",
+        "Creative Arts and Sports"
+      ],
+      "religious_education_choices": [
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "unresolved_subjects": [
+        "Christian Religious Education"
+      ],
+      "notes": [
+        "The current online Grade 9 catalogue page surfaced HRE and IRE but did not list CRE in the Grade 9 section. Do not infer CRE eligibility for Grade 9 from Grade 7–8 or a general subject list; verify the Grade 9 CRE design/catalogue listing before authoring or mapping CRE lessons."
+      ]
+    }
+  },
+  "senior_school": {
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "catalogue_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/senior-school-designs/",
+    "catalogue_evidence": "grade_specific_subject_sections_grouped_by_category",
+    "core_source_url": "https://kicd.ac.ke/wp-content/uploads/2025/12/DOC-20251216-WA0023.pdf",
+    "core_source_title": "KICD Addendum to Orange Book – Competency Based Curriculum, Grade 10, 16 December 2025",
+    "compulsory_core": [
+      {
+        "subject": "English",
+        "id": "core-eng",
+        "requirement": "required"
+      },
+      {
+        "subject": "Kiswahili",
+        "id": "core-kisw",
+        "requirement": "required"
+      },
+      {
+        "subject": "Community Service Learning",
+        "id": "core-csl",
+        "requirement": "required"
+      },
+      {
+        "subject": "Core Mathematics",
+        "id": "core-math-core",
+        "requirement": "one_of_mathematics_options",
+        "pathway": "STEM"
+      },
+      {
+        "subject": "Essential Mathematics",
+        "id": "core-math-ess",
+        "requirement": "one_of_mathematics_options",
+        "pathway": [
+          "SOCIAL_SCIENCES",
+          "ARTS_AND_SPORTS_SCIENCE"
+        ]
+      }
+    ],
+    "mathematics_selection_rule": "Select exactly one: Core Mathematics for STEM or Essential Mathematics for non-STEM pathways. Do not enrol learners in both as compulsory core subjects.",
+    "universal_programmes": [
+      {
+        "name": "Physical Education",
+        "role": "universal_programme",
+        "note": "Provided to all learners; not one of the four core learning areas in the December 2025 addendum."
+      },
+      {
+        "name": "ICT Skills",
+        "role": "transversal_skill",
+        "note": "Provided across learning; distinguish from any separately listed ICT subject."
+      },
+      {
+        "name": "Pastoral Programme of Instruction",
+        "role": "universal_programme"
+      },
+      {
+        "name": "Personal or Group Study",
+        "role": "universal_study_period"
+      }
+    ],
+    "pathway_electives": {
+      "STEM": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "General Science",
+        "Agriculture",
+        "Computer Studies",
+        "Home Science",
+        "Aviation",
+        "Building Construction",
+        "Electricity",
+        "Metalwork",
+        "Power Mechanics",
+        "Wood Technology",
+        "Media Technology",
+        "Marine and Fisheries Technology"
+      ],
+      "SOCIAL_SCIENCES": [
+        "Literature in English",
+        "Indigenous Languages",
+        "Fasihi ya Kiswahili",
+        "Sign Language",
+        "Arabic",
+        "French",
+        "German",
+        "Mandarin Chinese",
+        "Christian Religious Education",
+        "Islamic Religious Education",
+        "Hindu Religious Education",
+        "Business Studies",
+        "History and Citizenship",
+        "Geography"
+      ],
+      "ARTS_AND_SPORTS_SCIENCE": [
+        "Sports and Recreation",
+        "Music and Dance",
+        "Theatre and Film",
+        "Fine Arts"
+      ]
+    },
+    "selection_rule": {
+      "total_electives": 3,
+      "normal_minimum_from_selected_pathway": 2,
+      "cross_pathway_exception": "KICD guidance permits an exceptional combination with at least one subject from the selected pathway and up to two from other pathways, subject to school/principal guidance and learner career projections.",
+      "core_subjects_must_not_count_toward_elective_total": true
+    },
+    "catalogue_subjects_requiring_pathway_confirmation": [
+      "Information Communication Technology",
+      "Kenya Sign Language"
+    ],
+    "notes": [
+      "The December 2025 KICD addendum identifies four compulsory core learning areas: English, Kiswahili, one Mathematics option, and Community Service Learning.",
+      "The 2024 subject-design prefaces also describe PE as compulsory; the later December 2025 addendum presents PE as a universal provision outside the four core learning areas. The current mapping follows the later addendum and preserves PE as a universal programme.",
+      "KICD online grade sections list subjects by category. A catalogue listing alone does not prove that every subject is offered by every school or that a learner is enrolled in it.",
+      "Pathway elective eligibility must be checked against the current grade-specific design and the school's approved subject offering before learner assignment."
+    ]
+  }
+}
