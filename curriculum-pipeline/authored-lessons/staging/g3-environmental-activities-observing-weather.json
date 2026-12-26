@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g3-environmental-activities-observing-weather",
+  "grade": "3",
+  "learning_area": "Environmental Activities",
+  "topic": "Observing and recording daily weather",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Describe common weather conditions and record simple observations over several days."
+  ],
+  "success_criteria": [
+    "Describe common weather conditions and record simple observations over several days."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "weather",
+      "meaning": "The condition of the air outdoors at a particular time and place."
+    },
+    {
+      "term": "observation",
+      "meaning": "Information collected by carefully looking, listening or measuring."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Observe the sky",
+      "body": "Observe the sky from a safe place. Describe whether it is sunny, cloudy, rainy or windy. Never look directly at the Sun."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Weather observations",
+      "body": "Weather can change during a day. Describe visible conditions such as cloud cover, rainfall and wind. Record what is observed rather than guessing. A thermometer should be used with adult guidance."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A three-day record",
+      "body": "A class records Monday—cloudy, Tuesday—sunny and Wednesday—rainy. This describes those days but does not prove the whole week will have the same weather."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g3-environmental-activities-observing-weather-p1",
+      "prompt": "Name two weather conditions you may observe.",
+      "expected_answer": "Sunny and cloudy; rainy and windy are also correct.",
+      "explanation": "Weather descriptions refer to a particular time and place.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g3-environmental-activities-observing-weather-p2",
+      "prompt": "Why should a weather diary include dates?",
+      "expected_answer": "So observations can be linked to the correct day.",
+      "explanation": "Dates help organise and compare observations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g3-environmental-activities-observing-weather-p3",
+      "prompt": "Does one rainy day prove every day will be rainy?",
+      "expected_answer": "No. More observations are needed.",
+      "explanation": "A single observation does not establish a long-term pattern.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g3-environmental-activities-observing-weather-a1",
+      "prompt": "Name three weather conditions.",
+      "expected_answer": "Sunny, cloudy and rainy; windy is also acceptable.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Conduct observations from a safe sheltered place; never approach lightning, floods or strong winds.",
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The KICD catalogue identifies a combined Grades 1–3 learning-area design. This lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review language accuracy, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "53e58ce7f74869097243614ae413cad1965d562ca9f6453d589931be216e5d5a",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
