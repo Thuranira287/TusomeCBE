@@ -195,3 +195,24 @@ The Senior School content registry also classifies English and Kiswahili lesson 
 - Grades 4–9 now use explicit grade-level catalogue subject lists rather than a single maximum subject set. Grade 9 CRE remains unresolved.
 - Senior School subject availability, compulsory core requirements and pathway-elective classification are maintained separately. The subject catalogue does not imply that every school offers every elective.
 - All new original lessons remain pending administrator review. No pending lesson is learner content.
+
+
+## Supplementary content wave 3 — December 2026
+
+| Grade | Learning area / subject | Sequence | Lesson |
+|---|---|---:|---|
+| 4 | Kiswahili | 1 | Kusoma na kuelewa kifungu kifupi |
+| 5 | Kiswahili | 1 | Kuandika aya yenye mtiririko |
+| 6 | Kiswahili | 1 | Kusikiliza, kuchukua dondoo na kufupisha |
+| 5 | Science and Technology | 2 | Observing reversible and irreversible changes |
+| 5 | Social Studies | 2 | Caring for shared community resources |
+| 5 | Creative Arts | 2 | Planning a collage with shape, texture and colour |
+| 5 | Agriculture | 2 | Preparing and caring for a simple seedbed |
+| 10 | Business Studies | 1 | Personal budgeting and responsible financial choices |
+| 10 | Music and Dance | 1 | Creating rhythmic patterns for a short performance |
+
+The Grade 4–6 Kiswahili lessons use the separate grade-specific catalogue listings as subject-availability evidence only. They are not mapped to grade-specific strands or outcomes. Grade 5 Science and Technology, Social Studies, Creative Arts and Agriculture now each have a two-lesson starter sequence. These remain partial subject samples, not complete courses.
+
+The Grade 10 Business Studies lesson is registered as a Social Sciences pathway elective. The Grade 10 Music and Dance lesson is registered as an Arts and Sports Science pathway elective. Existing Computer Studies lessons remain STEM pathway electives. The Community Service Learning sequence, English lessons and Kiswahili lessons remain compulsory-core content. All Senior School role assignments are recorded in senior_school_content_map.json and validated independently from the learner's three-elective selection.
+
+All nine wave 3 lessons are original Tusome supplementary materials with canonical content hashes and PENDING_REVIEW status. They are excluded from learner publication until administrator approval.
