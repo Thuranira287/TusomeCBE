@@ -1,8 +1,8 @@
 """Generate a rights-aware Grade 1–12 content coverage inventory.
 
-The report deliberately separates catalogue references from confirmed grade-specific
-learning-area availability and separates authored lesson workflow states from
-publishable curriculum units. It never treats a catalogue candidate as an official
+The report distinguishes combined Lower Primary catalogue references from grade-specific
+subject listings in Grades 4–12. It does not infer strand or outcome alignment from a
+subject listing and separates authored lesson workflow states from publishable units. It never treats a catalogue candidate as an official
 grade mapping and never counts pending or unauthorized material as learner content.
 """
 import json
@@ -274,7 +274,7 @@ def build_coverage_report(
         "schema_version": 3,
         "report_scope": "internal_content_coverage_inventory",
         "policy": {
-            "catalogue_references_are_not_grade_specific_subject_mappings": True,
+            "lower_primary_catalogue_references_are_combined_grade_group_not_grade_specific": True,
             "grades_4_to_12_have_grade_specific_catalogue_subject_listings_only": True,
             "catalogue_subject_listing_does_not_assert_strand_or_outcome_alignment": True,
             "senior_school_core_subjects_are_separate_from_pathway_electives": True,
