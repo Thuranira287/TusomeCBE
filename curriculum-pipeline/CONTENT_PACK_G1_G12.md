@@ -53,6 +53,21 @@ Eight additional original Mathematics lessons extend the Grade 2–9 starter seq
 
 The Grade 2–3 labels use the combined Lower Primary catalogue terminology. Grades 4–9 Mathematics is a group-level catalogue reference, not confirmation that every learning outcome or strand applies to each grade. These lessons are supplementary and remain PENDING_REVIEW.
 
+## Senior School English and Kiswahili core samples
+
+Six original language lessons extend the current Senior School starter set:
+
+| Grade | Subject | Lesson |
+|---|---|---|
+| 10 | English | Analysing an argument in an opinion text |
+| 11 | English | Synthesising information from multiple sources |
+| 12 | English | Delivering a structured persuasive speech |
+| 10 | Kiswahili | Kusoma na kuchambua hoja katika matini |
+| 11 | Kiswahili | Kuandika muhtasari wa matini za vyanzo tofauti |
+| 12 | Kiswahili | Kuwasilisha hotuba ya kushawishi |
+
+The Senior School subject labels follow the repository's canonical compulsory-core model. The lessons remain supplementary samples, not a complete subject course or a substitute for grade-specific KICD source verification. All six remain PENDING_REVIEW.
+
 ## Lesson structure
 
 Each lesson contains:
@@ -72,7 +87,7 @@ All 12 lessons are currently staged with `PENDING_REVIEW`. They are not learner 
 
 - Grade 1 has one starter Mathematics lesson; Grades 2–9 now have two original Mathematics samples each. This remains partial coverage and is not a complete Mathematics course.
 - Grades 10–12 each have one introductory Computer Studies lesson. The subject labels are catalogue candidates and do not assert official pathway eligibility or that every learner selects this subject.
-- No Kiswahili, Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, or other subject coverage is claimed by this pack. The English wave is supplementary and does not establish complete English coverage.
+- Kiswahili is represented by three Senior School supplementary samples only; Grades 2–9 Kiswahili remains uncovered. English and Kiswahili coverage is partial and does not establish complete subject coverage. Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, and other subject coverage are not claimed.
 - KICD designs and third-party textbooks have not been copied. The lessons use original explanations and examples.
 - Senior School subject eligibility, compulsory core requirements and pathway combinations must continue to come from verified curriculum mapping, not this content pack.
 
