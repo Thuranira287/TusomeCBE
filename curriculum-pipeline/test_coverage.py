@@ -119,6 +119,57 @@ class CoverageReportTests(unittest.TestCase):
             report["grades"]["10"]["mapping_confidence"],
         )
 
+    def test_ebook_inventory_distinguishes_listing_from_rights_clearance(self):
+        report = coverage_report.build_coverage_report(
+            {"grades": {}},
+            ebook_catalogue={
+                "verified_ebook_inventory": [
+                    {
+                        "grade": 2,
+                        "learning_area": "English",
+                        "title": "English Grade 2 Pupils Book",
+                        "availability": "listed",
+                        "rights_status": "not_cleared",
+                    }
+                ]
+            },
+        )
+        grade_two = report["grades"]["2"]["ebook_inventory"]
+        self.assertEqual("LISTED_RIGHTS_NOT_CLEARED", grade_two["status"])
+        self.assertEqual(1, grade_two["listed_resource_count"])
+        self.assertEqual(0, grade_two["rights_cleared_resource_count"])
+        self.assertEqual(
+            "NO_GRADE_SPECIFIC_LISTING_VERIFIED",
+            report["grades"]["8"]["ebook_inventory"]["status"],
+        )
+
+    def test_ebook_rights_clearance_is_counted_only_for_explicit_approved_status(self):
+        report = coverage_report.build_coverage_report(
+            {"grades": {}},
+            ebook_catalogue={
+                "verified_ebook_inventory": [
+                    {
+                        "grade": 10,
+                        "learning_area": "English",
+                        "title": "Candidate resource",
+                        "availability": "listed",
+                        "rights_status": "not_cleared",
+                    },
+                    {
+                        "grade": 10,
+                        "learning_area": "Kiswahili",
+                        "title": "Licensed resource",
+                        "availability": "listed",
+                        "rights_status": "licensed",
+                    },
+                ]
+            },
+        )
+        inventory = report["grades"]["10"]["ebook_inventory"]
+        self.assertEqual("RIGHTS_CLEARED_RESOURCE_LISTED", inventory["status"])
+        self.assertEqual(2, inventory["listed_resource_count"])
+        self.assertEqual(1, inventory["rights_cleared_resource_count"])
+
 
 if __name__ == "__main__":
     unittest.main()
