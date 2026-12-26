@@ -4,7 +4,7 @@
   "grade": "5",
   "learning_area": "Science and Technology",
   "topic": "Observing reversible and irreversible changes",
-  "sequence": 1,
+  "sequence": 2,
   "language": "en",
   "estimated_minutes": 40,
   "learning_intentions": [
@@ -101,7 +101,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "e4bb94f8ac4e0d6b639c3b366c5b7b3b0a726e3216f2d6f4e877f96f4a55c3d4",
+  "content_hash": "1cea752b614b944c6fd6c82419f21126a1df0c3fdfd3419083364f92ef344a3f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
