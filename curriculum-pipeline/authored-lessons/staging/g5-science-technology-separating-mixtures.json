@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-science-technology-separating-mixtures",
+  "grade": "5",
+  "learning_area": "Science and Technology",
+  "topic": "Separating mixtures using simple methods",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Identify mixtures and choose a suitable method to separate their components."
+  ],
+  "success_criteria": [
+    "Identify mixtures and choose a suitable method to separate their components."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "mixture",
+      "meaning": "Two or more materials combined physically."
+    },
+    {
+      "term": "filtration",
+      "meaning": "Separating an insoluble solid from a liquid using a filter."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Recognise mixtures",
+      "body": "Observe clean sand mixed with small stones and clean sand mixed with water. Identify the materials that remain visible."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Choose a method",
+      "body": "Hand sorting separates visible pieces; sieving separates different particle sizes; filtration separates an insoluble solid from a liquid. Evaporation can recover a dissolved solid under teacher supervision. Filtering unknown water does not guarantee it is safe to drink."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Sand and water",
+      "body": "Clean sand does not dissolve in water. A suitable filter can retain much of the sand while water passes through. The method works because the solid is insoluble and the filter retains its particles."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-science-technology-separating-mixtures-p1",
+      "prompt": "Which method separates large stones from beans?",
+      "expected_answer": "Hand sorting.",
+      "explanation": "The pieces can be seen and separated individually.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-science-technology-separating-mixtures-p2",
+      "prompt": "Why can filtration separate clean sand from water?",
+      "expected_answer": "Sand is insoluble and can be trapped by a suitable filter.",
+      "explanation": "Filtration retains solid particles while liquid passes through.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-science-technology-separating-mixtures-p3",
+      "prompt": "Does filtering unknown water guarantee it is safe to drink?",
+      "expected_answer": "No. Filtration alone does not remove every harmful substance or microorganism.",
+      "explanation": "Water safety needs appropriate treatment and public-health guidance.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-science-technology-separating-mixtures-a1",
+      "prompt": "Name two methods of separating mixtures.",
+      "expected_answer": "Hand sorting, sieving or filtration.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The catalogue confirms this learning-area label for Grade 5, but this lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review factual accuracy, language, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "9f34a92ea654a6b2c1a726a04c017c8d04ec0e891f654b66ec3809a844fe394c",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
