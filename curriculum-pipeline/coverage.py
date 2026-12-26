@@ -23,17 +23,13 @@ SOURCES_PATH = ROOT / "sources.json"
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
 REPORT_PATH = ROOT / "output" / "coverage_report.json"
 KEC_CATALOGUE_PATH = ROOT / "kec_resource_catalogue.json"
+GRADE_SUBJECT_CATALOGUE_PATH = ROOT / "grade_subject_catalogue.json"
 
 LOWER_PRIMARY_REFERENCE_AREAS = [
     "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
     "Creative Activities", "CRE", "IRE", "HRE", "Christian Religious Education",
     "Islamic Religious Education", "Hindu Religious Education", "Indigenous Language",
     "Indigenous Languages",
-]
-UPPER_PRIMARY_JSS_REFERENCE_AREAS = [
-    "Agriculture", "Arabic", "Creative Arts", "CRE", "English", "French", "German",
-    "HRE", "Indigenous Language", "IRE", "Kiswahili", "Mandarin", "Mathematics",
-    "Science and Technology", "Social Studies",
 ]
 
 
@@ -44,17 +40,36 @@ def _grade_reference(grade: str) -> dict:
             "catalogue_group": "lower_primary_grades_1_3",
             "learning_area_reference": LOWER_PRIMARY_REFERENCE_AREAS,
             "mapping_confidence": "GROUP_REFERENCE_NOT_GRADE_SPECIFIC",
+            "mapping_scope": "combined_grade_group_subject_listing_only",
         }
+
+    catalogue = _load_json(GRADE_SUBJECT_CATALOGUE_PATH)
     if number <= 9:
+        item = catalogue["grades"][grade]
+        areas = (
+            item.get("required_learning_areas", [])
+            + item.get("religious_education_choices", [])
+            + item.get("optional_languages", [])
+        )
         return {
-            "catalogue_group": "upper_primary_and_junior_school_grades_4_9",
-            "learning_area_reference": UPPER_PRIMARY_JSS_REFERENCE_AREAS,
-            "mapping_confidence": "MAXIMUM_SET_NOT_GRADE_SPECIFIC",
+            "catalogue_group": item["level"].lower().replace(" ", "_"),
+            "learning_area_reference": sorted(set(areas)),
+            "mapping_confidence": "GRADE_SPECIFIC_KICD_CATALOGUE_SUBJECT_LISTING",
+            "mapping_scope": "grade_specific_subject_availability_only_not_strand_or_outcome_alignment",
+            "catalogue_source_url": item["source_url"],
+            "unresolved_subjects": item.get("unresolved_subjects", []),
         }
+
+    senior = catalogue["senior_school"]
     return {
-        "catalogue_group": "senior_school_catalogue",
-        "learning_area_reference": sorted(set(KNOWN_SENIOR_SCHOOL_SUBJECTS)),
-        "mapping_confidence": "CATALOGUE_CANDIDATES_NOT_GRADE_SPECIFIC",
+        "catalogue_group": "senior_school_grade_specific_subject_catalogue",
+        "learning_area_reference": senior["catalogue_subjects_by_grade"][grade],
+        "mapping_confidence": "GRADE_SPECIFIC_SENIOR_CATALOGUE_CORE_AND_ELECTIVE_CLASSIFICATION",
+        "mapping_scope": "grade_specific_subject_listing_with_core_elective_and_pathway_rules_recorded_separately",
+        "catalogue_source_url": senior["catalogue_url"],
+        "compulsory_core": senior["compulsory_core"],
+        "pathway_electives": senior["pathway_electives"],
+        "universal_programmes": senior["universal_programmes"],
     }
 
 
@@ -233,7 +248,8 @@ def build_coverage_report(
                 "redistribution_status": source.get("redistribution_status", "not_recorded"),
             },
             **reference,
-            "grade_specific_learning_area_mapping_confirmed": False,
+            "grade_specific_learning_area_mapping_confirmed": 4 <= int(grade) <= 12,
+            "grade_specific_mapping_scope": reference["mapping_scope"],
             "ebook_inventory": {
                 "status": (
                     "RIGHTS_CLEARED_RESOURCE_LISTED" if rights_cleared_ebooks
@@ -259,6 +275,9 @@ def build_coverage_report(
         "report_scope": "internal_content_coverage_inventory",
         "policy": {
             "catalogue_references_are_not_grade_specific_subject_mappings": True,
+            "grades_4_to_12_have_grade_specific_catalogue_subject_listings_only": True,
+            "catalogue_subject_listing_does_not_assert_strand_or_outcome_alignment": True,
+            "senior_school_core_subjects_are_separate_from_pathway_electives": True,
             "pending_or_unreviewed_lessons_are_not_learner_content": True,
             "curriculum_units_require_verified_redistribution_rights_and_independent_review": True,
             "ebook_catalogue_entries_are_metadata_only_until_resource_specific_rights_are_cleared": True,
