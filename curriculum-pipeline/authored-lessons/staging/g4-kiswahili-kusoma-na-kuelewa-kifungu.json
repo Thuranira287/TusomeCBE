@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu",
+  "grade": "4",
+  "learning_area": "Kiswahili",
+  "topic": "Kusoma na kuelewa kifungu kifupi",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kusoma kifungu kifupi na kubainisha wazo kuu, wahusika na taarifa muhimu."
+  ],
+  "success_criteria": [
+    "Kusoma kifungu kifupi na kubainisha wazo kuu, wahusika na taarifa muhimu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "wazo kuu",
+      "meaning": "Ujumbe muhimu zaidi katika kifungu."
+    },
+    {
+      "term": "mhusika",
+      "meaning": "Mtu au kiumbe anayeshiriki katika hadithi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kabla ya kusoma",
+      "body": "Tazama kichwa cha kifungu na utabiri kinachoweza kuzungumziwa. Soma kwa utulivu ili kuelewa ujumbe."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kutafuta maana",
+      "body": "Baada ya kusoma, jiulize kifungu kinahusu nini, nani anashiriki na jambo gani limetokea. Tofautisha wazo kuu na maelezo yanayolisaidia. Tumia sentensi za kifungu kutoa ushahidi wa jibu lako."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Kifungu kikieleza jinsi wanafunzi walivyopanda miti shuleni, wazo kuu linaweza kuwa utunzaji wa mazingira. Majina ya wanafunzi na aina za miti ni maelezo yanayosaidia."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Soma kwa makini",
+      "body": "Soma kifungu kifupi kilichoandaliwa na mwalimu. Piga mstari chini ya sentensi inayobeba wazo kuu na duara majina ya wahusika."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Jibu kwa sentensi",
+      "body": "Andika sentensi moja kueleza wazo kuu na sentensi nyingine kutaja taarifa mbili muhimu kutoka kifunguni."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Jitathmini",
+      "body": "Eleza jinsi ulivyotumia maneno ya kifungu kuthibitisha jibu lako."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-p1",
+      "prompt": "Wazo kuu ni nini?",
+      "expected_answer": "Ujumbe muhimu zaidi katika kifungu.",
+      "explanation": "Wazo kuu hueleza ujumbe mkuu wa kifungu.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-p2",
+      "prompt": "Kwa nini tunataja ushahidi kutoka kifunguni?",
+      "expected_answer": "Ili kuonyesha kuwa jibu linatokana na taarifa iliyosomwa.",
+      "explanation": "Ushahidi huimarisha uelewa na majibu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-p3",
+      "prompt": "Taja tofauti kati ya wazo kuu na maelezo.",
+      "expected_answer": "Wazo kuu ni ujumbe mkuu; maelezo huongeza taarifa kuhusu ujumbe huo.",
+      "explanation": "Maelezo husaidia kufafanua wazo kuu.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-a1",
+      "prompt": "Soma kifungu kifupi na uandike wazo kuu pamoja na maelezo mawili.",
+      "expected_answer": "Jibu hutegemea kifungu; wazo kuu liwe sahihi na maelezo yawe yametajwa kwenye kifungu.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "8cd78423295e43a92b569b6e34f74308bb2cfd58049f8658a81b2b1cdc2f1963",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
