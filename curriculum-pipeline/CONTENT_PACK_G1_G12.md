@@ -146,3 +146,52 @@ The Grade 5 additions are initial samples, not complete courses. The Grade 5 cat
 ## Superseding coverage statement
 
 This wave 2 section supersedes earlier statements that Science and Technology, Social Studies, Creative Arts and Agriculture were not represented. Coverage remains partial in every listed learning area. The earlier inventory tables describe earlier waves and should not be interpreted as the complete current staging inventory.
+
+
+## Grade-specific subject catalogue audit — 26 December 2026
+
+The previous Grades 4–9 maximum-set validation has been replaced by grade_subject_catalogue.json. The registry records separate KICD online catalogue listings for Grades 4, 5, 6, 7, 8 and 9 and is used by the coverage report and grade/subject validator.
+
+| Grade | Level | Catalogue-listed core learning areas |
+|---|---|---|
+| 4–6 | Upper Primary | English, Kiswahili, Mathematics, Science and Technology, Agriculture, Social Studies, Creative Arts; separate Religious Education options |
+| 7–9 | Junior School | English, Kiswahili, Mathematics, Integrated Science, Social Studies, Agriculture, Pre-Technical Studies, Creative Arts and Sports; separate Religious Education options |
+
+Optional language listings are recorded per grade in the registry. Grade 9's current online catalogue section lists Hindu Religious Education and Islamic Religious Education but does not list Christian Religious Education. Grade 9 CRE is therefore marked unresolved and is not treated as verified until its exact grade-specific design/listing is confirmed.
+
+This audit confirms subject availability in the KICD online catalogue only. It does not claim that any Tusome lesson is aligned to a specific strand, sub-strand, specific learning outcome, sequence or assessment rubric. Those claims require review against the exact grade-specific design. Catalogue metadata remains online-reference-only; KICD design content is not copied, downloaded or ingested without source-specific written permission.
+
+## Senior School compulsory core and pathway separation
+
+The Senior School model now follows the KICD Grade 10 addendum dated 16 December 2025:
+
+- Compulsory core: English, Kiswahili (or Kenya Sign Language where applicable), Community Service Learning, and one Mathematics option.
+- Core Mathematics is the Mathematics option for STEM learners; Essential Mathematics is the option for non-STEM learners. They are mutually exclusive and must not both be assigned as a learner's core Mathematics subject.
+- Three additional subjects are selected as pathway electives. The standard combination contains at least two subjects from the selected pathway; one may be selected from another pathway. Exceptional combinations require the documented school/principal guidance and are not silently inferred by the app.
+- Physical Education, ICT skills, Pastoral Programme of Instruction and personal/group study are recorded as universal or transversal provision, not mixed into the three pathway elective selections.
+- KICD catalogue subjects with pathway classification still requiring confirmation remain flagged rather than automatically assigned.
+
+The learner onboarding flow now presents only the three official pathways, includes the correct compulsory core automatically, and accepts exactly three electives. Backend validation rejects core subjects submitted as electives, duplicate or unknown subjects, unsupported legacy pathway values, and combinations with fewer than two electives from the selected pathway. Learner curriculum access resolves the correct Core or Essential Mathematics option from the selected pathway.
+
+The authoritative subject-role registry is senior_school_content_map.json. Every Grade 10–12 authored lesson must be explicitly classified as COMPULSORY_CORE or PATHWAY_ELECTIVE; core lessons cannot carry pathway tags, and electives must match a registered pathway. This classification is independent of lesson approval and does not make pending lessons available to learners.
+
+## Senior School Community Service Learning core sequence
+
+Three original core lessons extend the Senior School sequence:
+
+| Grade | Sequence | Lesson |
+|---|---:|---|
+| 10 | 1 | Identifying community needs and defining a service goal |
+| 11 | 1 | Planning and implementing a community service project |
+| 12 | 1 | Evaluating and sustaining community service impact |
+
+The lessons progress from respectful needs identification and evidence gathering, to project planning and safeguarding, then to evaluation, evidence limitations, privacy and sustainability. Each lesson has original explanations, activities, practice questions and assessment prompts. All three remain PENDING_REVIEW and are excluded from learner publication.
+
+The Senior School content registry also classifies English and Kiswahili lesson sequences as compulsory core and Computer Studies lessons as STEM pathway electives. These role assignments are separate from the grade-specific catalogue listing and from administrator approval.
+
+## Coverage and verification limits
+
+- Grade 5 now has original starter lessons in Science and Technology, Social Studies, Creative Arts and Agriculture. These are samples, not complete courses.
+- Grades 4–9 now use explicit grade-level catalogue subject lists rather than a single maximum subject set. Grade 9 CRE remains unresolved.
+- Senior School subject availability, compulsory core requirements and pathway-elective classification are maintained separately. The subject catalogue does not imply that every school offers every elective.
+- All new original lessons remain pending administrator review. No pending lesson is learner content.
