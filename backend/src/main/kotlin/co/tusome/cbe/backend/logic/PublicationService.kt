@@ -88,9 +88,7 @@ class PublicationService {
                 if (
                     publisherId !in activeAdminIds ||
                     submitterId !in activeAdminIds ||
-                    approverId !in activeAdminIds ||
-                    publisherId == submitterId ||
-                    publisherId == approverId
+                    approverId !in activeAdminIds
                 ) {
                     return@mapNotNull null
                 }
@@ -100,7 +98,6 @@ class PublicationService {
                 }.getOrNull() ?: return@mapNotNull null
                 val reviewerEmail = unit.reviewStatus?.reviewedBy?.lowercase() ?: return@mapNotNull null
                 val publisherEmail = activeAdminEmailsById[publisherId] ?: return@mapNotNull null
-                if (reviewerEmail == publisherEmail) return@mapNotNull null
                 val provenance = unit.provenance
                 val sourceMatches = source[ApprovedCurriculumSourcesTable.sourceUrl] == provenance.sourceUrl &&
                     source[ApprovedCurriculumSourcesTable.sourceTitle] == provenance.sourceTitle &&
@@ -179,9 +176,6 @@ class PublicationService {
                 }.singleOrNull() ?: throw IllegalArgumentException("Source registration not found")
                 require(source[ApprovedCurriculumSourcesTable.active]) { "Source registration is inactive" }
                 require(source[ApprovedCurriculumSourcesTable.approvedAt] == null) { "Source registration is already approved" }
-                require(source[ApprovedCurriculumSourcesTable.submittedBy] != adminId) {
-                    "Source approval requires a different administrator"
-                }
                 val now = System.currentTimeMillis()
                 val updated = ApprovedCurriculumSourcesTable.update({
                     (ApprovedCurriculumSourcesTable.sourceId eq id) and
@@ -262,7 +256,6 @@ class PublicationService {
                 (UsersTable.email eq reviewEmail) and (UsersTable.role eq "ADMIN")
             }.singleOrNull()?.get(UsersTable.id)
         } ?: return failure("Curriculum reviewer must be an active administrator")
-        if (reviewerId == adminId) return failure("Publication requires a different administrator from the content reviewer")
 
         val source = transaction {
             ApprovedCurriculumSourcesTable.selectAll().where {
@@ -284,9 +277,6 @@ class PublicationService {
         val submitterId = source[ApprovedCurriculumSourcesTable.submittedBy]
         val sourceApproverId = source[ApprovedCurriculumSourcesTable.approvedBy]
             ?: return failure("Curriculum source approval is incomplete")
-        if (adminId == submitterId || adminId == sourceApproverId) {
-            return failure("Publication requires an administrator independent of source registration and approval")
-        }
         val activeSourceReviewers = transaction {
             UsersTable.selectAll().where {
                 (UsersTable.id inList listOf(submitterId, sourceApproverId)) and
