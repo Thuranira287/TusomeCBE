@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-music-and-dance-rhythm-patterns-and-performance",
+  "grade": "10",
+  "learning_area": "Music and Dance",
+  "topic": "Creating rhythmic patterns for a short performance",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Create and arrange an original rhythmic pattern and explain how tempo, dynamics and safe performance practice shape a presentation."
+  ],
+  "success_criteria": [
+    "Create and arrange an original rhythmic pattern and explain how tempo, dynamics and safe performance practice shape a presentation."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "tempo",
+      "meaning": "The speed at which music or movement is performed."
+    },
+    {
+      "term": "dynamics",
+      "meaning": "The variation between louder and softer sounds."
+    },
+    {
+      "term": "arrangement",
+      "meaning": "The planned order and organisation of musical ideas."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Listen for musical ideas",
+      "body": "Listen to a short teacher-created rhythm and identify repeated patterns, pauses and changes in speed."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Develop an original pattern",
+      "body": "Create a rhythm using voice, body percussion or approved instruments. Decide on a steady tempo and use dynamics to shape expression. Arrange an introduction, repeated pattern and ending. Credit collaborators and obtain permission before recording or sharing a performance."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A four-part pattern",
+      "body": "A group creates a pattern with two claps, a pause, two soft taps and a final clap. They repeat it at a steady tempo and finish together on a clear cue."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Rehearse together",
+      "body": "In a small group, agree on a count-in, practise the pattern and adjust volume so every performer can be heard safely."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Present an original sequence",
+      "body": "Create a short performance with a clear beginning, repeated rhythmic idea and ending. Explain one choice involving tempo or dynamics."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the performance",
+      "body": "Give respectful feedback on timing, coordination, originality and safe use of space or instruments."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-music-and-dance-rhythm-patterns-and-performance-p1",
+      "prompt": "What is tempo?",
+      "expected_answer": "The speed at which music or movement is performed.",
+      "explanation": "Tempo may be slow, moderate or fast.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-music-and-dance-rhythm-patterns-and-performance-p2",
+      "prompt": "How can dynamics change a performance?",
+      "expected_answer": "They create contrast by varying loudness and softness.",
+      "explanation": "Dynamics shape expression and emphasis.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-music-and-dance-rhythm-patterns-and-performance-p3",
+      "prompt": "Why should a group agree on a count-in?",
+      "expected_answer": "It helps performers begin together and maintain coordination.",
+      "explanation": "A shared cue supports timing.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-music-and-dance-rhythm-patterns-and-performance-a1",
+      "prompt": "Describe an original rhythmic pattern and explain how tempo and dynamics shape it.",
+      "expected_answer": "The response should describe a clear pattern and explain at least one tempo and one dynamic choice.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Use original or appropriately licensed music. Obtain consent before recording or publishing participants.",
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "bc2e20e3aa20b9b79aec86bc1d51c10e5a6bc3a8aa16ab97c5d4982e1b81f122",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
