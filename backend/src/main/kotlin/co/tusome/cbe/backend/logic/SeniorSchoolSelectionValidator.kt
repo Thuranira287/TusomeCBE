@@ -13,6 +13,14 @@ object SeniorSchoolSelectionValidator {
 
         val selectedPathway = runCatching { SeniorSchoolPathway.valueOf(pathway) }.getOrNull()
             ?: return "The selected pathway is not supported."
+        if (selectedPathway !in setOf(
+                SeniorSchoolPathway.STEM,
+                SeniorSchoolPathway.SOCIAL_SCIENCES,
+                SeniorSchoolPathway.ARTS_AND_SPORTS_SCIENCE
+            )
+        ) {
+            return "The selected pathway is not supported."
+        }
 
         if (electiveSubjectIds.any { it.isBlank() }) {
             return "Subject IDs cannot be blank."
@@ -20,13 +28,21 @@ object SeniorSchoolSelectionValidator {
         if (electiveSubjectIds.size != electiveSubjectIds.distinct().size) {
             return "Duplicate elective subjects are not allowed."
         }
+        if (electiveSubjectIds.size != 3) {
+            return "Exactly three pathway elective subjects must be selected."
+        }
 
-        val allowedElectives = SeniorSchoolCurriculum.subjectsFor(selectedPathway)
-            .filterNot { it.isCore }
-            .map { it.id }
-            .toSet()
-        if (electiveSubjectIds.any { it !in allowedElectives }) {
-            return "One or more selected subjects are not available in the selected pathway catalogue."
+        val electivesById = SeniorSchoolCurriculum.electiveCatalogue.associateBy { it.id }
+        val selected = electiveSubjectIds.mapNotNull(electivesById::get)
+        if (selected.size != electiveSubjectIds.size) {
+            return "One or more selected subjects are not available in the Senior School elective catalogue."
+        }
+
+        val fromSelectedPathway = selected.count {
+            SeniorSchoolCurriculum.isElectiveInPathway(it, selectedPathway)
+        }
+        if (fromSelectedPathway < 2) {
+            return "At least two selected electives must come from the chosen pathway."
         }
 
         return null
