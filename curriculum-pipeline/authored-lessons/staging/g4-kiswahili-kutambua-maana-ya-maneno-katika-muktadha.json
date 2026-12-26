@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-kiswahili-kutambua-maana-ya-maneno-katika-muktadha",
+  "grade": "4",
+  "learning_area": "Kiswahili",
+  "topic": "Kutambua maana ya maneno katika muktadha",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kutumia sentensi na aya kupata maana ya neno lisilofahamika.",
+    "Kuthibitisha maana kwa kuzingatia muktadha na matumizi ya neno."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza na kutumia maarifa haya katika mfano mpya.",
+    "Ninaweza kukagua kazi yangu na kueleza sababu ya jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "muktadha",
+      "meaning": "Maneno na mawazo yanayozunguka neno na kusaidia kuelewa maana yake."
+    },
+    {
+      "term": "kidokezo",
+      "meaning": "Dokezo linalosaidia kupata jibu au maana."
+    },
+    {
+      "term": "msamiati",
+      "meaning": "Maneno ambayo mtu anayajua na kuyatumia."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kusoma kwa makini",
+      "body": "Unaposoma kifungu, unaweza kukutana na neno usilolijua. Badala ya kusimama mara moja, soma sentensi nzima na sentensi zilizo karibu ili kutafuta vidokezo."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kutumia muktadha",
+      "body": "Muktadha unaweza kutoa mfano, maelezo, kinyume au sababu inayosaidia kuelewa neno. Angalia pia jinsi neno linavyotumika katika sentensi. Maana inayochaguliwa lazima ilingane na ujumbe wa kifungu."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano wa kupata maana",
+      "body": "Soma: “Baada ya safari ndefu, Amina alikuwa amechoka. Alikaa chini na kupumzika.” Neno “amechoka” linaeleweka kutokana na safari ndefu na kitendo cha kupumzika. Lina maana ya kutokuwa na nguvu au kuwa na uchovu."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Tafuta kidokezo",
+      "body": "Soma: “Mkulima alihifadhi mavuno kwenye ghala kavu ili yasiharibike.” Jadili maana ya “ghala” kwa kutumia maneno yanayoizunguka. Eleza kidokezo kilichokusaidia."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Tumia kifungu kipya",
+      "body": "Soma kifungu kifupi kilichochaguliwa na mwalimu. Chagua maneno mawili usiyoyafahamu, pendekeza maana zake na unukuu au eleza kidokezo cha muktadha kwa kila moja."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Kagua maana uliyochagua",
+      "body": "Badilisha neno gumu kwa maana uliyoipendekeza. Soma sentensi tena. Ikiwa sentensi haileti maana, tafuta kidokezo kingine au tumia kamusi."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-kiswahili-kutambua-maana-ya-maneno-katika-muktadha-practice-1",
+      "prompt": "Neno “amechoka” katika mfano lina maana gani?",
+      "expected_answer": "Kutokuwa na nguvu au kuwa na uchovu.",
+      "explanation": "Safari ndefu na kupumzika ni vidokezo vya maana hiyo.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-kiswahili-kutambua-maana-ya-maneno-katika-muktadha-practice-2",
+      "prompt": "Ni kidokezo gani kinachosaidia kuelewa neno “ghala” katika mfano?",
+      "expected_answer": "Mavuno yanahifadhiwa humo ili yasiharibike.",
+      "explanation": "Maneno yanayoonyesha kazi ya mahali hapo husaidia kubaini maana.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-kiswahili-kutambua-maana-ya-maneno-katika-muktadha-practice-3",
+      "prompt": "Kwa nini ni muhimu kusoma sentensi zinazozunguka neno gumu?",
+      "expected_answer": "Kwa sababu hutoa vidokezo vinavyosaidia kuchagua maana inayofaa katika kifungu.",
+      "explanation": "Maana ya neno inaweza kutegemea jinsi lilivyotumiwa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-kiswahili-kutambua-maana-ya-maneno-katika-muktadha-assessment-1",
+      "prompt": "Soma sentensi: “Mgeni alikaribishwa kwa bashasha na tabasamu.” Pendekeza maana ya “bashasha” na eleza kidokezo.",
+      "expected_answer": "Furaha au uchangamfu; tabasamu na kitendo cha kumkaribisha ni vidokezo.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g4-kiswahili-kutambua-maana-ya-maneno-katika-muktadha-assessment-2",
+      "prompt": "Eleza hatua mbili za kutumia muktadha kupata maana ya neno jipya.",
+      "expected_answer": "Kusoma sentensi nzima na zilizo karibu; kutambua kidokezo na kujaribu maana inayolingana.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to the local learning context and assess understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:40:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "798416b78a3d9aa6b7c708dbe98d2d11964f3e9c0a5f8255c85ae2a6c7307831",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
