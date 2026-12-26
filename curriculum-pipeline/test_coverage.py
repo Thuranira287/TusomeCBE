@@ -8,7 +8,7 @@ import coverage as coverage_report
 
 
 class CoverageReportTests(unittest.TestCase):
-    def test_reports_all_twelve_grades_without_claiming_grade_specific_mappings(self):
+    def test_reports_all_twelve_grades_with_explicit_mapping_scope(self):
         report = coverage_report.build_coverage_report({"grades": {}})
         self.assertEqual({str(n) for n in range(1, 13)}, set(report["grades"]))
         for number, grade in report["grades"].items():
@@ -108,7 +108,7 @@ class CoverageReportTests(unittest.TestCase):
         self.assertEqual(0, area["authored_lessons"]["published"])
         self.assertEqual(0, area["curriculum_units"]["rights_and_review_approved_units"])
 
-    def test_grade_mapping_reference_is_explicitly_not_grade_specific(self):
+    def test_grade_mapping_reference_reports_catalogue_listing_scope(self):
         report = coverage_report.build_coverage_report({"grades": {}})
         self.assertEqual(
             "GRADE_SPECIFIC_KICD_CATALOGUE_SUBJECT_LISTING",
