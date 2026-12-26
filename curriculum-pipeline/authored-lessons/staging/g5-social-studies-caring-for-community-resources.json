@@ -4,7 +4,7 @@
   "grade": "5",
   "learning_area": "Social Studies",
   "topic": "Caring for shared community resources",
-  "sequence": 1,
+  "sequence": 2,
   "language": "en",
   "estimated_minutes": 40,
   "learning_intentions": [
@@ -100,7 +100,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "89f616fd5877d1a6243a3ef6a7fcefb979f7fdaa64d54f64677a34b6693c86ef",
+  "content_hash": "a7d37dbfd190da3896699509ac3a1248f4b393ab7080aee652bad9c69241c2fe",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
