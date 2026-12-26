@@ -8,193 +8,6 @@
     "redistribution_status": "permission_required",
     "no_source_content_ingestion_without_written_permission": true
   },
-  "grade_groups": {
-    "4": {
-      "level": "Upper Primary",
-      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
-      "source_title": "Grade 4 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing",
-      "required_learning_areas": [
-        "English",
-        "Kiswahili",
-        "Mathematics",
-        "Science and Technology",
-        "Agriculture",
-        "Social Studies",
-        "Creative Arts"
-      ],
-      "religious_education_choices": [
-        "Christian Religious Education",
-        "Hindu Religious Education",
-        "Islamic Religious Education"
-      ],
-      "optional_languages": [
-        "Arabic",
-        "French",
-        "German",
-        "Indigenous Language",
-        "Mandarin"
-      ],
-      "notes": [
-        "The catalogue lists Grade 4 separately. Religious Education options are separate learning areas; do not merge their content."
-      ]
-    },
-    "5": {
-      "level": "Upper Primary",
-      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
-      "source_title": "Grade 5 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing",
-      "required_learning_areas": [
-        "English",
-        "Kiswahili",
-        "Mathematics",
-        "Science and Technology",
-        "Agriculture",
-        "Social Studies",
-        "Creative Arts"
-      ],
-      "religious_education_choices": [
-        "Christian Religious Education",
-        "Hindu Religious Education",
-        "Islamic Religious Education"
-      ],
-      "optional_languages": [
-        "Arabic",
-        "French",
-        "German",
-        "Indigenous Language",
-        "Mandarin"
-      ],
-      "notes": [
-        "The catalogue lists Grade 5 separately. Grade 5 labels support subject eligibility only; lesson-level strand/outcome alignment still requires review of the relevant design."
-      ]
-    },
-    "6": {
-      "level": "Upper Primary",
-      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
-      "source_title": "Grade 6 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing",
-      "required_learning_areas": [
-        "English",
-        "Kiswahili",
-        "Mathematics",
-        "Science and Technology",
-        "Agriculture",
-        "Social Studies",
-        "Creative Arts"
-      ],
-      "religious_education_choices": [
-        "Christian Religious Education",
-        "Hindu Religious Education",
-        "Islamic Religious Education"
-      ],
-      "optional_languages": [
-        "Arabic",
-        "French",
-        "German",
-        "Indigenous Language",
-        "Mandarin"
-      ],
-      "notes": [
-        "The catalogue lists Grade 6 separately. Agriculture & Nutrition appears in some design time-allocation tables; the current online catalogue label is Agriculture."
-      ]
-    },
-    "7": {
-      "level": "Junior School",
-      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
-      "source_title": "Grade 7 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing",
-      "required_learning_areas": [
-        "English",
-        "Kiswahili",
-        "Mathematics",
-        "Integrated Science",
-        "Social Studies",
-        "Agriculture",
-        "Pre-Technical Studies",
-        "Creative Arts and Sports"
-      ],
-      "religious_education_choices": [
-        "Christian Religious Education",
-        "Hindu Religious Education",
-        "Islamic Religious Education"
-      ],
-      "optional_languages": [
-        "Arabic",
-        "French",
-        "German",
-        "Indigenous Language",
-        "Mandarin"
-      ],
-      "notes": [
-        "The online Grade 7 catalogue lists the three Religious Education options separately."
-      ]
-    },
-    "8": {
-      "level": "Junior School",
-      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
-      "source_title": "Grade 8 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing",
-      "required_learning_areas": [
-        "English",
-        "Kiswahili",
-        "Mathematics",
-        "Integrated Science",
-        "Social Studies",
-        "Agriculture",
-        "Pre-Technical Studies",
-        "Creative Arts and Sports"
-      ],
-      "religious_education_choices": [
-        "Christian Religious Education",
-        "Hindu Religious Education",
-        "Islamic Religious Education"
-      ],
-      "optional_languages": [
-        "Arabic",
-        "French",
-        "German",
-        "Indigenous Language",
-        "Mandarin"
-      ],
-      "notes": [
-        "The online Grade 8 catalogue lists the three Religious Education options separately."
-      ]
-    },
-    "9": {
-      "level": "Junior School",
-      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
-      "source_title": "Grade 9 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing_with_religious_education_gap",
-      "required_learning_areas": [
-        "English",
-        "Kiswahili",
-        "Mathematics",
-        "Integrated Science",
-        "Social Studies",
-        "Agriculture",
-        "Pre-Technical Studies",
-        "Creative Arts and Sports"
-      ],
-      "religious_education_choices": [
-        "Hindu Religious Education",
-        "Islamic Religious Education"
-      ],
-      "optional_languages": [
-        "Arabic",
-        "French",
-        "German",
-        "Indigenous Language",
-        "Mandarin"
-      ],
-      "unresolved_subjects": [
-        "Christian Religious Education"
-      ],
-      "notes": [
-        "The current online Grade 9 catalogue page surfaced HRE and IRE but did not list CRE in the Grade 9 section. Do not infer CRE eligibility for Grade 9 from Grade 7–8 or a general subject list; verify the Grade 9 CRE design/catalogue listing before authoring or mapping CRE lessons."
-      ]
-    }
-  },
   "senior_school": {
     "grades": [
       "10",
@@ -451,6 +264,193 @@
       "subject": "Kenya Sign Language",
       "alternative_to": "Kiswahili",
       "eligibility": "KSL learners where applicable; requires learner accessibility/accommodation configuration before selection."
+    }
+  },
+  "grades": {
+    "4": {
+      "level": "Upper Primary",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "source_title": "Grade 4 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Agriculture",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The catalogue lists Grade 4 separately. Religious Education options are separate learning areas; do not merge their content."
+      ]
+    },
+    "5": {
+      "level": "Upper Primary",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "source_title": "Grade 5 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Agriculture",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The catalogue lists Grade 5 separately. Grade 5 labels support subject eligibility only; lesson-level strand/outcome alignment still requires review of the relevant design."
+      ]
+    },
+    "6": {
+      "level": "Upper Primary",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/upper-primary-designs/",
+      "source_title": "Grade 6 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Science and Technology",
+        "Agriculture",
+        "Social Studies",
+        "Creative Arts"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The catalogue lists Grade 6 separately. Agriculture & Nutrition appears in some design time-allocation tables; the current online catalogue label is Agriculture."
+      ]
+    },
+    "7": {
+      "level": "Junior School",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "source_title": "Grade 7 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Agriculture",
+        "Pre-Technical Studies",
+        "Creative Arts and Sports"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The online Grade 7 catalogue lists the three Religious Education options separately."
+      ]
+    },
+    "8": {
+      "level": "Junior School",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "source_title": "Grade 8 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Agriculture",
+        "Pre-Technical Studies",
+        "Creative Arts and Sports"
+      ],
+      "religious_education_choices": [
+        "Christian Religious Education",
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "notes": [
+        "The online Grade 8 catalogue lists the three Religious Education options separately."
+      ]
+    },
+    "9": {
+      "level": "Junior School",
+      "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "source_title": "Grade 9 Curriculum Designs",
+      "evidence": "grade_specific_online_catalogue_listing_with_religious_education_gap",
+      "required_learning_areas": [
+        "English",
+        "Kiswahili",
+        "Mathematics",
+        "Integrated Science",
+        "Social Studies",
+        "Agriculture",
+        "Pre-Technical Studies",
+        "Creative Arts and Sports"
+      ],
+      "religious_education_choices": [
+        "Hindu Religious Education",
+        "Islamic Religious Education"
+      ],
+      "optional_languages": [
+        "Arabic",
+        "French",
+        "German",
+        "Indigenous Language",
+        "Mandarin"
+      ],
+      "unresolved_subjects": [
+        "Christian Religious Education"
+      ],
+      "notes": [
+        "The current online Grade 9 catalogue page surfaced HRE and IRE but did not list CRE in the Grade 9 section. Do not infer CRE eligibility for Grade 9 from Grade 7–8 or a general subject list; verify the Grade 9 CRE design/catalogue listing before authoring or mapping CRE lessons."
+      ]
     }
   }
 }
