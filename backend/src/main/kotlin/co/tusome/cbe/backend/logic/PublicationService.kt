@@ -97,7 +97,6 @@ class PublicationService {
                     Json { ignoreUnknownKeys = true }.decodeFromString(CurriculumUnit.serializer(), rawJson)
                 }.getOrNull() ?: return@mapNotNull null
                 val reviewerEmail = unit.reviewStatus?.reviewedBy?.lowercase() ?: return@mapNotNull null
-                val publisherEmail = activeAdminEmailsById[publisherId] ?: return@mapNotNull null
                 val provenance = unit.provenance
                 val sourceMatches = source[ApprovedCurriculumSourcesTable.sourceUrl] == provenance.sourceUrl &&
                     source[ApprovedCurriculumSourcesTable.sourceTitle] == provenance.sourceTitle &&
