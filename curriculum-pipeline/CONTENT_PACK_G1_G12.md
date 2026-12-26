@@ -81,6 +81,17 @@ Four original Kiswahili lessons extend the Grade 2–3 sequence:
 
 The KICD catalogue identifies a combined Grade 1–3 Kiswahili design. These original lessons are grouped-level supplementary materials; they are not mapped to verified grade-specific strands or outcomes. All four remain PENDING_REVIEW.
 
+## Lower Primary Environmental Activities samples
+
+Two original supplementary lessons add introductory environmental learning samples:
+
+| Grade | Lesson |
+|---|---|
+| 2 | Keeping our school environment clean |
+| 3 | Using water safely and avoiding waste |
+
+The KICD catalogue lists a combined Grade 1–3 Environmental Activities design. These lessons are not mapped to verified grade-specific strands or outcomes. Both remain PENDING_REVIEW.
+
 ## Lesson structure
 
 Each lesson contains:
@@ -98,7 +109,7 @@ All authored lesson packages in the staging directory remain `PENDING_REVIEW` un
 
 ## Important coverage limits
 
-- Grades 1–9 have original Mathematics samples, with two lessons per grade in the current staging inventory. This remains partial coverage and is not a complete Mathematics course.
+- Grades 1–9 have original Mathematics samples, with two lessons per grade in the current staging inventory. This remains partial coverage and is not a complete Mathematics course. Lower Primary Environmental Activities now has one sample each for Grades 2 and 3.
 - Grades 10–12 each have one introductory Computer Studies lesson. The subject labels are catalogue candidates and do not assert official pathway eligibility or that every learner selects this subject.
 - Kiswahili now has two supplementary samples each for Grades 2 and 3, plus one sample each for Grades 10–12. Grades 4–9 remain uncovered, and this does not establish complete subject coverage. English and Kiswahili coverage is partial and does not establish complete subject coverage. Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, and other subject coverage are not claimed.
 - KICD designs and third-party textbooks have not been copied. The lessons use original explanations and examples.
