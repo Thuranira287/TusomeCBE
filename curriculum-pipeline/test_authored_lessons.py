@@ -161,8 +161,9 @@ class AuthoredLessonValidationTests(unittest.TestCase):
         lesson["practice_questions"] = []
         lesson["assessment_questions"] = []
         lesson["content_hash"] = lessons.canonical_content_hash(lesson)
-        self.assertTrue(lessons.validate_lesson(lesson))
-
+        errors = lessons.validate_lesson(lesson)
+        self.assertTrue(any("practice_questions" in error for error in errors))
+        self.assertTrue(any("assessment_questions" in error for error in errors))
 
     def test_published_manifest_contains_only_independently_approved_lessons(self):
         pending = make_lesson()
