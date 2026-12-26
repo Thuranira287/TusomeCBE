@@ -1,6 +1,6 @@
 import unittest
 
-from validate_grade_subject_mapping import load_catalogue, subjects_for_grade
+from validate_grade_subject_mapping import load_catalogue, subjects_for_grade, validate_authored_staging
 
 
 class GradeSubjectCatalogueTests(unittest.TestCase):
@@ -47,6 +47,9 @@ class GradeSubjectCatalogueTests(unittest.TestCase):
         rule = self.catalogue["senior_school"]["mathematics_selection_rule"]
         self.assertIn("exactly one", rule)
         self.assertIn("do not enrol learners in both", rule.lower())
+
+    def test_all_staged_senior_lessons_have_valid_core_or_pathway_roles(self):
+        self.assertEqual([], validate_authored_staging(self.catalogue))
 
 
 if __name__ == "__main__":
