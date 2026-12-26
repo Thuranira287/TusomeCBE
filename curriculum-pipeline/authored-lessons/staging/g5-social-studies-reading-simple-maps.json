@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-social-studies-reading-simple-maps",
+  "grade": "5",
+  "learning_area": "Social Studies",
+  "topic": "Reading simple maps and map symbols",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Use a map title, key and direction indicator to interpret information about places."
+  ],
+  "success_criteria": [
+    "Use a map title, key and direction indicator to interpret information about places."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "map",
+      "meaning": "A drawing that represents an area as viewed from above."
+    },
+    {
+      "term": "key",
+      "meaning": "A guide explaining the symbols used on a map."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Familiar places",
+      "body": "Name places around a school or community. A map can show where places are and how they relate to one another."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Parts of a map",
+      "body": "A title identifies the area or subject. A key explains symbols. A direction indicator helps identify north and other directions. Check the key before interpreting a symbol."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Use the key",
+      "body": "A school map uses a square for a classroom and a blue line for a stream. If the key defines these symbols, a reader can identify the features. A north arrow helps describe their relative directions."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-social-studies-reading-simple-maps-p1",
+      "prompt": "What does a map key explain?",
+      "expected_answer": "The meaning of symbols used on the map.",
+      "explanation": "The key helps readers interpret symbols consistently.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-social-studies-reading-simple-maps-p2",
+      "prompt": "What information does a map title provide?",
+      "expected_answer": "The area or subject represented by the map.",
+      "explanation": "The title gives context for the map.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-social-studies-reading-simple-maps-p3",
+      "prompt": "Why avoid putting private home addresses on a classroom map?",
+      "expected_answer": "To protect personal privacy and safety.",
+      "explanation": "Shared maps should not expose sensitive personal information.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-social-studies-reading-simple-maps-a1",
+      "prompt": "Name three useful parts of a simple map.",
+      "expected_answer": "Title, key and direction indicator.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The catalogue confirms this learning-area label for Grade 5, but this lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review factual accuracy, language, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "eb752efdbb7805ae477f56387137944f0f726d8253bc5340a31a45c6bbfc6b08",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
