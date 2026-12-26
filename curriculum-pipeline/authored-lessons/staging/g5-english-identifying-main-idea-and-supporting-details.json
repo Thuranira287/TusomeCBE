@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-english-identifying-main-idea-and-supporting-details",
+  "grade": "5",
+  "learning_area": "English",
+  "topic": "Identifying the main idea and supporting details",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify the main idea in an informational paragraph.",
+    "Select details that support the main idea and explain their connection."
+  ],
+  "success_criteria": [
+    "I can explain the main idea and demonstrate the method accurately.",
+    "I can apply the learning to a new example and check my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "main idea",
+      "meaning": "The most important point communicated by a text."
+    },
+    {
+      "term": "supporting detail",
+      "meaning": "A fact or example that develops the main idea."
+    },
+    {
+      "term": "relevant",
+      "meaning": "Closely connected to the point being discussed."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to prior learning",
+      "body": "When reading a paragraph, ask what the writer is mostly telling you. The answer is usually the main idea. Details explain, prove or illustrate that central point."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Main idea and details",
+      "body": "A main idea may appear at the beginning, later in the paragraph or be implied by several sentences. Supporting details must connect directly to it. A sentence can be true but unrelated to the paragraph's central message."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Examine an original paragraph",
+      "body": "Read: “Trees are useful in many ways. They provide shade on hot days. Their roots help hold soil in place. Some trees also provide fruits.” Main idea: trees are useful in many ways. The other sentences are supporting details."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Find the connection",
+      "body": "Read: “A clean classroom helps learners work comfortably. Sweeping removes dust. Putting books away keeps pathways clear. Opening windows can improve airflow.” State the main idea and identify two details that support it."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Write a short response",
+      "body": "Read a classroom-approved paragraph. Write its main idea in your own words, list two supporting details and identify an interesting sentence that is not central, if one is present."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check your selection",
+      "body": "Ask whether each selected detail explains or develops the main idea. Explain how identifying the main idea helps you remember what you read."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-english-identifying-main-idea-and-supporting-details-practice-1",
+      "prompt": "What is the main idea of the tree paragraph?",
+      "expected_answer": "Trees are useful in many ways.",
+      "explanation": "The other sentences give examples of their usefulness.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-english-identifying-main-idea-and-supporting-details-practice-2",
+      "prompt": "Name two supporting details from the tree paragraph.",
+      "expected_answer": "Trees provide shade and their roots help hold soil in place. Fruit is also valid.",
+      "explanation": "Each example explains one way trees are useful.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-english-identifying-main-idea-and-supporting-details-practice-3",
+      "prompt": "Why is the fruit sentence a supporting detail?",
+      "expected_answer": "It gives one example of how trees are useful rather than expressing the whole paragraph's message.",
+      "explanation": "A supporting detail develops a broader central point.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-english-identifying-main-idea-and-supporting-details-assessment-1",
+      "prompt": "State the main idea of the clean-classroom paragraph and give two supporting details.",
+      "expected_answer": "Main idea: a clean classroom helps learners work comfortably. Details include sweeping to remove dust and putting books away to keep pathways clear.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-english-identifying-main-idea-and-supporting-details-assessment-2",
+      "prompt": "Explain how you decide whether a sentence supports the main idea.",
+      "expected_answer": "Check whether it gives a reason, fact or example that develops the paragraph's central point.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to learner context and check understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "d4a69d1339ad7e408785cf08d2184336a3b6627f0514f56a5c795233d19265b0",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
