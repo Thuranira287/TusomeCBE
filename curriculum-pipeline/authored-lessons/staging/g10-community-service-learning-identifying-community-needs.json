@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-community-service-learning-identifying-community-needs",
+  "grade": "10",
+  "learning_area": "Community Service Learning",
+  "topic": "Identifying community needs and defining a service goal",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Identify a community need using respectful observation and consultation, then write an evidence-informed service goal."
+  ],
+  "success_criteria": [
+    "Identify a community need using respectful observation and consultation, then write an evidence-informed service goal."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "community need",
+      "meaning": "A concern or opportunity identified by people in a community."
+    },
+    {
+      "term": "stakeholder",
+      "meaning": "A person or group affected by, or able to contribute to, a project."
+    },
+    {
+      "term": "baseline",
+      "meaning": "Information collected before an activity to help understand the starting situation."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with listening",
+      "body": "Community service begins by listening to people rather than deciding for them. A learner team can observe a shared space, speak respectfully with willing stakeholders and record concerns without collecting private personal information."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Separate evidence from assumptions",
+      "body": "A need should be supported by observations or information from affected people. Record what was seen or heard, when it was observed and whose perspective was represented. Do not treat one person's opinion as the view of an entire community. Seek consent before interviews, photographs or recordings. Avoid identifying details in shared project notes."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A school waste concern",
+      "body": "Learners notice litter near a shared walkway on several school days. They discuss the observation with the grounds team and learners who use the walkway. A reasonable goal might be to improve waste sorting and reduce litter in that area. The team should confirm what bins and collection arrangements are available before promising results."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Map a need",
+      "body": "In groups, select a non-sensitive issue in a shared school or community space. List direct observations, identify whose views should be heard and write questions that do not pressure anyone to participate. Discuss possible risks and permissions."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Write a service goal",
+      "body": "Write one goal that states the issue, the intended improvement and the place or group involved. Make the goal realistic and measurable. Do not promise an outcome that depends on resources or approvals the team does not control."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check whose voice is included",
+      "body": "Explain whose perspectives may be missing from your evidence. Describe one way to include them respectfully and safely."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-community-service-learning-identifying-community-needs-practice-1",
+      "prompt": "What is a stakeholder?",
+      "expected_answer": "A person or group affected by, or able to contribute to, a project.",
+      "explanation": "Stakeholder perspectives help a team understand needs and practical constraints.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-community-service-learning-identifying-community-needs-practice-2",
+      "prompt": "Why should a team distinguish observation from assumption?",
+      "expected_answer": "An observation records what was seen or heard, while an assumption is an interpretation that may not be supported.",
+      "explanation": "Separating evidence and assumptions reduces the risk of planning around inaccurate claims.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-community-service-learning-identifying-community-needs-practice-3",
+      "prompt": "Why is consent important before recording an interview or photograph?",
+      "expected_answer": "Consent respects a person's choice and protects privacy.",
+      "explanation": "Participation and recording should be voluntary and explained clearly.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-community-service-learning-identifying-community-needs-assessment-1",
+      "prompt": "State one evidence-informed community need and write a realistic service goal.",
+      "expected_answer": "Example: Repeated litter observed at a shared walkway; goal: work with users and school staff to improve waste sorting at that walkway.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-community-service-learning-identifying-community-needs-assessment-2",
+      "prompt": "Give two safe and respectful ways to learn about a community need.",
+      "expected_answer": "Observe shared spaces without intruding; consult willing stakeholders with consent; avoid collecting unnecessary personal data.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "Community Service Learning is recorded as a compulsory Senior School core learning area in the KICD Grade 10 addendum dated 16 December 2025.",
+    "This lesson is not mapped to a verified grade-specific strand or learning outcome. Review factual accuracy, safeguarding, inclusion and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "01f2810a07500ad9c8bb415d960de0ac6e26d3a9202d5551a07563227c9137a4",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
