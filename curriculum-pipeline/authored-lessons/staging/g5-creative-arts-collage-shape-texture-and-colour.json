@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-creative-arts-collage-shape-texture-and-colour",
+  "grade": "5",
+  "learning_area": "Creative Arts",
+  "topic": "Planning a collage with shape, texture and colour",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Plan and create an original collage using shape, texture and colour while handling materials safely."
+  ],
+  "success_criteria": [
+    "Plan and create an original collage using shape, texture and colour while handling materials safely."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "collage",
+      "meaning": "An artwork made by arranging and attaching different materials to a surface."
+    },
+    {
+      "term": "texture",
+      "meaning": "The way a surface looks or feels."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Look closely",
+      "body": "Observe the shapes, colours and textures of safe materials such as clean paper, leaves that have fallen naturally and fabric scraps."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Plan an artwork",
+      "body": "Choose a simple theme and sketch a layout before attaching materials. Arrange shapes so the composition is balanced. Reuse clean materials where possible. Avoid sharp, dirty or unknown materials and ask before collecting anything from shared spaces."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A garden collage",
+      "body": "A learner arranges green paper shapes as leaves, brown paper as soil and blue paper as water. The arrangement communicates a garden scene without copying another artist's work."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Test arrangements",
+      "body": "Place materials on a base without glue. Compare two layouts and explain which one communicates the theme more clearly."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create and title",
+      "body": "Make an original collage from approved materials. Add a title and explain how shape, texture and colour support the theme."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and care",
+      "body": "Describe one design choice you would keep and one you would improve. Dispose of scraps responsibly and clean the work area."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-creative-arts-collage-shape-texture-and-colour-p1",
+      "prompt": "What is a collage?",
+      "expected_answer": "An artwork made by arranging and attaching different materials to a surface.",
+      "explanation": "A collage combines materials to communicate an idea.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-creative-arts-collage-shape-texture-and-colour-p2",
+      "prompt": "Why plan the layout before attaching materials?",
+      "expected_answer": "So the arrangement can be adjusted and balanced before it is fixed.",
+      "explanation": "Planning reduces waste and improves composition.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-creative-arts-collage-shape-texture-and-colour-p3",
+      "prompt": "Name two safe ways to prepare materials.",
+      "expected_answer": "Use clean approved scraps and ask permission before collecting natural materials.",
+      "explanation": "Safe preparation protects learners and the environment.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-creative-arts-collage-shape-texture-and-colour-a1",
+      "prompt": "Describe how shape, texture and colour can communicate a theme in a collage.",
+      "expected_answer": "The response should explain at least two design choices linked to the chosen theme.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Use original designs and approved reusable materials; do not reproduce copyrighted artwork.",
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "edf3f28e948e585781b842770ba4c7b83329f0cfbb295379ba92a0e7c9643bbe",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
