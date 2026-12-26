@@ -77,6 +77,20 @@
       "grade": "12",
       "subject": "Community Service Learning",
       "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-business-studies-personal-budgeting-and-financial-choices",
+      "grade": "10",
+      "subject": "Business Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-music-and-dance-rhythm-patterns-and-performance",
+      "grade": "10",
+      "subject": "Music and Dance",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
     }
   ]
 }
