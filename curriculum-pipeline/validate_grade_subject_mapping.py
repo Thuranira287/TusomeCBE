@@ -13,6 +13,7 @@ ROOT = Path(__file__).parent
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
 LESSON_STAGING_DIR = ROOT / "authored-lessons" / "staging"
 CATALOGUE_PATH = ROOT / "grade_subject_catalogue.json"
+SENIOR_CONTENT_MAP_PATH = ROOT / "senior_school_content_map.json"
 
 LOWER_PRIMARY_SUBJECTS = {
     "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
@@ -53,6 +54,12 @@ def validate_authored_staging(catalogue: dict) -> list[str]:
         for subject in subjects
     }
     universal = {item["name"] for item in senior["universal_programmes"]}
+    registry = json.loads(SENIOR_CONTENT_MAP_PATH.read_text(encoding="utf-8"))
+    role_entries = registry.get("entries", [])
+    roles_by_id = {entry["lesson_id"]: entry for entry in role_entries}
+    if len(roles_by_id) != len(role_entries):
+        errors.append("Senior School content map contains duplicate lesson_id entries")
+    staged_senior_ids = set()
 
     for path in sorted(LESSON_STAGING_DIR.glob("*.json")):
         try:
@@ -72,17 +79,34 @@ def validate_authored_staging(catalogue: dict) -> list[str]:
             )
             continue
         if int(grade) >= 10:
-            if subject in senior_core:
+            lesson_id = lesson.get("lesson_id", path.name)
+            staged_senior_ids.add(lesson_id)
+            role = roles_by_id.get(lesson_id)
+            if not role:
+                errors.append(f"{lesson_id}: Senior School lesson is missing a core/elective classification")
                 continue
-            if subject in senior_electives:
-                # Elective role and eligible pathway are explicit in the canonical
-                # Senior School catalogue registry; never reclassify as core.
+            if role.get("grade") != grade or role.get("subject") != subject:
+                errors.append(f"{lesson_id}: Senior School role registry does not match lesson grade/subject")
                 continue
+            if role.get("role") == "COMPULSORY_CORE":
+                if subject not in senior_core:
+                    errors.append(f"{lesson_id}: non-core subject is marked COMPULSORY_CORE")
+                if role.get("pathway") is not None:
+                    errors.append(f"{lesson_id}: compulsory core content must not carry a pathway tag")
+            elif role.get("role") == "PATHWAY_ELECTIVE":
+                pathway = role.get("pathway")
+                if subject not in senior_electives or pathway not in senior["pathway_electives"]:
+                    errors.append(f"{lesson_id}: invalid Senior School pathway elective classification")
+                elif subject not in senior["pathway_electives"][pathway]:
+                    errors.append(f"{lesson_id}: subject is not listed under pathway {pathway}")
+            else:
+                errors.append(f"{lesson_id}: unknown Senior School content role")
             if subject in universal:
-                errors.append(
-                    f"{lesson.get('lesson_id', path.name)}: '{subject}' is a universal "
-                    "programme, not a learner-selected elective lesson subject"
-                )
+                errors.append(f"{lesson_id}: universal programme must not be staged as a core/elective subject lesson")
+
+    orphaned = set(roles_by_id) - staged_senior_ids
+    for lesson_id in sorted(orphaned):
+        errors.append(f"{lesson_id}: Senior School content map entry has no matching staged lesson")
     return errors
 
 
