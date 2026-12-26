@@ -68,6 +68,19 @@ Six original language lessons extend the current Senior School starter set:
 
 The Senior School subject labels follow the repository's canonical compulsory-core model. The lessons remain supplementary samples, not a complete subject course or a substitute for grade-specific KICD source verification. All six remain PENDING_REVIEW.
 
+## Lower Primary Kiswahili supplementary sequence
+
+Four original Kiswahili lessons extend the Grade 2–3 sequence:
+
+| Grade | Sequence | Lesson |
+|---|---:|---|
+| 2 | 1 | Kusikiliza na kufuata maelekezo |
+| 2 | 2 | Kusoma maneno na sentensi fupi |
+| 3 | 1 | Kusimulia tukio kwa mfuatano |
+| 3 | 2 | Kutambua na kutumia alama za uandishi |
+
+The KICD catalogue identifies a combined Grade 1–3 Kiswahili design. These original lessons are grouped-level supplementary materials; they are not mapped to verified grade-specific strands or outcomes. All four remain PENDING_REVIEW.
+
 ## Lesson structure
 
 Each lesson contains:
@@ -81,13 +94,13 @@ Each lesson contains:
 
 ## Approval and publication
 
-All 12 lessons are currently staged with `PENDING_REVIEW`. They are not learner content and must not be distributed until approved by a Tusome administrator. Admin is the final content authority; a separate academic reviewer is not a mandatory approval role. Approval must be recorded against the exact content hash and must be auditable. The current CLI approval flow still needs the authenticated Admin-authority integration before it can be treated as a production authorization mechanism.
+All authored lesson packages in the staging directory remain `PENDING_REVIEW` unless an individual record explicitly states otherwise. They are not learner content and must not be distributed until approved by a Tusome administrator. Admin is the final content authority; a separate academic reviewer is not a mandatory approval role. Approval must be recorded against the exact content hash and must be auditable. The current CLI approval flow still needs the authenticated Admin-authority integration before it can be treated as a production authorization mechanism.
 
 ## Important coverage limits
 
-- Grade 1 has one starter Mathematics lesson; Grades 2–9 now have two original Mathematics samples each. This remains partial coverage and is not a complete Mathematics course.
+- Grades 1–9 have original Mathematics samples, with two lessons per grade in the current staging inventory. This remains partial coverage and is not a complete Mathematics course.
 - Grades 10–12 each have one introductory Computer Studies lesson. The subject labels are catalogue candidates and do not assert official pathway eligibility or that every learner selects this subject.
-- Kiswahili is represented by three Senior School supplementary samples only; Grades 2–9 Kiswahili remains uncovered. English and Kiswahili coverage is partial and does not establish complete subject coverage. Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, and other subject coverage are not claimed.
+- Kiswahili now has two supplementary samples each for Grades 2 and 3, plus one sample each for Grades 10–12. Grades 4–9 remain uncovered, and this does not establish complete subject coverage. English and Kiswahili coverage is partial and does not establish complete subject coverage. Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, and other subject coverage are not claimed.
 - KICD designs and third-party textbooks have not been copied. The lessons use original explanations and examples.
 - Senior School subject eligibility, compulsory core requirements and pathway combinations must continue to come from verified curriculum mapping, not this content pack.
 
