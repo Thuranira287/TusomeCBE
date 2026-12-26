@@ -36,6 +36,23 @@ Eight original English lessons have been added for Grades 2–9:
 
 The Grade 2–3 English labels are drawn from the combined Lower Primary catalogue. Grades 4–9 English is a group-level Upper Primary/Junior School catalogue reference. These records do not assert that English is offered in every grade or reproduce grade-specific KICD learning outcomes. Each lesson remains PENDING_REVIEW.
 
+## Mathematics supplementary lesson wave 1
+
+Eight additional original Mathematics lessons extend the Grade 2–9 starter sequence:
+
+| Grade | Learning area | Lesson |
+|---|---|---|
+| 2 | Mathematical Activities | Comparing and ordering two-digit numbers |
+| 3 | Mathematical Activities | Multiplication as equal groups |
+| 4 | Mathematics | Adding fractions with the same denominator |
+| 5 | Mathematics | Rounding decimals to a given place |
+| 6 | Mathematics | Finding a percentage of a quantity |
+| 7 | Mathematics | Solving simple equations using inverse operations |
+| 8 | Mathematics | Plotting and interpreting points on the Cartesian plane |
+| 9 | Mathematics | Using the distance formula on a coordinate grid |
+
+The Grade 2–3 labels use the combined Lower Primary catalogue terminology. Grades 4–9 Mathematics is a group-level catalogue reference, not confirmation that every learning outcome or strand applies to each grade. These lessons are supplementary and remain PENDING_REVIEW.
+
 ## Lesson structure
 
 Each lesson contains:
@@ -53,7 +70,7 @@ All 12 lessons are currently staged with `PENDING_REVIEW`. They are not learner 
 
 ## Important coverage limits
 
-- Grades 1–9 each have one starter Mathematics lesson only; this is not full Mathematics coverage.
+- Grade 1 has one starter Mathematics lesson; Grades 2–9 now have two original Mathematics samples each. This remains partial coverage and is not a complete Mathematics course.
 - Grades 10–12 each have one introductory Computer Studies lesson. The subject labels are catalogue candidates and do not assert official pathway eligibility or that every learner selects this subject.
 - No Kiswahili, Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, or other subject coverage is claimed by this pack. The English wave is supplementary and does not establish complete English coverage.
 - KICD designs and third-party textbooks have not been copied. The lessons use original explanations and examples.
