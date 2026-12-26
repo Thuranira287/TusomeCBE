@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-kiswahili-kutofautisha-hoja-na-maoni",
+  "grade": "6",
+  "learning_area": "Kiswahili",
+  "topic": "Kutofautisha hoja na maoni katika matini",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kutambua hoja zinazoungwa mkono na sababu au ushahidi katika matini.",
+    "Kutofautisha hoja na maoni na kueleza umuhimu wa ushahidi."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza na kutumia maarifa haya katika mfano mpya.",
+    "Ninaweza kukagua kazi yangu na kueleza sababu za jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hoja",
+      "meaning": "Wazo linalotolewa na mwandishi na kuungwa mkono kwa sababu au ushahidi."
+    },
+    {
+      "term": "maoni",
+      "meaning": "Mtazamo au hisia ya mtu kuhusu jambo."
+    },
+    {
+      "term": "ushahidi",
+      "meaning": "Taarifa, mfano au data inayosaidia kuthibitisha hoja."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kusoma ujumbe wa mwandishi",
+      "body": "Matini inaweza kuwa na taarifa, hoja na maoni. Msomaji makini hujiuliza mwandishi anataka tukubali nini na anatumia sababu gani kutuaminisha."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Hoja, maoni na ushahidi",
+      "body": "Hoja ni dai linalohitaji kuungwa mkono. Maoni huonyesha mtazamo wa mtu na yanaweza kuanza kwa kauli kama “kwa maoni yangu”. Ushahidi unaweza kuwa mfano, uchunguzi au taarifa inayoweza kukaguliwa. Hoja bila ushahidi wa kutosha haithibitishwi moja kwa moja."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Chunguza mfano",
+      "body": "Kauli: “Shule inapaswa kupanda miti kwa sababu miti hutoa kivuli na inaweza kusaidia kupunguza mmomonyoko wa udongo.” Hii ni hoja inayotolewa pamoja na sababu. Kauli “Miti ndiyo mimea mizuri kuliko yote” ni maoni kwa sababu inaonyesha upendeleo."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Panga kauli",
+      "body": "Chunguza kauli tatu: “Maji ni muhimu kwa uhai”; “Ninapenda somo la Kiswahili kuliko masomo yote”; “Kuweka mapipa ya taka kunaweza kusaidia kuweka mazingira safi.” Jadili kama kila kauli ni taarifa, maoni au hoja na ni ushahidi gani ungehitajika."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Chambua aya",
+      "body": "Soma aya fupi kuhusu usafi wa mazingira. Weka alama kwenye hoja kuu, pigia mstari sababu au ushahidi na duara maoni ya mwandishi. Eleza kama ushahidi unatosha kuunga mkono hoja."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini ubora wa hoja",
+      "body": "Jiulize kama sababu zinahusiana na hoja, kama ushahidi unaweza kukaguliwa na kama kuna maelezo mengine yanayoweza kuathiri hitimisho."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-kiswahili-kutofautisha-hoja-na-maoni-practice-1",
+      "prompt": "Kauli “Ninapenda somo la Kiswahili kuliko masomo yote” ni ya aina gani?",
+      "expected_answer": "Maoni.",
+      "explanation": "Inaeleza upendeleo wa mtu.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-kiswahili-kutofautisha-hoja-na-maoni-practice-2",
+      "prompt": "Taja ushahidi mmoja unaoweza kuunga mkono hoja ya kupanda miti shuleni.",
+      "expected_answer": "Uchunguzi unaoonyesha kivuli au rekodi ya maeneo yenye miti na mmomonyoko mdogo; jibu lolote lenye ushahidi unaofaa linakubalika.",
+      "explanation": "Ushahidi unapaswa kuhusiana na hoja na uweze kuchunguzwa.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-kiswahili-kutofautisha-hoja-na-maoni-practice-3",
+      "prompt": "Kwa nini hoja inahitaji ushahidi?",
+      "expected_answer": "Ushahidi husaidia kuonyesha kuwa dai lina msingi na si mtazamo usio na uthibitisho.",
+      "explanation": "Sababu na ushahidi huongeza nguvu ya hoja.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-kiswahili-kutofautisha-hoja-na-maoni-assessment-1",
+      "prompt": "Tofautisha hoja na maoni kwa kutoa mfano mmoja wa kila moja.",
+      "expected_answer": "Hoja ni dai linaloungwa mkono na sababu au ushahidi; maoni ni mtazamo wa mtu. Mifano sahihi inakubalika.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g6-kiswahili-kutofautisha-hoja-na-maoni-assessment-2",
+      "prompt": "Eleza sifa mbili za ushahidi unaofaa.",
+      "expected_answer": "Uhusiane na hoja na uweze kukaguliwa au kuthibitishwa.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to the local learning context and assess understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:40:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4519e5a4f406147c998398916f5cc38c762d825616cee3f0028181e4a6cab030",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
