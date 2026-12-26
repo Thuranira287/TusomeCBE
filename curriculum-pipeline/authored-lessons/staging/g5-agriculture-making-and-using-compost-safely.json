@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-agriculture-making-and-using-compost-safely",
+  "grade": "5",
+  "learning_area": "Agriculture",
+  "topic": "Making and using compost safely",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how suitable plant materials can decompose to form compost.",
+    "Describe safe steps for preparing and using compost in a school garden."
+  ],
+  "success_criteria": [
+    "I can explain the key idea and demonstrate the skill accurately.",
+    "I can apply the learning to a new example and check my work."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "compost",
+      "meaning": "Organic material that has decomposed and can improve soil."
+    },
+    {
+      "term": "decomposition",
+      "meaning": "The gradual breakdown of dead plant or other organic material."
+    },
+    {
+      "term": "organic material",
+      "meaning": "Material that comes from plants or animals."
+    },
+    {
+      "term": "moisture",
+      "meaning": "A small amount of water present in a material."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Why return plant materials to the soil?",
+      "body": "Dry leaves and suitable plant remains can break down over time. With suitable conditions, they form compost that can improve garden soil. Composting also helps reduce suitable organic waste."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Materials and conditions",
+      "body": "Use suitable plant materials such as dry leaves, grass cuttings and uncooked vegetable scraps. Avoid meat, cooked food, oils, plastics, glass and diseased plants. A compost pile needs air and some moisture; it should be damp, not waterlogged. Decomposers help break materials down over time."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Build a small compost pile",
+      "body": "With teacher supervision, place a layer of dry leaves, add a thin layer of suitable green plant material and cover with more dry material. Moisten lightly and allow air to enter. Keep the pile in a designated safe place away from food preparation and drinking-water areas."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Sort materials safely",
+      "body": "Classify sample cards as suitable or unsuitable for a school compost pile. Explain why plastic, meat scraps and diseased plant material should not be added to the simple school compost activity."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Observe change over time",
+      "body": "In groups, record the materials used, date, moisture condition and visible changes at regular intervals. Learners should not handle decomposing material directly; the teacher supervises inspection and provides handwashing facilities."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Use mature compost responsibly",
+      "body": "Compost is ready only when it is dark, crumbly and has an earthy smell, with the original materials mostly unrecognisable. The teacher checks maturity before it is applied to garden soil. Wash hands after the activity."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-agriculture-making-and-using-compost-safely-practice-1",
+      "prompt": "Name two suitable materials for a simple compost pile.",
+      "expected_answer": "Dry leaves and uncooked vegetable scraps; suitable grass cuttings are also acceptable.",
+      "explanation": "These are plant materials that can decompose.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-agriculture-making-and-using-compost-safely-practice-2",
+      "prompt": "Why should a compost pile be damp but not waterlogged?",
+      "expected_answer": "Some moisture supports decomposition, while excess water can reduce air spaces.",
+      "explanation": "Decomposers need suitable moisture and air.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-agriculture-making-and-using-compost-safely-practice-3",
+      "prompt": "Give one reason to exclude plastic from compost.",
+      "expected_answer": "Plastic does not decompose into compost and can contaminate the soil.",
+      "explanation": "Compost should contain suitable biodegradable materials.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-agriculture-making-and-using-compost-safely-assessment-1",
+      "prompt": "Describe three safe steps for preparing a school compost pile.",
+      "expected_answer": "Select suitable plant materials; layer dry and green materials; moisten lightly and keep the pile aerated in a designated supervised area.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-agriculture-making-and-using-compost-safely-assessment-2",
+      "prompt": "State two safety practices when observing compost.",
+      "expected_answer": "Do not handle decomposing material directly; use teacher supervision and wash hands after the activity.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to the local learning context and assess understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:40:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "c3f15273551727f5e98d8791ca185026ed35dc12e6951f873e0bfdd04c684e12",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}

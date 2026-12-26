@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-social-studies-understanding-community-leadership-and-responsibility",
+  "grade": "5",
+  "learning_area": "Social Studies",
+  "topic": "Understanding community leadership and responsibility",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify ways community leaders and members contribute to shared wellbeing.",
+    "Explain how responsible participation can help solve a local community problem."
+  ],
+  "success_criteria": [
+    "I can explain the key idea and demonstrate the skill accurately.",
+    "I can apply the learning to a new example and check my work."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "community",
+      "meaning": "People who live, work or interact in a shared area or group."
+    },
+    {
+      "term": "leadership",
+      "meaning": "Guiding people towards a shared purpose or goal."
+    },
+    {
+      "term": "responsibility",
+      "meaning": "A duty to act carefully and accountably."
+    },
+    {
+      "term": "participation",
+      "meaning": "Taking part in an activity or decision."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Working together in a community",
+      "body": "Communities include families, schools, neighbourhoods and other groups. People share spaces and resources, so cooperation and responsible leadership help address common needs."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Roles and shared responsibility",
+      "body": "Community leaders may help organise meetings, communicate decisions and coordinate services. Members contribute by sharing ideas respectfully, following fair rules, caring for shared resources and reporting concerns through appropriate channels. Leadership does not remove the responsibility of other members."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Improve a shared space",
+      "body": "Suppose a public path near a school is often blocked by litter. Learners can identify the problem, discuss safe actions with a teacher, share observations with the appropriate local authority and take part in an approved clean-up. Learners should not confront unsafe situations or handle dangerous waste."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Choose a responsible response",
+      "body": "Discuss a broken public tap, a damaged footpath and litter around a shared space. For each situation, identify who may need to be informed, what evidence can be shared and what action is safe for learners."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Plan a small participation activity",
+      "body": "In groups, choose a school or community improvement that has teacher approval. State the need, people who should be consulted, each member's role and how progress will be checked."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review fairness and impact",
+      "body": "Consider whether everyone had a chance to contribute, whether the activity respected community rules and whether the result addressed the original need. Suggest one improvement for future participation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-social-community-leadership-p1",
+      "prompt": "Give one responsibility of a community member.",
+      "expected_answer": "Caring for shared resources, following fair rules or reporting concerns appropriately.",
+      "explanation": "Community wellbeing depends on shared responsibility.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-social-community-leadership-p2",
+      "prompt": "Why should learners report a broken public tap rather than attempt an unsafe repair?",
+      "expected_answer": "Repair may require training or tools; informing a responsible adult or authority is safer.",
+      "explanation": "Learner participation must remain safe and appropriate.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-social-community-leadership-p3",
+      "prompt": "How can a community meeting support problem-solving?",
+      "expected_answer": "It allows members to share information, discuss options and agree on fair actions.",
+      "explanation": "Participation can improve decisions when people are heard respectfully.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-social-community-leadership-a1",
+      "prompt": "Describe the roles of a community leader and a community member in improving a shared space.",
+      "expected_answer": "A leader can coordinate discussion and communication; members can share evidence, follow agreed actions and care for the space.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-social-community-leadership-a2",
+      "prompt": "Suggest a safe way learners can contribute to solving a local environmental problem.",
+      "expected_answer": "Identify and describe the problem, consult a teacher or responsible adult, share observations and join only approved safe activities.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to the local learning context and assess understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:40:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "5b110306ab04f84c83f162f3a8159108bb96b7b7c1ae9f0302f7e635e79936f9",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
