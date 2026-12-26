@@ -19,6 +19,23 @@ This pack is an initial set of original, supplementary learning materials. It is
 | 11 | Computer Studies (catalogue candidate) | Representing data with binary numbers |
 | 12 | Computer Studies (catalogue candidate) | Cybersecurity: authentication and safe account practices |
 
+## English supplementary lesson wave 1
+
+Eight original English lessons have been added for Grades 2–9:
+
+| Grade | Lesson |
+|---|---|
+| 2 | Reading for meaning: identifying who, where and what |
+| 3 | Writing a clear paragraph in sequence |
+| 4 | Using context clues to understand unfamiliar words |
+| 5 | Distinguishing fact from opinion |
+| 6 | Summarising a short informational text |
+| 7 | Building a persuasive paragraph with reasons |
+| 8 | Interpreting tone and purpose in a text |
+| 9 | Evaluating claims and supporting evidence |
+
+The Grade 2–3 English labels are drawn from the combined Lower Primary catalogue. Grades 4–9 English is a group-level Upper Primary/Junior School catalogue reference. These records do not assert that English is offered in every grade or reproduce grade-specific KICD learning outcomes. Each lesson remains PENDING_REVIEW.
+
 ## Lesson structure
 
 Each lesson contains:
@@ -38,13 +55,13 @@ All 12 lessons are currently staged with `PENDING_REVIEW`. They are not learner 
 
 - Grades 1–9 each have one starter Mathematics lesson only; this is not full Mathematics coverage.
 - Grades 10–12 each have one introductory Computer Studies lesson. The subject labels are catalogue candidates and do not assert official pathway eligibility or that every learner selects this subject.
-- No English, Kiswahili, Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, or other subject coverage is claimed by this pack.
+- No Kiswahili, Science, Social Studies, Religious Education, Creative Arts, Agriculture, language electives, or other subject coverage is claimed by this pack. The English wave is supplementary and does not establish complete English coverage.
 - KICD designs and third-party textbooks have not been copied. The lessons use original explanations and examples.
 - Senior School subject eligibility, compulsory core requirements and pathway combinations must continue to come from verified curriculum mapping, not this content pack.
 
 ## Next authoring priorities
 
 1. Add more than one lesson per grade and subject, with coherent learning sequences rather than isolated samples.
-2. Build separate English and Kiswahili language packs, followed by science and other verified learning areas.
+2. Extend English and Kiswahili into coherent multi-lesson sequences for every verified grade/subject combination, then develop science and other learning areas.
 3. For Grades 10–12, create subject-specific packs only after official grade/pathway availability is verified.
 4. Review each lesson for factual accuracy, age appropriateness, language quality, accessibility and assessment validity before Admin approval.
