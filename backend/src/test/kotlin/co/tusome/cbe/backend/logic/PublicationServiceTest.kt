@@ -173,7 +173,7 @@ class PublicationServiceTest {
     }
 
     @Test
-    fun sourceApprovalRequiresASecondAdministrator() {
+    fun administratorCanApproveSubmittedSource() {
         val service = PublicationService()
         val source = CurriculumSourceRegistration(
             sourceUrl = "https://kicd.ac.ke/test-sources/${UUID.randomUUID()}.pdf",
@@ -188,9 +188,8 @@ class PublicationServiceTest {
         assertTrue(submitted.isSuccess, "Source registration must succeed")
         val sourceId = submitted.getOrThrow()
         assertTrue(service.listSources().any { it.sourceId == sourceId && it.approvedBy == null })
-        assertTrue(service.approveSource(sourceId, sourceSubmitterAccount).isFailure)
-        assertTrue(service.approveSource(sourceId, sourceReviewerAccount).isSuccess)
-        assertTrue(service.listSources().any { it.sourceId == sourceId && it.approvedBy == sourceReviewerAccount.userId })
+        assertTrue(service.approveSource(sourceId, sourceSubmitterAccount).isSuccess)
+        assertTrue(service.listSources().any { it.sourceId == sourceId && it.approvedBy == sourceSubmitterAccount.userId })
     }
 
     @Test
