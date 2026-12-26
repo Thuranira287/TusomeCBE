@@ -4,7 +4,7 @@
   "grade": "5",
   "learning_area": "Creative Arts",
   "topic": "Planning a collage with shape, texture and colour",
-  "sequence": 1,
+  "sequence": 2,
   "language": "en",
   "estimated_minutes": 40,
   "learning_intentions": [
@@ -101,7 +101,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "edf3f28e948e585781b842770ba4c7b83329f0cfbb295379ba92a0e7c9643bbe",
+  "content_hash": "c353feca4c3eb88987d97fb87e8b1f75eda07506cf391095b10a4dd385402f50",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
