@@ -1,37 +1,18 @@
-"""
-Tusome CBE — Grade/Subject Mapping Validator
-================================================
-Checks that every unit in curriculum-corpus/ is tagged with a grade+subject
-combination that actually exists in KICD's structure for that grade — catching
-mis-tagged content (wrong grade, misspelled subject, Senior School unit missing its
-pathway tag) before it ever reaches a learner's device via the publish pipeline.
+"""Validate grade-specific KICD catalogue subject eligibility.
 
-Run this in CI (see .github/workflows/publish-content.yml — add a step calling this
-before the publish step, so a mis-tagged unit blocks publishing rather than reaching
-learners) and locally after every approve batch:
-
-    python3 validate_grade_subject_mapping.py
+Catalogue checks establish subject availability only. They do not claim strand,
+sub-strand, learning-outcome, sequence or assessment alignment.
 """
 import json
 import sys
 from pathlib import Path
 
-from domain_subjects import KNOWN_SENIOR_SCHOOL_SUBJECTS
 from ingest import is_publishable_unit
 
 ROOT = Path(__file__).parent
 CORPUS_DIR = ROOT.parent / "curriculum-corpus"
-
-# Confirmed directly against KICD's Grade 5 listing page (fetched 2026-08-17) — the
-# canonical subject list for Grades 4-9. Individual grades may not offer every subject
-# (e.g. foreign languages vary by school), so this is a MAXIMUM set — a unit's subject
-# not being in this list is a real error; a grade not offering every subject in this
-# list is normal and not flagged.
-UPPER_PRIMARY_JSS_SUBJECTS = {
-    "Agriculture", "Arabic", "Creative Arts", "CRE", "English", "French", "German",
-    "HRE", "Indigenous Language", "IRE", "Kiswahili", "Mandarin", "Mathematics",
-    "Science and Technology", "Social Studies",
-}
+LESSON_STAGING_DIR = ROOT / "authored-lessons" / "staging"
+CATALOGUE_PATH = ROOT / "grade_subject_catalogue.json"
 
 LOWER_PRIMARY_SUBJECTS = {
     "English", "Kiswahili", "Mathematical Activities", "Environmental Activities",
@@ -40,71 +21,128 @@ LOWER_PRIMARY_SUBJECTS = {
     "Indigenous Language", "Indigenous Languages",
 }
 
-SENIOR_SCHOOL_SUBJECTS = set(KNOWN_SENIOR_SCHOOL_SUBJECTS)
+
+def load_catalogue() -> dict:
+    return json.loads(CATALOGUE_PATH.read_text(encoding="utf-8"))
+
+
+def subjects_for_grade(grade: str, catalogue: dict) -> set[str]:
+    number = int(grade)
+    if number <= 3:
+        return LOWER_PRIMARY_SUBJECTS
+    if number <= 9:
+        item = catalogue["grades"][grade]
+        return set(
+            item.get("required_learning_areas", [])
+            + item.get("religious_education_choices", [])
+            + item.get("optional_languages", [])
+        )
+    senior = catalogue["senior_school"]
+    return set(senior["catalogue_subjects_by_grade"][grade])
+
+
+def validate_authored_staging(catalogue: dict) -> list[str]:
+    errors = []
+    if not LESSON_STAGING_DIR.exists():
+        return errors
+    senior = catalogue["senior_school"]
+    senior_core = {item["subject"] for item in senior["compulsory_core"]}
+    senior_electives = {
+        subject
+        for subjects in senior["pathway_electives"].values()
+        for subject in subjects
+    }
+    universal = {item["name"] for item in senior["universal_programmes"]}
+
+    for path in sorted(LESSON_STAGING_DIR.glob("*.json")):
+        try:
+            lesson = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as error:
+            errors.append(f"{path.name}: invalid JSON ({error})")
+            continue
+        grade = str(lesson.get("grade", ""))
+        subject = lesson.get("learning_area")
+        if grade not in {str(n) for n in range(1, 13)} or not subject:
+            errors.append(f"{path.name}: missing or invalid grade/learning_area")
+            continue
+        if subject not in subjects_for_grade(grade, catalogue):
+            errors.append(
+                f"{lesson.get('lesson_id', path.name)}: '{subject}' is not listed "
+                f"for Grade {grade} in the grade-specific KICD catalogue snapshot"
+            )
+            continue
+        if int(grade) >= 10:
+            if subject in senior_core:
+                continue
+            if subject in senior_electives:
+                # Elective role and eligible pathway are explicit in the canonical
+                # Senior School catalogue registry; never reclassify as core.
+                continue
+            if subject in universal:
+                errors.append(
+                    f"{lesson.get('lesson_id', path.name)}: '{subject}' is a universal "
+                    "programme, not a learner-selected elective lesson subject"
+                )
+    return errors
+
+
+def validate_corpus(catalogue: dict) -> list[str]:
+    errors = []
+    if not CORPUS_DIR.exists():
+        return errors
+    senior = catalogue["senior_school"]
+    core_subjects = {item["subject"] for item in senior["compulsory_core"]}
+    pathways = senior["pathway_electives"]
+
+    for path in sorted(CORPUS_DIR.glob("*.json")):
+        if path.name in {"index.json", "manifest.json"}:
+            continue
+        unit = json.loads(path.read_text(encoding="utf-8"))
+        if not is_publishable_unit(unit):
+            continue
+        grade = str(unit.get("grade", ""))
+        subject = unit.get("learning_area")
+        unit_id = unit.get("unit_id", path.name)
+        if grade not in {str(n) for n in range(1, 13)} or not subject:
+            errors.append(f"{unit_id}: missing or invalid grade/learning_area")
+            continue
+
+        if subject not in subjects_for_grade(grade, catalogue):
+            errors.append(f"{unit_id}: '{subject}' is not listed for Grade {grade}")
+            continue
+
+        if int(grade) >= 10:
+            pathway = unit.get("senior_school_pathway")
+            is_core = unit.get("senior_school_compulsory_core", False)
+            if is_core:
+                if subject not in core_subjects:
+                    errors.append(f"{unit_id}: elective or non-core subject marked as compulsory core")
+                if pathway is not None:
+                    errors.append(f"{unit_id}: compulsory core unit must not carry a pathway tag")
+            else:
+                if pathway not in pathways:
+                    errors.append(f"{unit_id}: Senior School elective requires a recognised pathway tag")
+                elif subject not in pathways[pathway]:
+                    errors.append(f"{unit_id}: subject '{subject}' is not eligible for pathway '{pathway}'")
+
+        if not unit.get("review_status", {}).get("approved"):
+            errors.append(f"{unit_id}: corpus unit is not approved")
+    return errors
 
 
 def validate() -> list[str]:
-    errors = []
-    for f in CORPUS_DIR.glob("*.json"):
-        if f.name in ("index.json", "manifest.json"):
-            continue
-        unit = json.loads(f.read_text())
-        if not is_publishable_unit(unit):
-            continue  # only publication-eligible units can reach learners
-        grade = unit.get("grade")
-        subject = unit.get("learning_area")
-        unit_id = unit.get("unit_id", f.name)
-
-        if grade is None or subject is None:
-            errors.append(f"{unit_id}: missing grade or learning_area field")
-            continue
-
-        grade_num = int(grade)
-
-        if grade_num <= 3:
-            if subject not in LOWER_PRIMARY_SUBJECTS:
-                errors.append(
-                    f"{unit_id}: grade {grade} subject '{subject}' is not in the known "
-                    f"Grade 1-3 Lower Primary learning-area list — verify the exact "
-                    f"learning-area name against the grade-specific KICD source"
-                )
-        elif grade_num < 10:
-            if subject not in UPPER_PRIMARY_JSS_SUBJECTS:
-                errors.append(
-                    f"{unit_id}: grade {grade} subject '{subject}' is not in the known "
-                    f"Grade 4-9 subject list — check for a typo or a subject this list "
-                    f"needs updating to include"
-                )
-        else:
-            if subject not in SENIOR_SCHOOL_SUBJECTS:
-                errors.append(
-                    f"{unit_id}: grade {grade} subject '{subject}' is not in the known "
-                    f"Senior School subject list (domain_subjects.py) — check spelling "
-                    f"against SeniorSchoolPathway.kt's canonical list"
-                )
-            pathway = unit.get("senior_school_pathway")
-            is_core = unit.get("senior_school_compulsory_core", False)
-            if pathway is None and not is_core:
-                errors.append(
-                    f"{unit_id}: grade {grade} unit has neither senior_school_pathway "
-                    f"nor senior_school_compulsory_core=true — a Senior School unit "
-                    f"must be one or the other, or a learner's pathway-filtered "
-                    f"curriculum screen will silently never show it"
-                )
-
-        if not unit.get("review_status", {}).get("approved"):
-            errors.append(f"{unit_id}: present in curriculum-corpus/ but review_status.approved is not true")
-
-    return errors
+    catalogue = load_catalogue()
+    return validate_corpus(catalogue) + validate_authored_staging(catalogue)
 
 
 if __name__ == "__main__":
     errors = validate()
     if errors:
         print(f"FOUND {len(errors)} grade/subject mapping issue(s):\n")
-        for e in errors:
-            print(f"  ✗ {e}")
+        for error in errors:
+            print(f"  ✗ {error}")
         sys.exit(1)
-    else:
-        print("All corpus units have valid, correctly-tagged grade/subject combinations.")
-        sys.exit(0)
+    print("All corpus units and staged authored lessons match their grade-specific KICD catalogue subject listings.")
+    print("Senior School core subjects, universal programmes and pathway electives remain separately classified.")
+    print("No strand or learning-outcome alignment is inferred from catalogue listings.")
+    sys.exit(0)
