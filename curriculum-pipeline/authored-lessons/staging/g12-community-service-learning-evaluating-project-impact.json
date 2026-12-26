@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-community-service-learning-evaluating-project-impact",
+  "grade": "12",
+  "learning_area": "Community Service Learning",
+  "topic": "Evaluating and sustaining community service impact",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Evaluate a service project's outputs and outcomes using suitable evidence, communicate limitations and propose a sustainable next step."
+  ],
+  "success_criteria": [
+    "Evaluate a service project's outputs and outcomes using suitable evidence, communicate limitations and propose a sustainable next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "output",
+      "meaning": "A direct product or activity delivered by a project."
+    },
+    {
+      "term": "outcome",
+      "meaning": "A change that occurs for participants or the community."
+    },
+    {
+      "term": "sustainability",
+      "meaning": "The ability to maintain a useful activity or benefit responsibly over time."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Look beyond completed tasks",
+      "body": "Completing activities is not the same as demonstrating impact. A project team should ask what was delivered, what changed and what evidence supports that conclusion."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Evaluate evidence fairly",
+      "body": "Compare suitable starting information with follow-up observations where possible. Separate outputs, such as sessions held, from outcomes, such as improved access or changed practice. Explain limitations, missing information and alternative explanations. Protect privacy by reporting totals or themes rather than identifiable participant records. Include feedback from affected stakeholders and make findings accessible."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Reviewing a clean-up initiative",
+      "body": "A team records the number of approved clean-up sessions and observes the same shared area using a consistent method before and after the project. The report describes the observed change but avoids claiming that the project alone caused it. It also records collection arrangements and whether the area remained clean during follow-up."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Test an impact claim",
+      "body": "Review a sample report that says a project solved a community problem. Identify the evidence provided, the evidence missing and any claims that go beyond the data. Rewrite the conclusion to reflect what can reasonably be supported."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Write an evaluation brief",
+      "body": "Prepare a short evaluation with the original goal, activities delivered, outputs, observed outcomes, stakeholder feedback, limitations, safeguarding considerations and a realistic sustainability recommendation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Plan the next responsible step",
+      "body": "Recommend whether the activity should continue, change or stop. Identify who must agree to the next step and what resources or permissions are needed."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-community-service-learning-evaluating-project-impact-practice-1",
+      "prompt": "How is an output different from an outcome?",
+      "expected_answer": "An output is a direct activity or product; an outcome is a change associated with the project.",
+      "explanation": "The distinction prevents activity counts from being presented as proof of lasting impact.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-community-service-learning-evaluating-project-impact-practice-2",
+      "prompt": "Why should an evaluation explain limitations?",
+      "expected_answer": "So readers understand what the evidence can and cannot support.",
+      "explanation": "Transparent limitations reduce exaggerated or misleading conclusions.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-community-service-learning-evaluating-project-impact-practice-3",
+      "prompt": "Why should a report avoid publishing identifiable participant details?",
+      "expected_answer": "To protect privacy and reduce the risk of harm or unwanted disclosure.",
+      "explanation": "Use aggregated information or non-identifying themes whenever possible.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-community-service-learning-evaluating-project-impact-assessment-1",
+      "prompt": "Give one example of an output and one possible outcome for a school reading-corner project.",
+      "expected_answer": "Output: reading sessions delivered. Possible outcome: learners report improved access to reading opportunities; further evidence is needed to assess learning effects.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-community-service-learning-evaluating-project-impact-assessment-2",
+      "prompt": "Name three elements of a responsible project evaluation.",
+      "expected_answer": "Compare goal and results, present evidence and limitations, include stakeholder feedback, protect privacy, and recommend a sustainable next step.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "Community Service Learning is recorded as a compulsory Senior School core learning area in the KICD Grade 10 addendum dated 16 December 2025.",
+    "This lesson is not mapped to a verified grade-specific strand or learning outcome. Review factual accuracy, safeguarding, inclusion and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "5a0ec9216d9f22ed9a48ea56c0dbdd375c27e18115977a321d0af7ad87e8af3b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
