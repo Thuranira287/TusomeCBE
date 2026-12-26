@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g2-environmental-activities-caring-for-plants",
+  "grade": "2",
+  "learning_area": "Environmental Activities",
+  "topic": "Caring for plants in our surroundings",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 35,
+  "learning_intentions": [
+    "Identify basic needs of common plants and describe safe ways to care for them."
+  ],
+  "success_criteria": [
+    "Identify basic needs of common plants and describe safe ways to care for them."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "seedling",
+      "meaning": "A young plant that has recently started to grow."
+    },
+    {
+      "term": "moisture",
+      "meaning": "A small amount of water present in soil."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Observe a plant",
+      "body": "Observe a plant from a safe distance. Describe its visible parts and discuss what may help it remain healthy."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Basic plant care",
+      "body": "Many plants need suitable light, water, air and space. Different plants need different amounts. Water carefully when needed, avoid damaging stems and leaves, and ask an adult before using garden tools or handling unknown plants."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A care routine",
+      "body": "A class grows a bean seedling in a container with drainage. Learners check the soil and water gently when it begins to dry. They observe changes over several days."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g2-environmental-activities-caring-for-plants-p1",
+      "prompt": "Name two things many plants need.",
+      "expected_answer": "Suitable light and water; plants also need air and space.",
+      "explanation": "Exact requirements differ by plant species.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g2-environmental-activities-caring-for-plants-p2",
+      "prompt": "Why should a seedling be watered gently?",
+      "expected_answer": "To avoid washing away soil or damaging the young plant.",
+      "explanation": "Gentle watering protects the seedling.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g2-environmental-activities-caring-for-plants-p3",
+      "prompt": "Should every plant receive the same amount of water?",
+      "expected_answer": "No. Different plants and conditions require different amounts.",
+      "explanation": "Plant care depends on the plant and its environment.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g2-environmental-activities-caring-for-plants-a1",
+      "prompt": "State two basic needs of many plants.",
+      "expected_answer": "Suitable light and water, with air and space also important.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Use locally familiar, non-toxic plants and supervise all gardening activities.",
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "The KICD catalogue identifies a combined Grades 1–3 learning-area design. This lesson is not mapped to a verified grade-specific strand or learning outcome.",
+    "Review language accuracy, age appropriateness and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "5aa937ab0160e48aaa72909c3f647fe3fa0a45c28afc33a30069b9c79558df8a",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
