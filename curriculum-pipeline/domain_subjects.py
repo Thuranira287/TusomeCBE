@@ -1,16 +1,29 @@
-# Mirrors android-app/.../domain/model/SeniorSchoolPathway.kt's pathwaySubjects names.
-# Used by sync.py's identify_pdf_subject() to match a downloaded PDF's own header text
-# against a known subject name. If you add/rename a subject in the Kotlin file, update
-# this list too — there is no codegen link between the two yet (see ARCHITECTURE.md).
+# Mirrors SeniorSchoolPathway.kt's canonical subject labels.
+# Keep exact KICD catalogue names and common design-document header variants here.
+# Core subjects are identified separately from pathway-specific elective subjects.
 KNOWN_SENIOR_SCHOOL_SUBJECTS = [
-    "Physics", "Chemistry", "Biology", "Advanced Mathematics", "Computer Studies",
-    "Power Mechanics", "Wood Technology", "Media Technology", "Marine and Fisheries Technology",
-    "History and Citizenship", "Geography", "Business Studies", "Literature in English",
-    "CRE", "IRE", "HRE", "French", "German", "Mandarin Chinese", "Arabic",
-    "Indigenous Language", "Sports and Recreation", "Sports Coaching and Officiating",
-    "Sports Management", "Music and Dance", "Theatre and Film", "Fine Art",
-    "Photography", "Crafts",
-    # Compulsory core — also identifiable from PDF content even though pathway=null
-    "English", "Kiswahili", "Physical Education", "Community Service Learning",
+    # Compulsory core learning areas (Mathematics options are mutually exclusive)
+    "English", "Kiswahili", "Community Service Learning",
+    "Core Mathematics", "Essential Mathematics",
+
+    # STEM pathway electives
+    "Biology", "Chemistry", "Physics", "General Science", "Agriculture",
+    "Computer Studies", "Home Science", "Aviation", "Building Construction",
+    "Electricity", "Metalwork", "Power Mechanics", "Wood Technology",
+    "Media Technology", "Marine and Fisheries Technology",
+
+    # Social Sciences pathway electives
+    "Literature in English", "Indigenous Languages", "Indigenous Language",
+    "Fasihi ya Kiswahili", "Sign Language", "Kenya Sign Language",
+    "Arabic", "French", "German", "Mandarin Chinese",
+    "Christian Religious Education", "Islamic Religious Education",
+    "Hindu Religious Education", "CRE", "IRE", "HRE",
+    "Business Studies", "History and Citizenship", "Geography",
+
+    # Arts and Sports Science pathway electives
+    "Sports and Recreation", "Music and Dance", "Theatre and Film", "Fine Arts",
+
+    # Universal / transversal provision; not part of the three elective selections
+    "Physical Education", "ICT Skills", "Information Communication Technology",
     "Information and Communication Technology",
 ]

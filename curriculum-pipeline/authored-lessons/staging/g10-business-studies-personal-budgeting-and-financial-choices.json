@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-business-studies-personal-budgeting-and-financial-choices",
+  "grade": "10",
+  "learning_area": "Business Studies",
+  "topic": "Personal budgeting and responsible financial choices",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Prepare a simple personal budget and explain how needs, wants, income and planned saving affect financial decisions."
+  ],
+  "success_criteria": [
+    "Prepare a simple personal budget and explain how needs, wants, income and planned saving affect financial decisions."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "income",
+      "meaning": "Money received from work, a service, a business or another legitimate source."
+    },
+    {
+      "term": "expense",
+      "meaning": "Money spent to meet a need, want or obligation."
+    },
+    {
+      "term": "budget",
+      "meaning": "A plan for expected income and spending over a period."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Plan before spending",
+      "body": "A budget helps a person decide how available money can meet priorities. Financial choices should consider needs, obligations and future plans."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Build a balanced budget",
+      "body": "List expected income and planned expenses for the same period. Separate essential needs from optional wants. Set aside a realistic amount for saving where possible. Check that planned spending does not exceed available income. A budget is a plan, not a guarantee that income or prices will remain unchanged."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A simple monthly plan",
+      "body": "A learner uses a fictional monthly allowance of KSh 2,000. They list transport, learning materials and other agreed needs before deciding whether any amount remains for optional spending or saving. The figures are illustrative and should not be treated as a recommended allowance."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Compare choices",
+      "body": "Compare two fictional budgets. Identify which one prioritises essential expenses and which one leaves room for unexpected costs."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a fictional budget",
+      "body": "Create a budget using fictional income and expenses. Show the total, balance and one adjustment that would help if planned expenses exceed income."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review decisions",
+      "body": "Explain how a budget can be adjusted when income changes or an unexpected expense occurs."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-p1",
+      "prompt": "What is a budget?",
+      "expected_answer": "A plan for expected income and spending over a period.",
+      "explanation": "A budget supports planned financial decisions.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-p2",
+      "prompt": "Why should essential needs be prioritised before optional wants?",
+      "expected_answer": "Because essential needs and obligations should be met before discretionary spending.",
+      "explanation": "Prioritisation helps avoid avoidable shortfalls.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-p3",
+      "prompt": "What should you do if planned expenses exceed income?",
+      "expected_answer": "Review spending, prioritise needs and adjust the plan without assuming extra income.",
+      "explanation": "A balanced budget must fit available resources.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-a1",
+      "prompt": "Prepare a balanced fictional budget and show the remaining balance.",
+      "expected_answer": "The totals must be calculated correctly and planned expenses must not exceed fictional income.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Use fictional figures only. Do not request or disclose learners' household income or private financial information.",
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "30cc8b091fb52284ccc904c2a8024885aeeda035efe3a027514ddbee4ab336a1",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

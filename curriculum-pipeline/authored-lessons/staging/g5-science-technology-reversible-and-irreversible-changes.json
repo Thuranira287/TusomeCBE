@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-science-technology-reversible-and-irreversible-changes",
+  "grade": "5",
+  "learning_area": "Science and Technology",
+  "topic": "Observing reversible and irreversible changes",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe observable changes in materials and distinguish changes that can be reversed from those that cannot easily be reversed."
+  ],
+  "success_criteria": [
+    "Describe observable changes in materials and distinguish changes that can be reversed from those that cannot easily be reversed."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "reversible change",
+      "meaning": "A change where the material can be returned to its earlier state by a suitable process."
+    },
+    {
+      "term": "irreversible change",
+      "meaning": "A change that cannot easily be returned to its earlier state."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Notice changes",
+      "body": "Observe safe examples such as ice melting in a container and paper being torn. Describe what changes and what remains."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Compare changes",
+      "body": "Melting ice is reversible because water can freeze again under suitable conditions. Tearing paper changes its shape and cannot easily restore the original sheet. Some changes create new substances; others only change state or shape. Do not taste or heat unknown materials."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Ice and paper",
+      "body": "An ice cube melts into water. Cooling the water can form ice again. A torn paper sheet cannot be restored to its exact original form by simply joining the pieces."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Classify observations",
+      "body": "Discuss safe everyday examples with a teacher. Explain whether the original material can be restored and what evidence supports your answer."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Record a comparison",
+      "body": "Make a two-column table of reversible and irreversible changes. Include the observation and a reason for each example."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Explain the evidence",
+      "body": "Choose one example and explain how you know the change is reversible or irreversible."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-science-technology-reversible-and-irreversible-changes-p1",
+      "prompt": "What happens when ice melts?",
+      "expected_answer": "It changes from solid ice to liquid water.",
+      "explanation": "Melting is a change of state.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-science-technology-reversible-and-irreversible-changes-p2",
+      "prompt": "Why is melting ice usually reversible?",
+      "expected_answer": "Water can freeze again under suitable conditions.",
+      "explanation": "The material can return to its earlier state.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-science-technology-reversible-and-irreversible-changes-p3",
+      "prompt": "Is tearing a sheet of paper easily reversible?",
+      "expected_answer": "No. The original sheet cannot easily be restored exactly.",
+      "explanation": "The shape and structure have changed.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-science-technology-reversible-and-irreversible-changes-a1",
+      "prompt": "Give one reversible and one irreversible change, with a reason for each.",
+      "expected_answer": "Example: melting ice is reversible because water can freeze; tearing paper is not easily reversible because the original sheet cannot be restored exactly.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Use only safe, familiar examples. No heating, tasting or handling unknown substances.",
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "1cea752b614b944c6fd6c82419f21126a1df0c3fdfd3419083364f92ef344a3f",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

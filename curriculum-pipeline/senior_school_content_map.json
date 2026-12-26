@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "policy": "Every Grade 10–12 authored lesson must be classified as COMPULSORY_CORE or PATHWAY_ELECTIVE. Core lessons have no pathway tag. Elective lessons must name exactly one KICD pathway and are never included in the compulsory-core set.",
+  "source": "https://kicd.ac.ke/wp-content/uploads/2025/12/DOC-20251216-WA0023.pdf",
+  "entries": [
+    {
+      "lesson_id": "g10-english-analysing-an-argument-in-an-opinion-text",
+      "grade": "10",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini",
+      "grade": "10",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-computer-studies-algorithms-using-sequence-and-selection",
+      "grade": "10",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-english-synthesising-information-from-multiple-sources",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-computer-studies-representing-data-with-binary-numbers",
+      "grade": "11",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-english-delivering-a-structured-persuasive-speech",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-kiswahili-kuwasilisha-hotuba-ya-kushawishi",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices",
+      "grade": "12",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-community-service-learning-identifying-community-needs",
+      "grade": "10",
+      "subject": "Community Service Learning",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-community-service-learning-planning-a-service-project",
+      "grade": "11",
+      "subject": "Community Service Learning",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-community-service-learning-evaluating-project-impact",
+      "grade": "12",
+      "subject": "Community Service Learning",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-business-studies-personal-budgeting-and-financial-choices",
+      "grade": "10",
+      "subject": "Business Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-music-and-dance-rhythm-patterns-and-performance",
+      "grade": "10",
+      "subject": "Music and Dance",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    }
+  ]
+}

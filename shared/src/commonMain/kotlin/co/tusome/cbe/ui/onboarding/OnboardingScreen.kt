@@ -100,10 +100,9 @@ private fun ChoosePathwayStep(
 
     val chosenSubjectIds = remember { mutableStateListOf<String>() }
 
-    val allCatalogue = SeniorSchoolCurriculum.allSubjects()
+    val allCatalogue = SeniorSchoolCurriculum.electiveCatalogue
     val categories = listOf(
         "All",
-        "Core",
         "Languages",
         "Sciences",
         "Humanities",
@@ -111,7 +110,11 @@ private fun ChoosePathwayStep(
         "Technical"
     )
 
-    val pathways = SeniorSchoolPathway.values().toList()
+    val pathways = listOf(
+        SeniorSchoolPathway.STEM,
+        SeniorSchoolPathway.SOCIAL_SCIENCES,
+        SeniorSchoolPathway.ARTS_AND_SPORTS_SCIENCE
+    )
 
     fun pathwayLabel(pathway: SeniorSchoolPathway): String =
         when (pathway) {
@@ -203,6 +206,22 @@ private fun ChoosePathwayStep(
 
         Spacer(Modifier.height(6.dp))
 
+        selectedPathway?.let { pathway ->
+            val coreNames = SeniorSchoolCurriculum.coreSubjectsFor(pathway).joinToString(", ") { it.name }
+            Text(
+                "Compulsory core (included automatically): $coreNames",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.tertiary
+            )
+        }
+        Text(
+            "Choose exactly three electives. At least two must be from your selected pathway; one may be from another pathway.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+
+        Spacer(Modifier.height(6.dp))
+
         OutlinedTextField(
             value = searchQuery,
             onValueChange = { searchQuery = it },
@@ -258,7 +277,7 @@ private fun ChoosePathwayStep(
                             .clickable {
                                 if (checked) {
                                     chosenSubjectIds.remove(subject.id)
-                                } else {
+                                } else if (chosenSubjectIds.size < 3) {
                                     chosenSubjectIds.add(subject.id)
                                 }
                             },
@@ -342,7 +361,7 @@ private fun ChoosePathwayStep(
                                 checked = checked,
                                 onCheckedChange = { isChecked ->
                                     if (isChecked) {
-                                        if (!chosenSubjectIds.contains(subject.id)) {
+                                        if (!chosenSubjectIds.contains(subject.id) && chosenSubjectIds.size < 3) {
                                             chosenSubjectIds.add(subject.id)
                                         }
                                     } else {
@@ -359,7 +378,7 @@ private fun ChoosePathwayStep(
         Spacer(Modifier.height(12.dp))
 
         Button(
-            enabled = selectedPathway != null && chosenSubjectIds.isNotEmpty(),
+            enabled = selectedPathway != null && chosenSubjectIds.size == 3,
             onClick = {
                 selectedPathway?.let { pathway ->
                     onChoose(pathway, chosenSubjectIds.toList())

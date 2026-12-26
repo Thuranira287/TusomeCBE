@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-social-studies-caring-for-community-resources",
+  "grade": "5",
+  "learning_area": "Social Studies",
+  "topic": "Caring for shared community resources",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify shared community resources and describe responsible ways people can care for them."
+  ],
+  "success_criteria": [
+    "Identify shared community resources and describe responsible ways people can care for them."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "community resource",
+      "meaning": "A place, facility or service used by people in a community."
+    },
+    {
+      "term": "stewardship",
+      "meaning": "Responsible care and use of something entrusted to a group."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Shared places",
+      "body": "People use shared resources such as water points, roads, public spaces, schools and health facilities. Their condition affects many members of a community."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Responsible use",
+      "body": "Use shared facilities for their intended purpose, avoid damage, reduce waste and report hazards to the responsible authority. Different people may have different needs, so planning should include respectful consultation and fair access."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A public water point",
+      "body": "Users can keep the area clean, avoid wasting water and report a damaged tap. They should not block access or publish private details about people who use the facility."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Identify responsibilities",
+      "body": "Choose a shared resource near your school or home. List users, possible problems and safe actions that can help maintain it."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create a care message",
+      "body": "Write a short notice encouraging responsible use of one community resource. Use respectful language and practical actions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Fair access",
+      "body": "Explain why a shared resource should be accessible to different members of the community."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-social-studies-caring-for-community-resources-p1",
+      "prompt": "Name one community resource.",
+      "expected_answer": "A public water point, road, school, health facility or public space.",
+      "explanation": "Community resources are used by people collectively.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-social-studies-caring-for-community-resources-p2",
+      "prompt": "Give two ways to care for a shared resource.",
+      "expected_answer": "Use it correctly, avoid damage, reduce waste or report hazards.",
+      "explanation": "Responsible use helps preserve services and facilities.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-social-studies-caring-for-community-resources-p3",
+      "prompt": "Why should a care plan consider different users?",
+      "expected_answer": "People may have different needs and require fair and safe access.",
+      "explanation": "Consultation helps make care arrangements inclusive.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-social-studies-caring-for-community-resources-a1",
+      "prompt": "Choose a community resource and state three ways to care for it.",
+      "expected_answer": "Responses should identify practical, safe and fair actions appropriate to the resource.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "a7d37dbfd190da3896699509ac3a1248f4b393ab7080aee652bad9c69241c2fe",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

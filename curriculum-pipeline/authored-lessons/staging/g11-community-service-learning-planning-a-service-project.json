@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-community-service-learning-planning-a-service-project",
+  "grade": "11",
+  "learning_area": "Community Service Learning",
+  "topic": "Planning and implementing a community service project",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Develop a practical service project plan with stakeholder roles, resources, timelines, safeguarding and progress indicators."
+  ],
+  "success_criteria": [
+    "Develop a practical service project plan with stakeholder roles, resources, timelines, safeguarding and progress indicators."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "work plan",
+      "meaning": "A structured record of tasks, responsibilities, resources and timing."
+    },
+    {
+      "term": "indicator",
+      "meaning": "A measurable sign used to track an activity or result."
+    },
+    {
+      "term": "safeguarding",
+      "meaning": "Actions that protect participants from harm, exploitation or unsafe situations."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Move from a goal to a plan",
+      "body": "A clear service goal needs an organised plan. A team should agree on responsibilities, obtain permissions and identify resources before beginning activities."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Build a workable project plan",
+      "body": "List tasks in the order they need to happen. Assign a responsible person or team to each task, set realistic dates and identify resources. Consult the relevant school or community authority. Include safety measures, accessibility arrangements and a plan for handling waste or materials responsibly. Choose indicators that measure progress without collecting unnecessary personal data."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A school reading corner",
+      "body": "A team plans to organise a reading corner. Tasks include consulting the school, checking the available space, arranging approved books, preparing a timetable and keeping a simple count of sessions. The plan identifies a teacher contact, a learner team and a review date. It does not assume that donated books may be copied or redistributed."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Review a draft plan",
+      "body": "Examine a sample plan and identify missing tasks, unclear responsibilities, unavailable resources and safety risks. Suggest indicators that can be checked consistently."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a project plan",
+      "body": "Create a one-page plan for an approved local service activity. Include the goal, stakeholders, tasks, roles, dates, resources, permissions, risks, accessibility and two progress indicators. Ask the responsible adult or authority to review it before implementation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Adapt responsibly",
+      "body": "Explain how the team should respond if a resource is unavailable, a participant withdraws or a safety concern arises."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-community-service-learning-planning-a-service-project-practice-1",
+      "prompt": "What is an indicator in a service project?",
+      "expected_answer": "A measurable sign used to track an activity or result.",
+      "explanation": "Indicators help a team check progress against its plan.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-community-service-learning-planning-a-service-project-practice-2",
+      "prompt": "Why should a project plan identify task owners and dates?",
+      "expected_answer": "So responsibilities are clear and progress can be monitored.",
+      "explanation": "Named responsibilities and realistic dates support coordination and accountability.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-community-service-learning-planning-a-service-project-practice-3",
+      "prompt": "A project activity becomes unsafe. What should the team do?",
+      "expected_answer": "Stop the activity, protect participants and report the concern to the responsible adult or authority before resuming.",
+      "explanation": "Safeguarding takes priority over completing a planned task.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-community-service-learning-planning-a-service-project-assessment-1",
+      "prompt": "List four essential elements of a service project plan.",
+      "expected_answer": "Goal, tasks, responsibilities, timeline, resources, permissions, risk controls or indicators.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-community-service-learning-planning-a-service-project-assessment-2",
+      "prompt": "Give two indicators for a school reading-corner project and explain what each measures.",
+      "expected_answer": "Example: number of sessions held measures delivery; voluntary attendance totals measure reach without publishing learner identities.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "Community Service Learning is recorded as a compulsory Senior School core learning area in the KICD Grade 10 addendum dated 16 December 2025.",
+    "This lesson is not mapped to a verified grade-specific strand or learning outcome. Review factual accuracy, safeguarding, inclusion and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T13:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4dd19e80cd8328cedad9e36c193ad0698831983089802c0ffe5b2b43ed9dfb80",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

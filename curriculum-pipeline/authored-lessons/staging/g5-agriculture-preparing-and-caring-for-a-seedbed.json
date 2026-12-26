@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-agriculture-preparing-and-caring-for-a-seedbed",
+  "grade": "5",
+  "learning_area": "Agriculture",
+  "topic": "Preparing and caring for a simple seedbed",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe safe steps for preparing a small seedbed and caring for young seedlings."
+  ],
+  "success_criteria": [
+    "Describe safe steps for preparing a small seedbed and caring for young seedlings."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "seedbed",
+      "meaning": "A prepared area where seeds are planted and young seedlings begin to grow."
+    },
+    {
+      "term": "seedling",
+      "meaning": "A young plant that has recently started to grow."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Observe a growing area",
+      "body": "Look at a safe garden area and identify sunlight, soil, drainage and available water. Follow local guidance before preparing land."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Prepare with care",
+      "body": "A suitable seedbed has soil that can support seed germination and drainage. Remove rubbish and large stones with safe, approved tools under adult supervision. Sow suitable seeds at the recommended depth and spacing. Water gently and protect seedlings from damage. Avoid unlabelled chemicals and unknown plants."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A small class bed",
+      "body": "A class selects a suitable area with adult guidance, loosens the soil using approved tools and marks rows. Learners sow a locally suitable seed according to the seed packet or agricultural guidance, then label the bed and observe growth."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Plan a seedbed",
+      "body": "Draw a simple seedbed plan showing rows, paths and a safe water source. Explain how learners will avoid trampling seedlings."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create a care schedule",
+      "body": "Write a short schedule for checking moisture, removing weeds safely and observing seedling growth. Adapt watering to the crop and weather."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Observe and improve",
+      "body": "Record one change you would make if seedlings are crowded, dry or damaged. Ask a teacher or local agricultural adviser before taking corrective action."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-agriculture-preparing-and-caring-for-a-seedbed-p1",
+      "prompt": "What is a seedbed?",
+      "expected_answer": "A prepared area where seeds are planted and young seedlings begin to grow.",
+      "explanation": "A seedbed supports early plant development.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-agriculture-preparing-and-caring-for-a-seedbed-p2",
+      "prompt": "Why should seeds be planted at suitable spacing?",
+      "expected_answer": "To give plants room for growth and access to light, water and nutrients.",
+      "explanation": "Spacing needs differ by crop and should follow guidance.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-agriculture-preparing-and-caring-for-a-seedbed-p3",
+      "prompt": "Why should learners avoid unlabelled garden chemicals?",
+      "expected_answer": "Their contents and safe use may be unknown.",
+      "explanation": "Chemical handling requires authorised guidance and precautions.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-agriculture-preparing-and-caring-for-a-seedbed-a1",
+      "prompt": "State three steps in preparing and caring for a seedbed.",
+      "expected_answer": "Choose a suitable area, prepare soil safely, sow at recommended depth and spacing, water appropriately and observe growth.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use locally suitable crops and adult-supervised tools. Do not prescribe chemical treatments.",
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "8a015f4af922ed0f76bf5c56da35e4967d62c60a3e3f615a212902c27e5b44b1",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

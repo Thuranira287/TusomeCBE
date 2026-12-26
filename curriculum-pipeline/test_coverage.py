@@ -8,11 +8,11 @@ import coverage as coverage_report
 
 
 class CoverageReportTests(unittest.TestCase):
-    def test_reports_all_twelve_grades_without_claiming_grade_specific_mappings(self):
+    def test_reports_all_twelve_grades_with_explicit_mapping_scope(self):
         report = coverage_report.build_coverage_report({"grades": {}})
         self.assertEqual({str(n) for n in range(1, 13)}, set(report["grades"]))
-        for grade in report["grades"].values():
-            self.assertFalse(grade["grade_specific_learning_area_mapping_confirmed"])
+        for number, grade in report["grades"].items():
+            self.assertEqual(number in {str(n) for n in range(4, 13)}, grade["grade_specific_learning_area_mapping_confirmed"])
             self.assertEqual(0, grade["totals"]["published_authored_lessons"])
             self.assertEqual(0, grade["totals"]["rights_and_review_approved_curriculum_units"])
 
@@ -108,14 +108,14 @@ class CoverageReportTests(unittest.TestCase):
         self.assertEqual(0, area["authored_lessons"]["published"])
         self.assertEqual(0, area["curriculum_units"]["rights_and_review_approved_units"])
 
-    def test_grade_mapping_reference_is_explicitly_not_grade_specific(self):
+    def test_grade_mapping_reference_reports_catalogue_listing_scope(self):
         report = coverage_report.build_coverage_report({"grades": {}})
         self.assertEqual(
-            "MAXIMUM_SET_NOT_GRADE_SPECIFIC",
+            "GRADE_SPECIFIC_KICD_CATALOGUE_SUBJECT_LISTING",
             report["grades"]["6"]["mapping_confidence"],
         )
         self.assertEqual(
-            "CATALOGUE_CANDIDATES_NOT_GRADE_SPECIFIC",
+            "GRADE_SPECIFIC_SENIOR_CATALOGUE_CORE_AND_ELECTIVE_CLASSIFICATION",
             report["grades"]["10"]["mapping_confidence"],
         )
 
@@ -169,6 +169,25 @@ class CoverageReportTests(unittest.TestCase):
         self.assertEqual("RIGHTS_CLEARED_RESOURCE_LISTED", inventory["status"])
         self.assertEqual(2, inventory["listed_resource_count"])
         self.assertEqual(1, inventory["rights_cleared_resource_count"])
+
+    def test_grade_nine_catalogue_gap_for_cre_is_explicit(self):
+        report = coverage_report.build_coverage_report({"grades": {}})
+        self.assertIn("Christian Religious Education", report["grades"]["9"]["unresolved_subjects"])
+        self.assertEqual(
+            "grade_specific_subject_availability_only_not_strand_or_outcome_alignment",
+            report["grades"]["9"]["grade_specific_mapping_scope"],
+        )
+
+    def test_senior_school_report_keeps_core_and_pathway_electives_separate(self):
+        report = coverage_report.build_coverage_report({"grades": {}})
+        senior = report["grades"]["10"]
+        core_names = {item["subject"] for item in senior["compulsory_core"]}
+        self.assertIn("Community Service Learning", core_names)
+        self.assertIn("Core Mathematics", core_names)
+        self.assertIn("Essential Mathematics", core_names)
+        self.assertIn("Computer Studies", senior["pathway_electives"]["STEM"])
+        self.assertNotIn("Computer Studies", core_names)
+        self.assertTrue(senior["universal_programmes"])
 
 
 if __name__ == "__main__":

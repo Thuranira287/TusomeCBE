@@ -8,6 +8,7 @@ import co.tusome.cbe.backend.storage.Store
 import co.tusome.cbe.data.remote.*
 import co.tusome.cbe.domain.model.DifficultyBand
 import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
+import co.tusome.cbe.domain.model.SeniorSchoolPathway
 import io.ktor.http.*
 import io.ktor.serialization.kotlinx.json.*
 import io.ktor.server.application.*
@@ -209,7 +210,8 @@ fun Application.module(corpusDir: File, port: Int) {
                 .map { it[LearnerPathwaySubjectsTable.subjectId] }
                 .toSet()
         }
-        val allowedIds = SeniorSchoolCurriculum.coreSubjects.map { it.id }.toSet() + selectedIds
+        val selectedPathway = runCatching { SeniorSchoolPathway.valueOf(profile.pathway.orEmpty()) }.getOrNull() ?: return false
+        val allowedIds = SeniorSchoolCurriculum.coreSubjectsFor(selectedPathway).map { it.id }.toSet() + selectedIds
         return SeniorSchoolCurriculum.allSubjects().any {
             it.id in allowedIds && (it.id.equals(subject, true) || it.name.equals(subject, true))
         }

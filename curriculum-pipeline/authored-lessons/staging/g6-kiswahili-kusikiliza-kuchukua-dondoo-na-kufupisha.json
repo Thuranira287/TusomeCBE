@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha",
+  "grade": "6",
+  "learning_area": "Kiswahili",
+  "topic": "Kusikiliza, kuchukua dondoo na kufupisha",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kusikiliza maelezo mafupi, kuchagua hoja muhimu na kuandika muhtasari kwa maneno machache."
+  ],
+  "success_criteria": [
+    "Kusikiliza maelezo mafupi, kuchagua hoja muhimu na kuandika muhtasari kwa maneno machache."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "dondoo",
+      "meaning": "Taarifa fupi inayoandikwa kutoka kwenye maelezo."
+    },
+    {
+      "term": "muhtasari",
+      "meaning": "Maelezo mafupi yanayowasilisha hoja muhimu za matini."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Sikiliza kwa makini",
+      "body": "Mzungumzaji anapotoa maelezo, sikiliza ujumbe mzima kabla ya kuamua ni taarifa zipi muhimu."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuchagua hoja",
+      "body": "Andika maneno muhimu au hoja fupi badala ya kunakili kila sentensi. Panga dondoo kulingana na mada. Unapoandika muhtasari, tumia maneno yako mwenyewe bila kubadilisha maana ya ujumbe."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Maelezo yakisema kuwa miti hutoa kivuli, husaidia kuhifadhi udongo na ni makazi ya baadhi ya viumbe, dondoo zinaweza kuwa kivuli, udongo na makazi. Muhtasari unaweza kuunganisha hoja hizo kwa sentensi moja au mbili."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Sikiliza na uandike",
+      "body": "Sikiliza kifungu kifupi kinachosomwa na mwalimu. Andika hoja tatu muhimu na linganisha dondoo zako na za mwenzako."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andika muhtasari",
+      "body": "Tumia dondoo zako kuandika muhtasari mfupi. Usiongeze maoni ambayo hayakutolewa na mzungumzaji."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Kagua maana",
+      "body": "Hakikisha muhtasari umehifadhi ujumbe wa awali na haujajumuisha maelezo yasiyo muhimu."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha-p1",
+      "prompt": "Dondoo ni nini?",
+      "expected_answer": "Taarifa fupi inayoandikwa kutoka kwenye maelezo.",
+      "explanation": "Dondoo husaidia kuhifadhi hoja muhimu.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha-p2",
+      "prompt": "Kwa nini muhtasari utumie maneno yako mwenyewe?",
+      "expected_answer": "Ili kuonyesha uelewa huku ukihifadhi maana ya ujumbe.",
+      "explanation": "Muhtasari si kunakili kila sentensi.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha-p3",
+      "prompt": "Ni kosa gani la kuepuka katika muhtasari?",
+      "expected_answer": "Kubadilisha maana au kuongeza maoni yasiyotolewa.",
+      "explanation": "Muhtasari lazima uwakilishe ujumbe wa awali kwa usahihi.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha-a1",
+      "prompt": "Sikiliza maelezo mafupi, andika dondoo tatu na utunge muhtasari.",
+      "expected_answer": "Dondoo zitaje hoja muhimu; muhtasari uunganishe hoja hizo bila kubadilisha maana.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a KICD curriculum design or textbook.",
+    "The learning-area label is listed in the grade-specific KICD online catalogue. This lesson is not mapped to a verified grade-specific strand or specific learning outcome.",
+    "Review factual accuracy, language, age appropriateness, accessibility and assessment suitability before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T14:15:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "0cef436df92ac7d0b3e1418670d76fcb64e06bc13c7d1f43002b7729abea8545",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

@@ -6,12 +6,12 @@ import kotlin.test.assertNull
 
 class SeniorSchoolSelectionValidatorTest {
     @Test
-    fun acceptsKnownElectiveInSelectedPathway() {
+    fun acceptsThreeElectivesWithAtLeastTwoFromSelectedPathway() {
         assertNull(
             SeniorSchoolSelectionValidator.validate(
                 grade = "10",
                 pathway = "STEM",
-                electiveSubjectIds = listOf("elec-comp", "elec-bio")
+                electiveSubjectIds = listOf("elec-comp", "elec-bio", "elec-hist")
             )
         )
     }
@@ -20,7 +20,7 @@ class SeniorSchoolSelectionValidatorTest {
     fun rejectsPathwayForJuniorGrade() {
         assertEquals(
             "Pathway selection is only available for Grades 10–12.",
-            SeniorSchoolSelectionValidator.validate("9", "STEM", listOf("elec-comp"))
+            SeniorSchoolSelectionValidator.validate("9", "STEM", listOf("elec-comp", "elec-bio", "elec-chem"))
         )
     }
 
@@ -33,10 +33,18 @@ class SeniorSchoolSelectionValidatorTest {
     }
 
     @Test
+    fun rejectsLegacyNonKicdPathwayValuesForNewSelections() {
+        assertEquals(
+            "The selected pathway is not supported.",
+            SeniorSchoolSelectionValidator.validate("10", "TECHNICAL", listOf("elec-comp", "elec-bio", "elec-chem"))
+        )
+    }
+
+    @Test
     fun rejectsCoreSubjectAsElective() {
         assertEquals(
-            "One or more selected subjects are not available in the selected pathway catalogue.",
-            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("core-eng"))
+            "One or more selected subjects are not available in the Senior School elective catalogue.",
+            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("core-eng", "elec-comp", "elec-bio"))
         )
     }
 
@@ -44,15 +52,31 @@ class SeniorSchoolSelectionValidatorTest {
     fun rejectsDuplicateElectives() {
         assertEquals(
             "Duplicate elective subjects are not allowed.",
-            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("elec-comp", "elec-comp"))
+            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("elec-comp", "elec-comp", "elec-bio"))
         )
     }
 
     @Test
-    fun rejectsElectiveOutsideSelectedPathwayCatalogue() {
+    fun rejectsFewerThanThreeElectives() {
         assertEquals(
-            "One or more selected subjects are not available in the selected pathway catalogue.",
-            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("elec-hist"))
+            "Exactly three pathway elective subjects must be selected.",
+            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("elec-comp", "elec-bio"))
+        )
+    }
+
+    @Test
+    fun rejectsCombinationWithFewerThanTwoElectivesFromSelectedPathway() {
+        assertEquals(
+            "At least two selected electives must come from the chosen pathway.",
+            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("elec-hist", "elec-geog", "elec-bus"))
+        )
+    }
+
+    @Test
+    fun rejectsMoreThanThreeElectives() {
+        assertEquals(
+            "Exactly three pathway elective subjects must be selected.",
+            SeniorSchoolSelectionValidator.validate("10", "STEM", listOf("elec-comp", "elec-bio", "elec-chem", "elec-phys"))
         )
     }
 }
