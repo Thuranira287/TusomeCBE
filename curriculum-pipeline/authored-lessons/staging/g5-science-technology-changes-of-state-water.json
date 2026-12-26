@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-science-technology-changes-of-state-water",
+  "grade": "5",
+  "learning_area": "Science and Technology",
+  "topic": "Changes of state: heating and cooling water",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe how heating and cooling change water between solid, liquid and gas states.",
+    "Distinguish melting, freezing and evaporation using observations."
+  ],
+  "success_criteria": [
+    "I can explain the main idea and demonstrate the method accurately.",
+    "I can apply the learning to a new example and check my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "solid",
+      "meaning": "A state of matter with a fixed shape and volume."
+    },
+    {
+      "term": "liquid",
+      "meaning": "A state with a fixed volume that takes the shape of its container."
+    },
+    {
+      "term": "evaporation",
+      "meaning": "The change from liquid to gas at the surface of a liquid."
+    },
+    {
+      "term": "freezing",
+      "meaning": "The change from liquid to solid when cooled sufficiently."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Observe water around us",
+      "body": "Water can be seen as ice, liquid water and water vapour. These are different states of the same substance. Heating or cooling can cause a change of state."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Three states and their changes",
+      "body": "Ice is solid water with a fixed shape. Liquid water flows and takes the shape of its container. Water vapour is a gas that spreads through the air. Melting changes solid ice to liquid. Freezing changes liquid water to solid. Evaporation changes liquid water to gas at its surface. Water vapour is usually invisible; a visible cloud of tiny droplets is not the same as invisible water vapour."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Explain melting",
+      "body": "An ice cube in a suitable container in a warm place becomes liquid water. It gains heat from its surroundings and melts. It remains water; only its state changes."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Compare heating and cooling",
+      "body": "Discuss an ice tray placed in a freezer and an ice cube placed in a warm room. Identify which process involves cooling and which involves warming. Use the words freezing and melting."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Record a safe observation",
+      "body": "With teacher supervision, observe an ice cube in a clear container. Record its appearance at the start and after several minutes. Do not taste materials or touch hot equipment. Use a teacher-prepared safe demonstration when discussing evaporation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Connect evidence to explanation",
+      "body": "State what you observed and use the correct scientific word to explain it. Explain why a useful observation records conditions such as location and elapsed time."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-science-technology-changes-of-state-water-practice-1",
+      "prompt": "What is the state of water in an ice cube?",
+      "expected_answer": "Solid.",
+      "explanation": "Ice has a fixed shape and volume.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-science-technology-changes-of-state-water-practice-2",
+      "prompt": "What is the change called when ice becomes liquid water?",
+      "expected_answer": "Melting.",
+      "explanation": "The ice gains heat and changes from solid to liquid.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-science-technology-changes-of-state-water-practice-3",
+      "prompt": "How is evaporation different from freezing?",
+      "expected_answer": "Evaporation changes liquid to gas; freezing changes liquid to solid.",
+      "explanation": "They are different changes of state.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-science-technology-changes-of-state-water-assessment-1",
+      "prompt": "Describe melting and freezing using water.",
+      "expected_answer": "Melting is ice changing from solid to liquid when it gains heat. Freezing is liquid water changing to solid when it loses heat.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g5-science-technology-changes-of-state-water-assessment-2",
+      "prompt": "Give one safe observation learners can make to study melting.",
+      "expected_answer": "Observe an ice cube in a clear container under teacher supervision and record changes over time.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a KICD design extract or a claim of KICD endorsement.",
+    "Adapt examples to learner context and check understanding through explanation and application.",
+    "This lesson is one part of a developing sequence, not complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T15:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "17d72a492ebd0637415f7f8083f9096b1494ee39646bfaabdf0eb04f40bd5282",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting approval by a Tusome administrator before learner publication."
+  }
+}
