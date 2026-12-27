@@ -91,6 +91,87 @@
       "subject": "Music and Dance",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-core-mathematics-modelling-linear-relationships",
+      "grade": "10",
+      "subject": "Core Mathematics",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-biology-observing-variation-and-fair-sampling",
+      "grade": "10",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-geography-fieldwork-observation-and-sketch-maps",
+      "grade": "10",
+      "subject": "Geography",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-theatre-and-film-storyboarding-a-short-scene",
+      "grade": "10",
+      "subject": "Theatre and Film",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries",
+      "grade": "11",
+      "subject": "Essential Mathematics",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change",
+      "grade": "11",
+      "subject": "Chemistry",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-history-citizenship-evaluating-historical-sources",
+      "grade": "11",
+      "subject": "History and Citizenship",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-fine-arts-observational-drawing-tonal-value",
+      "grade": "11",
+      "subject": "Fine Arts",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g12-core-mathematics-using-probability-to-assess-risk",
+      "grade": "12",
+      "subject": "Core Mathematics",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-physics-electrical-power-and-energy-in-household-circuits",
+      "grade": "12",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-business-studies-break-even-analysis-for-small-enterprises",
+      "grade": "12",
+      "subject": "Business Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-sports-recreation-planning-progressive-and-safe-training",
+      "grade": "12",
+      "subject": "Sports and Recreation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
     }
   ]
 }
