@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-english-formal-email-writing",
+  "grade": "8",
+  "learning_area": "English",
+  "topic": "Writing a clear formal email",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Understand and apply purpose, audience, subject, greeting and closing in classroom examples and activities."
+  ],
+  "success_criteria": [
+    "I can explain purpose, audience, subject, greeting and closing in my own words.",
+    "I can apply the concept to a new example.",
+    "I can justify my method or answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Purpose",
+      "meaning": "A formal email communicates respectfully with a person or organisation. It should have a relevant subject line, suitable greeting, clear purpose, organised details and a polite closing. Avoid slang and unnecessary abbreviations."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or answer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Writing a clear formal email. A formal email communicates respectfully with a person or organisation. It should have a relevant subject line, suitable greeting, clear purpose, organised details and a polite closing. Avoid slang and unnecessary abbreviations."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Purpose, audience, subject, greeting and closing. A formal email communicates respectfully with a person or organisation. It should have a relevant subject line, suitable greeting, clear purpose, organised details and a polite closing. Avoid slang and unnecessary abbreviations. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Write to a school librarian asking about borrowing arrangements. Include a clear subject, greeting, purpose, two relevant questions and a polite closing. Proofread for respectful tone, spelling and punctuation."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a formal email requesting information about joining a school club. Write your response in an organised way and include the reasoning that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-english-formal-email-writing-p1",
+      "prompt": "What is the purpose of an email subject line?",
+      "expected_answer": "It briefly tells the recipient what the message concerns.",
+      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-english-formal-email-writing-p2",
+      "prompt": "Why should a formal email avoid slang?",
+      "expected_answer": "Slang may be unclear or unsuitable for an official audience.",
+      "explanation": "Make sure your answer connects the concept to the example.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-english-formal-email-writing-p3",
+      "prompt": "Write a formal email requesting information about joining a school club.",
+      "expected_answer": "The email includes a relevant subject, greeting, clear purpose, polite questions and closing.",
+      "explanation": "Answer in clear steps and give relevant reasons.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-english-formal-email-writing-a1",
+      "prompt": "Write a formal email requesting information about joining a school club.",
+      "expected_answer": "The email includes a relevant subject, greeting, clear purpose, polite questions and closing.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g8-english-formal-email-writing-a2",
+      "prompt": "Explain one important step in this lesson and why it is appropriate.",
+      "expected_answer": "A correct response explains the step and links the reason to purpose, audience, subject, greeting and closing.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "883f2ccbbcd008a0c932cbf266142f78cc576760fa2e24bc1034faa8f4f8b4e0",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

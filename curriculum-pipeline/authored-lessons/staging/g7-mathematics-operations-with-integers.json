@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-mathematics-operations-with-integers",
+  "grade": "7",
+  "learning_area": "Mathematics",
+  "topic": "Adding and subtracting integers",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Understand and apply number lines, signs and additive inverses in classroom examples and activities."
+  ],
+  "success_criteria": [
+    "I can explain number lines, signs and additive inverses in my own words.",
+    "I can apply the concept to a new example.",
+    "I can justify my method or answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Number lines",
+      "meaning": "Integers include positive whole numbers, negative whole numbers and zero. When signs differ in addition, subtract absolute values and use the sign of the greater absolute value. Subtraction can be rewritten as adding the opposite."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or answer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Adding and subtracting integers. Integers include positive whole numbers, negative whole numbers and zero. When signs differ in addition, subtract absolute values and use the sign of the greater absolute value. Subtraction can be rewritten as adding the opposite."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Number lines, signs and additive inverses. Integers include positive whole numbers, negative whole numbers and zero. When signs differ in addition, subtract absolute values and use the sign of the greater absolute value. Subtraction can be rewritten as adding the opposite. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Represent -3 + 7 on a number line by starting at -3 and moving seven units right. For -2 - (-6), rewrite as -2 + 6 to obtain 4. Check each result by direction and substitution where possible."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Evaluate -8 + 13, 4 + (-11), -5 + (-3) and -2 - (-6). Show working. Write your response in an organised way and include the reasoning that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-mathematics-operations-with-integers-p1",
+      "prompt": "Calculate -4 + 9.",
+      "expected_answer": "5",
+      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-mathematics-operations-with-integers-p2",
+      "prompt": "Why does subtracting a negative integer become addition of its opposite?",
+      "expected_answer": "The opposite of a negative integer is positive, so subtraction is rewritten as addition of that opposite.",
+      "explanation": "Make sure your answer connects the concept to the example.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-mathematics-operations-with-integers-p3",
+      "prompt": "Evaluate -8 + 13, 4 + (-11), -5 + (-3) and -2 - (-6). Show working.",
+      "expected_answer": "Correct results are 5, -7, -8 and 4, with a valid method.",
+      "explanation": "Answer in clear steps and give relevant reasons.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-mathematics-operations-with-integers-a1",
+      "prompt": "Evaluate -8 + 13, 4 + (-11), -5 + (-3) and -2 - (-6). Show working.",
+      "expected_answer": "Correct results are 5, -7, -8 and 4, with a valid method.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-mathematics-operations-with-integers-a2",
+      "prompt": "Explain one important step in this lesson and why it is appropriate.",
+      "expected_answer": "A correct response explains the step and links the reason to number lines, signs and additive inverses.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "b8da90d63215ab2268e022cfbbcefceab68984a4cd94fad27d7a612c8f19d24c",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

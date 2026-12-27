@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha",
+  "grade": "9",
+  "learning_area": "Kiswahili",
+  "topic": "Kuchambua matumizi ya lugha katika matini",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuelewa na kutumia muktadha, maana ya kimafumbo na tamathali za usemi katika mifano na shughuli za darasani."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza muktadha, maana ya kimafumbo na tamathali za usemi kwa maneno yangu.",
+    "Ninaweza kutumia dhana katika mfano mpya.",
+    "Ninaweza kutoa sababu za hatua au jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Muktadha",
+      "meaning": "Maneno yanaweza kutumiwa kwa maana ya moja kwa moja au ya kimafumbo. Muktadha husaidia kubaini maana iliyokusudiwa. Katika uchambuzi, taja matumizi ya lugha, toa ushahidi kutoka matini na ueleze athari yake."
+    },
+    {
+      "term": "muktadha",
+      "meaning": "Hali inayosaidia kuelewa maana na matumizi ya jambo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Kuchambua matumizi ya lugha katika matini. Maneno yanaweza kutumiwa kwa maana ya moja kwa moja au ya kimafumbo. Muktadha husaidia kubaini maana iliyokusudiwa. Katika uchambuzi, taja matumizi ya lugha, toa ushahidi kutoka matini na ueleze athari yake."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo",
+      "body": "Muktadha, maana ya kimafumbo na tamathali za usemi. Maneno yanaweza kutumiwa kwa maana ya moja kwa moja au ya kimafumbo. Muktadha husaidia kubaini maana iliyokusudiwa. Katika uchambuzi, taja matumizi ya lugha, toa ushahidi kutoka matini na ueleze athari yake. Tumia istilahi muhimu kwa usahihi na uhakikishe kuwa kila hitimisho linaungwa mkono na taarifa au mfano unaofaa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Soma kifungu kilichoandaliwa na mwalimu. Chagua sentensi mbili zenye matumizi maalumu ya lugha. Eleza maana yake kulingana na muktadha na jinsi yanavyosaidia kuwasilisha ujumbe."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Fanyeni shughuli hii kwa jozi. Mwanafunzi mmoja aeleze hatua au hoja; mwenzake aangalie kama jibu linatumia dhana sahihi. Badilishaneni majukumu na mjadili tofauti."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Chambua matumizi mawili ya lugha katika kifungu utakachopewa na mwalimu. Andika jibu lako kwa mpangilio na utoe sababu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini binafsi",
+      "body": "Eleza jambo moja ulilojifunza na hatua moja ambayo ungeboresha. Hakikisha unaweza kueleza kwa nini jibu lako ni sahihi."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-p1",
+      "prompt": "Kwa nini muktadha ni muhimu katika kuelewa lugha ya kimafumbo?",
+      "expected_answer": "Husaidia kubaini maana iliyokusudiwa badala ya kutafsiri maneno moja kwa moja.",
+      "explanation": "Tumia dhana kuu ya somo kueleza jibu lako.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-p2",
+      "prompt": "Ni mambo gani mawili yanayopaswa kujumuishwa unapochambua tamathali ya usemi?",
+      "expected_answer": "Maneno yanayoonyesha matumizi hayo na maelezo ya athari yake katika maana ya matini.",
+      "explanation": "Hakikisha jibu lako linaonyesha uhusiano kati ya dhana na mfano.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-p3",
+      "prompt": "Chambua matumizi mawili ya lugha katika kifungu utakachopewa na mwalimu.",
+      "expected_answer": "Jibu litambue matumizi sahihi, litumie ushahidi na lieleze athari ya kila matumizi.",
+      "explanation": "Jibu kwa hatua na utoe sababu zinazofaa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-a1",
+      "prompt": "Chambua matumizi mawili ya lugha katika kifungu utakachopewa na mwalimu.",
+      "expected_answer": "Jibu litambue matumizi sahihi, litumie ushahidi na lieleze athari ya kila matumizi.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-a2",
+      "prompt": "Eleza hatua moja muhimu katika somo hili na kwa nini inafaa.",
+      "expected_answer": "Jibu sahihi litaeleza hatua na sababu inayohusiana na muktadha, maana ya kimafumbo na tamathali za usemi.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "681df990d9ce7527b4f554a38760b8f17206abc29fbbe43e104f51a687284273",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

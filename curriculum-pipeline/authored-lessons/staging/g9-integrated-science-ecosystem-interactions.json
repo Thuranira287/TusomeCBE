@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-integrated-science-ecosystem-interactions",
+  "grade": "9",
+  "learning_area": "Integrated Science",
+  "topic": "Interactions among organisms in an ecosystem",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Understand and apply producers, consumers, decomposers and food chains in classroom examples and activities."
+  ],
+  "success_criteria": [
+    "I can explain producers, consumers, decomposers and food chains in my own words.",
+    "I can apply the concept to a new example.",
+    "I can justify my method or answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Producers",
+      "meaning": "An ecosystem includes living organisms and non-living parts of their environment. Producers make food, consumers obtain food by eating organisms, and decomposers break down dead material and return nutrients to the environment."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or answer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Interactions among organisms in an ecosystem. An ecosystem includes living organisms and non-living parts of their environment. Producers make food, consumers obtain food by eating organisms, and decomposers break down dead material and return nutrients to the environment."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Producers, consumers, decomposers and food chains. An ecosystem includes living organisms and non-living parts of their environment. Producers make food, consumers obtain food by eating organisms, and decomposers break down dead material and return nutrients to the environment. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A simple food chain may be grass, followed by grasshopper, then frog and snake. Arrows show the direction of energy transfer. If one organism becomes less common, other populations may be affected; the result depends on the wider food web."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Draw and explain a food chain with at least four organisms. Write your response in an organised way and include the reasoning that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-integrated-science-ecosystem-interactions-p1",
+      "prompt": "What is a producer in a food chain?",
+      "expected_answer": "An organism, usually a green plant, that makes its own food.",
+      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-integrated-science-ecosystem-interactions-p2",
+      "prompt": "What do decomposers do?",
+      "expected_answer": "They break down dead organic material and help return nutrients to the environment.",
+      "explanation": "Make sure your answer connects the concept to the example.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-integrated-science-ecosystem-interactions-p3",
+      "prompt": "Draw and explain a food chain with at least four organisms.",
+      "expected_answer": "Correct sequence and arrows, with producer and consumer roles identified.",
+      "explanation": "Answer in clear steps and give relevant reasons.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-integrated-science-ecosystem-interactions-a1",
+      "prompt": "Draw and explain a food chain with at least four organisms.",
+      "expected_answer": "Correct sequence and arrows, with producer and consumer roles identified.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g9-integrated-science-ecosystem-interactions-a2",
+      "prompt": "Explain one important step in this lesson and why it is appropriate.",
+      "expected_answer": "A correct response explains the step and links the reason to producers, consumers, decomposers and food chains.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "5b835f080df631ec523c5930c6ab8ce2745d39750fd0c320f1691163c4339037",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

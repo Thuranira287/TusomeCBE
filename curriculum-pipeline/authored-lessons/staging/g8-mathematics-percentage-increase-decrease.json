@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-mathematics-percentage-increase-decrease",
+  "grade": "8",
+  "learning_area": "Mathematics",
+  "topic": "Percentage increase and decrease",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Understand and apply percentage of a quantity and new values in classroom examples and activities."
+  ],
+  "success_criteria": [
+    "I can explain percentage of a quantity and new values in my own words.",
+    "I can apply the concept to a new example.",
+    "I can justify my method or answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Percentage of a quantity and new values",
+      "meaning": "To find p percent of an amount, multiply by p/100. For an increase, add the calculated change to the original amount. For a decrease, subtract the change from the original amount."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or answer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Percentage increase and decrease. To find p percent of an amount, multiply by p/100. For an increase, add the calculated change to the original amount. For a decrease, subtract the change from the original amount."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Percentage of a quantity and new values. To find p percent of an amount, multiply by p/100. For an increase, add the calculated change to the original amount. For a decrease, subtract the change from the original amount. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A school bag costs KES 800 and its price increases by 10%. The increase is KES 80, so the new price is KES 880. A 10% decrease gives KES 720. Always identify the original amount before calculating the change."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "A KES 2,400 item increases by 12%. Find the increase and new price. Write your response in an organised way and include the reasoning that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-mathematics-percentage-increase-decrease-p1",
+      "prompt": "Find 15% of 200.",
+      "expected_answer": "30",
+      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-mathematics-percentage-increase-decrease-p2",
+      "prompt": "Increase KES 600 by 10%.",
+      "expected_answer": "KES 660; 10% of 600 is 60, then add 60.",
+      "explanation": "Make sure your answer connects the concept to the example.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-mathematics-percentage-increase-decrease-p3",
+      "prompt": "A KES 2,400 item increases by 12%. Find the increase and new price.",
+      "expected_answer": "Increase KES 288; new price KES 2,688.",
+      "explanation": "Answer in clear steps and give relevant reasons.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-mathematics-percentage-increase-decrease-a1",
+      "prompt": "A KES 2,400 item increases by 12%. Find the increase and new price.",
+      "expected_answer": "Increase KES 288; new price KES 2,688.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g8-mathematics-percentage-increase-decrease-a2",
+      "prompt": "Explain one important step in this lesson and why it is appropriate.",
+      "expected_answer": "A correct response explains the step and links the reason to percentage of a quantity and new values.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "5073f2187209c124c8b9b2f533f80d6a1d715554345b482bae22d212292be3b9",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
