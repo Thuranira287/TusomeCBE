@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-home-science-textile-care-symbols",
+  "grade": "11",
+  "learning_area": "Home Science",
+  "topic": "Interpreting textile-care labels",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret textile-care instructions and choose methods that protect fabric and resources."
+  ],
+  "success_criteria": [
+    "Interpret textile-care instructions and choose methods that protect fabric and resources.",
+    "Use evidence, vocabulary or calculations to support an explanation.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "fibre",
+      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+    },
+    {
+      "term": "care label",
+      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+    },
+    {
+      "term": "shrinkage",
+      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+    },
+    {
+      "term": "detergent",
+      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Consider this situation: Use fictional garment labels to create a sorting and care plan for a household laundry load. Explain how it reduces damage, water and energy use. What do you know, what evidence is needed and what should not be assumed?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Care labels communicate suitable washing, bleaching, drying, ironing and professional-care methods. Fibre, construction, dye and finish affect care requirements. Sorting by colour and care needs, measuring detergent and avoiding unnecessary high temperatures can protect garments and reduce resource use."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A garment label indicates a cool wash and low-temperature ironing. A hot cycle could cause shrinkage or damage. The label guides care; stains and fabric composition may require additional advice."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Examine another example of interpreting textile-care labels. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Use fictional garment labels to create a sorting and care plan for a household laundry load. Explain how it reduces damage, water and energy use. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-home-science-textile-care-symbols-p1",
+      "prompt": "Explain one key principle in interpreting textile-care labels.",
+      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
+      "explanation": "Define the principle and explain how it applies to the situation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-home-science-textile-care-symbols-p2",
+      "prompt": "What evidence or calculation supports the conclusion?",
+      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
+      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-home-science-textile-care-symbols-p3",
+      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
+      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
+      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-home-science-textile-care-symbols-a1",
+      "prompt": "Describe the main ideas in interpreting textile-care labels and apply them to a new example.",
+      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-home-science-textile-care-symbols-a2",
+      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
+      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Practical work must follow school risk assessment and competent supervision. Use simulations or supplied data where equipment or site work could create risk."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:25:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "b1eeaac4846a27c0c17605ba3091ba6a29255fd414d9f28e58a07b366467afc4"
+}

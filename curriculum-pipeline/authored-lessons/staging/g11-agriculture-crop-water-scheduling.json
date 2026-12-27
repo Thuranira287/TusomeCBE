@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-agriculture-crop-water-scheduling",
+  "grade": "11",
+  "learning_area": "Agriculture",
+  "topic": "Scheduling crop water",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use soil, crop-stage and weather information to plan responsible watering."
+  ],
+  "success_criteria": [
+    "Use soil, crop-stage and weather information to plan responsible watering.",
+    "Use evidence, vocabulary or calculations to support an explanation.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "irrigation",
+      "meaning": "A key term for explaining scheduling crop water accurately."
+    },
+    {
+      "term": "root zone",
+      "meaning": "A key term for explaining scheduling crop water accurately."
+    },
+    {
+      "term": "soil texture",
+      "meaning": "A key term for explaining scheduling crop water accurately."
+    },
+    {
+      "term": "waterlogging",
+      "meaning": "A key term for explaining scheduling crop water accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Consider this situation: Compare fictional plots with different soils, crop stages and rainfall records. Recommend which needs attention first. What do you know, what evidence is needed and what should not be assumed?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Crop water needs vary with species, growth stage, soil texture, rooting depth, rainfall, temperature and wind. Overwatering wastes water, leaches nutrients and may cause waterlogging; underwatering stresses crops. Use field observation and locally suitable guidance rather than one fixed interval for every crop."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A plot receives 18 mm of rain. A nearby plot may still need different attention because soil and crop stage differ. Check root-zone moisture and the forecast before deciding whether irrigation is justified."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Examine another example of scheduling crop water. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Compare fictional plots with different soils, crop stages and rainfall records. Recommend which needs attention first. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-agriculture-crop-water-scheduling-p1",
+      "prompt": "Explain one key principle in scheduling crop water.",
+      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
+      "explanation": "Define the principle and explain how it applies to the situation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-agriculture-crop-water-scheduling-p2",
+      "prompt": "What evidence or calculation supports the conclusion?",
+      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
+      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-agriculture-crop-water-scheduling-p3",
+      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
+      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
+      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-agriculture-crop-water-scheduling-a1",
+      "prompt": "Describe the main ideas in scheduling crop water and apply them to a new example.",
+      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-agriculture-crop-water-scheduling-a2",
+      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
+      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Practical work must follow school risk assessment and competent supervision. Use simulations or supplied data where equipment or site work could create risk."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:25:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "90a30e21fb2554c1a8f8b858b247fc9dd87e8b83d267dc99c4f49ddc265a8ec3"
+}

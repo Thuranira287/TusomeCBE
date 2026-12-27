@@ -634,6 +634,111 @@
       "subject": "Aviation",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-physics-measuring-motion",
+      "grade": "10",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-general-science-water-quality-indicators",
+      "grade": "10",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-home-science-balanced-meals-local-foods",
+      "grade": "10",
+      "subject": "Home Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-media-technology-audio-recording-levels",
+      "grade": "10",
+      "subject": "Media Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-marine-fisheries-aquatic-habitat-observation",
+      "grade": "10",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-agriculture-crop-water-scheduling",
+      "grade": "11",
+      "subject": "Agriculture",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-general-science-heat-transfer-insulation",
+      "grade": "11",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-home-science-textile-care-symbols",
+      "grade": "11",
+      "subject": "Home Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-building-construction-material-quantity-estimates",
+      "grade": "11",
+      "subject": "Building Construction",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-metalwork-metal-properties-selection",
+      "grade": "11",
+      "subject": "Metalwork",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-chemistry-acids-bases-neutralisation",
+      "grade": "12",
+      "subject": "Chemistry",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-agriculture-farm-enterprise-records",
+      "grade": "12",
+      "subject": "Agriculture",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-media-technology-digital-editing-rights",
+      "grade": "12",
+      "subject": "Media Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-metalwork-product-quality-inspection",
+      "grade": "12",
+      "subject": "Metalwork",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-building-construction-site-quality-checks",
+      "grade": "12",
+      "subject": "Building Construction",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ]
 }
