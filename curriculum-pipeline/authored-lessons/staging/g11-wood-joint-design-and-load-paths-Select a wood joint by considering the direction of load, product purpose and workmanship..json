@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.",
+  "grade": "11",
+  "learning_area": "Wood Technology",
+  "topic": "Select a wood joint by considering the direction of load, product purpose and workmanship.",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Explain and apply select a wood joint by considering the direction of load, product purpose and workmanship. using evidence, accurate terminology and safe practice."
+  ],
+  "success_criteria": [
+    "Describe the key principles of select a wood joint by considering the direction of load, product purpose and workmanship. accurately.",
+    "Apply the principles to a new example and justify a decision using evidence.",
+    "Identify limitations and relevant safety or sustainability controls."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "joint",
+      "meaning": "A key concept used when studying wood technology in this lesson."
+    },
+    {
+      "term": "load path",
+      "meaning": "A term describing a process or property relevant to the topic."
+    },
+    {
+      "term": "racking",
+      "meaning": "A word that helps communicate observations and evidence precisely."
+    },
+    {
+      "term": "reinforcement",
+      "meaning": "A concept supporting safe and responsible application."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "Consider this situation: Choose a joint for a small indoor frame from three illustrated options and justify the choice using a stated load and manufacturing constraints. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Joint selection depends on the direction and magnitude of forces, the shape of the components, appearance, tools and expected service conditions. A joint should transfer load through adequate contact and appropriate reinforcement. Marking accuracy, fit and assembly sequence affect quality. Practical cutting and fastening require trained supervision and protective controls."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A rectangular frame is expected to resist racking. A learner compares a simple butt joint with a reinforced joint using diagrams and identifies how the joint geometry and fasteners influence strength."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Work through a fictional or teacher-provided case related to select a wood joint by considering the direction of load, product purpose and workmanship.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Choose a joint for a small indoor frame from three illustrated options and justify the choice using a stated load and manufacturing constraints. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Responsible application",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Wood Technology."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used in your example and identify one unresolved question. Explain how a reliable source, trained practitioner or further measurement could help resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-p1",
+      "prompt": "State two important principles involved in select a wood joint by considering the direction of load, product purpose and workmanship..",
+      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-p2",
+      "prompt": "What evidence would you collect before recommending an action in the example?",
+      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-p3",
+      "prompt": "Identify one safety or sustainability consideration and justify it.",
+      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-a1",
+      "prompt": "Explain the key principles of select a wood joint by considering the direction of load, product purpose and workmanship. and use the worked example to illustrate them.",
+      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-a2",
+      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
+      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject appears in the repository Senior School grade catalogue for Grade 11. This independent supplementary lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade appropriateness, assessment validity, accessibility and safety before administrator approval.",
+    "Practical activities involving tools, electricity, machinery or aircraft are simulation/diagram based unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T01:35:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "08c70ac616c909d70c4b4100a66b57f56bb1cb2cbccbf741c0cb9190a1c358e2"
+}

@@ -550,6 +550,90 @@
       "subject": "Building Construction",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-electrical-measurement-and-ohms-law-Measure voltage and current in a safe low-voltage circuit and use Ohm's law to relate voltage, current and resistance.",
+      "grade": "10",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.",
+      "grade": "11",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.",
+      "grade": "12",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-timber-grain-moisture-and-dimensional-change-Explain how grain direction and moisture affect timber selection and stability.",
+      "grade": "10",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.",
+      "grade": "11",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-production-planning-costing-and-quality-control-Prepare a simple production plan and quality checklist for a small wooden product.",
+      "grade": "12",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-levers-moments-and-mechanical-advantage-Use the principle of moments to explain how a lever can balance a load.",
+      "grade": "10",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.",
+      "grade": "11",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-diagnostic-evidence-and-preventive-maintenance-Use symptoms, operating records and inspection evidence to plan safe preventive maintenance.",
+      "grade": "12",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.",
+      "grade": "10",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.",
+      "grade": "11",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.",
+      "grade": "12",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ]
 }
