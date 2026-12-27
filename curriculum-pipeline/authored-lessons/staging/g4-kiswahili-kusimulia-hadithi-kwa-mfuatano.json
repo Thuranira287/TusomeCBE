@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano",
+  "grade": "4",
+  "learning_area": "Kiswahili",
+  "topic": "Kusimulia hadithi kwa kufuata mfuatano",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kuelewa na kutumia mwanzo, kati, mwisho na viunganishi vya wakati katika shughuli za darasani."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu.",
+    "Ninaweza kutumia dhana katika mfano mpya.",
+    "Ninaweza kutoa sababu za jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Mwanzo",
+      "meaning": "Hadithi huwa na matukio yanayofuatana. Msikilizaji huelewa vizuri matukio yanaposimuliwa kwa mpangilio wa mwanzo, kati na mwisho. Maneno kama kwanza, baadaye, kisha na mwishowe husaidia kuonyesha mfuatano."
+    },
+    {
+      "term": "mfuatano",
+      "meaning": "Mpangilio ambao matukio au hatua hufuata."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Kusimulia hadithi kwa kufuata mfuatano. Hadithi huwa na matukio yanayofuatana. Msikilizaji huelewa vizuri matukio yanaposimuliwa kwa mpangilio wa mwanzo, kati na mwisho. Maneno kama kwanza, baadaye, kisha na mwishowe husaidia kuonyesha mfuatano."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo",
+      "body": "Mwanzo, kati, mwisho na viunganishi vya wakati. Hadithi huwa na matukio yanayofuatana. Msikilizaji huelewa vizuri matukio yanaposimuliwa kwa mpangilio wa mwanzo, kati na mwisho. Maneno kama kwanza, baadaye, kisha na mwishowe husaidia kuonyesha mfuatano. Zingatia matumizi ya lugha na mifano inayofaa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Sikiliza hadithi fupi kutoka kwa mwalimu. Taja tukio la kwanza, linalofuata na la mwisho. Simulia tena kwa kutumia maneno ya kuonyesha wakati bila kubadilisha matukio muhimu."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Fanyeni shughuli kwa jozi. Mwanafunzi mmoja aeleze hatua au jibu, na mwenzake ahakikishe kuwa maelezo yanafuata dhana ya somo."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho. Andika jibu lako kwa mpangilio na utoe sababu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini binafsi",
+      "body": "Taja jambo moja ulilojifunza na ueleze jinsi utakavyolitumia katika hali nyingine."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-p1",
+      "prompt": "Kwa nini ni muhimu kusimulia matukio kwa mpangilio?",
+      "expected_answer": "Ili msikilizaji aelewe jinsi matukio yalivyotokea.",
+      "explanation": "Tumia mfano wa somo kuunga mkono jibu lako.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-p2",
+      "prompt": "Taja maneno mawili yanayoweza kuonyesha mfuatano wa matukio.",
+      "expected_answer": "Kwanza, baadaye, kisha au mwishowe.",
+      "explanation": "Eleza uhusiano kati ya dhana na jibu lako.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-p3",
+      "prompt": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho.",
+      "expected_answer": "Hadithi iwe na mfuatano unaoeleweka na matukio muhimu.",
+      "explanation": "Jibu kwa mpangilio na utoe sababu zinazofaa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-a1",
+      "prompt": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho.",
+      "expected_answer": "Hadithi iwe na mfuatano unaoeleweka na matukio muhimu.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-a2",
+      "prompt": "Eleza hatua moja muhimu ya somo na sababu yake.",
+      "expected_answer": "Jibu linalofaa litaonyesha uelewa wa mwanzo, kati, mwisho na viunganishi vya wakati.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Adapt examples to the learners' context and check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "50880dec036047c7f114a652000b86230873343ae91627658379ee6ba89d0146",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

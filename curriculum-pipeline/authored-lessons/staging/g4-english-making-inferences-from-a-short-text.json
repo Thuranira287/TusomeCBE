@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-english-making-inferences-from-a-short-text",
+  "grade": "4",
+  "learning_area": "English",
+  "topic": "Making simple inferences from a short text",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply clues, prior knowledge and supported conclusions in classroom activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the idea to a new example.",
+    "I can justify my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Clues",
+      "meaning": "A reader sometimes works out information that is suggested but not stated directly. An inference combines clues from the text with what the reader already knows. A good inference can be explained using evidence from the "
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an answer or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Making simple inferences from a short text. A reader sometimes works out information that is suggested but not stated directly. An inference combines clues from the text with what the reader already knows. A good inference can be explained using evidence from the text."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Clues, prior knowledge and supported conclusions. A reader sometimes works out information that is suggested but not stated directly. An inference combines clues from the text with what the reader already knows. A good inference can be explained using evidence from the text. Use accurate vocabulary and connect each explanation to an example or observation."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Read: 'Mina entered the classroom carrying a wet umbrella. She placed it near the door and wiped her shoes.' The text does not say it was raining, but the wet umbrella and shoes are clues that support this inference."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the steps or answer while the partner checks that the reasoning follows the lesson concept."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Read a short passage and write two inferences, each supported by a clue. Write your answer clearly and include the reasoning or evidence that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned and explain how you could use it in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-english-making-inferences-from-a-short-text-p1",
+      "prompt": "What can you infer about the weather in the example?",
+      "expected_answer": "It was probably raining because Mina had a wet umbrella and wet shoes.",
+      "explanation": "Use an example from the lesson to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-english-making-inferences-from-a-short-text-p2",
+      "prompt": "What should support an inference?",
+      "expected_answer": "Clues from the text together with relevant knowledge.",
+      "explanation": "Explain how the concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-english-making-inferences-from-a-short-text-p3",
+      "prompt": "Read a short passage and write two inferences, each supported by a clue.",
+      "expected_answer": "Each inference is reasonable and includes a relevant clue from the passage.",
+      "explanation": "Give an organised response with relevant reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-english-making-inferences-from-a-short-text-a1",
+      "prompt": "Read a short passage and write two inferences, each supported by a clue.",
+      "expected_answer": "Each inference is reasonable and includes a relevant clue from the passage.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g4-english-making-inferences-from-a-short-text-a2",
+      "prompt": "Explain one important step in the lesson and why it is useful.",
+      "expected_answer": "A suitable answer demonstrates understanding of clues, prior knowledge and supported conclusions.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Adapt examples to the learners' context and check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "aa1268fd8a41d72d72e0d864e5303f08796a58a4942de8e1d1283d8508e777ce",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

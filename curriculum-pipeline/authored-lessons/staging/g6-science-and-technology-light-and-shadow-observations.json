@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-science-and-technology-light-and-shadow-observations",
+  "grade": "6",
+  "learning_area": "Science and Technology",
+  "topic": "Investigating light and shadows safely",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply light sources, opaque objects and shadow changes in classroom activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the idea to a new example.",
+    "I can justify my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Light sources",
+      "meaning": "Light travels from a source. When an opaque object blocks light, a shadow forms on a surface behind it. A shadow's size and position can change when the object, light source or screen moves."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an answer or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Investigating light and shadows safely. Light travels from a source. When an opaque object blocks light, a shadow forms on a surface behind it. A shadow's size and position can change when the object, light source or screen moves."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Light sources, opaque objects and shadow changes. Light travels from a source. When an opaque object blocks light, a shadow forms on a surface behind it. A shadow's size and position can change when the object, light source or screen moves. Use accurate vocabulary and connect each explanation to an example or observation."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Use sunlight outdoors or a cool battery-operated torch under teacher supervision. Place a solid object between the light source and a sheet of paper. Observe the shadow, then move the object closer to the light and describe the change. Never look directly into the Sun or a bright light."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the steps or answer while the partner checks that the reasoning follows the lesson concept."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Describe a safe investigation showing how an object's position affects its shadow. Write your answer clearly and include the reasoning or evidence that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned and explain how you could use it in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-science-and-technology-light-and-shadow-observations-p1",
+      "prompt": "What causes a shadow to form?",
+      "expected_answer": "An opaque object blocks light from reaching a surface.",
+      "explanation": "Use an example from the lesson to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-science-and-technology-light-and-shadow-observations-p2",
+      "prompt": "Name one way to change the size or position of a shadow.",
+      "expected_answer": "Move the object, light source or screen.",
+      "explanation": "Explain how the concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-science-and-technology-light-and-shadow-observations-p3",
+      "prompt": "Describe a safe investigation showing how an object's position affects its shadow.",
+      "expected_answer": "A clear method, safe procedure and observations linked to the positions of the object and light.",
+      "explanation": "Give an organised response with relevant reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-science-and-technology-light-and-shadow-observations-a1",
+      "prompt": "Describe a safe investigation showing how an object's position affects its shadow.",
+      "expected_answer": "A clear method, safe procedure and observations linked to the positions of the object and light.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g6-science-and-technology-light-and-shadow-observations-a2",
+      "prompt": "Explain one important step in the lesson and why it is useful.",
+      "expected_answer": "A suitable answer demonstrates understanding of light sources, opaque objects and shadow changes.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Adapt examples to the learners' context and check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "eade5012301b1e0e6630161c1bd81b2dfa7832a0188ed1d1cae23e11f98141a1",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
