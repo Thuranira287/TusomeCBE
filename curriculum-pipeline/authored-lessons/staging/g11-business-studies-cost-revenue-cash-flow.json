@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-business-studies-cost-revenue-cash-flow",
+  "grade": "11",
+  "learning_area": "Business Studies",
+  "topic": "Using cost, revenue and cash-flow records",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Distinguish costs, revenue and cash flow in simple enterprise records."
+  ],
+  "success_criteria": [
+    "I can distinguish costs, revenue and cash flow in simple enterprise records.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "fixed cost",
+      "meaning": "A cost stable over a stated period"
+    },
+    {
+      "term": "variable cost",
+      "meaning": "A cost changing with output"
+    },
+    {
+      "term": "cash flow",
+      "meaning": "Movement of money into and out of a business"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce using cost, revenue and cash-flow records through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Revenue is sales income; costs include fixed and variable items. Profit is revenue minus costs, while cash flow tracks when money enters and leaves. A business can report profit but face a cash shortage if customers pay after bills fall due."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A stall sells 40 items at KSh 30, earning KSh 1,200. Ingredients cost KSh 600 and a fee is KSh 200, leaving KSh 400 before other costs. Delayed payments affect cash received."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Sort fictional transactions into revenue, fixed cost, variable cost and cash movement. Prepare a weekly cash table."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Prepare a one-week record for a fictional enterprise. Calculate revenue, costs and surplus, then identify a possible cash shortage."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain using cost, revenue and cash-flow records in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-business-studies-cost-revenue-cash-flow-p1",
+      "prompt": "How is revenue different from profit?",
+      "expected_answer": "Revenue is sales income; profit remains after costs are subtracted.",
+      "explanation": "Costs must be considered.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-business-studies-cost-revenue-cash-flow-p2",
+      "prompt": "Give an example of a fixed cost.",
+      "expected_answer": "A fixed stall fee for the stated period if it does not vary with sales.",
+      "explanation": "Fixed costs are stable over a defined period.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-business-studies-cost-revenue-cash-flow-p3",
+      "prompt": "Can a profitable business face a cash shortage?",
+      "expected_answer": "Yes, if payments fall due before customers pay.",
+      "explanation": "Cash timing differs from accounting profit.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-business-studies-cost-revenue-cash-flow-a1",
+      "prompt": "How is revenue different from profit?",
+      "expected_answer": "Revenue is sales income; profit remains after costs are subtracted.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-business-studies-cost-revenue-cash-flow-a2",
+      "prompt": "Can a profitable business face a cash shortage?",
+      "expected_answer": "Yes, if payments fall due before customers pay.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "e461b3bcaf98ceb0cf6f0dfeabfeb8a8e1f6891e7bc7986f4961498ec85b4b44"
+}

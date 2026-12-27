@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-biology-ecosystem-sampling-population-data",
+  "grade": "11",
+  "learning_area": "Biology",
+  "topic": "Sampling organisms and interpreting population data",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Plan a fair habitat sample and interpret what it shows about organism distribution."
+  ],
+  "success_criteria": [
+    "I can plan a fair habitat sample and interpret what it shows about organism distribution.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "habitat",
+      "meaning": "Place and conditions where an organism lives"
+    },
+    {
+      "term": "quadrat",
+      "meaning": "A frame for sampling a defined area"
+    },
+    {
+      "term": "sampling bias",
+      "meaning": "Unrepresentative selection of observations"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce sampling organisms and interpreting population data through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Ecologists sample when counting every organism is impractical. A quadrat estimates abundance of stationary organisms. Select positions fairly, use the same frame and counting rules, and minimise disturbance. Results describe the sampled area, not every season or habitat."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A class places equal quadrats at random points in a grass area and records daisies. The mean count is an estimate with limits linked to season and location."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Use a habitat grid, select sample squares randomly and compare counts between groups."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a sampling plan for a safe habitat, including quadrat size, selection method, data table and limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain sampling organisms and interpreting population data in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-biology-ecosystem-sampling-population-data-p1",
+      "prompt": "Why use several quadrats?",
+      "expected_answer": "They reduce reliance on one location and improve the estimate.",
+      "explanation": "Repeated sampling reveals variation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-biology-ecosystem-sampling-population-data-p2",
+      "prompt": "What is sampling bias?",
+      "expected_answer": "A systematic selection making a sample unrepresentative.",
+      "explanation": "Convenient locations can distort estimates.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-biology-ecosystem-sampling-population-data-p3",
+      "prompt": "Give one limitation of a quadrat survey.",
+      "expected_answer": "It samples a limited area and may not represent other places or seasons.",
+      "explanation": "Conclusions must match the sample.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-biology-ecosystem-sampling-population-data-a1",
+      "prompt": "Why use several quadrats?",
+      "expected_answer": "They reduce reliance on one location and improve the estimate.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-biology-ecosystem-sampling-population-data-a2",
+      "prompt": "Give one limitation of a quadrat survey.",
+      "expected_answer": "It samples a limited area and may not represent other places or seasons.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "db926e4ea9f4ca63228c6069c66109be0c4d726c97a1408bb8df6faad30172a9"
+}

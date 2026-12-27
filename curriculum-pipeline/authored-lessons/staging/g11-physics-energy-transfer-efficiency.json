@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-physics-energy-transfer-efficiency",
+  "grade": "11",
+  "learning_area": "Physics",
+  "topic": "Energy transfer, efficiency and household power",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Compare useful energy output with input and explain why real devices do not transfer all energy usefully."
+  ],
+  "success_criteria": [
+    "I can compare useful energy output with input and explain why real devices do not transfer all energy usefully.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "energy transfer",
+      "meaning": "Movement of energy between systems"
+    },
+    {
+      "term": "efficiency",
+      "meaning": "Proportion of input transferred usefully"
+    },
+    {
+      "term": "power",
+      "meaning": "Rate of energy transfer"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce energy transfer, efficiency and household power through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Efficiency is useful output energy divided by total input energy, multiplied by 100%. Some energy transfers to surroundings as heating or sound. Power describes the rate of transfer; high power does not necessarily mean high efficiency."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A lamp receives 100 J and transfers 20 J as useful light. Efficiency is 20/100 × 100% = 20%; much of the remainder warms the surroundings."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Compare two fictional devices with equal input but different useful output. Calculate efficiencies and discuss their limits."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Draw an energy-transfer diagram for a household device and calculate efficiency from fictional measurements."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain energy transfer, efficiency and household power in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-physics-energy-transfer-efficiency-p1",
+      "prompt": "How is efficiency calculated?",
+      "expected_answer": "Useful output energy divided by total input energy, times 100%.",
+      "explanation": "Use the same energy units.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-physics-energy-transfer-efficiency-p2",
+      "prompt": "Why is efficiency below 100% in real devices?",
+      "expected_answer": "Some input energy transfers to unwanted forms or surroundings.",
+      "explanation": "Energy is conserved but not all transfer is useful.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-physics-energy-transfer-efficiency-p3",
+      "prompt": "Does higher power always mean higher efficiency?",
+      "expected_answer": "No; power is transfer rate while efficiency compares useful output with input.",
+      "explanation": "They describe different properties.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-physics-energy-transfer-efficiency-a1",
+      "prompt": "How is efficiency calculated?",
+      "expected_answer": "Useful output energy divided by total input energy, times 100%.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-physics-energy-transfer-efficiency-a2",
+      "prompt": "Does higher power always mean higher efficiency?",
+      "expected_answer": "No; power is transfer rate while efficiency compares useful output with input.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "71879ad5191f4bb498fbe99a16b16edb97129b4832aa1e6ba8657f8ad3540fc3"
+}

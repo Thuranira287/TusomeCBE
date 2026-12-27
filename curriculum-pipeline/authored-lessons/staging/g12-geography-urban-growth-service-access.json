@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-geography-urban-growth-service-access",
+  "grade": "12",
+  "learning_area": "Geography",
+  "topic": "Investigating urban growth and access to services",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use maps and indicators to examine how settlement growth affects access to public services."
+  ],
+  "success_criteria": [
+    "I can use maps and indicators to examine how settlement growth affects access to public services.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "urbanisation",
+      "meaning": "Increasing share of people living in urban areas"
+    },
+    {
+      "term": "service accessibility",
+      "meaning": "How easily people reach or use a service"
+    },
+    {
+      "term": "indicator",
+      "meaning": "A measurable feature used to monitor a condition"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce investigating urban growth and access to services through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Urban growth changes demand for housing, transport, water, sanitation, health and education. Access depends on distance, cost, capacity, opening times and group needs. One measure rarely captures the full experience. Data should be dated and interpreted carefully."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional town map shows new homes far from a clinic and transport route. Travel time, cost and clinic capacity must also be investigated."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Compare two fictional neighbourhood profiles using clinic distance, transport frequency and population. Identify what indicators omit."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Propose an improvement to access to one public service using two indicators and one data limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain investigating urban growth and access to services in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-geography-urban-growth-service-access-p1",
+      "prompt": "Why is distance alone incomplete?",
+      "expected_answer": "Cost, travel time, transport, capacity and individual needs also matter.",
+      "explanation": "Accessibility has several dimensions.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-geography-urban-growth-service-access-p2",
+      "prompt": "What is an indicator?",
+      "expected_answer": "A measurable feature used to describe or monitor a condition.",
+      "explanation": "Clear definitions support comparison.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-geography-urban-growth-service-access-p3",
+      "prompt": "Why date service data?",
+      "expected_answer": "Locations, population and capacity change over time.",
+      "explanation": "Old information may not describe current access.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-geography-urban-growth-service-access-a1",
+      "prompt": "Why is distance alone incomplete?",
+      "expected_answer": "Cost, travel time, transport, capacity and individual needs also matter.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-geography-urban-growth-service-access-a2",
+      "prompt": "Why date service data?",
+      "expected_answer": "Locations, population and capacity change over time.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "954ad6aa81d7602b315f6b39f6e227734dc960dd414726e4cf638236c9eacb99"
+}

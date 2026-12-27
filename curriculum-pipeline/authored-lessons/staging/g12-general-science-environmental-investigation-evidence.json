@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-general-science-environmental-investigation-evidence",
+  "grade": "12",
+  "learning_area": "General Science",
+  "topic": "Evaluating evidence in environmental investigations",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Evaluate environmental evidence using measurement, sampling, uncertainty and alternative explanations."
+  ],
+  "success_criteria": [
+    "I can evaluate environmental evidence using measurement, sampling, uncertainty and alternative explanations.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "variable",
+      "meaning": "A factor that can change or be measured"
+    },
+    {
+      "term": "reliability",
+      "meaning": "Consistency when a method is repeated"
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "Doubt associated with a measurement"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce evaluating evidence in environmental investigations through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Investigations combine measurements, observations and records. Define variables, use suitable instruments, repeat measurements and record conditions. Sampling, weather, instruments and judgement affect results. A responsible conclusion states what evidence supports, identifies uncertainty and considers alternatives."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A group measures stream temperature at one point on three mornings. The readings describe that point and time, not the whole stream."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Review a fictional data table. Identify a pattern, unusual value, uncertainty source and additional measurement."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a recommendation for a fictional environmental issue, including evidence, limitation, alternative explanation and further test."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain evaluating evidence in environmental investigations in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-general-science-environmental-investigation-evidence-p1",
+      "prompt": "Why repeat measurements?",
+      "expected_answer": "To check consistency and reduce the influence of an unusual reading.",
+      "explanation": "Repeated results help assess reliability.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-general-science-environmental-investigation-evidence-p2",
+      "prompt": "What is uncertainty?",
+      "expected_answer": "Doubt associated with a measurement or estimate.",
+      "explanation": "Do not claim more precision than the method allows.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-general-science-environmental-investigation-evidence-p3",
+      "prompt": "Why consider alternatives?",
+      "expected_answer": "A pattern may have more than one possible cause.",
+      "explanation": "Alternatives prevent overclaiming.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-general-science-environmental-investigation-evidence-a1",
+      "prompt": "Why repeat measurements?",
+      "expected_answer": "To check consistency and reduce the influence of an unusual reading.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-general-science-environmental-investigation-evidence-a2",
+      "prompt": "Why consider alternatives?",
+      "expected_answer": "A pattern may have more than one possible cause.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "771bf2fb716cff6a812c9a4d8464c2e04d1658c69807f52acffa123710e38a1c"
+}

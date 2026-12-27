@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-home-science-food-hygiene-preservation-meal-planning",
+  "grade": "12",
+  "learning_area": "Home Science",
+  "topic": "Food hygiene, preservation and safe meal planning",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Apply food-hygiene principles and compare preservation choices when planning a balanced meal."
+  ],
+  "success_criteria": [
+    "I can apply food-hygiene principles and compare preservation choices when planning a balanced meal.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "cross-contamination",
+      "meaning": "Transfer of harmful microorganisms between foods or surfaces"
+    },
+    {
+      "term": "perishable food",
+      "meaning": "Food that spoils quickly without suitable storage"
+    },
+    {
+      "term": "preservation",
+      "meaning": "Methods that slow food spoilage"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce food hygiene, preservation and safe meal planning through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Safe handling combines clean hands and surfaces, separation of raw and ready-to-eat foods, thorough cooking and suitable storage. Perishable foods need safe temperatures. Drying, refrigeration and freezing work differently; the method depends on food, equipment and reliable guidance. Meal planning considers variety, affordability and dietary needs."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A household prepares beans, vegetables and fruit. Raw vegetables are washed with safe water, utensils are cleaned before reuse and cooked food is protected from contamination."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Arrange food-handling steps in a safe sequence. Identify where cross-contamination could occur."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Plan a balanced one-day menu and include safe handling and storage for one perishable ingredient."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain food hygiene, preservation and safe meal planning in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-p1",
+      "prompt": "What is cross-contamination?",
+      "expected_answer": "Transfer of harmful microorganisms from one food, surface or utensil to another.",
+      "explanation": "Separate raw and ready-to-eat foods.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-p2",
+      "prompt": "Why store perishable foods properly?",
+      "expected_answer": "Unsuitable temperatures allow microorganisms to multiply and food to spoil.",
+      "explanation": "Follow current food-safety guidance.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-p3",
+      "prompt": "What does meal planning consider?",
+      "expected_answer": "Variety, nutrition, affordability, dietary needs and safe preparation.",
+      "explanation": "A practical plan balances several needs.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-a1",
+      "prompt": "What is cross-contamination?",
+      "expected_answer": "Transfer of harmful microorganisms from one food, surface or utensil to another.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-a2",
+      "prompt": "What does meal planning consider?",
+      "expected_answer": "Variety, nutrition, affordability, dietary needs and safe preparation.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "99b7789a5d8db245fc3f2ebdf0f2e10101149956c42004d7a371777c98a0fa52"
+}

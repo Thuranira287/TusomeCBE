@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-music-and-dance-ensemble-arrangement-musical-texture",
+  "grade": "11",
+  "learning_area": "Music and Dance",
+  "topic": "Arranging an ensemble through musical texture",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Arrange an original ensemble piece using repeated patterns, contrasting parts and cues."
+  ],
+  "success_criteria": [
+    "I can arrange an original ensemble piece using repeated patterns, contrasting parts and cues.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "texture",
+      "meaning": "How musical layers combine"
+    },
+    {
+      "term": "ostinato",
+      "meaning": "A short repeated musical pattern"
+    },
+    {
+      "term": "cue",
+      "meaning": "A signal to begin, change or stop"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce arranging an ensemble through musical texture through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "An ensemble arrangement organises parts into a shared result. A repeated pattern provides a foundation while another part adds contrast. Clear cues coordinate entries and endings. Balance makes parts audible without unsafe volume. Use original or appropriately licensed material and credit collaborators."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A group creates an eight-count pattern: one learner keeps a quiet pulse, another adds contrast and a third signals the ending."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Create two contrasting patterns using voice or body percussion. Assign parts and practise a cue."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Arrange an original ensemble piece with two layers, one repeated pattern and a planned ending. Submit a part map and reflection."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain arranging an ensemble through musical texture in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-music-and-dance-ensemble-arrangement-musical-texture-p1",
+      "prompt": "What is an ostinato?",
+      "expected_answer": "A short musical pattern repeated as a foundation.",
+      "explanation": "It can hold an ensemble together.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-music-and-dance-ensemble-arrangement-musical-texture-p2",
+      "prompt": "Why use cues?",
+      "expected_answer": "They coordinate entries, transitions and endings.",
+      "explanation": "Shared signals reduce uncertainty.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-music-and-dance-ensemble-arrangement-musical-texture-p3",
+      "prompt": "How improve ensemble balance?",
+      "expected_answer": "Adjust volume and articulation so each important part is audible.",
+      "explanation": "Balance supports clarity.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-music-and-dance-ensemble-arrangement-musical-texture-a1",
+      "prompt": "What is an ostinato?",
+      "expected_answer": "A short musical pattern repeated as a foundation.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-music-and-dance-ensemble-arrangement-musical-texture-a2",
+      "prompt": "How improve ensemble balance?",
+      "expected_answer": "Adjust volume and articulation so each important part is audible.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "ada8b825d91627823ad979ddf876a9e7cec14a4e1cde68e708dd03d383f58b3e"
+}

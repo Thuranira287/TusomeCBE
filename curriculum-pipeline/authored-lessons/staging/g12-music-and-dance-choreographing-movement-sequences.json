@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-music-and-dance-choreographing-movement-sequences",
+  "grade": "12",
+  "learning_area": "Music and Dance",
+  "topic": "Choreographing and evaluating an original movement sequence",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Compose movement using space, timing and energy and evaluate expression, inclusion and safety."
+  ],
+  "success_criteria": [
+    "I can compose movement using space, timing and energy and evaluate expression, inclusion and safety.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "choreography",
+      "meaning": "Planned arrangement of movement"
+    },
+    {
+      "term": "formation",
+      "meaning": "Spatial arrangement of performers"
+    },
+    {
+      "term": "transition",
+      "meaning": "Movement connecting performance sections"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce choreographing and evaluating an original movement sequence through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Movement communicates through body action, space, timing and energy. Choreographers organise sections and transitions. Formation changes create visual patterns; tempo and dynamics influence expression. Rehearsal includes warm-up, safe spacing, accessible alternatives and respectful feedback. Use original or licensed material."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A group creates a slow opening in a line, a repeated travelling pattern in pairs and a still final formation. A cue coordinates the transition."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Explore three movement qualities at a comfortable pace. Arrange a beginning, middle and ending and review transitions."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Create a 30–45 second original sequence with two formation changes and a repeated motif. Provide a movement map and one safety adaptation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain choreographing and evaluating an original movement sequence in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-music-and-dance-choreographing-movement-sequences-p1",
+      "prompt": "What is a transition in choreography?",
+      "expected_answer": "Movement connecting sections of a performance.",
+      "explanation": "Transitions help a sequence flow.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-music-and-dance-choreographing-movement-sequences-p2",
+      "prompt": "How can formation affect performance?",
+      "expected_answer": "It changes spatial relationships and the visual pattern for an audience.",
+      "explanation": "Formation supports meaning and coordination.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-music-and-dance-choreographing-movement-sequences-p3",
+      "prompt": "Why include accessibility adaptations?",
+      "expected_answer": "They allow performers with different movement needs to participate meaningfully and safely.",
+      "explanation": "Adaptations respect individual needs.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-music-and-dance-choreographing-movement-sequences-a1",
+      "prompt": "What is a transition in choreography?",
+      "expected_answer": "Movement connecting sections of a performance.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-music-and-dance-choreographing-movement-sequences-a2",
+      "prompt": "Why include accessibility adaptations?",
+      "expected_answer": "They allow performers with different movement needs to participate meaningfully and safely.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "6f0222288455351de0d465add8c3b98d2938f159ac0f9917b9cc2d675b363784"
+}

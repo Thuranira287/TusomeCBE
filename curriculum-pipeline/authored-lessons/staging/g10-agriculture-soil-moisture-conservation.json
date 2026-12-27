@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-agriculture-soil-moisture-conservation",
+  "grade": "10",
+  "learning_area": "Agriculture",
+  "topic": "Soil moisture conservation and crop water needs",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Compare moisture-conservation methods and match watering decisions to crop and soil conditions."
+  ],
+  "success_criteria": [
+    "I can compare moisture-conservation methods and match watering decisions to crop and soil conditions.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "mulching",
+      "meaning": "Covering soil to reduce evaporation"
+    },
+    {
+      "term": "infiltration",
+      "meaning": "Movement of water into soil"
+    },
+    {
+      "term": "waterlogging",
+      "meaning": "Excess water limiting air around roots"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce soil moisture conservation and crop water needs through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Crop water needs vary with crop, growth stage, weather and soil. Mulch reduces evaporation and raindrop impact. Suitable contour structures slow runoff; organic matter can improve soil structure. Watering should target the root zone, while excess water can cause waterlogging."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A sloping garden loses water as runoff. A grower checks drainage, applies mulch without covering stems and checks soil moisture before watering again."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Compare bare and mulched soil after equal watering. Record runoff and discuss why the water amounts must be equal."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Prepare a one-week moisture plan for a vegetable plot, including soil checks, mulch, watering and waterlogging prevention."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain soil moisture conservation and crop water needs in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-agriculture-soil-moisture-conservation-p1",
+      "prompt": "How does mulch conserve soil moisture?",
+      "expected_answer": "It reduces evaporation and can slow runoff.",
+      "explanation": "A soil cover reduces exposure to sun and wind.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-agriculture-soil-moisture-conservation-p2",
+      "prompt": "Why check soil moisture before watering?",
+      "expected_answer": "To avoid unnecessary watering and waterlogging.",
+      "explanation": "Decisions should respond to actual soil conditions.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-agriculture-soil-moisture-conservation-p3",
+      "prompt": "Why not pile mulch against stems?",
+      "expected_answer": "It can keep stems too wet and encourage decay or pests.",
+      "explanation": "Leave space around stems.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-agriculture-soil-moisture-conservation-a1",
+      "prompt": "How does mulch conserve soil moisture?",
+      "expected_answer": "It reduces evaporation and can slow runoff.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-agriculture-soil-moisture-conservation-a2",
+      "prompt": "Why not pile mulch against stems?",
+      "expected_answer": "It can keep stems too wet and encourage decay or pests.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "56ff477bc919e6ec69311869e29671875a06b0c5a84aeebc7204119a31c87056"
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-theatre-and-film-directing-scenes-blocking",
+  "grade": "11",
+  "learning_area": "Theatre and Film",
+  "topic": "Directing a short scene using blocking and cues",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Plan movement, focus and transitions with a blocking map and performance cues."
+  ],
+  "success_criteria": [
+    "I can plan movement, focus and transitions with a blocking map and performance cues.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "blocking",
+      "meaning": "Planned movement and positioning"
+    },
+    {
+      "term": "stage picture",
+      "meaning": "Visual arrangement of performers and objects"
+    },
+    {
+      "term": "cue",
+      "meaning": "Signal for action, sound or transition"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce directing a short scene using blocking and cues through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Blocking plans where performers stand and move; stage pictures guide attention; cues coordinate sound, lighting and transitions. Choices should support meaning and remain safe. Rehearsal checks sightlines and movement."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "In an original two-person scene, one performer begins near a doorway and another at a table. A rehearsed move to centre stage shifts attention to a key exchange."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Mark entrances, exits and positions on a floor plan. Rehearse slowly and revise blocked sightlines."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Create a blocking map for a one-minute original scene. Add three cues and explain each movement's dramatic purpose."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain directing a short scene using blocking and cues in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-theatre-and-film-directing-scenes-blocking-p1",
+      "prompt": "What does blocking describe?",
+      "expected_answer": "Planned positions and movements of performers.",
+      "explanation": "It organises space and focus.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-theatre-and-film-directing-scenes-blocking-p2",
+      "prompt": "Why check sightlines?",
+      "expected_answer": "So the audience can see important action.",
+      "explanation": "A clear stage picture supports communication.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-theatre-and-film-directing-scenes-blocking-p3",
+      "prompt": "What check precedes movement rehearsal?",
+      "expected_answer": "Space, floor, props, routes and performer safety.",
+      "explanation": "Safety is part of production planning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-theatre-and-film-directing-scenes-blocking-a1",
+      "prompt": "What does blocking describe?",
+      "expected_answer": "Planned positions and movements of performers.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-theatre-and-film-directing-scenes-blocking-a2",
+      "prompt": "What check precedes movement rehearsal?",
+      "expected_answer": "Space, floor, props, routes and performer safety.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "eb3f2756fdde7947bb328555882005fd92a3fe92248714c7690708db9af49210"
+}

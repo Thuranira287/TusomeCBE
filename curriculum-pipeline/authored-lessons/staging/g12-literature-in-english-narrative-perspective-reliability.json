@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-literature-in-english-narrative-perspective-reliability",
+  "grade": "12",
+  "learning_area": "Literature in English",
+  "topic": "Comparing narrative perspective and narrator reliability",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Compare how viewpoint shapes understanding and evaluate whether a narrator's account is reliable."
+  ],
+  "success_criteria": [
+    "I can compare how viewpoint shapes understanding and evaluate whether a narrator's account is reliable.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "narrative perspective",
+      "meaning": "Position from which a story is told"
+    },
+    {
+      "term": "first-person narrator",
+      "meaning": "A narrator using I or we"
+    },
+    {
+      "term": "reliability",
+      "meaning": "Degree to which an account can be trusted"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce comparing narrative perspective and narrator reliability through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "A first-person narrator may describe personal experience but cannot automatically know others' thoughts. A third-person narrator may provide a wider view or remain close to one character. Reliability is judged through consistency, evidence, omissions and contradictions, not by assuming truth or deception."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "An original narrator says everyone agreed, but later dialogue shows two characters objected. The contradiction invites the reader to question the narrator's account."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Compare two teacher-created accounts of one event. Record what each narrator knows, omits and interprets."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a comparative paragraph explaining how viewpoint shapes two accounts, citing clues and one possible reason for an unreliable statement."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain comparing narrative perspective and narrator reliability in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-literature-in-english-narrative-perspective-reliability-p1",
+      "prompt": "What is narrative perspective?",
+      "expected_answer": "The viewpoint from which a story is told.",
+      "explanation": "It shapes which details the reader receives.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-literature-in-english-narrative-perspective-reliability-p2",
+      "prompt": "Does a first-person narrator know everyone's thoughts?",
+      "expected_answer": "No; they report their experience and what they observe or learn.",
+      "explanation": "Distinguish observation from assumption.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-literature-in-english-narrative-perspective-reliability-p3",
+      "prompt": "What can make a narrator unreliable?",
+      "expected_answer": "Contradictions, omissions, limited knowledge or claims conflicting with evidence.",
+      "explanation": "Reliability is evaluated across the narrative.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-literature-in-english-narrative-perspective-reliability-a1",
+      "prompt": "What is narrative perspective?",
+      "expected_answer": "The viewpoint from which a story is told.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-literature-in-english-narrative-perspective-reliability-a2",
+      "prompt": "What can make a narrator unreliable?",
+      "expected_answer": "Contradictions, omissions, limited knowledge or claims conflicting with evidence.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "add7e2439fc6c837d0c2a38d7920475b284ba3768d60acee59eec9a93c25c3be"
+}
