@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-mathematics-finding-fractions-of-quantities",
+  "grade": "5",
+  "learning_area": "Mathematics",
+  "topic": "Finding fractions of quantities",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply equal sharing, unit fractions and multiplication in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Equal sharing",
+      "meaning": "A fraction of a quantity describes an equal part of a whole group. To find one part, divide the quantity by the denominator. To find several parts, multiply the unit fraction result by the numerator. The parts must be equal."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Finding fractions of quantities. A fraction of a quantity describes an equal part of a whole group. To find one part, divide the quantity by the denominator. To find several parts, multiply the unit fraction result by the numerator. The parts must be equal."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Equal sharing, unit fractions and multiplication. A fraction of a quantity describes an equal part of a whole group. To find one part, divide the quantity by the denominator. To find several parts, multiply the unit fraction result by the numerator. The parts must be equal. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Find three quarters of 20 mangoes. One quarter is 20 divided by 4 = 5 mangoes. Three quarters are 3 multiplied by 5 = 15 mangoes. Check that 15 is less than the whole group of 20."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Create and solve a word problem that asks for a non-unit fraction of a quantity. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-mathematics-finding-fractions-of-quantities-p1",
+      "prompt": "Find one half of 18.",
+      "expected_answer": "9.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-mathematics-finding-fractions-of-quantities-p2",
+      "prompt": "Find two thirds of twelve objects.",
+      "expected_answer": "8 objects.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-mathematics-finding-fractions-of-quantities-p3",
+      "prompt": "A class has 24 learners. Three quarters are present. How many are present?",
+      "expected_answer": "18 learners: one quarter is 6 and three quarters are 18.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-mathematics-finding-fractions-of-quantities-a1",
+      "prompt": "Create and solve a word problem that asks for a non-unit fraction of a quantity.",
+      "expected_answer": "The denominator is used to find an equal part, the numerator determines how many parts, and the unit is included.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-mathematics-finding-fractions-of-quantities-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of equal sharing, unit fractions and multiplication and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "fe9dde9e74c9e7c665d818bf4770bb4a8c277fa57f71bd9d7b788c6bf6a11c15",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
