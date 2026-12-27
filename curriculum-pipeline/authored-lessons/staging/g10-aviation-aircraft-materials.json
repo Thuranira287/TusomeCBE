@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-aviation-aircraft-materials",
+  "grade": "10",
+  "learning_area": "Aviation",
+  "topic": "Aircraft structure and material selection",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Compare common aircraft structural materials using strength, mass, durability and maintenance considerations."
+  ],
+  "success_criteria": [
+    "Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.",
+    "Apply the principles to a new example and justify a decision using evidence.",
+    "Identify limitations and relevant safety or sustainability controls."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "airframe",
+      "meaning": "A key concept used when studying aviation."
+    },
+    {
+      "term": "alloy",
+      "meaning": "A term describing a process or property relevant to the topic."
+    },
+    {
+      "term": "composite",
+      "meaning": "A word that helps communicate observations and evidence precisely."
+    },
+    {
+      "term": "fatigue",
+      "meaning": "A concept supporting safe and responsible application."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "Consider this situation: Use a supplied material comparison table to recommend a material for a non-critical mock-up component and explain why the result cannot certify an aircraft part. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Aircraft structures must withstand loads while keeping mass controlled. Aluminium alloys, composites and other materials have different strength-to-mass ratios, fatigue behaviour, corrosion resistance, repair requirements and costs. No material is best for every component. Learners should compare supplied data and avoid treating classroom estimates as certified engineering specifications."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional design brief compares two materials using density and strength values from a supplied table. The learner calculates a simple strength-to-mass indicator, then notes that fatigue, joining, inspection and certification also matter."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Work through a fictional or teacher-provided case related to aircraft structure and material selection. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Use a supplied material comparison table to recommend a material for a non-critical mock-up component and explain why the result cannot certify an aircraft part. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Responsible application",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Aviation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used in your example and identify one unresolved question. Explain how a reliable source, trained practitioner or further measurement could help resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-aviation-aircraft-materials-p1",
+      "prompt": "State two important principles involved in aircraft structure and material selection.",
+      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-aviation-aircraft-materials-p2",
+      "prompt": "What evidence would you collect before recommending an action in the example?",
+      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-aviation-aircraft-materials-p3",
+      "prompt": "Identify one safety or sustainability consideration and justify it.",
+      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-aviation-aircraft-materials-a1",
+      "prompt": "Explain the key principles of aircraft structure and material selection and use the worked example to illustrate them.",
+      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-aviation-aircraft-materials-a2",
+      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
+      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject appears in the repository Senior School grade catalogue for Grade 10. This independent supplementary lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade appropriateness, assessment validity, accessibility and safety before administrator approval.",
+    "Practical activities involving tools, electricity, machinery or aircraft are simulation/diagram based unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T01:35:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "9aa4ac5d130bdb07ee769e196493a4c7704aa5fafa0ee44a9b3f39e35203acfb"
+}

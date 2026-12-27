@@ -550,6 +550,90 @@
       "subject": "Building Construction",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-electricity-ohms-law",
+      "grade": "10",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-electricity-protection-isolation",
+      "grade": "11",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-electricity-energy-audit",
+      "grade": "12",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-wood-timber-moisture",
+      "grade": "10",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-wood-joint-load-paths",
+      "grade": "11",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-wood-production-quality",
+      "grade": "12",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-power-mechanics-levers-moments",
+      "grade": "10",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-power-mechanics-hydraulics",
+      "grade": "11",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-power-mechanics-maintenance",
+      "grade": "12",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-aviation-aircraft-materials",
+      "grade": "10",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-aviation-navigation",
+      "grade": "11",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-aviation-human-factors",
+      "grade": "12",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ]
 }
