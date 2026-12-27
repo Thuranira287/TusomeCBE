@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-kiswahili-kuandika-barua-ya-kirafiki",
+  "grade": "5",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika barua ya kirafiki",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kuelewa na kutumia anwani, tarehe, salamu, ujumbe na hitimisho katika mifano na shughuli za kila siku."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu mwenyewe.",
+    "Ninaweza kutumia dhana katika mfano mpya.",
+    "Ninaweza kutoa sababu au ushahidi unaounga mkono jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Anwani",
+      "meaning": "Barua ya kirafiki huandikwa ili kuwasiliana na mtu tunayemfahamu. Barua huwa na sehemu kama anwani ya mwandishi, tarehe, salamu, ujumbe na hitimisho. Ujumbe hupangwa katika aya na kutumia lugha ya heshima inayofaa mpokeaji."
+    },
+    {
+      "term": "mfano",
+      "meaning": "Hali au tukio linalosaidia kueleza au kuthibitisha wazo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Kuandika barua ya kirafiki. Barua ya kirafiki huandikwa ili kuwasiliana na mtu tunayemfahamu. Barua huwa na sehemu kama anwani ya mwandishi, tarehe, salamu, ujumbe na hitimisho. Ujumbe hupangwa katika aya na kutumia lugha ya heshima inayofaa mpokeaji."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo ya dhana",
+      "body": "Anwani, tarehe, salamu, ujumbe na hitimisho. Barua ya kirafiki huandikwa ili kuwasiliana na mtu tunayemfahamu. Barua huwa na sehemu kama anwani ya mwandishi, tarehe, salamu, ujumbe na hitimisho. Ujumbe hupangwa katika aya na kutumia lugha ya heshima inayofaa mpokeaji. Tumia msamiati sahihi na uhakikishe kuwa kila wazo linaeleweka."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano ulioelezwa",
+      "body": "Fikiria unamwandikia rafiki kuhusu shughuli ya shule. Anza kwa anwani na tarehe, tumia salamu, eleza habari katika aya fupi, kisha malizia kwa maneno ya kirafiki na jina lako. Usitoe taarifa binafsi zisizohitajika."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Fanyeni kazi kwa jozi. Mwanafunzi mmoja aeleze jibu au hatua, na mwenzake atoe mrejesho kuhusu usahihi na mpangilio. Mwalimu asaidie pale inapohitajika."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Andika barua ya kirafiki ya aya mbili kuhusu jambo ulilojifunza shuleni. Onyesha hatua zako na utoe sababu zinazofaa."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari",
+      "body": "Taja jambo moja ulilojifunza, changamoto moja uliyokutana nayo na jinsi utakavyotumia maarifa haya katika hali nyingine."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-p1",
+      "prompt": "Taja sehemu mbili za mwanzo za barua ya kirafiki.",
+      "expected_answer": "Anwani ya mwandishi na tarehe.",
+      "explanation": "Rejelea maelezo na mfano wa somo ili kuunga mkono jibu lako.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-p2",
+      "prompt": "Kwa nini ujumbe ugawanywe katika aya?",
+      "expected_answer": "Ili mawazo yapangwe na yaeleweke kwa urahisi.",
+      "explanation": "Eleza jinsi dhana kuu inavyohusiana na jibu lako.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-p3",
+      "prompt": "Andika barua fupi kwa rafiki ukimweleza kuhusu shughuli moja ya shule.",
+      "expected_answer": "Barua ina sehemu kuu, ujumbe wenye mtiririko na lugha ya heshima.",
+      "explanation": "Panga jibu lako vizuri na utoe sababu au mfano unaofaa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-a1",
+      "prompt": "Andika barua ya kirafiki ya aya mbili kuhusu jambo ulilojifunza shuleni.",
+      "expected_answer": "Barua ina anwani, tarehe, salamu, ujumbe uliopangwa, hitimisho na jina la mwandishi.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-a2",
+      "prompt": "Eleza dhana moja muhimu ya somo na utoe mfano unaoonyesha matumizi yake.",
+      "expected_answer": "Jibu linaonyesha uelewa wa anwani, tarehe, salamu, ujumbe na hitimisho na linatoa mfano unaofaa.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "66c86ac97d4e5261110f3ace1a8d1fb4c96234569ca2b4547d8ad6507502d438",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
