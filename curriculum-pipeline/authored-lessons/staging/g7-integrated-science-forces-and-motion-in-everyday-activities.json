@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-integrated-science-forces-and-motion-in-everyday-activities",
+  "grade": "7",
+  "learning_area": "Integrated Science",
+  "topic": "Forces and motion in everyday activities",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Identify common contact and non-contact forces in familiar situations.",
+    "Describe how an unbalanced force can change an object's motion.",
+    "Use observations to compare how surface type affects movement."
+  ],
+  "success_criteria": [
+    "I can identify a push or pull acting on an object.",
+    "I can distinguish contact forces from non-contact forces.",
+    "I can describe a fair test of how a surface affects the movement of an object."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Force",
+      "meaning": "A push or pull that can change an object's motion or shape."
+    },
+    {
+      "term": "Friction",
+      "meaning": "A force that opposes sliding or rolling between surfaces in contact."
+    },
+    {
+      "term": "Gravity",
+      "meaning": "The attractive force between masses, including the pull of Earth on objects."
+    },
+    {
+      "term": "Balanced forces",
+      "meaning": "Forces whose combined effect is zero, so they do not change an object's motion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "What makes objects move?",
+      "body": "A ball can start moving when it is kicked, slow down on grass, or change direction after hitting a wall. Ask learners to identify the push or pull involved. A force can start, stop, speed up, slow down, change direction or change the shape of an object."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Contact and non-contact forces",
+      "body": "A contact force acts when objects touch. Examples include a hand pushing a trolley, friction between a shoe and the ground, and tension in a stretched rope. A non-contact force acts without direct touching. Gravity pulls objects towards Earth, while magnets can attract or repel some materials. When forces on an object are balanced, there is no change in its motion. An unbalanced force changes its motion or shape."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A book sliding across a desk",
+      "body": "A learner pushes a book. The push acts forward while friction from the desk acts in the opposite direction. If the push is greater than friction, the book accelerates. When the learner stops pushing, friction can slow the book until it stops. The desk supports the book upwards while gravity pulls it downwards."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Compare movement on safe surfaces",
+      "body": "Use the same small toy car on a smooth, level surface and a safely prepared rough surface. Release it from the same starting point without pushing. Observe the distance travelled. Repeat each trial and record results. Keep the car, starting position and release method the same so the surface is the main variable."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Explain a familiar movement",
+      "body": "Choose a safe example such as a bicycle slowing down, a ball rolling, or a magnet attracting a paper clip. Identify the forces involved and state whether each is a contact or non-contact force. Explain how the motion changes."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Forces and safety",
+      "body": "Friction can be useful because it helps shoes grip the ground and brakes slow vehicles. Too little friction can cause slipping; too much can cause wear and heating. Never test forces using heavy falling objects, traffic, or unsafe heights."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-force-p1",
+      "prompt": "Which force opposes sliding between two surfaces in contact?",
+      "expected_answer": "Friction.",
+      "explanation": "Friction acts between surfaces in contact and opposes their relative sliding motion.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-force-p2",
+      "prompt": "Is Earth's gravitational pull a contact or non-contact force?",
+      "expected_answer": "A non-contact force.",
+      "explanation": "Gravity acts between masses without requiring them to touch.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-force-p3",
+      "prompt": "Why should the same toy car and release point be used in a surface comparison?",
+      "expected_answer": "To make the test fair so that surface type is the main factor being changed.",
+      "explanation": "Keeping other conditions the same helps link differences in distance to the surface.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-force-a1",
+      "prompt": "Explain the difference between contact and non-contact forces and give one example of each.",
+      "expected_answer": "Contact forces require touching, such as friction; non-contact forces act at a distance, such as gravity or magnetic force.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-force-a2",
+      "prompt": "Describe two conditions to keep constant when comparing how far a toy car travels on two surfaces.",
+      "expected_answer": "Use the same car, release point, slope or level surface, and release method.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Use only low-risk classroom materials. Learners must not taste samples, drink experimental water, connect circuits to mains electricity, or handle exposed wires. The teacher should check materials and supervise practical work.",
+    "Use a small light toy car and a level, clear test area. Do not use ramps near stairs or allow objects to roll into walkways.",
+    "This original supplementary lesson has no verified KICD strand or learning-outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary learning material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected curriculum-design wording is reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "14ee985d6d8f4cbf107d6f1754ba183472d385602c463e99c8c0c391581a13e8"
+}
