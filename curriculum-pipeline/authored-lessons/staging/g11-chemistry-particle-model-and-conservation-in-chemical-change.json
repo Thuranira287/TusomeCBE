@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change",
+  "grade": "11",
+  "learning_area": "Chemistry",
+  "topic": "Kutumia modeli ya chembe kueleza mabadiliko ya kikemia",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kueleza mabadiliko ya kikemia kwa kutumia modeli ya chembe na kuhifadhi idadi ya atomi katika uwakilishi rahisi."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "chembe",
+      "meaning": "Sehemu ndogo inayotumika kuwakilisha dutu katika modeli."
+    },
+    {
+      "term": "atomi",
+      "meaning": "Kizio cha msingi cha elementi."
+    },
+    {
+      "term": "uhifadhi wa maada",
+      "meaning": "Kanuni kwamba jumla ya maada hubaki sawa katika mfumo uliofungwa wakati wa mabadiliko ya kikemia."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kutumia modeli ya chembe kueleza mabadiliko ya kikemia\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Katika mabadiliko ya kikemia, atomi hupangwa upya na kutengeneza dutu mpya. Modeli ya chembe hutusaidia kuonyesha kwamba atomi hazipotei katika mlinganyo uliosawazishwa; idadi ya kila aina ya atomi huwa sawa pande zote. Mfumo ulio wazi unaweza kuonekana kubadilika uzito ikiwa gesi inaingia au kutoka, kwa hiyo muktadha wa kipimo ni muhimu. Tumia michoro na mifano salama badala ya kufanya majaribio ya kemikali hatari."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Katika modeli ya 2H₂ + O₂ → 2H₂O, upande wa kushoto una atomi nne za hidrojeni na mbili za oksijeni. Upande wa kulia pia una atomi nne za hidrojeni na mbili za oksijeni. Atomi zimepangwa upya, si kuumbwa au kuharibiwa katika modeli hii."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia vihesabu vya rangi mbili kuwakilisha atomi za hidrojeni na oksijeni. Tengeneza modeli ya molekuli kabla na baada ya mabadiliko na hesabu kila aina ya atomi."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Chora modeli ya chembe ya mabadiliko rahisi uliyopewa na uhesabu atomi kila upande. Eleza kwa nini modeli inapaswa kusawazishwa na taja tofauti kati ya modeli na uchunguzi halisi."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kutumia modeli ya chembe kueleza mabadiliko ya kikemia\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-p1",
+      "prompt": "Kwa nini mlinganyo wa kikemia husawazishwa?",
+      "expected_answer": "Ili idadi ya atomi za kila elementi iwe sawa pande zote.",
+      "explanation": "Atomi hupangwa upya katika mabadiliko ya kikemia.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-p2",
+      "prompt": "Katika 2H₂ + O₂, kuna atomi ngapi za hidrojeni?",
+      "expected_answer": "4.",
+      "explanation": "Kila molekuli ya H₂ ina atomi mbili na kuna molekuli mbili.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-p3",
+      "prompt": "Kwa nini uzito unaweza kuonekana kubadilika kwenye chombo wazi?",
+      "expected_answer": "Gesi inaweza kuingia au kutoka kwenye mfumo.",
+      "explanation": "Kanuni ya uhifadhi hutumika kwa mfumo unaozingatiwa kikamilifu.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-a1",
+      "prompt": "Kwa nini mlinganyo wa kikemia husawazishwa?",
+      "expected_answer": "Ili idadi ya atomi za kila elementi iwe sawa pande zote.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-a2",
+      "prompt": "Kwa nini uzito unaweza kuonekana kubadilika kwenye chombo wazi?",
+      "expected_answer": "Gesi inaweza kuingia au kutoka kwenye mfumo.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "ba3dacbd41af40971fb9b6c4d303fa1f3404200af0321da455e9a375a0ede5b5"
+}

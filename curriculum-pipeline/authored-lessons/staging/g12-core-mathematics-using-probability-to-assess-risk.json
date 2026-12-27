@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-core-mathematics-using-probability-to-assess-risk",
+  "grade": "12",
+  "learning_area": "Core Mathematics",
+  "topic": "Kutumia uwezekano kutathmini hatari katika maamuzi",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuhesabu uwezekano wa matukio rahisi na kutafsiri matokeo kwa uangalifu katika hali za kila siku."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "uwezekano",
+      "meaning": "Kipimo cha nafasi ya tukio kutokea."
+    },
+    {
+      "term": "matokeo",
+      "meaning": "Hali inayoweza kutokea katika jaribio."
+    },
+    {
+      "term": "hatari",
+      "meaning": "Uwezekano wa tukio lisilotakiwa pamoja na athari zake."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kutumia uwezekano kutathmini hatari katika maamuzi\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Kwa matokeo yenye nafasi sawa, uwezekano wa tukio ni idadi ya matokeo yanayofaa ikigawanywa kwa idadi ya matokeo yote. Uwezekano wa 0 huonyesha tukio lisilowezekana na 1 huonyesha tukio la hakika katika modeli. Hata hivyo, maamuzi ya hatari yanahitaji kuangalia pia ukubwa wa athari, ubora wa data na kama matokeo yana nafasi sawa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Mfuko una kete 3 nyekundu na 2 za bluu. Uwezekano wa kuchagua kete ya bluu kwa bahati nasibu ni 2/5. Hii haimaanishi kwamba kila jaribio la tano lazima liwe bluu; ni nafasi ya muda mrefu chini ya masharti yale yale."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia sarafu au kadi zenye matokeo yanayojulikana. Kabla ya jaribio, tabiri uwezekano; fanya marudio kadhaa na linganisha matokeo na matarajio bila kudhani idadi ndogo ya majaribio inathibitisha modeli."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Tengeneza hali moja ya kuchagua matokeo kwa bahati nasibu. Hesabu uwezekano wa tukio, eleza dhana za nafasi sawa na taja sababu moja inayoweza kufanya modeli isiakisi hali halisi."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kutumia uwezekano kutathmini hatari katika maamuzi\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-core-mathematics-using-probability-to-assess-risk-p1",
+      "prompt": "Mfuko una vitu 4 vya kijani na 6 vya njano. Uwezekano wa kijani ni upi?",
+      "expected_answer": "4/10 au 2/5.",
+      "explanation": "Matokeo yanayofaa ni 4 kati ya jumla ya 10.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-core-mathematics-using-probability-to-assess-risk-p2",
+      "prompt": "Je, uwezekano wa 1/5 unamaanisha tukio litatokea mara moja kila majaribio matano?",
+      "expected_answer": "Hapana; ni nafasi ya kila jaribio chini ya masharti yale yale, si ratiba ya matokeo.",
+      "explanation": "Mfuatano mfupi unaweza kutofautiana na matarajio ya muda mrefu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-core-mathematics-using-probability-to-assess-risk-p3",
+      "prompt": "Kwa nini athari ni muhimu katika tathmini ya hatari?",
+      "expected_answer": "Kwa sababu tukio lenye uwezekano mdogo linaweza kuwa na athari kubwa.",
+      "explanation": "Hatari haielezwi kwa uwezekano pekee.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-core-mathematics-using-probability-to-assess-risk-a1",
+      "prompt": "Mfuko una vitu 4 vya kijani na 6 vya njano. Uwezekano wa kijani ni upi?",
+      "expected_answer": "4/10 au 2/5.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-core-mathematics-using-probability-to-assess-risk-a2",
+      "prompt": "Kwa nini athari ni muhimu katika tathmini ya hatari?",
+      "expected_answer": "Kwa sababu tukio lenye uwezekano mdogo linaweza kuwa na athari kubwa.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "1f40ed5f42749054edac1e1b0e48bf7034f0cac48e435565f44eb729b219abeb"
+}

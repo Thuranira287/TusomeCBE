@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano",
+  "grade": "8",
+  "learning_area": "Kiswahili",
+  "topic": "Kusikiliza kwa makini na kujibu hoja katika majadiliano",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutambua hoja kuu, kuandika dondoo na kujibu mawazo ya wengine kwa ushahidi na heshima."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hoja",
+      "meaning": "Wazo linalotolewa ili kuunga mkono msimamo."
+    },
+    {
+      "term": "dondoo",
+      "meaning": "Taarifa fupi muhimu iliyonakiliwa kutoka mazungumzo au matini."
+    },
+    {
+      "term": "mrejesho",
+      "meaning": "Jibu linalotolewa kuhusu wazo au kazi ya mwingine."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kusikiliza kwa makini na kujibu hoja katika majadiliano\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Msikilizaji makini hutambua mada, hoja kuu na mifano inayotolewa. Dondoo zinapaswa kuwa fupi na kuhifadhi maana bila kunakili kila neno. Unapojibu, eleza kwanza hoja uliyoisikia kwa usahihi, kisha toa msimamo wako na sababu. Kutokubaliana na wazo hakumaanishi kumdharau mzungumzaji."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Mzungumzaji anasema: 'Shule ipange dakika kumi za kusoma kimya kila siku kwa sababu mazoea ya kusoma huimarika kwa mazoezi ya mara kwa mara.' Dondoo: 'dakika 10 kila siku—mazoezi ya mara kwa mara—kuimarisha usomaji'. Jibu linaweza kukubali wazo na kupendekeza muda wa majaribio unaopimwa."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Sikiliza hoja fupi ya mwalimu kuhusu matumizi ya maji. Andika mada, hoja mbili na ushahidi mmoja. Rudia hoja ya mzungumzaji kwa maneno yako kabla ya kuuliza swali la ufafanuzi."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andaa jibu la dakika moja kwa hoja kuhusu kuboresha mazingira ya shule. Tumia dondoo tatu, toa sababu moja na uhitimishe kwa pendekezo linaloheshimu maoni tofauti."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kusikiliza kwa makini na kujibu hoja katika majadiliano\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-p1",
+      "prompt": "Kwa nini urudie hoja ya mzungumzaji kabla ya kujibu?",
+      "expected_answer": "Ili kuthibitisha kuwa umeielewa hoja yake kwa usahihi.",
+      "explanation": "Kufafanua hoja kwanza hupunguza majibu yanayopotosha.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-p2",
+      "prompt": "Dondoo bora huwa na sifa gani?",
+      "expected_answer": "Ni fupi, sahihi na huhifadhi wazo muhimu.",
+      "explanation": "Dondoo si lazima zinakili kila sentensi ya mzungumzaji.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-p3",
+      "prompt": "Taja njia ya kutokubaliana kwa heshima.",
+      "expected_answer": "Kueleza hoja uliyoelewa, kutoa sababu na kutumia lugha isiyodhalilisha.",
+      "explanation": "Heshima hulinda majadiliano yenye manufaa hata washiriki wanapotofautiana.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-a1",
+      "prompt": "Kwa nini urudie hoja ya mzungumzaji kabla ya kujibu?",
+      "expected_answer": "Ili kuthibitisha kuwa umeielewa hoja yake kwa usahihi.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-a2",
+      "prompt": "Taja njia ya kutokubaliana kwa heshima.",
+      "expected_answer": "Kueleza hoja uliyoelewa, kutoa sababu na kutumia lugha isiyodhalilisha.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "a852fbc254632cfe5bde9860958e7fd8ae42a9a37775499698bcf6e61e701e38"
+}

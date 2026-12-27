@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-physics-electrical-power-and-energy-in-household-circuits",
+  "grade": "12",
+  "learning_area": "Physics",
+  "topic": "Kuhesabu nguvu na nishati ya umeme katika matumizi ya nyumbani",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutumia uhusiano wa nguvu, volteji, mkondo na muda katika mifano salama ya matumizi ya umeme."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "nguvu ya umeme",
+      "meaning": "Kiwango ambacho nishati ya umeme huhamishwa au kutumika."
+    },
+    {
+      "term": "volteji",
+      "meaning": "Tofauti ya uwezo wa umeme kati ya sehemu mbili."
+    },
+    {
+      "term": "nishati",
+      "meaning": "Uwezo wa kufanya kazi au kusababisha mabadiliko."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kuhesabu nguvu na nishati ya umeme katika matumizi ya nyumbani\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Kwa kifaa rahisi cha umeme, nguvu inaweza kuhesabiwa kwa P = V × I ambapo P ni wati, V ni volti na I ni ampea. Nishati inayotumika inaweza kuhesabiwa kwa E = P × t ikiwa muda umewekwa kwa saa na nguvu kwa kilowati ili kupata kilowati-saa. Tumia data ya lebo za vifaa au mifano ya karatasi; usifungue soketi, nyaya za mains au vifaa vyenye volteji hatari."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Kifaa cha 100 W kinatumika kwa saa 2. Nishati ni 100 × 2 = 200 Wh, sawa na 0.2 kWh. Ikiwa gharama kwa kWh inajulikana, matumizi yanaweza kukadiriwa kwa kuzidisha 0.2 kwa bei husika."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia lebo za kubuniwa za vifaa viwili. Hesabu nguvu kwa P = V × I na nishati ya matumizi ya saa moja. Hakikisha vitengo vimeandikwa na usichanganye W na kW."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Chagua kifaa kutoka lebo iliyotolewa na mwalimu. Hesabu nishati ya matumizi ya muda uliowekwa, linganisha kifaa kingine na eleza tahadhari moja ya usalama wa umeme."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kuhesabu nguvu na nishati ya umeme katika matumizi ya nyumbani\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-p1",
+      "prompt": "Kifaa cha 12 V kinavuta 2 A. Nguvu yake ni ipi?",
+      "expected_answer": "24 W.",
+      "explanation": "P = V × I = 12 × 2 = 24 W.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-p2",
+      "prompt": "100 W ikitumika kwa saa 3 hutumia nishati kiasi gani?",
+      "expected_answer": "300 Wh au 0.3 kWh.",
+      "explanation": "E = P × t; 100 × 3 = 300 Wh.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-p3",
+      "prompt": "Kwa nini wanafunzi wasifungue soketi za mains kwa jaribio?",
+      "expected_answer": "Kwa sababu volteji ya mains inaweza kusababisha mshtuko mkali, moto au kifo.",
+      "explanation": "Tumia mifano ya karatasi na usimamizi wa mtaalamu kwa shughuli za umeme.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-a1",
+      "prompt": "Kifaa cha 12 V kinavuta 2 A. Nguvu yake ni ipi?",
+      "expected_answer": "24 W.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-a2",
+      "prompt": "Kwa nini wanafunzi wasifungue soketi za mains kwa jaribio?",
+      "expected_answer": "Kwa sababu volteji ya mains inaweza kusababisha mshtuko mkali, moto au kifo.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "59b066b60bf431388e24e5251587eb5450e917ebd4a3d291091008874e8387cd"
+}

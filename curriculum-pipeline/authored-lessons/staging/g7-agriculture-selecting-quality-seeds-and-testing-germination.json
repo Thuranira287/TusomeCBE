@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-agriculture-selecting-quality-seeds-and-testing-germination",
+  "grade": "7",
+  "learning_area": "Agriculture",
+  "topic": "Kuchagua mbegu bora na kupima uotaji kwa usalama",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuchagua mbegu kwa kuzingatia ubora unaoonekana na kufanya jaribio rahisi la uotaji kwa kurekodi ushahidi."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "uotaaji",
+      "meaning": "Mchakato ambao mbegu huanza kukua na kutoa kichipukizi."
+    },
+    {
+      "term": "kiwango cha uotaji",
+      "meaning": "Sehemu ya mbegu zilizoota ikilinganishwa na jumla ya mbegu zilizopandwa."
+    },
+    {
+      "term": "sampuli",
+      "meaning": "Sehemu ndogo iliyochaguliwa kuwakilisha kundi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kuchagua mbegu bora na kupima uotaji kwa usalama\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Mbegu bora kwa upandaji huchaguliwa kwa kuzingatia aina ya zao, chanzo kinachoaminika, usafi wa mbegu na hali yake. Mbegu zilizovunjika, kuoza au kuonyesha dalili za wadudu zinaweza kutoa matokeo duni. Jaribio la uotaji hutumia sampuli na mazingira yanayofanana ili kukadiria uwezo wa mbegu kuota; si uthibitisho wa mavuno ya baadaye."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Ikiwa mbegu 20 zimewekwa kwenye karatasi yenye unyevunyevu na 16 zimeota, kiwango cha uotaji ni 16 ÷ 20 × 100 = 80%. Rekodi idadi iliyopandwa, iliyoota na muda uliotumika ili mtu mwingine aweze kufuatilia jaribio."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Kwa kutumia mbegu zisizotibiwa na ruhusa ya mwalimu, tengeneza vikundi viwili vya sampuli zinazolingana. Weka kila sampuli kwenye chombo chenye lebo na mazingira yanayofanana. Hesabu zilizoota kwa siku zilizokubaliwa; usionje wala kula mbegu za jaribio."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Tengeneza jedwali la jaribio la mbegu 25. Onyesha jinsi utakavyorekodi zilizopandwa na zilizoota, kisha eleza kwa nini sampuli mbili zinapaswa kupata maji na mwanga unaolingana."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kuchagua mbegu bora na kupima uotaji kwa usalama\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-agriculture-selecting-quality-seeds-and-testing-germination-p1",
+      "prompt": "Mbegu 18 kati ya 24 zimeota. Kiwango cha uotaji ni kipi?",
+      "expected_answer": "75%.",
+      "explanation": "18 ÷ 24 × 100 = 75%.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-agriculture-selecting-quality-seeds-and-testing-germination-p2",
+      "prompt": "Kwa nini sampuli zipate mazingira yanayofanana?",
+      "expected_answer": "Ili tofauti za matokeo zisichangiwe na tofauti zisizodhibitiwa za maji, mwanga au joto.",
+      "explanation": "Jaribio la haki hubadilisha kipengele kimoja tu kinachochunguzwa.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-agriculture-selecting-quality-seeds-and-testing-germination-p3",
+      "prompt": "Je, uotaji wa juu unahakikisha mavuno mengi?",
+      "expected_answer": "Hapana; mavuno hutegemea pia udongo, maji, hali ya hewa, wadudu na utunzaji.",
+      "explanation": "Jaribio hupima uotaji, si kila sababu ya uzalishaji.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-agriculture-selecting-quality-seeds-and-testing-germination-a1",
+      "prompt": "Mbegu 18 kati ya 24 zimeota. Kiwango cha uotaji ni kipi?",
+      "expected_answer": "75%.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-agriculture-selecting-quality-seeds-and-testing-germination-a2",
+      "prompt": "Je, uotaji wa juu unahakikisha mavuno mengi?",
+      "expected_answer": "Hapana; mavuno hutegemea pia udongo, maji, hali ya hewa, wadudu na utunzaji.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "1f988d7db0f06bf5416c318ed159dd3c49fd7a1d239746f1377d91b1aef564e0"
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-history-citizenship-evaluating-historical-sources",
+  "grade": "11",
+  "learning_area": "History and Citizenship",
+  "topic": "Kutathmini vyanzo vya kihistoria na ushahidi unaotofautiana",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuchunguza mtunzi, muda, kusudi na ushahidi wa vyanzo ili kutengeneza hitimisho lenye tahadhari."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "chanzo cha msingi",
+      "meaning": "Ushahidi uliotokana na kipindi au tukio linalochunguzwa."
+    },
+    {
+      "term": "chanzo cha pili",
+      "meaning": "Maelezo au uchambuzi unaotegemea vyanzo vingine."
+    },
+    {
+      "term": "upendeleo",
+      "meaning": "Mwelekeo unaoweza kuathiri namna taarifa inavyowasilishwa."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kutathmini vyanzo vya kihistoria na ushahidi unaotofautiana\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Vyanzo vya kihistoria vinaweza kuwa barua, picha, kumbukumbu, mahojiano au uchambuzi wa baadaye. Chanzo cha msingi si lazima kiwe sahihi kwa kila jambo; mtunzi anaweza kuwa na taarifa chache au kusudi maalumu. Linganisha vyanzo tofauti, chunguza tarehe na muktadha, na tofautisha ushahidi na tafsiri. Heshimu ridhaa na faragha katika mahojiano."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Picha ya mkutano na ripoti iliyoandikwa baadaye zinaweza kutoa taarifa tofauti. Picha inaonyesha waliokuwepo kwenye fremu lakini haiwezi kuthibitisha kila kilichosemwa. Ripoti inaweza kueleza mazungumzo lakini inahitaji kuchunguzwa kwa mtunzi, tarehe na vyanzo vyake."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Linganisha vyanzo viwili vya kubuniwa kuhusu tukio moja. Jaza jedwali la mtunzi, tarehe, kusudi, taarifa inayoungwa mkono na swali ambalo chanzo hakiwezi kujibu."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika hitimisho fupi kuhusu tukio lililowasilishwa na vyanzo viwili vya darasani. Tumia ushahidi kutoka kila chanzo, eleza tofauti na taja taarifa zaidi inayohitajika."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kutathmini vyanzo vya kihistoria na ushahidi unaotofautiana\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-history-citizenship-evaluating-historical-sources-p1",
+      "prompt": "Chanzo cha msingi ni nini?",
+      "expected_answer": "Ushahidi uliotokana na kipindi au tukio linalochunguzwa.",
+      "explanation": "Ukaribu wa chanzo na tukio hauondoi haja ya kukitathmini.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-history-citizenship-evaluating-historical-sources-p2",
+      "prompt": "Taja maswali mawili ya kuuliza kuhusu chanzo.",
+      "expected_answer": "Nani alikiunda na kwa kusudi gani; kilitengenezwa lini na kwa mazingira gani.",
+      "explanation": "Mtunzi, kusudi na muktadha husaidia kutathmini uaminifu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-history-citizenship-evaluating-historical-sources-p3",
+      "prompt": "Kwa nini vyanzo viwili vinaweza kutofautiana?",
+      "expected_answer": "Waandishi wanaweza kuwa na nafasi, taarifa, kumbukumbu au makusudi tofauti.",
+      "explanation": "Tofauti inahitaji uchunguzi badala ya kuchagua chanzo kinachopendelewa tu.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-history-citizenship-evaluating-historical-sources-a1",
+      "prompt": "Chanzo cha msingi ni nini?",
+      "expected_answer": "Ushahidi uliotokana na kipindi au tukio linalochunguzwa.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-history-citizenship-evaluating-historical-sources-a2",
+      "prompt": "Kwa nini vyanzo viwili vinaweza kutofautiana?",
+      "expected_answer": "Waandishi wanaweza kuwa na nafasi, taarifa, kumbukumbu au makusudi tofauti.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "7c1f98f9f08276e3dbed87e9e35936750b4140e4be8b9864c6e3d6eec7140eb8"
+}

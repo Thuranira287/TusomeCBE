@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-biology-observing-variation-and-fair-sampling",
+  "grade": "10",
+  "learning_area": "Biology",
+  "topic": "Kuchunguza utofauti wa viumbe na kutumia sampuli za haki",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kurekodi tofauti zinazoonekana kati ya viumbe na kueleza kwa nini sampuli na mbinu za uchunguzi zinapaswa kuwa za haki."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "tofauti za kimaumbile",
+      "meaning": "Sifa zinazotofautiana kati ya viumbe wa kundi moja."
+    },
+    {
+      "term": "sampuli ya nasibu",
+      "meaning": "Sampuli ambayo kila mwanachama wa kundi ana nafasi ya kuchaguliwa."
+    },
+    {
+      "term": "kigezo",
+      "meaning": "Sifa inayochunguzwa au kupimwa."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kuchunguza utofauti wa viumbe na kutumia sampuli za haki\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Viumbe wa kundi moja wanaweza kutofautiana kwa ukubwa, rangi au umbo. Uchunguzi wa kisayansi hutenganisha maelezo yanayoonekana na maelezo ya sababu. Sampuli iliyochaguliwa kwa upendeleo inaweza kutoa hitimisho lisilowakilisha kundi. Tumia kigezo kinachofafanuliwa mapema, zana salama na idhini ya kuchunguza viumbe; usikusanye au kuharibu viumbe bila ruhusa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Darasa linachunguza urefu wa majani katika maeneo matatu ya bustani. Kuchagua mimea iliyo karibu na njia pekee kunaweza kuleta upendeleo. Kuchagua sehemu kwa mpangilio wa nasibu na kupima kwa rula ileile hutoa ushahidi unaolinganishwa."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Panga uchunguzi wa majani yaliyoanguka au picha za mimea. Fafanua kigezo kimoja, idadi ya sampuli na namna ya kuchagua sampuli bila kupendelea eneo moja."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika mpango wa uchunguzi wa tofauti moja inayoonekana katika kundi la mimea au picha. Jumuisha kigezo, sampuli, jedwali la data na tahadhari kuhusu hitimisho."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kuchunguza utofauti wa viumbe na kutumia sampuli za haki\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-biology-observing-variation-and-fair-sampling-p1",
+      "prompt": "Kwa nini sampuli ya nasibu inaweza kusaidia?",
+      "expected_answer": "Hupunguza upendeleo wa kuchagua na inaweza kuwakilisha kundi vizuri zaidi.",
+      "explanation": "Uchaguzi wa nasibu hupunguza ushawishi wa upendeleo wa mtafiti.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-biology-observing-variation-and-fair-sampling-p2",
+      "prompt": "Tofauti ya kimaumbile ni nini?",
+      "expected_answer": "Sifa inayoonekana kutofautiana kati ya viumbe.",
+      "explanation": "Uchunguzi huanza kwa kutambua na kurekodi sifa.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-biology-observing-variation-and-fair-sampling-p3",
+      "prompt": "Je, uchunguzi wa eneo moja unaweza kueleza viumbe wote?",
+      "expected_answer": "Hapana; sampuli ndogo au eneo moja huweka mipaka kwa hitimisho.",
+      "explanation": "Hitimisho linapaswa kuendana na ukubwa na namna ya sampuli.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-biology-observing-variation-and-fair-sampling-a1",
+      "prompt": "Kwa nini sampuli ya nasibu inaweza kusaidia?",
+      "expected_answer": "Hupunguza upendeleo wa kuchagua na inaweza kuwakilisha kundi vizuri zaidi.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-biology-observing-variation-and-fair-sampling-a2",
+      "prompt": "Je, uchunguzi wa eneo moja unaweza kueleza viumbe wote?",
+      "expected_answer": "Hapana; sampuli ndogo au eneo moja huweka mipaka kwa hitimisho.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "2502248932743b31eb25c048872ce54d80b95acff949d5d78306e1d374b99348"
+}

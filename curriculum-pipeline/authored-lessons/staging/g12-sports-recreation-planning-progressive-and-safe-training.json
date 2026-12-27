@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-sports-recreation-planning-progressive-and-safe-training",
+  "grade": "12",
+  "learning_area": "Sports and Recreation",
+  "topic": "Kupanga mazoezi yenye maendeleo na usalama",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kupanga programu rahisi ya mazoezi inayoongeza mzigo taratibu na kuzingatia mapumziko na usalama."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu na kutumia hesabu au ushahidi katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "gharama",
+      "meaning": "Thamani ya rasilimali zinazotumika katika shughuli."
+    },
+    {
+      "term": "mchango",
+      "meaning": "Kiasi kinachobaki baada ya kuondoa gharama inayobadilika."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kupanga mazoezi yenye maendeleo na usalama\" na hali inayoweza kuchunguzwa katika biashara au shughuli za kila siku. Wanafunzi waeleze wanachojua na swali linalohitaji kujibiwa. Mifano ni nyenzo asilia za Tusome, si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Mpango wa mazoezi huzingatia lengo, uwezo wa mtu, muda, aina ya shughuli na mapumziko. Kuongeza muda au nguvu kwa hatua ndogo husaidia mwili kuzoea. Mazoezi yanapaswa kuwa na maandalizi, shughuli kuu na kupunguza kasi mwishoni. Maumivu makali, kizunguzungu au shida ya kupumua ni ishara za kusimama na kutafuta msaada wa mtu mzima au mtaalamu."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Mwanafunzi anayetembea kwa dakika 15 bila shida anaweza kupanga kutembea dakika 16–18 katika kipindi kijacho badala ya kuongeza muda maradufu. Anaandika muda, hisia za juhudi na mapumziko, kisha hupitia mpango kulingana na mwitikio wa mwili."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Kwa kutumia mfano wa kubuniwa, panga wiki moja yenye siku za shughuli nyepesi, wastani na mapumziko. Hakikisha shughuli zinaweza kufanywa katika eneo salama na kwa vifaa vinavyopatikana."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Tengeneza mpango wa siku saba kwa mtu wa kubuniwa mwenye lengo la kuboresha uvumilivu. Onyesha maandalizi, shughuli, kupunguza kasi, mapumziko na jinsi ya kurekebisha mpango ikiwa dalili za hatari zitatokea."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza dhana kuu kwa maneno yako. Taja hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Somo hili pekee haliwakilishi mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-p1",
+      "prompt": "Kwa nini mzigo wa mazoezi uongezwe taratibu?",
+      "expected_answer": "Ili mwili upate muda wa kuzoea na kupunguza hatari ya kuumia.",
+      "explanation": "Maendeleo ya taratibu huzingatia uwezo wa mtu.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-p2",
+      "prompt": "Taja sehemu tatu za kipindi cha mazoezi.",
+      "expected_answer": "Maandalizi, shughuli kuu na kupunguza kasi mwishoni.",
+      "explanation": "Muundo huu huandaa mwili na kusaidia kuhitimisha shughuli kwa utulivu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-p3",
+      "prompt": "Taja dhana moja ya modeli au mpango uliotumia na eleza kwa nini ni muhimu.",
+      "expected_answer": "Jibu linaloeleza dhana inayotumika na athari yake kwa matokeo.",
+      "explanation": "Kutambua dhana husaidia kuelewa mipaka ya modeli au mpango.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-a1",
+      "prompt": "Kwa nini mzigo wa mazoezi uongezwe taratibu?",
+      "expected_answer": "Ili mwili upate muda wa kuzoea na kupunguza hatari ya kuumia.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-a2",
+      "prompt": "Taja sehemu tatu za kipindi cha mazoezi.",
+      "expected_answer": "Maandalizi, shughuli kuu na kupunguza kasi mwishoni.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada ya Tusome; si nakala ya kitabu au KICD curriculum design.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa.",
+    "Kagua usahihi, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "bbedd9368226c7c6875adaae47c4bfe28792698598f14867a3b3b883cbca5b44"
+}
