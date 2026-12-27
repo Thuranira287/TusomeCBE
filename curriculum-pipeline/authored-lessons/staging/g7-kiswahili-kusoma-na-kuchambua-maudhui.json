@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui",
+  "grade": "7",
+  "learning_area": "Kiswahili",
+  "topic": "Kusoma na kuchambua maudhui ya kifungu",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuelewa na kutumia wazo kuu, maelezo saidizi na muhtasari katika mifano na shughuli za darasani."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza wazo kuu, maelezo saidizi na muhtasari kwa maneno yangu.",
+    "Ninaweza kutumia dhana katika mfano mpya.",
+    "Ninaweza kutoa sababu za hatua au jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Wazo kuu",
+      "meaning": "Wazo kuu ni ujumbe mkuu; maelezo saidizi huufafanua. Muhtasari huwasilisha hoja muhimu kwa maneno yako bila kubadilisha maana."
+    },
+    {
+      "term": "muktadha",
+      "meaning": "Hali inayosaidia kuelewa maana na matumizi ya jambo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Kusoma na kuchambua maudhui ya kifungu. Wazo kuu ni ujumbe mkuu; maelezo saidizi huufafanua. Muhtasari huwasilisha hoja muhimu kwa maneno yako bila kubadilisha maana."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo",
+      "body": "Wazo kuu, maelezo saidizi na muhtasari. Wazo kuu ni ujumbe mkuu; maelezo saidizi huufafanua. Muhtasari huwasilisha hoja muhimu kwa maneno yako bila kubadilisha maana. Tumia istilahi muhimu kwa usahihi na uhakikishe kuwa kila hitimisho linaungwa mkono na taarifa au mfano unaofaa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Soma kifungu kuhusu uhifadhi wa maji. Tambua wazo kuu, chagua maelezo matatu yanayoliunga mkono, kisha andika muhtasari wa sentensi nne."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Fanyeni shughuli hii kwa jozi. Mwanafunzi mmoja aeleze hatua au hoja; mwenzake aangalie kama jibu linatumia dhana sahihi. Badilishaneni majukumu na mjadili tofauti."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Andika muhtasari wa kifungu utakachopewa na mwalimu. Andika jibu lako kwa mpangilio na utoe sababu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini binafsi",
+      "body": "Eleza jambo moja ulilojifunza na hatua moja ambayo ungeboresha. Hakikisha unaweza kueleza kwa nini jibu lako ni sahihi."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-p1",
+      "prompt": "Kwa nini ni muhimu kuondoa mifano isiyo ya lazima katika muhtasari?",
+      "expected_answer": "Ili muhtasari ubaki mfupi na uzingatie hoja muhimu.",
+      "explanation": "Tumia dhana kuu ya somo kueleza jibu lako.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-p2",
+      "prompt": "Eleza tofauti kati ya wazo kuu na maelezo saidizi.",
+      "expected_answer": "Wazo kuu ni ujumbe mkuu; maelezo saidizi huueleza au kuupa mfano.",
+      "explanation": "Hakikisha jibu lako linaonyesha uhusiano kati ya dhana na mfano.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-p3",
+      "prompt": "Andika muhtasari wa kifungu utakachopewa na mwalimu.",
+      "expected_answer": "Muhtasari sahihi wenye hoja kuu na maelezo muhimu kwa maneno ya mwanafunzi.",
+      "explanation": "Jibu kwa hatua na utoe sababu zinazofaa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-a1",
+      "prompt": "Andika muhtasari wa kifungu utakachopewa na mwalimu.",
+      "expected_answer": "Muhtasari sahihi wenye hoja kuu na maelezo muhimu kwa maneno ya mwanafunzi.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-a2",
+      "prompt": "Eleza hatua moja muhimu katika somo hili na kwa nini inafaa.",
+      "expected_answer": "Jibu sahihi litaeleza hatua na sababu inayohusiana na wazo kuu, maelezo saidizi na muhtasari.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4f25fafb5e7a249a70a7d1eac8071038ddaa0997bfa41d09ec7929aa980ed4a2",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
