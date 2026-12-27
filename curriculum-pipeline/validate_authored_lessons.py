@@ -97,13 +97,39 @@ def validate_lesson(lesson: dict) -> list[str]:
     return errors
 
 
+def _lesson_id_occurrences(directory: Path) -> dict[str, list[Path]]:
+    """Return every staged file declaring each lesson ID, regardless of review state."""
+    occurrences: dict[str, list[Path]] = {}
+    if not directory.exists():
+        return occurrences
+    for path in sorted(directory.rglob("*.json")):
+        try:
+            lesson = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if not isinstance(lesson, dict):
+            continue
+        lesson_id = lesson.get("lesson_id")
+        if isinstance(lesson_id, str) and lesson_id.strip():
+            occurrences.setdefault(lesson_id, []).append(path)
+    return occurrences
+
+
 def validate_directory(directory: Path) -> tuple[int, int]:
     files = sorted(directory.rglob("*.json")) if directory.exists() else []
+    occurrences = _lesson_id_occurrences(directory)
     failures = 0
     for path in files:
         try:
             lesson = json.loads(path.read_text(encoding="utf-8"))
             errors = validate_lesson(lesson)
+            if isinstance(lesson, dict):
+                lesson_id = lesson.get("lesson_id")
+                if isinstance(lesson_id, str) and len(occurrences.get(lesson_id, [])) > 1:
+                    errors.append(
+                        f"lesson_id: duplicate staged identifier declared by "
+                        f"{len(occurrences[lesson_id])} files"
+                    )
         except (OSError, json.JSONDecodeError) as error:
             errors = [str(error)]
         if errors:
@@ -124,6 +150,7 @@ def build_published_index(directory: Path = LESSON_ROOT, output: Path = PUBLISHE
     """Publish only independently approved, hash-valid original Tusome lessons."""
     entries = []
     seen_lesson_ids = set()
+    occurrences = _lesson_id_occurrences(directory)
     if output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -133,6 +160,10 @@ def build_published_index(directory: Path = LESSON_ROOT, output: Path = PUBLISHE
         errors = validate_lesson(lesson)
         if errors or not is_publishable_lesson(lesson):
             continue
+        if len(occurrences.get(lesson["lesson_id"], [])) > 1:
+            raise ValueError(
+                f"Duplicate staged authored lesson_id: {lesson['lesson_id']}"
+            )
         if lesson["lesson_id"] in seen_lesson_ids:
             raise ValueError(f"Duplicate authored lesson_id: {lesson['lesson_id']}")
         seen_lesson_ids.add(lesson["lesson_id"])
