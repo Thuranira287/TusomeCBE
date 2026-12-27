@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-creative-arts-and-sports-safe-warm-ups-and-fundamental-movement-skills",
+  "grade": "7",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Using safe warm-ups to practise fundamental movement skills",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explain the purpose of a warm-up and practise selected locomotor and balance movements with control and safe spacing."
+  ],
+  "success_criteria": [
+    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
+    "I can plan, practise or analyse the task and explain the choices I made.",
+    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "warm-up",
+      "meaning": "A gradual preparation activity before more demanding physical activity."
+    },
+    {
+      "term": "locomotor movement",
+      "meaning": "A movement that travels from one place to another, such as walking, jogging or hopping."
+    },
+    {
+      "term": "balance",
+      "meaning": "The ability to maintain control of body position while still or moving."
+    },
+    {
+      "term": "coordination",
+      "meaning": "The ability to use body parts together smoothly and accurately."
+    },
+    {
+      "term": "cool-down",
+      "meaning": "A gradual reduction in activity after exercise."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Prepare before moving",
+      "body": "Before a game, learners may be tempted to begin running immediately. Ask what could help the body and mind prepare for movement. Explain that activities must be adapted to the space, weather, clothing, health needs and abilities of participants."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Warm up progressively and move with control",
+      "body": "A warm-up begins with light movement and gradually prepares the body for more active tasks. It can include comfortable walking, gentle mobility movements and controlled movement practice. Fundamental movement skills include travelling actions such as walking, jogging and hopping, and stability skills such as balancing. Good practice includes checking the playing surface, keeping safe distance, using suitable footwear where available, drinking water when needed and stopping if pain, dizziness or unusual breathlessness occurs. A cool-down gradually reduces activity. Learners should never be pressured to perform a movement that is painful or inaccessible; an equivalent seated or lower-impact option can be used."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Build a short preparation sequence",
+      "body": "A class plans a six-minute warm-up: two minutes of comfortable walking, two minutes of gentle shoulder and ankle mobility, then two minutes of low-speed stepping and balance practice. The teacher checks the surface and spacing first. Learners move at a pace that allows them to speak comfortably and choose an adapted option where needed."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise movement stations",
+      "body": "With teacher supervision, rotate through three stations: controlled walking between markers, gentle side steps around cones, and a stationary balance task near a support. Keep the route clear and use walking rather than racing. Learners may reduce the distance, use a stable support or perform an equivalent seated coordination task. Partners observe control and safe spacing, not speed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Design a safe warm-up",
+      "body": "Write or draw a five-to-six-minute warm-up for a familiar school activity. Include a gradual start, two movement tasks, a safety check and a cool-down idea. State how a learner who cannot perform one movement could participate through an appropriate adaptation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check readiness and response",
+      "body": "Explain why a warm-up should progress gradually. Identify one sign that means a learner should stop and tell the teacher. Reflect on whether the activity allowed everyone to participate safely."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-p1",
+      "prompt": "Why should a warm-up begin with light activity?",
+      "expected_answer": "It gradually prepares the body for more active movement and gives participants time to assess how they feel.",
+      "explanation": "A sudden start can be uncomfortable; gradual preparation supports safer participation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-p2",
+      "prompt": "Name one locomotor movement and one stability skill.",
+      "expected_answer": "Walking or hopping is a locomotor movement; balancing is a stability skill.",
+      "explanation": "The two examples involve travelling and controlling body position respectively.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-p3",
+      "prompt": "What should a learner do if they feel pain or dizziness during an activity?",
+      "expected_answer": "Stop, move to a safe place and tell the teacher or responsible adult.",
+      "explanation": "Pain or dizziness should not be ignored or treated as a challenge to push through.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-a1",
+      "prompt": "Describe two features of a safe, progressive warm-up.",
+      "expected_answer": "It begins with light movement, increases activity gradually, uses a safe surface and spacing, and is adapted to participants' needs.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-a2",
+      "prompt": "Plan a short warm-up and explain how you would make it inclusive and safe.",
+      "expected_answer": "A suitable plan includes a gradual start, controlled movement, safe spacing, accessible alternatives, hydration or rest as appropriate, and a stop-and-report rule for concerning symptoms.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "This lesson deliberately makes no claim about KICD strand, sub-strand or specific learning-outcome alignment. Verify progression and suitability against authorized grade-specific curriculum material during administrator review.",
+    "Adapt practical work for learner accessibility, available resources and local conditions. Follow school safety procedures and provide direct teacher supervision.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area.",
+    "This is general physical-education guidance, not medical advice. Follow school health and safeguarding procedures; do not require maximal exertion, forced stretching or competitive speed trials."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, images, exercises or protected curriculum-design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:40:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "f814262aa83054b7e7a1b74cf3aabfaa6187913a6c93c83801c7a1d844e87154",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture",
+  "grade": "8",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Exploring three-dimensional form through a recycled-material sculpture",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Distinguish two-dimensional shape from three-dimensional form and plan a stable sculpture using safe reusable materials."
+  ],
+  "success_criteria": [
+    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
+    "I can plan, practise or analyse the task and explain the choices I made.",
+    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "form",
+      "meaning": "A three-dimensional object with height, width and depth."
+    },
+    {
+      "term": "volume",
+      "meaning": "The amount of space occupied by a three-dimensional object."
+    },
+    {
+      "term": "structure",
+      "meaning": "The way parts are arranged and joined to make an object."
+    },
+    {
+      "term": "armature",
+      "meaning": "A supporting framework that helps hold a sculpture's form."
+    },
+    {
+      "term": "re-use",
+      "meaning": "Using an item again for a purpose instead of discarding it."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Compare flat images and solid objects",
+      "body": "Look at a drawing of a cube and a safe, solid box. Both may show similar faces, but one is flat and the other occupies space. Discuss how an artist can make an object that can be viewed from more than one side."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand form and construction",
+      "body": "A two-dimensional shape has length and width. A three-dimensional form has length, width and depth, and occupies space. Sculptors consider volume, balance, structure and how the viewer will see the work from different angles. A simple armature can support a form, while joining methods must suit the material. Clean cardboard, paper tubes and other safe reusable items can be arranged into a sculpture. Materials should be checked by the teacher; sharp metal, broken glass, unknown containers, contaminated items and anything that may contain chemicals must not be used. Use blunt scissors only with supervision and avoid hot glue or cutting tools unless school rules and direct adult supervision specifically permit them."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Build a stable abstract form",
+      "body": "A learner plans a small standing sculpture from clean cardboard rolls and folded paper. A broad base supports a vertical central form. Lightweight shapes are attached with paper tabs and suitable classroom adhesive. The learner tests stability on a flat surface and adjusts the base rather than adding unnecessary weight."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Explore structure before joining",
+      "body": "In groups, sort teacher-approved clean reusable materials by shape, stiffness and weight. Sketch a front view and side view of a proposed sculpture. Make a small dry arrangement before joining pieces. Test whether the structure stands safely and whether it can be viewed from different directions. Share one improvement to the design."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create and document a sculpture",
+      "body": "Create a small sculpture from approved reusable materials. Include a stable base and at least three distinct forms. Photograph or sketch the work from two viewpoints if permitted, then label the materials and explain how the structure supports the form. Clean the workspace and sort leftover materials for appropriate re-use or disposal."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the form and process",
+      "body": "Explain how your sculpture differs from a flat drawing. Identify one structural challenge and how you addressed it. Suggest one change that could improve stability, appearance or responsible use of materials."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-p1",
+      "prompt": "What makes an object three-dimensional?",
+      "expected_answer": "It has length, width and depth and occupies space.",
+      "explanation": "A three-dimensional form can be explored from different viewpoints.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-p2",
+      "prompt": "What is the purpose of an armature in sculpture?",
+      "expected_answer": "It provides a supporting framework that helps hold the sculpture's form.",
+      "explanation": "A framework can support materials and improve structural stability.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-p3",
+      "prompt": "Why should reusable materials be checked before an art activity?",
+      "expected_answer": "To avoid sharp, contaminated, chemically unsafe or otherwise hazardous items.",
+      "explanation": "Re-use must not compromise learner safety.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-a1",
+      "prompt": "Explain the difference between shape and form, using an example.",
+      "expected_answer": "Shape is flat and has length and width; form is three-dimensional and has length, width and depth. Examples should make this distinction clear.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-a2",
+      "prompt": "Describe how you would design a stable sculpture from safe reusable materials.",
+      "expected_answer": "A response should include a plan, a stable base, suitable lightweight materials, safe joining methods, testing from more than one viewpoint and responsible clean-up.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "This lesson deliberately makes no claim about KICD strand, sub-strand or specific learning-outcome alignment. Verify progression and suitability against authorized grade-specific curriculum material during administrator review.",
+    "Adapt practical work for learner accessibility, available resources and local conditions. Follow school safety procedures and provide direct teacher supervision.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area.",
+    "Teacher must inspect and approve every material before use. Avoid sharp edges, glass, metal scraps, unknown containers, aerosols, solvents, hot glue and powered tools."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, images, exercises or protected curriculum-design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:40:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "21988b75b0cb93dd82205864a7d853822388083feecad3cdf45e1e65b7838f6b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
