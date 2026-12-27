@@ -58,6 +58,8 @@ def _grade_reference(grade: str) -> dict:
             "mapping_scope": "grade_specific_subject_availability_only_not_strand_or_outcome_alignment",
             "catalogue_source_url": item["source_url"],
             "unresolved_subjects": item.get("unresolved_subjects", []),
+            "catalogue_page_omissions": item.get("catalogue_page_omissions", []),
+            "grade_specific_design_evidence": item.get("grade_specific_design_evidence", []),
         }
 
     senior = catalogue["senior_school"]
