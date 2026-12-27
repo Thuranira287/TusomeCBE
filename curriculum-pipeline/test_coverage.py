@@ -170,12 +170,15 @@ class CoverageReportTests(unittest.TestCase):
         self.assertEqual(2, inventory["listed_resource_count"])
         self.assertEqual(1, inventory["rights_cleared_resource_count"])
 
-    def test_grade_nine_catalogue_gap_for_cre_is_explicit(self):
+    def test_grade_nine_cre_design_evidence_and_catalogue_page_omission_are_both_explicit(self):
         report = coverage_report.build_coverage_report({"grades": {}})
-        self.assertIn("Christian Religious Education", report["grades"]["9"]["unresolved_subjects"])
+        grade_nine = report["grades"]["9"]
+        self.assertIn("Christian Religious Education", grade_nine["learning_area_reference"])
+        self.assertIn("Christian Religious Education", grade_nine["catalogue_page_omissions"])
+        self.assertTrue(grade_nine["grade_specific_design_evidence"])
         self.assertEqual(
             "grade_specific_subject_availability_only_not_strand_or_outcome_alignment",
-            report["grades"]["9"]["grade_specific_mapping_scope"],
+            grade_nine["grade_specific_mapping_scope"],
         )
 
     def test_senior_school_report_keeps_core_and_pathway_electives_separate(self):
