@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point",
+  "grade": "7",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Planning a visual composition using balance, contrast and focal point",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Plan and create a clear visual composition by arranging shapes, colour and space to guide a viewer's attention."
+  ],
+  "success_criteria": [
+    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
+    "I can plan, practise or analyse the task and explain the choices I made.",
+    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "composition",
+      "meaning": "The way visual elements are arranged within an artwork."
+    },
+    {
+      "term": "focal point",
+      "meaning": "The area that attracts the viewer's attention first."
+    },
+    {
+      "term": "contrast",
+      "meaning": "A noticeable difference between visual elements, such as light and dark or large and small."
+    },
+    {
+      "term": "balance",
+      "meaning": "The distribution of visual weight in an artwork."
+    },
+    {
+      "term": "negative space",
+      "meaning": "The area around and between the main objects in a composition."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Look closely at a visual message",
+      "body": "Imagine designing a notice for a school activity. If every word and image is equally large, the viewer may not know where to look first. Discuss how size, colour, shape and empty space can make a message easier to understand. Use simple shapes or a rough sketch rather than copying an existing poster."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Arrange elements with purpose",
+      "body": "A composition is the arrangement of visual elements in an artwork. A focal point is the part intended to attract attention first. Contrast can make that point stand out; for example, a dark shape on a light background. Balance helps the composition feel stable. Symmetrical balance places similar visual weight on both sides, while asymmetrical balance uses different elements that still feel balanced. Negative space is not wasted space: it can separate objects and improve clarity. A designer should consider the audience, purpose and available materials before choosing an arrangement."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Plan a school notice",
+      "body": "A learner designs a notice about a class clean-up. The title is placed near the top and made larger than supporting details. One simple drawing of a broom becomes the focal point. The learner uses two contrasting colours and leaves space around the date and meeting place. Ask which element the viewer notices first and whether the information remains readable from a short distance."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Make and review a thumbnail plan",
+      "body": "In pairs, choose a familiar school message such as reading time or a sports day. Make two small thumbnail sketches using only pencil and simple shapes. In the first, use symmetrical balance; in the second, use asymmetrical balance. Mark the intended focal point on each sketch. Exchange sketches and ask a partner to identify the message and focal point before giving one constructive suggestion."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create a purposeful composition",
+      "body": "Create a finished A4 visual composition for a school or community message. Use a clear focal point, deliberate contrast, balanced arrangement and readable space. Use original wording and your own drawings. Add a short note explaining how the choices support the audience and purpose. Do not use another artist's finished design as your own."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the visual result",
+      "body": "View the work from a little distance. Can a viewer identify the main message quickly? Is the supporting information readable? Identify one change that would improve balance or contrast and explain why. Record one design choice you would retain in a future artwork."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-practice-1",
+      "prompt": "What is a focal point in a visual composition?",
+      "expected_answer": "The part of an artwork that attracts the viewer's attention first.",
+      "explanation": "A focal point helps organise the viewer's attention and communicate the intended message.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-practice-2",
+      "prompt": "Give one way contrast can make a focal point clearer.",
+      "expected_answer": "Use a noticeable difference in colour, tone, size or shape between the focal point and its surroundings.",
+      "explanation": "Contrast helps an important element stand out from other elements.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-practice-3",
+      "prompt": "How can negative space improve a design?",
+      "expected_answer": "It separates elements, reduces visual clutter and can make the message easier to read.",
+      "explanation": "Space around elements contributes to clarity and balance.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-assessment-1",
+      "prompt": "Describe composition, focal point and negative space in your own words.",
+      "expected_answer": "Composition is the arrangement of visual elements; the focal point attracts attention first; negative space is the area around and between elements.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-assessment-2",
+      "prompt": "Explain two design choices you would make for a school notice and justify how each helps the audience.",
+      "expected_answer": "A response should identify two relevant choices such as a clear focal point, readable contrast, balanced arrangement or sufficient negative space and explain their purpose.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "This lesson deliberately makes no claim about KICD strand, sub-strand or specific learning-outcome alignment. Verify progression and suitability against authorized grade-specific curriculum material during administrator review.",
+    "Adapt practical work for learner accessibility, available resources and local conditions. Follow school safety procedures and provide direct teacher supervision.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area.",
+    "Use scrap paper and locally available drawing materials. Assess planning, explanation and revision as well as the finished image; do not grade learners on access to expensive materials."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, images, exercises or protected curriculum-design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:40:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "88af845243e54692c500ca8052ca2964dc92d4edcf9e6df9d997f80c746b7f7f",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
