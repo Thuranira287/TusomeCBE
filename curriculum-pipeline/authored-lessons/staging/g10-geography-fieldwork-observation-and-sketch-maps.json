@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-geography-fieldwork-observation-and-sketch-maps",
+  "grade": "10",
+  "learning_area": "Geography",
+  "topic": "Uchunguzi wa nyanjani na kuchora ramani ya mchoro",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kupanga uchunguzi salama wa eneo na kuwasilisha matokeo kwa ramani ya mchoro yenye alama na mwelekeo."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "uchunguzi wa nyanjani",
+      "meaning": "Ukusanyaji wa taarifa moja kwa moja katika eneo linalochunguzwa."
+    },
+    {
+      "term": "ramani ya mchoro",
+      "meaning": "Mchoro rahisi unaoonyesha mpangilio wa vitu muhimu katika eneo."
+    },
+    {
+      "term": "ufunguo",
+      "meaning": "Maelezo yanayoonyesha maana ya alama zilizotumiwa kwenye ramani."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Uchunguzi wa nyanjani na kuchora ramani ya mchoro\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Uchunguzi wa nyanjani huanza kwa swali maalumu, mipaka ya eneo na mpango wa usalama. Rekodi vitu vinavyoonekana kwa kutumia alama zinazofanana na maelezo mafupi. Ramani ya mchoro si lazima iwe na vipimo sahihi, lakini inapaswa kuwa na kichwa, mwelekeo, alama na ufunguo. Taarifa za watu binafsi hazikusanywi bila ridhaa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Kwa kuchunguza eneo la shule kutoka sehemu salama, mwanafunzi anaweza kuweka alama ya lango, jengo, njia na sehemu ya kijani. Mshale unaonyesha kaskazini na ufunguo unaeleza alama. Ramani inasaidia kueleza mpangilio bila kudai kuwa ni ramani ya upimaji."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Chagua eneo dogo lililoruhusiwa. Orodhesha vitu vitano vinavyoonekana na uweke alama rahisi kwa kila kimoja. Chora ramani na ulinganishe kama mtu mwingine anaweza kuelewa mpangilio wake."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andaa ramani ya mchoro ya eneo salama la umma au shule. Ongeza kichwa, mshale wa kaskazini, alama tatu au zaidi na ufunguo. Andika swali moja ambalo uchunguzi wako hauwezi kulijibu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Uchunguzi wa nyanjani na kuchora ramani ya mchoro\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-p1",
+      "prompt": "Taja vipengele vitatu vya ramani ya mchoro.",
+      "expected_answer": "Kichwa, mwelekeo na ufunguo wa alama.",
+      "explanation": "Vipengele hivi hufanya ramani iwe rahisi kueleweka.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-p2",
+      "prompt": "Kwa nini swali la uchunguzi lifafanuliwe kabla ya kwenda eneo?",
+      "expected_answer": "Ili kujua taarifa gani ikusanywe na kuepuka kurekodi vitu visivyohusika.",
+      "explanation": "Swali huongoza uchaguzi wa ushahidi.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-p3",
+      "prompt": "Ramani ya mchoro inathibitisha umbali halisi?",
+      "expected_answer": "Si lazima; ni uwakilishi rahisi isipokuwa vipimo vimekusanywa na kuonyeshwa kwa kiwango.",
+      "explanation": "Usidai usahihi wa vipimo ambao haukupimwa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-a1",
+      "prompt": "Taja vipengele vitatu vya ramani ya mchoro.",
+      "expected_answer": "Kichwa, mwelekeo na ufunguo wa alama.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-a2",
+      "prompt": "Ramani ya mchoro inathibitisha umbali halisi?",
+      "expected_answer": "Si lazima; ni uwakilishi rahisi isipokuwa vipimo vimekusanywa na kuonyeshwa kwa kiwango.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "87eb03b48e0a58b45cd37787a2289dd0ed6ef1a2d3a25fbf8df4c01a42d13eae"
+}
