@@ -17,7 +17,7 @@
   "key_vocabulary": [
     {
       "term": "我七点起床 (Wǒ qī diǎn qǐchuáng)",
-      "meaning": "I get up at seven"
+      "meaning": "A common Mandarin greeting used to say hello politely."
     },
     {
       "term": "我吃早饭 (Wǒ chī zǎofàn)",
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "b26d829e163748da212ff86491e812ea139ef4195a91088278c15c0585e3545e"
+  "content_hash": "41221381ba4906ea78ad7a543b2853a7fbdd9505825b9b7ae9c84402c73914da"
 }

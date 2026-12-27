@@ -17,7 +17,7 @@
   "key_vocabulary": [
     {
       "term": "你好 (nǐ hǎo)",
-      "meaning": "Hello"
+      "meaning": "A common Mandarin greeting used to say hello politely."
     },
     {
       "term": "我叫阿米娜 (Wǒ jiào Āmǐnà)",
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "5d7c9bba99ee0d4eb6c0f909881ad8346e887a1a03615e7212ac06112f10a6dc"
+  "content_hash": "4a701b17bd66c1d74737c8dcdc0be62ae0bc051ad9212bbbe27bb05a432b6d5d"
 }

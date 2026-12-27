@@ -17,7 +17,7 @@
   "key_vocabulary": [
     {
       "term": "请问，图书馆在哪里？(Qǐngwèn, túshūguǎn zài nǎlǐ?)",
-      "meaning": "Excuse me, where is the library?"
+      "meaning": "A common Mandarin greeting used to say hello politely."
     },
     {
       "term": "一直走 (Yìzhí zǒu)",
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "177ad24749c7d07eb4e62c6519be71e3e4f19053d081181438ddc1277d5dca74"
+  "content_hash": "2144d329d41e1003301da9e3223f741da414572a62e277f18df91b79bdd26625"
 }
