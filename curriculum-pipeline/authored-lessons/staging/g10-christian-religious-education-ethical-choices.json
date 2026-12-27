@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-christian-religious-education-ethical-choices",
+  "grade": "10",
+  "learning_area": "Christian Religious Education",
+  "topic": "Ethical choices, conscience and care for others",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explain how conscience, compassion and responsibility can guide an ethical decision."
+  ],
+  "success_criteria": [
+    "Explain how conscience, compassion and responsibility can guide an ethical decision.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "conscience",
+      "meaning": "Moral awareness when considering right and wrong"
+    },
+    {
+      "term": "compassion",
+      "meaning": "Concern for another person's wellbeing"
+    },
+    {
+      "term": "responsibility",
+      "meaning": "A duty to act carefully and answer for choices"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce ethical choices, conscience and care for others through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Christian ethical reflection may consider dignity, compassion, honesty and responsibility. Examine who is affected, whether a response is fair and what consequences may follow. Not every dilemma has one simple answer."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A learner finds a lost item. Returning it respects its owner and demonstrates honesty; the class discusses the people affected and the likely consequences."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Discuss a fictional dilemma about sharing credit for group work. Compare two possible responses."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a reasoned response to an ethical dilemma using compassion, honesty and responsibility."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain ethical choices, conscience and care for others in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-christian-religious-education-ethical-choices-p1",
+      "prompt": "What is one key idea in ethical choices, conscience and care for others?",
+      "expected_answer": "Explain how conscience, compassion and responsibility can guide an ethical decision.",
+      "explanation": "Use the definition and worked example to explain the key idea.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-christian-religious-education-ethical-choices-p2",
+      "prompt": "Why is context or evidence important?",
+      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "explanation": "Check the relevant information and consider limitations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-christian-religious-education-ethical-choices-p3",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "explanation": "Give a specific example and explain your reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-christian-religious-education-ethical-choices-a1",
+      "prompt": "What is one key idea in ethical choices, conscience and care for others?",
+      "expected_answer": "Explain how conscience, compassion and responsibility can guide an ethical decision.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-christian-religious-education-ethical-choices-a2",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "0bea3b87c8b97a7179a48877df5d424e991810f0910c8ccde612e07d20ae2280"
+}

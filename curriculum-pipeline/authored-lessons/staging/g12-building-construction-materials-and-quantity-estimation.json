@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-building-construction-materials-and-quantity-estimation",
+  "grade": "12",
+  "learning_area": "Building Construction",
+  "topic": "Selecting building materials and estimating simple quantities",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Compare common building materials and estimate quantities from a simple rectangular layout."
+  ],
+  "success_criteria": [
+    "Compare common building materials and estimate quantities from a simple rectangular layout.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "material property",
+      "meaning": "A characteristic affecting performance"
+    },
+    {
+      "term": "area",
+      "meaning": "Surface within a boundary"
+    },
+    {
+      "term": "quantity estimate",
+      "meaning": "An approximate amount of material needed"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce selecting building materials and estimating simple quantities through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Material choice depends on strength, durability, availability, cost and environmental impact. A rectangular floor area is length multiplied by width. State units and assumptions. Structural design and load-bearing decisions belong to qualified professionals."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A practice area 5 m by 3 m has an area of 15 m². A finish estimate also needs product coverage and a suitable allowance for cuts and waste."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Calculate areas for two rectangular layouts and compare fictional material cards."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Prepare a non-structural finish estimate for a fictional room, showing dimensions, units and assumptions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain selecting building materials and estimating simple quantities in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-building-construction-materials-and-quantity-estimation-p1",
+      "prompt": "What is one key idea in selecting building materials and estimating simple quantities?",
+      "expected_answer": "Compare common building materials and estimate quantities from a simple rectangular layout.",
+      "explanation": "Use the definition and worked example to explain the key idea.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-building-construction-materials-and-quantity-estimation-p2",
+      "prompt": "Why is context or evidence important?",
+      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "explanation": "Check the relevant information and consider limitations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-building-construction-materials-and-quantity-estimation-p3",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "explanation": "Give a specific example and explain your reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-building-construction-materials-and-quantity-estimation-a1",
+      "prompt": "What is one key idea in selecting building materials and estimating simple quantities?",
+      "expected_answer": "Compare common building materials and estimate quantities from a simple rectangular layout.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-building-construction-materials-and-quantity-estimation-a2",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "1111c1e511dfdb141b0ff51daef5ccbb8b0e431e8fb617030e0286816abec7b0"
+}

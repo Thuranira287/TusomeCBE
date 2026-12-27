@@ -298,6 +298,258 @@
       "subject": "Music and Dance",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-french-greetings",
+      "grade": "10",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-french-routine",
+      "grade": "11",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-french-directions",
+      "grade": "12",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-german-greetings",
+      "grade": "10",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-german-routine",
+      "grade": "11",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-german-directions",
+      "grade": "12",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-arabic-greetings",
+      "grade": "10",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-arabic-routine",
+      "grade": "11",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-arabic-directions",
+      "grade": "12",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-mandarin-chinese-greetings",
+      "grade": "10",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-mandarin-chinese-routine",
+      "grade": "11",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-mandarin-chinese-directions",
+      "grade": "12",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-indigenous-languages-mapping-language-resources",
+      "grade": "10",
+      "subject": "Indigenous Languages",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-indigenous-languages-ethical-oral-narrative-documentation",
+      "grade": "11",
+      "subject": "Indigenous Languages",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-indigenous-languages-community-validated-glossary",
+      "grade": "12",
+      "subject": "Indigenous Languages",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-fasihi-ya-kiswahili-taswira-shairi",
+      "grade": "10",
+      "subject": "Fasihi ya Kiswahili",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-fasihi-ya-kiswahili-msimulizi-mtazamo",
+      "grade": "11",
+      "subject": "Fasihi ya Kiswahili",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-fasihi-ya-kiswahili-uhakiki-fasihi",
+      "grade": "12",
+      "subject": "Fasihi ya Kiswahili",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-christian-religious-education-ethical-choices",
+      "grade": "10",
+      "subject": "Christian Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-hindu-religious-education-dharma-responsible-action",
+      "grade": "10",
+      "subject": "Hindu Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-islamic-religious-education-amanah-accountability",
+      "grade": "10",
+      "subject": "Islamic Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-christian-religious-education-stewardship",
+      "grade": "11",
+      "subject": "Christian Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-hindu-religious-education-ahimsa-conflict-resolution",
+      "grade": "11",
+      "subject": "Hindu Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-islamic-religious-education-adl-justice",
+      "grade": "11",
+      "subject": "Islamic Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-christian-religious-education-forgiveness-reconciliation",
+      "grade": "12",
+      "subject": "Christian Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-hindu-religious-education-seva-community-service",
+      "grade": "12",
+      "subject": "Hindu Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-islamic-religious-education-charity-social-responsibility",
+      "grade": "12",
+      "subject": "Islamic Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-building-construction-site-plans-and-scale",
+      "grade": "10",
+      "subject": "Building Construction",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-electricity-low-voltage-circuit-safety",
+      "grade": "10",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-metalwork-workshop-safety-metal-properties",
+      "grade": "10",
+      "subject": "Metalwork",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-wood-technology-measuring-marking-joint-selection",
+      "grade": "11",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-aviation-four-forces-and-glider-testing",
+      "grade": "11",
+      "subject": "Aviation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-media-technology-planning-audio-visual-message",
+      "grade": "11",
+      "subject": "Media Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-power-mechanics-mechanical-advantage-simple-machines",
+      "grade": "12",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring",
+      "grade": "12",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-building-construction-materials-and-quantity-estimation",
+      "grade": "12",
+      "subject": "Building Construction",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ]
 }

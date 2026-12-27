@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-mandarin-chinese-routine",
+  "grade": "11",
+  "learning_area": "Mandarin Chinese",
+  "topic": "Describing a daily routine",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use Mandarin Chinese phrases to describe a familiar daily routine."
+  ],
+  "success_criteria": [
+    "Use Mandarin Chinese phrases to describe a familiar daily routine.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "我七点起床 (Wǒ qī diǎn qǐchuáng)",
+      "meaning": "A common Mandarin greeting used to say hello politely."
+    },
+    {
+      "term": "我吃早饭 (Wǒ chī zǎofàn)",
+      "meaning": "I eat breakfast"
+    },
+    {
+      "term": "我去学校 (Wǒ qù xuéxiào)",
+      "meaning": "I go to school"
+    },
+    {
+      "term": "晚上我学习 (Wǎnshang wǒ xuéxí)",
+      "meaning": "I study in the evening"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce describing a daily routine through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Time expressions commonly appear before the action. 七点 means seven o'clock; 早上 and 晚上 refer to morning and evening. Tone marks in pinyin support pronunciation and should be practised with listening."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "我七点起床。我吃早饭。然后我去学校。晚上我学习。 These sentences form a simple sequence: the learner wakes up, eats breakfast, goes to school and studies in the evening. The example shows how short present-tense statements can describe repeated activities in time order."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Order picture cards and match each sentence to a time of day."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write four connected routine sentences with characters and pinyin."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain describing a daily routine in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-mandarin-chinese-routine-p1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "I get up at seven",
+      "explanation": "Use the phrase and its context to explain the meaning.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-mandarin-chinese-routine-p2",
+      "prompt": "Why practise pronunciation as well as meaning?",
+      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "explanation": "Listening and speaking support communication.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-mandarin-chinese-routine-p3",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "explanation": "Context and feedback help prevent errors.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-mandarin-chinese-routine-a1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "I get up at seven",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-mandarin-chinese-routine-a2",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "1492694fd94d8d04018b1d036303635e3e7fdeddda3827e3a5b8077bb374b990"
+}

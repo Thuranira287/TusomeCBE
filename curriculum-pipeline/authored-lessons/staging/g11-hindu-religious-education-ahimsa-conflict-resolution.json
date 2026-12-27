@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-hindu-religious-education-ahimsa-conflict-resolution",
+  "grade": "11",
+  "learning_area": "Hindu Religious Education",
+  "topic": "Ahimsa and peaceful conflict resolution",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explore ahimsa as non-harm and apply it to respectful conflict resolution."
+  ],
+  "success_criteria": [
+    "Explore ahimsa as non-harm and apply it to respectful conflict resolution.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "ahimsa",
+      "meaning": "A principle of non-harm in thought, word and action"
+    },
+    {
+      "term": "respectful dialogue",
+      "meaning": "Communication that listens without humiliation"
+    },
+    {
+      "term": "reconciliation",
+      "meaning": "Repairing relationships after conflict"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce ahimsa and peaceful conflict resolution through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Ahimsa is widely associated with non-harm, though interpretation varies across Hindu traditions. In conflict, learners can listen, avoid insults, describe the issue and seek a fair solution. Non-harm does not mean ignoring injustice or danger; appropriate support may be needed."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Two groups disagree about a shared space. A mediator listens to both groups and helps them agree on a safe schedule."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Role-play a disagreement. Describe the problem without attacking a person and suggest a fair next step."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a conflict-resolution plan using non-harm, listening and fairness."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain ahimsa and peaceful conflict resolution in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-p1",
+      "prompt": "What is one key idea in ahimsa and peaceful conflict resolution?",
+      "expected_answer": "Explore ahimsa as non-harm and apply it to respectful conflict resolution.",
+      "explanation": "Use the definition and worked example to explain the key idea.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-p2",
+      "prompt": "Why is context or evidence important?",
+      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "explanation": "Check the relevant information and consider limitations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-p3",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "explanation": "Give a specific example and explain your reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-a1",
+      "prompt": "What is one key idea in ahimsa and peaceful conflict resolution?",
+      "expected_answer": "Explore ahimsa as non-harm and apply it to respectful conflict resolution.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-a2",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "f894f4ae1e77ea19964be7447c759cea7f4c07d48f418c130c2f6f46897450df"
+}

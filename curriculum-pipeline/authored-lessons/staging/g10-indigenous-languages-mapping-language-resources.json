@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-indigenous-languages-mapping-language-resources",
+  "grade": "10",
+  "learning_area": "Indigenous Languages",
+  "topic": "Mapping community language resources",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Identify language resources through respectful, consent-based consultation."
+  ],
+  "success_criteria": [
+    "Identify language resources through respectful, consent-based consultation.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "language resource",
+      "meaning": "A person, story, recording or written item supporting language learning"
+    },
+    {
+      "term": "consent",
+      "meaning": "Freely given agreement after an explanation"
+    },
+    {
+      "term": "language variety",
+      "meaning": "A form of language associated with a community or context"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce mapping community language resources through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Communities may use several languages and varieties. A language map records how people choose to use languages; it must not label people without consent or assume one person speaks for a whole community. Ask what information may be shared and record uncertainty respectfully."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A class plans a display of local greetings. Learners first ask willing contributors which form they use, how it should be written and whether it may be displayed."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Draft neutral questions for a willing language contributor. Identify information that requires permission."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Create a small language-resource map using fictional or consented information. State who validated it and what remains uncertain."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain mapping community language resources in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-indigenous-languages-mapping-language-resources-p1",
+      "prompt": "What is one key idea in mapping community language resources?",
+      "expected_answer": "Identify language resources through respectful, consent-based consultation.",
+      "explanation": "Use the definition and worked example to explain the key idea.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-indigenous-languages-mapping-language-resources-p2",
+      "prompt": "Why is context or evidence important?",
+      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "explanation": "Check the relevant information and consider limitations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-indigenous-languages-mapping-language-resources-p3",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "explanation": "Give a specific example and explain your reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-indigenous-languages-mapping-language-resources-a1",
+      "prompt": "What is one key idea in mapping community language resources?",
+      "expected_answer": "Identify language resources through respectful, consent-based consultation.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-indigenous-languages-mapping-language-resources-a2",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "06a062a5689f126f1b14f80e50f2b38b51cf5989f09ba09fba444b32591dbbd9"
+}

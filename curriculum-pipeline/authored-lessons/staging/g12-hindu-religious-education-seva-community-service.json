@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-hindu-religious-education-seva-community-service",
+  "grade": "12",
+  "learning_area": "Hindu Religious Education",
+  "topic": "Seva and selfless service",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explain how seva can motivate service while respecting dignity and community needs."
+  ],
+  "success_criteria": [
+    "Explain how seva can motivate service while respecting dignity and community needs.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "seva",
+      "meaning": "Service offered for the benefit of others"
+    },
+    {
+      "term": "dignity",
+      "meaning": "The worth and respect due to each person"
+    },
+    {
+      "term": "community participation",
+      "meaning": "Contribution to shared wellbeing"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce seva and selfless service through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Seva is commonly understood as service, often without seeking personal reward. Service should respect the dignity and choices of those involved. Begin by listening and work with the community rather than assuming what people need."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Learners organise a reading space after asking users what would help and sharing tasks fairly."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Compare a service plan designed with community input and one designed without it."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Design a seva-inspired activity with consent, shared responsibility and evaluation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain seva and selfless service in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-hindu-religious-education-seva-community-service-p1",
+      "prompt": "What is one key idea in seva and selfless service?",
+      "expected_answer": "Explain how seva can motivate service while respecting dignity and community needs.",
+      "explanation": "Use the definition and worked example to explain the key idea.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-hindu-religious-education-seva-community-service-p2",
+      "prompt": "Why is context or evidence important?",
+      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "explanation": "Check the relevant information and consider limitations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-hindu-religious-education-seva-community-service-p3",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "explanation": "Give a specific example and explain your reasoning.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-hindu-religious-education-seva-community-service-a1",
+      "prompt": "What is one key idea in seva and selfless service?",
+      "expected_answer": "Explain how seva can motivate service while respecting dignity and community needs.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-hindu-religious-education-seva-community-service-a2",
+      "prompt": "How can this learning be applied responsibly?",
+      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "8a577393826ff360756f3b17feb1a851105e515a5c6646a77cd88bb4ee11cce0"
+}

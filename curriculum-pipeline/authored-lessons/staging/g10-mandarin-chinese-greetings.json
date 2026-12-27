@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-mandarin-chinese-greetings",
+  "grade": "10",
+  "learning_area": "Mandarin Chinese",
+  "topic": "Polite greetings and introductions",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use Mandarin Chinese phrases to greet and introduce yourself politely."
+  ],
+  "success_criteria": [
+    "Use Mandarin Chinese phrases to greet and introduce yourself politely.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "你好 (nǐ hǎo)",
+      "meaning": "A common Mandarin greeting used to say hello politely."
+    },
+    {
+      "term": "我叫阿米娜 (Wǒ jiào Āmǐnà)",
+      "meaning": "My name is Amina"
+    },
+    {
+      "term": "很高兴认识你 (Hěn gāoxìng rènshi nǐ)",
+      "meaning": "Pleased to meet you"
+    },
+    {
+      "term": "你好吗？(Nǐ hǎo ma?)",
+      "meaning": "How are you?"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce polite greetings and introductions through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Mandarin uses characters and tones. Pinyin represents pronunciation with tone marks. 你好 is a common greeting, 我叫 introduces a name and 很高兴认识你 expresses pleasure at meeting someone. Practise listening and speaking as well as reading."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A: 你好！我叫阿米娜。B: 你好！很高兴认识你。A: 你好吗？B: 我很好，谢谢。"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Match characters, pinyin and meanings, then practise the dialogue in pairs."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a short introduction in characters and pinyin."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain polite greetings and introductions in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-mandarin-chinese-greetings-p1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "Hello",
+      "explanation": "Use the phrase and its context to explain the meaning.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-mandarin-chinese-greetings-p2",
+      "prompt": "Why practise pronunciation as well as meaning?",
+      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "explanation": "Listening and speaking support communication.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-mandarin-chinese-greetings-p3",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "explanation": "Context and feedback help prevent errors.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-mandarin-chinese-greetings-a1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "Hello",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-mandarin-chinese-greetings-a2",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "4a701b17bd66c1d74737c8dcdc0be62ae0bc051ad9212bbbe27bb05a432b6d5d"
+}
