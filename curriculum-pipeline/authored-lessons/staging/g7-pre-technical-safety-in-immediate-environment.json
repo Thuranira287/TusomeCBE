@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-pre-technical-safety-in-immediate-environment",
+  "grade": "7",
+  "learning_area": "Pre-Technical Studies",
+  "topic": "Recognising physical and online safety threats in everyday environments",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Recognise common physical and online safety threats and select responsible actions that protect oneself and others."
+  ],
+  "success_criteria": [
+    "I can identify a possible hazard in a classroom, workshop or online setting.",
+    "I can match a safety rule to a specific situation.",
+    "I can explain how to protect personal and sensitive information online."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hazard",
+      "meaning": "Something that may cause injury, damage or harm."
+    },
+    {
+      "term": "phishing",
+      "meaning": "A deceptive message or website intended to trick someone into revealing information."
+    },
+    {
+      "term": "impersonation",
+      "meaning": "Pretending to be another person or trusted organisation."
+    },
+    {
+      "term": "sensitive data",
+      "meaning": "Personal information that should be protected from unauthorised access or sharing."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Present two fictional situations: a learner finds a damaged electrical cable near a work area, and another receives a message from an unknown account asking for a password. Ask learners what the risks are and who could help."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 7 Pre-Technical Studies design treats safety in the immediate environment as both physical and online. Physical hazards may include unsafe tools, damaged equipment, poor storage or unsafe work practices. Online threats named in the design include cyberbullying, impersonation, phishing, hacking and friend requests from unknown people. Learners should not share passwords, verification codes, private contact details or sensitive images. They should stop, avoid replying or clicking suspicious links, preserve relevant evidence when safe, block or report abusive accounts and tell a trusted adult. Use school safety rules and adult guidance for physical hazards."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A learner receives a message claiming to be from a school administrator and asking for an account password. The learner does not click the link or reply. They check with the school through a known contact method and report the message to a teacher. The same principle applies to a damaged tool: stop using it, keep others away and report it."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "In pairs, sort scenario cards into physical hazard, online threat or safe behaviour. For each threat, choose a safe response and identify the responsible adult or official channel. Include situations involving phishing, cyberbullying, unknown friend requests and unsafe tool handling."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Prepare a personal safety checklist with three physical-work rules and three online-protection rules. Include one step for reporting a threat and one example of information that should not be shared publicly."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain how one safety rule can prevent harm. Identify a situation where you would stop an activity and seek adult help rather than trying to solve the hazard alone."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-pre-technical-safety-in-immediate-environment-p1",
+      "prompt": "Name two online threats identified in the Grade 7 Pre-Technical Studies design.",
+      "expected_answer": "Examples include cyberbullying, impersonation, phishing, hacking and friend requests from unknown people.",
+      "explanation": "The design includes both physical and online safety in the immediate environment.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-pre-technical-safety-in-immediate-environment-p2",
+      "prompt": "What should you do if an unknown message asks for your password or verification code?",
+      "expected_answer": "Do not share it or click suspicious links; verify through a known channel and report the message to a trusted adult.",
+      "explanation": "Passwords and verification codes should remain private, even when a message appears urgent.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-pre-technical-safety-in-immediate-environment-p3",
+      "prompt": "Why should a learner stop using a damaged tool or cable and report it?",
+      "expected_answer": "Continuing may cause injury or damage; reporting allows a responsible adult to isolate the hazard and arrange safe repair.",
+      "explanation": "Safety rules protect the learner and other people nearby.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-pre-technical-safety-in-immediate-environment-a1",
+      "prompt": "Describe two physical hazards and two online threats that may occur in a learner’s immediate environment.",
+      "expected_answer": "Physical examples may include damaged cables, unsafe tools or poor storage. Online examples may include phishing, cyberbullying, impersonation or suspicious contact from unknown people.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-pre-technical-safety-in-immediate-environment-a2",
+      "prompt": "A message asks a learner to click a link and confirm a password. Outline a safe response and explain why it is appropriate.",
+      "expected_answer": "Do not click or disclose credentials; verify using a known contact route, report the message and seek trusted adult support. This reduces the risk of account compromise.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Foundations of Pre-Technical Studies; Sub-strand 1.2 Safety in the Immediate Environment. The design includes identifying physical and online safety threats, outlining and observing safety rules, and protecting personal and sensitive data. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Pre-Technical-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "f161dbb5f55b758676fd49bbbec7a3d99cbcb85ca6a64332739409c626201da4",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-creative-arts-and-sports-bass-staff-and-g-major",
+  "grade": "8",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Reading note values and constructing the G major scale on the bass staff",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Read basic note values on a bass staff and construct the G major scale using a clear, original notation exercise."
+  ],
+  "success_criteria": [
+    "I can identify the bass staff and explain why ledger lines are used.",
+    "I can compare the duration of a semibreve, minim, crotchet and pair of quavers.",
+    "I can arrange the notes of G major in ascending order on a staff."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "bass staff",
+      "meaning": "The five-line staff commonly used for lower-pitched musical notes."
+    },
+    {
+      "term": "ledger line",
+      "meaning": "A short extra line used to write notes above or below a staff."
+    },
+    {
+      "term": "semibreve",
+      "meaning": "A note value commonly held for four crotchet beats."
+    },
+    {
+      "term": "G major",
+      "meaning": "A major scale whose notes are G, A, B, C, D, E and F-sharp."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Display a blank five-line bass staff and ask learners how a musician might record a low-pitched melody so that another person can read it. Explain that notation gives performers a shared visual guide."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 8 design includes reading and writing note values on the bass staff, naming pitches, grouping notes in 3/4 time and constructing the G major scale. A bass staff has five lines; ledger lines extend the staff when notes fall outside it. For this introductory exercise, compare a semibreve, minim, crotchet and two quavers using their usual relative durations. G major uses the notes G, A, B, C, D, E and F-sharp before returning to G. Learners should use a teacher-provided staff and check pitch placement carefully; do not copy a protected song or score."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A learner writes a simple original three-beat rhythm using one crotchet and a pair of quavers. The learner checks that the total is three crotchet beats, then writes the G major scale in ascending order on a prepared staff, using a key signature or clearly marking F-sharp as instructed by the teacher."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "In pairs, label the five lines and four spaces of a bass staff using a teacher-provided reference. Match note symbols to their relative durations, then clap a simple 3/4 pattern. Finally, arrange G, A, B, C, D, E and F-sharp in ascending order on a blank staff."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Complete an original notation task: draw a bass staff, label the notes required by the teacher, write the G major scale ascending and create one 3/4 bar whose note values add to three crotchet beats."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain how note values help performers keep time and how a scale organises pitches. Identify one notation symbol or pitch position you need to practise further."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-creative-arts-and-sports-bass-staff-and-g-major-p1",
+      "prompt": "How many lines are on a standard bass staff?",
+      "expected_answer": "Five lines.",
+      "explanation": "The staff provides a consistent visual arrangement for writing pitches.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-bass-staff-and-g-major-p2",
+      "prompt": "How many crotchet beats are represented by a minim and a pair of quavers?",
+      "expected_answer": "A minim represents two crotchet beats; a pair of quavers together represents one crotchet beat.",
+      "explanation": "Comparing note values helps learners check whether a bar has the correct total duration.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-bass-staff-and-g-major-p3",
+      "prompt": "Which note is altered in the G major scale compared with the natural notes A, B, C, D, E, F and G?",
+      "expected_answer": "F is raised to F-sharp.",
+      "explanation": "The G major scale contains G, A, B, C, D, E and F-sharp.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-creative-arts-and-sports-bass-staff-and-g-major-a1",
+      "prompt": "Describe the relative durations of a semibreve, minim, crotchet and a pair of quavers.",
+      "expected_answer": "A suitable response gives the common relative values: four, two, one and one-half crotchet beat per quaver respectively.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-bass-staff-and-g-major-a2",
+      "prompt": "Write the G major scale in ascending order and create a 3/4 rhythm using note values that total three crotchet beats.",
+      "expected_answer": "The scale should be G, A, B, C, D, E, F-sharp, G. The rhythm should total three crotchet beats and be notated clearly.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Foundations of Creative Arts and Sports; Sub-strand 1.2 Components of Creative Arts and Sports. The Grade 8 design includes bass staff and ledger lines, G major, piano keyboard, accidentals and middle C; note values include semibreve, minim, crotchet and a pair of quavers. Outcomes include naming bass-staff pitches, grouping notes in 3/4 time and constructing G major. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/FG8-Creative-Arts-Sports-June-26-6-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "c3907ad6a9f52f1607a5c2320d42f618b594a652b02c76c6b11aa03900028f21",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

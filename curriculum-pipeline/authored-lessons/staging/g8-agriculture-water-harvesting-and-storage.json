@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-agriculture-water-harvesting-and-storage",
+  "grade": "8",
+  "learning_area": "Agriculture",
+  "topic": "Harvesting and storing rainwater and surface run-off safely",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain practical methods of harvesting and storing rainwater or surface run-off and identify safe maintenance practices."
+  ],
+  "success_criteria": [
+    "I can describe suitable water-harvesting and storage methods.",
+    "I can compare a shallow pan, pond and suitable container for a stated use.",
+    "I can identify hygiene, safety and maintenance checks for stored water."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "water harvesting",
+      "meaning": "Collecting rainwater or surface run-off for later use."
+    },
+    {
+      "term": "storage container",
+      "meaning": "A suitable vessel used to keep collected water."
+    },
+    {
+      "term": "maintenance",
+      "meaning": "Regular actions that keep a facility safe and fit for use."
+    },
+    {
+      "term": "contamination",
+      "meaning": "The introduction of substances or organisms that make water unsafe."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Ask learners where rainwater from roofs and open spaces goes during a storm. Discuss whether some of that water could be collected for suitable domestic or school uses and what could make stored water unsafe."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 8 Agriculture design includes water harvesting and storage. It refers to methods such as shallow water pans, water ponds and suitable water containers. A suitable method depends on the amount of water, available space, soil and ground conditions, intended use and maintenance capacity. Water intended for drinking requires appropriate treatment and quality checks; collected rainwater should not automatically be assumed safe to drink. Storage facilities need protection from contamination, animals, insects, debris and unsafe access."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A school wants to collect rainwater for watering a garden. Staff inspect roof drainage, install an appropriate collection arrangement and store the water in a covered, stable container. Learners help prepare a maintenance checklist but do not climb onto roofs or enter storage tanks."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "Compare drawings of a shallow water pan, a pond and a suitable container. For each, identify a possible use, one maintenance task and one safety concern. Use a school map to mark a possible collection point, storage location and safe access route."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Prepare a water-harvesting proposal for a school garden. Identify the source of water, the storage method, the intended use, protection against contamination and a simple maintenance routine. State what would need approval before installation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain why harvesting water is only part of the task; safe storage and maintenance are also necessary. Identify one check that would be needed before using stored water for a particular purpose."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-agriculture-water-harvesting-and-storage-p1",
+      "prompt": "Name two water-storage methods included in the Grade 8 Agriculture design.",
+      "expected_answer": "Shallow water pans, water ponds and suitable water containers are examples.",
+      "explanation": "The design asks learners to consider different ways to store harvested water for domestic use.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-agriculture-water-harvesting-and-storage-p2",
+      "prompt": "Why should a water-storage container be covered and maintained?",
+      "expected_answer": "To reduce contamination and prevent debris, animals or insects from entering, while keeping the container in good condition.",
+      "explanation": "Storage hygiene is essential for safe use of harvested water.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-agriculture-water-harvesting-and-storage-p3",
+      "prompt": "Why should collected rainwater not automatically be treated as safe drinking water?",
+      "expected_answer": "It may contain contaminants from the collection surface, air, storage container or handling; drinking use requires appropriate treatment and quality checks.",
+      "explanation": "The intended use determines the safety measures required.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-agriculture-water-harvesting-and-storage-a1",
+      "prompt": "Compare a shallow water pan and a suitable water container for harvesting and storing water at school.",
+      "expected_answer": "A suitable answer describes each method, a possible use and relevant considerations such as space, access, maintenance and contamination control.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g8-agriculture-water-harvesting-and-storage-a2",
+      "prompt": "Design a simple water-harvesting plan for a school garden. Include source, storage, intended use and two safety or maintenance measures.",
+      "expected_answer": "The plan should identify a plausible collection source, suitable storage, a non-drinking use unless treatment is verified, and measures such as covering, cleaning, safe access and regular inspection.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Conservation of Resources; Sub-strand 1.2 Water Harvesting and Storage. The design identifies storage methods such as shallow water pans, water ponds and suitable water containers, and school initiatives for harvesting and storing water. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Agriculture-Grade-8-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "64987c2e99b8ff2ba04ccb8c9a59ca70a9e8ae19e869caa08120fb29c074c3c9",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

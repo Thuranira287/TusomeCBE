@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-agriculture-constructing-water-retention-structures",
+  "grade": "7",
+  "learning_area": "Agriculture",
+  "topic": "Planning and making simple water-retention structures for a garden",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how surface run-off can support gardening and plan a safe, small-scale water-retention structure suited to a school or home garden."
+  ],
+  "success_criteria": [
+    "I can explain how surface run-off can be collected and directed for gardening.",
+    "I can compare a retention ditch and a retention pit using a simple site sketch.",
+    "I can identify safety and drainage checks that must be completed before practical work."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "surface run-off",
+      "meaning": "Water that flows over the ground after rain rather than soaking in immediately."
+    },
+    {
+      "term": "retention ditch",
+      "meaning": "A shallow channel designed to slow and hold run-off for infiltration or garden use."
+    },
+    {
+      "term": "retention pit",
+      "meaning": "A planned depression that temporarily holds water where the site and soil are suitable."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "After rain, water may flow across a bare area and collect near a path instead of helping a garden. Ask learners where rainwater moves around the school or home. They should observe from safe places and avoid entering drains, steep slopes or flooded areas."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 7 Agriculture design includes constructing water-retention structures as a conservation-of-resources sub-strand. Surface run-off may be directed or slowed using a suitable retention ditch or pit so that water can support gardening. A structure must fit the site: slope, soil, expected water flow, nearby buildings, paths and existing drainage all matter. This lesson introduces planning and safe decision-making; it does not provide engineering specifications for large earthworks."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A school garden receives run-off from a gently sloping open area. Learners sketch the slope and show the direction water travels. They propose a shallow retention feature away from buildings and walkways, then ask the teacher or facilities lead to check whether the location is safe and appropriate before any digging."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "In groups, use a tray of soil or a drawn site plan to compare how water moves across a bare slope and a gently shaped retention area. Use a small, controlled amount of water. Mark the direction of flow, identify where water may collect and discuss how overflow could be directed safely. Do not dig or alter real drainage without adult approval."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Draw a labelled plan for a small garden showing the slope, run-off direction, proposed retention feature, overflow route and nearby hazards. Write two reasons for the chosen location and one question that needs a teacher or responsible adult to resolve before practical work."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one way a retention structure may support gardening and one reason a site must be checked before construction. Identify what you would observe after a rain shower to decide whether the design needs adjustment."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-agriculture-constructing-water-retention-structures-p1",
+      "prompt": "What is surface run-off?",
+      "expected_answer": "Water that flows over the ground after rain instead of soaking into the soil immediately.",
+      "explanation": "Observing the direction and volume of run-off helps learners plan conservation measures.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-agriculture-constructing-water-retention-structures-p2",
+      "prompt": "Name two simple water-retention structures mentioned in the Grade 7 design.",
+      "expected_answer": "Water-retention ditches and water-retention pits.",
+      "explanation": "The design describes both as ways to conserve surface run-off for gardening.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-agriculture-constructing-water-retention-structures-p3",
+      "prompt": "Why should a proposed retention feature be checked before anyone digs?",
+      "expected_answer": "The site may have unsafe slopes, buried services, nearby buildings, paths or drainage routes that could be damaged or create hazards.",
+      "explanation": "A safe plan considers site conditions and requires adult approval before physical changes.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-agriculture-constructing-water-retention-structures-a1",
+      "prompt": "Draw or describe a simple garden plan that shows how surface run-off could be conserved. Include the water-flow direction and a suitable retention feature.",
+      "expected_answer": "The response should identify run-off direction, show a plausible retention ditch or pit and explain how it may support gardening. Credit safe siting and a planned overflow route.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-agriculture-constructing-water-retention-structures-a2",
+      "prompt": "Give three checks that should be completed before constructing a water-retention feature at school.",
+      "expected_answer": "Suitable checks include slope and soil conditions, existing drainage, distance from buildings and paths, buried services, safe overflow and approval from a responsible adult.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Conservation of Resources; Sub-strand 1.2 Constructing Water Retention Structures. The design focuses on describing how surface run-off can be used in gardening, constructing retention structures to conserve run-off, and adopting run-off use in gardening. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Agriculture-Grade7-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "6806ef244d28170dd05a93d560651b88a33d9b9e789709d63f3c7b8a4a7af7ab",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}
