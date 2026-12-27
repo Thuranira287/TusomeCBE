@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-integrated-science-simple-electric-circuits-and-components",
+  "grade": "8",
+  "learning_area": "Integrated Science",
+  "topic": "Simple electric circuits and the role of circuit components",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Identify the main components of a simple low-voltage electric circuit.",
+    "Explain why a complete conducting path is needed for current to flow.",
+    "Compare the behaviour of simple series and parallel arrangements."
+  ],
+  "success_criteria": [
+    "I can draw a circuit using clear component symbols or labelled pictures.",
+    "I can explain the effect of an open switch in a circuit.",
+    "I can describe one difference between series and parallel arrangements."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Circuit",
+      "meaning": "A complete path through which electric current can flow."
+    },
+    {
+      "term": "Conductor",
+      "meaning": "A material that allows electric charge to move through it readily."
+    },
+    {
+      "term": "Insulator",
+      "meaning": "A material that resists the movement of electric charge."
+    },
+    {
+      "term": "Series circuit",
+      "meaning": "A circuit arrangement in which components share one path for current."
+    },
+    {
+      "term": "Parallel circuit",
+      "meaning": "A circuit arrangement with separate branches for current."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Why does a lamp light?",
+      "body": "A small battery-powered torch works when its switch is closed. Ask learners what might happen if the battery is missing, a wire is disconnected or the switch is open. A lamp lights only when the components form a complete circuit and the source provides suitable electrical energy."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Circuit components and complete paths",
+      "body": "A simple circuit may contain a low-voltage cell or battery, connecting wires, a switch and a lamp or suitable low-voltage component. Conductors provide a path for charge; insulators help prevent unwanted contact. In a closed circuit, the conducting path is complete. An open switch breaks the path and stops current. In a series arrangement, components are connected along one path. In a parallel arrangement, branches provide more than one path. Household wiring uses parallel arrangements, but learners must never experiment with mains electricity."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Tracing a battery-lamp circuit",
+      "body": "Start at one battery terminal, follow a wire to the lamp, then follow another wire through a closed switch back to the other battery terminal. The path returns to the source, so the circuit is complete. If one wire is removed, the path is broken and the lamp goes out."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Build and inspect a low-voltage circuit",
+      "body": "Under teacher supervision, use only a classroom low-voltage battery pack and components designed for it. Connect one lamp and a switch. Draw the circuit before changing it. Open and close the switch and record what happens. Disconnect the battery before changing connections. Do not short-circuit battery terminals."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Compare one-path and branched circuits",
+      "body": "Using teacher-approved low-voltage components, compare two lamps in a series arrangement with two lamps in parallel. Observe what happens when one lamp is removed, if the equipment is designed for that test. Draw each arrangement and label the branches or single path."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Safe electricity practices",
+      "body": "Never connect classroom circuits to wall sockets, exposed building wires or damaged batteries. Keep liquids away from electrical equipment. Stop immediately if a component becomes hot, leaks or is damaged, and inform the teacher. Circuit diagrams help explain connections; they are not instructions for domestic electrical installation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-circuit-p1",
+      "prompt": "What must be true for current to flow in a simple battery-lamp circuit?",
+      "expected_answer": "The circuit must form a complete conducting path.",
+      "explanation": "An open path interrupts the route through which charge can move.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-circuit-p2",
+      "prompt": "What happens when a switch is opened in a simple series circuit?",
+      "expected_answer": "The conducting path is broken and the lamp goes off.",
+      "explanation": "Opening the switch interrupts the only path in the series circuit.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-circuit-p3",
+      "prompt": "State one structural difference between series and parallel circuits.",
+      "expected_answer": "A series circuit has one path; a parallel circuit has separate branches.",
+      "explanation": "The number and arrangement of current paths distinguish the two circuit types.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-circuit-a1",
+      "prompt": "Draw or describe a simple circuit containing a battery, switch, lamp and connecting wires. Explain what happens when the switch is opened.",
+      "expected_answer": "A complete loop connects the battery, switch and lamp; opening the switch breaks the path and the lamp goes off.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-circuit-a2",
+      "prompt": "Give two safety rules for classroom electricity investigations.",
+      "expected_answer": "Use only approved low-voltage equipment; keep liquids away; disconnect before changing connections; never use mains electricity.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Use only low-risk classroom materials. Learners must not taste samples, drink experimental water, connect circuits to mains electricity, or handle exposed wires. The teacher should check materials and supervise practical work.",
+    "Teacher must inspect low-voltage equipment before use and supervise all circuit construction. No mains electricity or improvised high-current connections.",
+    "This is original supplementary material with no verified KICD strand or learning-outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary learning material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected curriculum-design wording is reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "8f55c75bf55a2cea3477d737d858a12d69be96311e4d955d13e763bd90fdf98b"
+}
