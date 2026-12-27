@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-english-evaluating-arguments-evidence",
+  "grade": "9",
+  "learning_area": "English",
+  "topic": "Evaluating arguments and supporting evidence",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Understand and apply claims, reasons, evidence and relevance in classroom examples and activities."
+  ],
+  "success_criteria": [
+    "I can explain claims, reasons, evidence and relevance in my own words.",
+    "I can apply the concept to a new example.",
+    "I can justify my method or answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Claims",
+      "meaning": "An argument presents a claim and reasons. Evidence may include verifiable facts, data, examples or expert information. An opinion expresses a belief or judgement. Evidence must be relevant and sufficiently reliable to support a cl"
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or answer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Evaluating arguments and supporting evidence. An argument presents a claim and reasons. Evidence may include verifiable facts, data, examples or expert information. An opinion expresses a belief or judgement. Evidence must be relevant and sufficiently reliable to support a claim."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Claims, reasons, evidence and relevance. An argument presents a claim and reasons. Evidence may include verifiable facts, data, examples or expert information. An opinion expresses a belief or judgement. Evidence must be relevant and sufficiently reliable to support a claim. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Read a persuasive text supplied by the teacher. Identify its claim, underline reasons and examine the evidence. Ask who produced the information, when it was collected and whether it directly supports the claim. A number or quotation is not automatically reliable evidence."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Evaluate one claim and two pieces of evidence in a teacher-provided persuasive text. Write your response in an organised way and include the reasoning that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-english-evaluating-arguments-evidence-p1",
+      "prompt": "What is a claim in an argument?",
+      "expected_answer": "A statement the writer wants the reader to accept or consider.",
+      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-english-evaluating-arguments-evidence-p2",
+      "prompt": "How is evidence different from an opinion?",
+      "expected_answer": "Evidence is information used to support a claim; an opinion expresses a belief or judgement.",
+      "explanation": "Make sure your answer connects the concept to the example.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-english-evaluating-arguments-evidence-p3",
+      "prompt": "Evaluate one claim and two pieces of evidence in a teacher-provided persuasive text.",
+      "expected_answer": "Identifies the claim, evaluates relevance and gives a reasoned judgement about support.",
+      "explanation": "Answer in clear steps and give relevant reasons.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-english-evaluating-arguments-evidence-a1",
+      "prompt": "Evaluate one claim and two pieces of evidence in a teacher-provided persuasive text.",
+      "expected_answer": "Identifies the claim, evaluates relevance and gives a reasoned judgement about support.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g9-english-evaluating-arguments-evidence-a2",
+      "prompt": "Explain one important step in this lesson and why it is appropriate.",
+      "expected_answer": "A correct response explains the step and links the reason to claims, reasons, evidence and relevance.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "37bce64034941b0a9770d22640d582ecdac139f0a9e1d713286d2eea311521d1",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
