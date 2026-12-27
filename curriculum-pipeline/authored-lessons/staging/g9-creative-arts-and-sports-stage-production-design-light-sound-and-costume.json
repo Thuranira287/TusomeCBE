@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume",
+  "grade": "9",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Planning production design for a short performance",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explain how simple lighting, sound and costume choices can support the mood, setting and clarity of a short performance."
+  ],
+  "success_criteria": [
+    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
+    "I can plan, practise or analyse the task and explain the choices I made.",
+    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "production design",
+      "meaning": "The planned visual and technical choices that help communicate a performance."
+    },
+    {
+      "term": "lighting cue",
+      "meaning": "An agreed signal for a change in lighting during a performance."
+    },
+    {
+      "term": "sound cue",
+      "meaning": "An agreed signal for a sound to begin, change or stop."
+    },
+    {
+      "term": "costume",
+      "meaning": "Clothing or accessories selected to help communicate a character, role or setting."
+    },
+    {
+      "term": "audience sightline",
+      "meaning": "The viewer's line of sight toward the performance area."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Imagine a performance with no technical plan",
+      "body": "A short scene is ready, but performers cannot hear the starting sound and the audience cannot see an important action. Discuss how lighting, sound and costume can support a performance without distracting from it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Coordinate design choices with meaning",
+      "body": "Production design includes practical choices about the performance space, lighting, sound and costume. Lighting can help an audience focus attention and recognise a change in mood or place. Sound can establish atmosphere or signal a transition, but it should remain at a comfortable level. Costume can suggest a role or setting while allowing safe movement. A production plan should consider audience sightlines, accessibility, available equipment, power safety and the purpose of the scene. A cue sheet records what happens, who is responsible and when the cue occurs. Technical effects should never create a hazard or obscure emergency exits."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Plan a simple scene transition",
+      "body": "A group presents a short scene moving from a classroom to an outdoor setting. The team uses a narrated transition rather than a complicated blackout. A learner holds a clearly labelled cardboard sign, another gives a quiet hand-held sound cue, and performers move only after the agreed signal. The audience can still see the space and all walkways remain clear."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Create a cue sheet",
+      "body": "In groups, choose a short original scene. List the setting and intended mood, then plan one safe lighting choice, one sound cue and one costume or prop choice. Record the cue, responsible person and timing in a simple table. Rehearse the sequence without electrical equipment first and ask another group whether the choices support the scene."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a production design brief",
+      "body": "Write a one-page design brief for a short performance. Include the intended audience, setting, mood, lighting approach, sound plan, costume or prop needs, accessibility considerations and a safe cue sequence. Use available materials and identify any equipment that requires a trained adult."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the design decisions",
+      "body": "Explain which production choice most clearly supported the scene and why. Identify one possible distraction or safety risk and how the group could reduce it. Suggest how a viewer with a hearing or visual access need could still follow the performance."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-practice-1",
+      "prompt": "What is a cue sheet used for?",
+      "expected_answer": "It records planned cues, their timing and who is responsible for carrying them out.",
+      "explanation": "A cue sheet helps the production team coordinate technical and performance actions.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-practice-2",
+      "prompt": "Give one way lighting can support a performance.",
+      "expected_answer": "It can direct audience attention or help communicate a change in mood or setting.",
+      "explanation": "Lighting should clarify the scene without making the space unsafe.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-practice-3",
+      "prompt": "Why should a sound cue remain at a comfortable level?",
+      "expected_answer": "To protect hearing, avoid distress and ensure dialogue or other important sounds remain clear.",
+      "explanation": "Sound should support rather than overwhelm the performance.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-assessment-1",
+      "prompt": "Describe how lighting, sound and costume can each support a performance.",
+      "expected_answer": "Lighting can direct attention or suggest mood; sound can establish atmosphere or signal transitions; costume can communicate role or setting while allowing movement.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-assessment-2",
+      "prompt": "Prepare a safe production plan for a short scene and justify two design choices.",
+      "expected_answer": "A suitable plan identifies audience and purpose, practical cues, responsible people, accessible choices, safe equipment use, clear sightlines and unobstructed exits.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "This lesson deliberately makes no claim about KICD strand, sub-strand or specific learning-outcome alignment. Verify progression and suitability against authorized grade-specific curriculum material during administrator review.",
+    "Adapt practical work for learner accessibility, available resources and local conditions. Follow school safety procedures and provide direct teacher supervision.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area.",
+    "Do not use exposed wiring, open flames, smoke effects, lasers or high-intensity/strobe lighting. Electrical equipment must be checked and operated by an authorized adult; maintain clear exits and comfortable sound levels."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, images, exercises or protected curriculum-design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:40:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "d8591cc3f8735ab2a8aedcf3e8166ed2ebb408a78dce344c3b504bc816b74b57",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
