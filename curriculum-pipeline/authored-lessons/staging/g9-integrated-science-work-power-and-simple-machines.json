@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-integrated-science-work-power-and-simple-machines",
+  "grade": "9",
+  "learning_area": "Integrated Science",
+  "topic": "Work, power and the use of simple machines",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explain scientific work using force and displacement in the direction of the force.",
+    "Relate power to the rate at which work is done.",
+    "Describe how simple machines can change the size or direction of an applied force."
+  ],
+  "success_criteria": [
+    "I can distinguish scientific work from everyday effort.",
+    "I can use work equals force multiplied by distance in a straightforward example.",
+    "I can explain how a lever or pulley can make a task easier without removing the need for effort."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Work",
+      "meaning": "Energy transferred when a force causes displacement in its direction."
+    },
+    {
+      "term": "Power",
+      "meaning": "The rate at which work is done or energy is transferred."
+    },
+    {
+      "term": "Lever",
+      "meaning": "A rigid bar that turns about a fixed point called a fulcrum."
+    },
+    {
+      "term": "Pulley",
+      "meaning": "A grooved wheel and rope or cord used to change force direction or provide mechanical advantage."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Effort, movement and time",
+      "body": "Carrying a load, pushing a wall and lifting a book all require effort, but scientific work has a specific meaning. Ask learners which activities involve a force causing movement. A person pushing a wall that does not move may feel tired, but no mechanical work is done on the wall because it has no displacement."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Work and power",
+      "body": "When a constant force acts in the direction of movement, work done can be calculated as work = force × distance. The SI unit of work is the joule (J); force is measured in newtons (N) and distance in metres (m). Power describes how quickly work is done: power = work ÷ time. Its SI unit is the watt (W). A simple machine such as a lever or pulley can change the size or direction of the force needed for a task. Machines do not create energy; friction and other effects mean that some input energy is transferred to the surroundings."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Calculating work and power",
+      "body": "A learner moves a light box 3 metres along a level floor using a steady forward force of 10 newtons. The work done by that force is 10 × 3 = 30 joules. If the movement takes 5 seconds, the average power is 30 ÷ 5 = 6 watts. This simplified example assumes the force is constant and acts in the direction of movement."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Explore a lever safely",
+      "body": "Use a light ruler or firm strip as a lever and a stable, low fulcrum. Move a small classroom object a short distance under teacher supervision. Change the position of the fulcrum and compare the effort needed. Keep hands clear of pinch points and never use people or heavy loads as test objects."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Choose a machine for a task",
+      "body": "Choose a familiar task such as raising a small flag, opening a lid or moving a light object. Identify a simple machine that could help, explain how it changes the force or its direction, and state one limitation such as friction or the need to move the machine through a distance."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Machines and safe use",
+      "body": "A machine can make a task more manageable, but it does not remove the need for safe technique. Never stand under a suspended load, overload a pulley or lever, or use damaged equipment. Explain the difference between doing more work and doing work at a greater rate."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-work-p1",
+      "prompt": "A force of 5 N moves an object 2 m in the direction of the force. How much work is done?",
+      "expected_answer": "10 J.",
+      "explanation": "Work = force × distance = 5 × 2 = 10 joules.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-work-p2",
+      "prompt": "A machine does 60 J of work in 10 seconds. What is its average power?",
+      "expected_answer": "6 W.",
+      "explanation": "Power = work ÷ time = 60 ÷ 10 = 6 watts.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-work-p3",
+      "prompt": "Why does a simple machine not create energy?",
+      "expected_answer": "It changes how a force is applied or its direction, but energy input is still required and some energy may be transferred to the surroundings.",
+      "explanation": "Machines can provide mechanical advantage but cannot create energy.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-work-a1",
+      "prompt": "A student applies a 12 N force to move a trolley 4 m in the direction of the force. Calculate the work done and show the formula.",
+      "expected_answer": "Work = force × distance = 12 × 4 = 48 J.",
+      "mark_allocation": 3
+    },
+    {
+      "question_id": "g9-work-a2",
+      "prompt": "Explain one way a pulley can make a task easier and state one safety precaution.",
+      "expected_answer": "A fixed pulley can change the direction of the pull; keep clear of suspended loads and never overload or stand beneath them.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Use only low-risk classroom materials. Learners must not taste samples, drink experimental water, connect circuits to mains electricity, or handle exposed wires. The teacher should check materials and supervise practical work.",
+    "Use only light objects and stable classroom demonstration equipment. Keep fingers clear of moving parts and never suspend loads above people.",
+    "This original supplementary lesson has no verified KICD strand or learning-outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary learning material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected curriculum-design wording is reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "af5e76885708a1cc7ee9f3e3da62eed2db733657950238fcdd54d3959f02c5c5"
+}

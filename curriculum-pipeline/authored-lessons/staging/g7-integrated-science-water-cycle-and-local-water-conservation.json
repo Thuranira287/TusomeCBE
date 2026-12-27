@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-integrated-science-water-cycle-and-local-water-conservation",
+  "grade": "7",
+  "learning_area": "Integrated Science",
+  "topic": "The water cycle and responsible use of local water",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Explain how water moves through the environment in a repeating cycle.",
+    "Relate evaporation, condensation and precipitation to observable local weather.",
+    "Suggest practical ways to reduce water waste and protect water sources."
+  ],
+  "success_criteria": [
+    "I can describe the main stages of the water cycle in the correct order.",
+    "I can explain how the Sun provides energy for evaporation.",
+    "I can propose realistic actions that protect water quality and reduce waste."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Evaporation",
+      "meaning": "The change in which liquid water gains energy and becomes water vapour."
+    },
+    {
+      "term": "Condensation",
+      "meaning": "The cooling of water vapour into tiny liquid droplets."
+    },
+    {
+      "term": "Precipitation",
+      "meaning": "Water that falls from clouds as rain, hail or snow."
+    },
+    {
+      "term": "Infiltration",
+      "meaning": "The movement of water from the ground surface into soil."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Where does rainwater go?",
+      "body": "Think about a rainy day near your home or school. Some water flows over the ground, some enters the soil, and some collects in ponds, rivers or other water bodies. Ask: does the water disappear, or does it move and change form? This lesson follows water as it moves through the environment."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Stages in the water cycle",
+      "body": "The Sun warms water in oceans, lakes, rivers and wet soil. Some liquid water evaporates and becomes water vapour. Plants also release water vapour through transpiration. As moist air rises and cools, water vapour condenses into tiny droplets that form clouds. When droplets combine and become heavy enough, water falls as precipitation. Water may flow over land as runoff, enter the soil by infiltration, or collect in water bodies. The cycle continues; the same water can move through different places and forms."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Following a drop of water",
+      "body": "Imagine a drop in a shallow lake. Sunlight warms the lake and the drop evaporates. The vapour rises, cools and condenses into a cloud droplet. It later falls as rain onto a hillside. Some rain runs into a stream and returns to the lake; some enters the soil and may slowly feed groundwater. The route can vary, but the processes are connected."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Build a water-cycle explanation",
+      "body": "In pairs, arrange the words evaporation, condensation, precipitation, runoff and collection into a cycle. Draw arrows to show movement. Add the Sun as the main energy source for evaporation. Discuss why clouds are not made of smoke and why rainwater can follow more than one route after reaching the ground."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Observe water use around school",
+      "body": "Without wasting water, observe one school activity that uses water, such as cleaning, handwashing or watering plants. Record where water comes from, how it is used and whether any is unnecessarily lost. Suggest two changes that could save water. Do not collect or drink water from unknown sources."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Water is shared and must be protected",
+      "body": "Explain how litter, oils, chemicals and poor waste disposal can contaminate water sources. Saving water and keeping drains, streams and collection points clean helps people, plants and animals. Remember that a water-cycle diagram explains movement; it does not prove that every source of water is safe to drink."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-water-p1",
+      "prompt": "Which process changes liquid water into water vapour?",
+      "expected_answer": "Evaporation.",
+      "explanation": "Evaporation occurs when water gains enough energy to change from liquid to gas.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-water-p2",
+      "prompt": "What happens when water vapour cools in the atmosphere?",
+      "expected_answer": "It condenses into tiny liquid droplets.",
+      "explanation": "Cooling causes water vapour to condense; many droplets can form clouds.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-water-p3",
+      "prompt": "Give two ways learners can help reduce water waste at school.",
+      "expected_answer": "Close taps properly and report leaking taps; use only the water needed for an activity.",
+      "explanation": "Practical conservation reduces avoidable loss and helps protect shared supplies.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-water-a1",
+      "prompt": "Describe evaporation, condensation and precipitation in the water cycle.",
+      "expected_answer": "Evaporation changes liquid water to vapour; condensation forms droplets as vapour cools; precipitation is water falling from clouds.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g7-water-a2",
+      "prompt": "State two ways to protect a local water source.",
+      "expected_answer": "Prevent litter and chemical dumping; protect vegetation near water; dispose of waste safely.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Use only low-risk classroom materials. Learners must not taste samples, drink experimental water, connect circuits to mains electricity, or handle exposed wires. The teacher should check materials and supervise practical work.",
+    "This is original supplementary Tusome content. It is not mapped to a verified KICD strand or learning outcome and requires administrator academic review."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary learning material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected curriculum-design wording is reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "9fa2bf424874dad87e532c1e226667f71d71b8a6e36c7087a2c6a9c6f01f0aa1"
+}

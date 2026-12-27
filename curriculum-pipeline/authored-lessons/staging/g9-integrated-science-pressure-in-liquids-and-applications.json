@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-integrated-science-pressure-in-liquids-and-applications",
+  "grade": "9",
+  "learning_area": "Integrated Science",
+  "topic": "Pressure in liquids and its everyday applications",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Describe how liquid pressure acts in a fluid at rest.",
+    "Explain how liquid pressure changes with depth.",
+    "Relate pressure differences in liquids to safe everyday applications."
+  ],
+  "success_criteria": [
+    "I can state that liquid pressure acts in all directions.",
+    "I can explain why pressure is greater at greater depth in the same liquid.",
+    "I can interpret a simple demonstration using holes at different heights in a water container."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Pressure",
+      "meaning": "Force acting per unit area on a surface."
+    },
+    {
+      "term": "Liquid pressure",
+      "meaning": "Pressure exerted by a liquid on surfaces in contact with it."
+    },
+    {
+      "term": "Depth",
+      "meaning": "The vertical distance below the surface of a liquid."
+    },
+    {
+      "term": "Density",
+      "meaning": "Mass contained in a unit volume of a substance."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Why are dams wider at the bottom?",
+      "body": "Look at a picture of a dam or a water tank. The lower parts of a dam are often built thicker because water pressure increases with depth. Ask learners to predict whether water near the bottom of a container pushes on its walls more or less strongly than water near the surface."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Pressure and depth",
+      "body": "Pressure is force per unit area. In a liquid at rest, pressure acts in all directions and increases as depth increases. For the same liquid and gravitational field, deeper points support a taller column of liquid above them, so pressure is greater. The pressure also depends on the liquid's density. This helps explain why a dam or tank wall must be designed to withstand greater pressure near its base. Never use this classroom explanation to design or modify real structures."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Comparing two points in a water tank",
+      "body": "Imagine two marked points on the same vertical tank wall. Point A is close to the water surface and point B is much lower. The liquid pressure at B is greater because it is deeper. If the liquid and conditions remain the same, the difference is due to depth, not because the lower point contains a different kind of water."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Observe water leaving holes at different heights",
+      "body": "A teacher may demonstrate using a lightweight plastic container with small, safely prepared holes at different heights, placed over a tray. Fill it with clean tap water and observe the horizontal reach of the streams. The lower hole generally sends water farther because the pressure is greater there. Keep the demonstration away from electrical equipment and clean spills immediately."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Explain a practical example",
+      "body": "Choose a water tank, dam, swimming pool or water bottle. Identify a point near the top and a point deeper down. Explain which point experiences greater liquid pressure and why. State why real tanks and dams must be designed by qualified professionals."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Pressure and responsible design",
+      "body": "Liquid pressure is important in water storage, plumbing and engineering. The simple model assumes a liquid at rest and does not account for every feature of a real structure. Do not climb on tanks, enter reservoirs or attempt pressure tests on sealed containers."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-pressure-p1",
+      "prompt": "At which point is liquid pressure greater: near the surface or deeper in the same still liquid?",
+      "expected_answer": "Deeper in the liquid.",
+      "explanation": "Pressure increases with depth because of the weight of the liquid above the point.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-pressure-p2",
+      "prompt": "What does pressure measure?",
+      "expected_answer": "Force per unit area.",
+      "explanation": "Pressure compares how much force acts over a given area.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-pressure-p3",
+      "prompt": "Why are lower parts of many dams built thicker than upper parts?",
+      "expected_answer": "They must withstand greater water pressure at greater depth.",
+      "explanation": "The pressure exerted by still water increases with depth, so the lower wall experiences a greater load.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-pressure-a1",
+      "prompt": "Explain why water pressure at the bottom of a tank is greater than pressure near the surface.",
+      "expected_answer": "The bottom is deeper and supports a taller column of water above it, so liquid pressure is greater.",
+      "mark_allocation": 3
+    },
+    {
+      "question_id": "g9-pressure-a2",
+      "prompt": "Describe one safe classroom demonstration that can show how pressure changes with depth.",
+      "expected_answer": "A teacher uses a safe plastic container with holes at different heights over a tray and observes that water from a lower hole travels farther.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Use only low-risk classroom materials. Learners must not taste samples, drink experimental water, connect circuits to mains electricity, or handle exposed wires. The teacher should check materials and supervise practical work.",
+    "Teacher-only demonstration: use a light plastic container and clean water, with small holes prepared safely in advance. Do not use glass, sealed pressure vessels or electrical equipment near water.",
+    "This is original supplementary content and is not mapped to a verified KICD strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary learning material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected curriculum-design wording is reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "0d2886f6e3613ef1423de76c77c66464753466d5c2a0c3e98676e6d09fd2bb01"
+}
