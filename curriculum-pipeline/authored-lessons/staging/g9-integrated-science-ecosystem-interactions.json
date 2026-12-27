@@ -39,7 +39,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A simple food chain may be grass → grasshopper → frog → snake. Arrows show the direction of energy transfer. If one organism becomes less common, other populations may be affected; the result depends on the wider food web."
+      "body": "A simple food chain may be grass, followed by grasshopper, then frog and snake. Arrows show the direction of energy transfer. If one organism becomes less common, other populations may be affected; the result depends on the wider food web."
     },
     {
       "section_type": "guided_practice",
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "3073f18dd28b0b014d07cb1563ca6e405712956e3e4ee19bfb8d181bd0938cfe",
+  "content_hash": "5b835f080df631ec523c5930c6ab8ce2745d39750fd0c320f1691163c4339037",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
