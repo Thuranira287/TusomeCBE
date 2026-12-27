@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa",
+  "grade": "8",
+  "learning_area": "Social Studies",
+  "topic": "Mitandao ya biashara na mabadilishano ya kitamaduni Afrika Mashariki",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kueleza jinsi biashara inavyounganisha maeneo na kutofautisha faida za mabadilishano na changamoto zake."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "mtandao wa biashara",
+      "meaning": "Muunganiko wa wazalishaji, wasafirishaji, masoko na wanunuzi."
+    },
+    {
+      "term": "mabadilishano",
+      "meaning": "Kutoa na kupokea bidhaa, huduma au mawazo."
+    },
+    {
+      "term": "utegemeano",
+      "meaning": "Hali ya maeneo kutegemeana kwa bidhaa au huduma."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Mitandao ya biashara na mabadilishano ya kitamaduni Afrika Mashariki\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Biashara huunganisha maeneo yenye rasilimali na mahitaji tofauti. Njia za nchi kavu, maji na masoko huwezesha bidhaa kusafirishwa na mawazo kusambaa. Mawasiliano ya kibiashara yanaweza kuchangia kubadilishana lugha, vyakula, sanaa na teknolojia. Hata hivyo, biashara inaweza kuathiri mazingira au kuleta utegemeano usio sawa; uchambuzi mzuri huangalia faida na gharama kwa makundi tofauti."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Eneo linalozalisha mazao linaweza kuyauza katika mji unaohitaji chakula na kununua vifaa vinavyotengenezwa kwingine. Wasafirishaji, wafanyabiashara na wateja wote hushiriki katika mtandao huo. Bei, hali ya barabara na uhifadhi huathiri kiasi kinachofika sokoni."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Chagua bidhaa ya kawaida kama chai, mahindi au samaki. Chora mnyororo kutoka uzalishaji hadi mtumiaji na uweke alama mahali ambapo thamani huongezwa au bidhaa inaweza kuharibika."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika aya mbili kuhusu bidhaa moja inayosafirishwa kati ya maeneo ya Afrika Mashariki. Eleza angalau wadau watatu, faida moja ya biashara na changamoto moja inayoweza kutokea."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Mitandao ya biashara na mabadilishano ya kitamaduni Afrika Mashariki\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-p1",
+      "prompt": "Biashara huunganisha maeneo kwa njia gani?",
+      "expected_answer": "Huunganisha wazalishaji, wasafirishaji, masoko na wanunuzi wa maeneo tofauti.",
+      "explanation": "Mtandao wa biashara una watu na shughuli zinazowezesha bidhaa kufika kwa watumiaji.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-p2",
+      "prompt": "Taja mabadiliko moja ya kitamaduni yanayoweza kutokana na biashara.",
+      "expected_answer": "Kubadilishana vyakula, maneno, mavazi, sanaa au mbinu za uzalishaji.",
+      "explanation": "Mawasiliano ya mara kwa mara huwezesha mawazo na desturi kusambaa.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-p3",
+      "prompt": "Kwa nini ni muhimu kuchunguza changamoto za biashara pia?",
+      "expected_answer": "Ili kutambua athari kama uharibifu wa mazingira, upotevu wa bidhaa au faida zisizosambazwa kwa usawa.",
+      "explanation": "Tathmini yenye mizani huzingatia manufaa na gharama.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-a1",
+      "prompt": "Biashara huunganisha maeneo kwa njia gani?",
+      "expected_answer": "Huunganisha wazalishaji, wasafirishaji, masoko na wanunuzi wa maeneo tofauti.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-a2",
+      "prompt": "Kwa nini ni muhimu kuchunguza changamoto za biashara pia?",
+      "expected_answer": "Ili kutambua athari kama uharibifu wa mazingira, upotevu wa bidhaa au faida zisizosambazwa kwa usawa.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "b826beb0eac84c6d17c07c8a501b40e26d2a75cd55ce50014c38f90f064aa2ed"
+}
