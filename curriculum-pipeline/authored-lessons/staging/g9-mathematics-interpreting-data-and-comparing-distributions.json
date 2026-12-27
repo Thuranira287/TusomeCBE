@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-mathematics-interpreting-data-and-comparing-distributions",
+  "grade": "9",
+  "learning_area": "Mathematics",
+  "topic": "Kutafsiri data na kulinganisha makundi kwa kutumia wastani na masafa",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuhesabu na kutafsiri wastani, wastani wa kati na masafa ili kulinganisha seti mbili ndogo za data."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "wastani",
+      "meaning": "Jumla ya thamani zote ikigawanywa kwa idadi ya thamani."
+    },
+    {
+      "term": "wastani wa kati",
+      "meaning": "Thamani ya katikati baada ya kupanga data kwa mpangilio."
+    },
+    {
+      "term": "masafa",
+      "meaning": "Tofauti kati ya thamani kubwa na ndogo zaidi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kutafsiri data na kulinganisha makundi kwa kutumia wastani na masafa\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Muhtasari wa data husaidia kulinganisha makundi, lakini kipimo kimoja hakiwezi kueleza kila kitu. Wastani huathiriwa na thamani zilizopitiliza. Wastani wa kati huonyesha sehemu ya katikati baada ya kupanga data. Masafa huonyesha upana wa data kwa kuondoa thamani ndogo kutoka kubwa. Daima taja kitengo na muktadha wa data."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Alama ni 4, 5, 5, 6 na 10. Wastani ni 30 ÷ 5 = 6. Wastani wa kati ni 5. Masafa ni 10 − 4 = 6. Alama 10 huinua wastani juu ya wastani wa kati, hivyo kutaja kipimo pekee kunaweza kuficha usambazaji."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Panga seti mbili za data za muda wa kusoma: 20, 25, 25, 30, 40 na 20, 22, 25, 28, 45. Hesabu vipimo vitatu na jadili kwa nini makundi yana wastani wa kati unaofanana lakini masafa tofauti."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Tengeneza seti mbili za data zenye thamani tano zinazowakilisha hali tofauti. Hesabu wastani, wastani wa kati na masafa, kisha andika hitimisho lenye tahadhari kuhusu kile data inachoonyesha na kisichoonyesha."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kutafsiri data na kulinganisha makundi kwa kutumia wastani na masafa\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-p1",
+      "prompt": "Wastani wa seti 2, 4, 6 ni upi?",
+      "expected_answer": "4.",
+      "explanation": "(2 + 4 + 6) ÷ 3 = 4.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-p2",
+      "prompt": "Masafa ya 3, 7, 8, 12 ni yapi?",
+      "expected_answer": "9.",
+      "explanation": "12 − 3 = 9.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-p3",
+      "prompt": "Ni kwa nini wastani wa kati unaweza kuwa bora wakati kuna thamani iliyopitiliza?",
+      "expected_answer": "Kwa sababu thamani moja iliyopitiliza haiuvuti sana kama inavyoweza kuathiri wastani.",
+      "explanation": "Wastani wa kati hutegemea nafasi ya thamani baada ya kupanga data.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-a1",
+      "prompt": "Wastani wa seti 2, 4, 6 ni upi?",
+      "expected_answer": "4.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-a2",
+      "prompt": "Ni kwa nini wastani wa kati unaweza kuwa bora wakati kuna thamani iliyopitiliza?",
+      "expected_answer": "Kwa sababu thamani moja iliyopitiliza haiuvuti sana kama inavyoweza kuathiri wastani.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "ab8665045560a28a86e9623798e4d9b0feb90c2e4d0cd2db920818c566ed1bb1"
+}
