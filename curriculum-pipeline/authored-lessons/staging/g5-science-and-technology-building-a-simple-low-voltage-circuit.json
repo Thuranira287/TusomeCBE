@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit",
+  "grade": "5",
+  "learning_area": "Science and Technology",
+  "topic": "Exploring the parts of a simple low-voltage circuit",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply cells, connecting wires, a switch and a lamp in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Cells",
+      "meaning": "A simple electric circuit is a complete path through which electric current can flow. A basic learning circuit may include a low-voltage cell, connecting wires, a switch and a small lamp. The lamp lights only when the circuit is complete an"
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Exploring the parts of a simple low-voltage circuit. A simple electric circuit is a complete path through which electric current can flow. A basic learning circuit may include a low-voltage cell, connecting wires, a switch and a small lamp. The lamp lights only when the circuit is complete and the components are connected correctly."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Cells, connecting wires, a switch and a lamp. A simple electric circuit is a complete path through which electric current can flow. A basic learning circuit may include a low-voltage cell, connecting wires, a switch and a small lamp. The lamp lights only when the circuit is complete and the components are connected correctly. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Under direct teacher supervision, observe a purpose-made classroom circuit using a low-voltage cell and a small lamp. Open the switch and observe that the lamp goes off; close it and observe whether the lamp lights. Never connect classroom activities to mains electricity, wall sockets or damaged cells. Do not dismantle batteries."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Draw and label a simple low-voltage circuit, showing the cell, wires, switch and lamp. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit-p1",
+      "prompt": "What is a complete circuit?",
+      "expected_answer": "A continuous path that allows current to flow.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit-p2",
+      "prompt": "What does a switch do in a circuit?",
+      "expected_answer": "It opens or closes the path for current.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit-p3",
+      "prompt": "Why must learners never use a wall socket for this activity?",
+      "expected_answer": "Mains electricity is dangerous; only a teacher-supervised low-voltage learning kit should be used.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit-a1",
+      "prompt": "Draw and label a simple low-voltage circuit, showing the cell, wires, switch and lamp.",
+      "expected_answer": "The diagram labels the main components and shows a complete path; the learner states the safety rule against mains electricity.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of cells, connecting wires, a switch and a lamp and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "999429c8035afad098e290a2f2ebe2b1afc4d0f146909255843dc63072e40138",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
