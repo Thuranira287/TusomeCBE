@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-business-studies-break-even-analysis-for-small-enterprises",
+  "grade": "12",
+  "learning_area": "Business Studies",
+  "topic": "Uchanganuzi wa kiwango cha kutopata faida wala hasara",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuhesabu kiwango cha kutopata faida wala hasara kwa kutumia gharama zisizobadilika na mchango kwa kila bidhaa."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu na kutumia hesabu au ushahidi katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "gharama",
+      "meaning": "Thamani ya rasilimali zinazotumika katika shughuli."
+    },
+    {
+      "term": "mchango",
+      "meaning": "Kiasi kinachobaki baada ya kuondoa gharama inayobadilika."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Uchanganuzi wa kiwango cha kutopata faida wala hasara\" na hali inayoweza kuchunguzwa katika biashara au shughuli za kila siku. Wanafunzi waeleze wanachojua na swali linalohitaji kujibiwa. Mifano ni nyenzo asilia za Tusome, si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Uchanganuzi wa kiwango cha kutopata faida wala hasara husaidia biashara kuelewa idadi ya bidhaa zinazohitajika kufidia gharama. Mchango kwa bidhaa ni bei ya kuuza ukiondoa gharama inayobadilika kwa bidhaa hiyo. Kiwango hiki ni gharama zisizobadilika zikigawanywa kwa mchango kwa bidhaa. Modeli huchukulia bei na gharama kuwa thabiti ndani ya kipindi kilichochaguliwa; mabadiliko ya soko yanaweza kubadilisha matokeo."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Biashara ina gharama zisizobadilika za KSh 6,000. Bei ya bidhaa ni KSh 100 na gharama inayobadilika ni KSh 60. Mchango ni KSh 40; kiwango cha kutopata faida wala hasara ni 6,000 ÷ 40 = bidhaa 150."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia mfano wa biashara yenye gharama zisizobadilika za KSh 4,500, bei ya KSh 90 na gharama inayobadilika ya KSh 60. Hesabu mchango na kiwango cha kutopata faida wala hasara; jadili dhana zinazotumika."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Buni mfano wa biashara ndogo kwa kutumia namba zako. Onyesha gharama zisizobadilika, bei, gharama inayobadilika, mchango na kiwango cha kutopata faida wala hasara. Eleza athari ya kupungua kwa bei."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza dhana kuu kwa maneno yako. Taja hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Somo hili pekee haliwakilishi mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p1",
+      "prompt": "Bei ni KSh 120 na gharama inayobadilika ni KSh 75. Mchango ni upi?",
+      "expected_answer": "KSh 45.",
+      "explanation": "Mchango = 120 − 75 = 45.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p2",
+      "prompt": "Gharama zisizobadilika ni KSh 9,000 na mchango ni KSh 30. Kiwango ni bidhaa ngapi?",
+      "expected_answer": "300.",
+      "explanation": "9,000 ÷ 30 = 300.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p3",
+      "prompt": "Taja dhana moja ya modeli au mpango uliotumia na eleza kwa nini ni muhimu.",
+      "expected_answer": "Jibu linaloeleza dhana inayotumika na athari yake kwa matokeo.",
+      "explanation": "Kutambua dhana husaidia kuelewa mipaka ya modeli au mpango.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-a1",
+      "prompt": "Bei ni KSh 120 na gharama inayobadilika ni KSh 75. Mchango ni upi?",
+      "expected_answer": "KSh 45.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-a2",
+      "prompt": "Gharama zisizobadilika ni KSh 9,000 na mchango ni KSh 30. Kiwango ni bidhaa ngapi?",
+      "expected_answer": "300.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada ya Tusome; si nakala ya kitabu au KICD curriculum design.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa.",
+    "Kagua usahihi, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "acdc0ff7df5fb83cf2e61fb4e19bdc67915b5f5d3b7884c9a76b37741ab02df0"
+}
