@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "purpose": "Track source-specific rights evidence needed before any protected KICD curriculum design is retrieved, stored, parsed, indexed, or used for strand-level lesson mapping in Tusome CBE.",
+  "status_policy": {
+    "default_status": "AWAITING_RIGHTS_HOLDER_AUTHORIZATION",
+    "current_access_mode": "metadata_only",
+    "content_retrieval_allowed": false,
+    "lesson_authoring_from_unreviewed_design_allowed": false,
+    "project_owner_approval_is_not_rights_holder_permission": true,
+    "lesson_publication_policy": "All original Tusome lessons remain PENDING_REVIEW until an authorized administrator approves the exact content hash."
+  },
+  "required_evidence_before_review": [
+    "Written authorization issued by KICD or a demonstrably authorized rights holder.",
+    "Authorization must identify the exact source document or an unambiguous document schedule.",
+    "Authorization must identify the permitted grades and learning areas.",
+    "Authorization must explicitly cover the intended activities: downloading, parsing, temporary or persistent storage, curriculum review, retrieval/indexing, and any redistribution or serving inside Tusome CBE, as applicable.",
+    "Authorization must explicitly address Tusome CBE's paid-subscription/commercial model where applicable.",
+    "Record the authorization reference, issuer, issue date, expiry or conditions, reviewer, and a secure evidence location.",
+    "After authorized access, record the exact source SHA-256 and independently verify the grade and learning-area match before lesson mapping."
+  ],
+  "sources": [
+    {
+      "id": "kicd-g8-ire-2024",
+      "publisher": "Kenya Institute of Curriculum Development",
+      "grade": "8",
+      "learning_area": "Islamic Religious Education",
+      "title": "Islamic Religious Education Grade 8 - July 2024",
+      "canonical_url": "https://drive.google.com/file/d/10HXITblf3E9bwYFABlcbv_qA9ZGSSod1/preview",
+      "catalogue_status": "listed_as_grade_8_learning_area",
+      "strand_mapping_status": "NOT_YET_REVIEWED",
+      "rights_status": "AWAITING_RIGHTS_HOLDER_AUTHORIZATION",
+      "access_mode": "metadata_only",
+      "content_retrieval_allowed": false,
+      "next_action_after_authorization": "Verify document cover, grade, learning area, strands, sub-strands, and relevant learning outcomes; then author original supplementary lessons without reproducing source wording."
+    },
+    {
+      "id": "kicd-g8-pretechnical",
+      "publisher": "Kenya Institute of Curriculum Development",
+      "grade": "8",
+      "learning_area": "Pre-Technical Studies",
+      "title": "Pre-Technical Studies Grade 8 Curriculum Design",
+      "canonical_url": "https://drive.google.com/file/d/1Cvh2JSBlrHU4z4FKt7uVMgTMXEWq9jdu/preview",
+      "catalogue_status": "listed_as_grade_8_learning_area",
+      "strand_mapping_status": "NOT_YET_REVIEWED",
+      "rights_status": "AWAITING_RIGHTS_HOLDER_AUTHORIZATION",
+      "access_mode": "metadata_only",
+      "content_retrieval_allowed": false,
+      "next_action_after_authorization": "Verify the standard Grade 8 design and its exact strand, sub-strand, and learning outcomes before mapping or authoring additional lessons."
+    },
+    {
+      "id": "kicd-g9-pretechnical",
+      "publisher": "Kenya Institute of Curriculum Development",
+      "grade": "9",
+      "learning_area": "Pre-Technical Studies",
+      "title": "Pre-Technical Studies Grade 9 Curriculum Design",
+      "canonical_url": "https://drive.google.com/file/d/1sHIe4eN9oE8ojrjBPojqHj7YIdYdFWzP/preview",
+      "catalogue_status": "listed_as_grade_9_learning_area",
+      "strand_mapping_status": "NOT_YET_REVIEWED",
+      "rights_status": "AWAITING_RIGHTS_HOLDER_AUTHORIZATION",
+      "access_mode": "metadata_only",
+      "content_retrieval_allowed": false,
+      "next_action_after_authorization": "Verify the standard Grade 9 design and its exact strand, sub-strand, and learning outcomes before mapping or authoring additional lessons."
+    }
+  ],
+  "review_record_schema": {
+    "authorization_reference": "required",
+    "rights_holder_or_issuer": "required",
+    "issued_at": "ISO-8601 required",
+    "expires_at_or_conditions": "required",
+    "permitted_activities": "explicit list required",
+    "commercial_use_scope": "explicit statement required",
+    "verified_by": "required",
+    "verified_at": "ISO-8601 required",
+    "source_sha256": "64-character hexadecimal SHA-256 required after authorized retrieval",
+    "grade_subject_match_verified": "must be true before lesson mapping"
+  },
+  "notes": [
+    "Publicly viewable links do not establish permission to retrieve or store curriculum content.",
+    "Do not substitute adapted designs for learners with hearing or physical impairments for the standard grade-specific designs.",
+    "The existing Grade 8 and Grade 9 Pre-Technical Studies lesson records remain pending administrator review and must not be treated as evidence that their mappings have been verified.",
+    "This queue records outstanding evidence only; it does not grant, imply, or record that authorization has already been obtained."
+  ]
+}
