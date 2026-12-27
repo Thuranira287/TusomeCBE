@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-integrated-science-heat-transfer-and-choosing-suitable-insulators",
+  "grade": "7",
+  "learning_area": "Integrated Science",
+  "topic": "Heat transfer and choosing suitable insulators",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Describe conduction, convection and radiation and relate them to safe examples of insulation"
+  ],
+  "success_criteria": [
+    "Distinguish three heat-transfer processes",
+    "identify an insulator",
+    "describe a fair comparison using safe materials."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Conduction",
+      "meaning": "thermal transfer through contact"
+    },
+    {
+      "term": "Convection",
+      "meaning": "transfer by movement of a fluid"
+    },
+    {
+      "term": "Insulator",
+      "meaning": "material that slows thermal transfer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Heat transfer and choosing suitable insulators. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Thermal energy moves from warmer to cooler regions. Conduction transfers energy through contact and particle interactions, especially in solids. Convection involves movement in liquids or gases. Radiation transfers energy by waves and needs no direct contact. Insulators slow heat transfer; they do not create heat."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A metal spoon in warm water may become warm by conduction. Warm air rising illustrates convection. Sunlight transfers energy by radiation. A dry insulating layer may slow cooling."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Observe teacher-prepared containers with equal amounts of warm—not hot—water. Compare an unwrapped container with one wrapped in a safe dry material, using thermometers at equal intervals."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Plan a fair comparison of two safe insulating materials. State what changes, what stays the same and what readings would count as evidence."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Explain why starting conditions must be equal. Learners must not touch hot objects or handle hot water."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7is-p1",
+      "prompt": "Which heat transfer can occur from the Sun through space?",
+      "expected_answer": "Radiation.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7is-p2",
+      "prompt": "Why can a dry insulating layer slow cooling?",
+      "expected_answer": "It reduces the rate of thermal energy transfer.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7is-p3",
+      "prompt": "Name two variables to keep constant in an insulation test.",
+      "expected_answer": "Same water volume, starting temperature, container or measurement times.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7is-a1",
+      "prompt": "Describe the three heat-transfer processes with one example each.",
+      "expected_answer": "Correct descriptions and suitable examples.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g7is-a2",
+      "prompt": "Give two safety rules for a warm-water investigation.",
+      "expected_answer": "Use warm not hot water, teacher handles filling, and do not touch hot equipment.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "fa4d76b097e7f941bf0d2ac7991c74e7413fec9028ed347a8df4de4b99b2c448",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

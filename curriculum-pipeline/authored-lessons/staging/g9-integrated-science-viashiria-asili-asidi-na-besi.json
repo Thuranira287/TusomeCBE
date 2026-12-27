@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-integrated-science-viashiria-asili-asidi-na-besi",
+  "grade": "9",
+  "learning_area": "Integrated Science",
+  "topic": "Using natural indicators to investigate acids and bases",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use a teacher-prepared natural indicator to compare safe samples and explain limits of evidence"
+  ],
+  "success_criteria": [
+    "Explain indicator colour changes",
+    "record and compare approved samples",
+    "state why colour alone does not identify a substance or its strength."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Indicator",
+      "meaning": "substance that changes colour with chemical conditions"
+    },
+    {
+      "term": "Acidic",
+      "meaning": "having acidic properties"
+    },
+    {
+      "term": "Basic",
+      "meaning": "having alkaline properties."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Using natural indicators to investigate acids and bases. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Some plant pigments change colour in acidic and basic solutions. A teacher may prepare red-cabbage indicator. Learners compare only teacher-approved, labelled dilute samples and record colours. Indicator colour gives evidence about acidic or basic character, but does not by itself identify a substance or exact concentration."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "The teacher adds prepared red-cabbage indicator to separate labelled approved samples. Learners record colour and use the teacher's reference key; no sample is tasted or directly handled."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Study a demonstration table of sample labels and indicator colours. Identify patterns and explain which observations support classification."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Create a results table for three teacher-approved samples. Record colours, use the supplied key and write a cautious conclusion."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Never taste unknown liquids or mix household cleaners. Follow teacher instructions for handling and disposal."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9is-p1",
+      "prompt": "What is the role of an indicator?",
+      "expected_answer": "It changes colour to provide evidence about acidity or basicity.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9is-p2",
+      "prompt": "Why use a teacher-provided reference key?",
+      "expected_answer": "It supports consistent interpretation of colour changes.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9is-p3",
+      "prompt": "Why does colour not identify the exact substance?",
+      "expected_answer": "Different substances can produce similar responses, so further suitable tests are needed.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9is-a1",
+      "prompt": "Describe how to compare approved samples with a natural indicator and state one limitation.",
+      "expected_answer": "Correct procedure, accurate recording and cautious interpretation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9is-a2",
+      "prompt": "Give three safety rules.",
+      "expected_answer": "Use labelled teacher-approved samples, never taste unknown liquids, never mix cleaners, and follow disposal instructions.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "008b5d4e32da64f7d51ab3afc32cfaf377fd49297a499182d92b0617c897f30c",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-kiswahili-kueleza-watu-mahali-na-vitu-kwa-kutumia-vivumishi",
+  "grade": "7",
+  "learning_area": "Kiswahili",
+  "topic": "Kueleza watu, mahali na vitu kwa kutumia vivumishi",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutunga insha ya maelezo yenye mpangilio na matumizi sahihi ya vivumishi"
+  ],
+  "success_criteria": [
+    "Panga maelezo kutoka utambulisho hadi hitimisho",
+    "chagua vivumishi vinavyofaa",
+    "unganisha mawazo katika aya."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Kivumishi",
+      "meaning": "neno linalotoa sifa au maelezo kuhusu nomino"
+    },
+    {
+      "term": "Mpangilio",
+      "meaning": "namna ya kupanga mawazo"
+    },
+    {
+      "term": "Insha ya maelezo",
+      "meaning": "maandishi yanayoeleza mtu, mahali au kitu."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Connect prior learning to the topic: Kueleza watu, mahali na vitu kwa kutumia vivumishi. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo",
+      "body": "Insha ya maelezo humsaidia msomaji kupata picha ya mtu, mahali au kitu. Anza kwa kutambulisha mada, kisha panga maelezo kutoka jumla hadi mahususi. Tumia vivumishi vinavyoongeza taarifa na epuka kubuni mambo usiyoyajua."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofafanuliwa",
+      "body": "Mada ni soko la kijiji. Aya ya kwanza hutambulisha soko; inayofuata hueleza mpangilio wa vibanda; aya ya mwisho hutoa taswira ya jumla."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Chunguzeni sehemu ya shule. Kusanyeni maelezo ya kuona na kusikia, yapangeni katika makundi, kisha mshirikishane aya zenu."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Andika aya tatu kuhusu sehemu unayoifahamu. Tumia utangulizi, maelezo yaliyopangwa na hitimisho; pigia mstari vivumishi vitano."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini binafsi",
+      "body": "Soma kazi yako kwa sauti, ondoa marudio na rekebisha maelezo yasiyo wazi."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7sw-p1",
+      "prompt": "Kwa nini maelezo yapangwe kabla ya kuandika?",
+      "expected_answer": "Ili mawazo yawe na mtiririko na msomaji ayaelewe.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7sw-p2",
+      "prompt": "Taja kazi moja ya kivumishi.",
+      "expected_answer": "Kutoa sifa au taarifa zaidi kuhusu nomino.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7sw-p3",
+      "prompt": "Andika sentensi mbili zenye vivumishi vinavyofaa.",
+      "expected_answer": "Sentensi sahihi zinazoeleza kitu kwa usahihi.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7sw-a1",
+      "prompt": "Andika aya mbili kuhusu mahali unapoipenda na utumie vivumishi.",
+      "expected_answer": "Aya zenye mpangilio na lugha sahihi.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7sw-a2",
+      "prompt": "Eleza marekebisho mawili uliyofanya.",
+      "expected_answer": "Kutambua marudio, mpangilio au uchaguzi wa maneno.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Maudhui haya ni somo saidizi asilia la Tusome; si nakala ya muundo rasmi wa KICD wala madai ya uidhinishaji wa KICD.",
+    "Orodha ya KICD ya darasa husika inathibitisha tu uwepo wa eneo la ujifunzaji; somo hili halijahusishwa na strand, sub-strand au matokeo mahususi yaliyothibitishwa."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "61298ba1cc8bbfdc4a4b77822d5133f366bc77319b76270d79352d23863b0009",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

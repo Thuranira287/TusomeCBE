@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-mathematics-finding-surface-area-and-volume-of-cuboids",
+  "grade": "9",
+  "learning_area": "Mathematics",
+  "topic": "Finding surface area and volume of cuboids",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Calculate surface area and volume of cuboids and distinguish the measurements"
+  ],
+  "success_criteria": [
+    "Identify length, width and height",
+    "calculate volume",
+    "calculate total surface area with correct units."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Volume",
+      "meaning": "space occupied in cubic units"
+    },
+    {
+      "term": "Surface area",
+      "meaning": "total outside area in square units"
+    },
+    {
+      "term": "Cuboid",
+      "meaning": "solid with six rectangular faces."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Finding surface area and volume of cuboids. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "For a cuboid with length l, width w and height h, volume is l × w × h. Total surface area is 2(lw + lh + wh), because opposite faces have equal areas. Volume measures internal space in cubic units; surface area measures the outside in square units."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For 5 cm × 3 cm × 2 cm, volume = 30 cm³. Surface area = 2(15 + 10 + 6) = 62 cm²."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Draw a labelled cuboid, calculate the area of each pair of matching faces and add all six. Calculate volume separately."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "A box measures 8 cm × 5 cm × 4 cm. Calculate volume and total surface area; state which helps estimate capacity and which estimates wrapping material."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Check formula, arithmetic and units. Explain why volume and surface area cannot be interchanged."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9ma-p1",
+      "prompt": "What units measure volume when dimensions are in centimetres?",
+      "expected_answer": "Cubic centimetres (cm³).",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9ma-p2",
+      "prompt": "Find volume of 4 cm × 3 cm × 2 cm.",
+      "expected_answer": "24 cm³.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9ma-p3",
+      "prompt": "Find surface area for l=6, w=4, h=3 cm.",
+      "expected_answer": "2(24+18+12)=108 cm².",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9ma-a1",
+      "prompt": "Calculate volume and surface area of an 8 cm × 5 cm × 4 cm box.",
+      "expected_answer": "160 cm³ and 184 cm², with correct working.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9ma-a2",
+      "prompt": "Explain the difference between the measurements.",
+      "expected_answer": "Volume measures internal space in cubic units, while surface area measures outside covering in square units.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "644b5718519e6eb40f45e4780bdda2f382024b25bd4e316f67ec82d0a27bd8d9",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

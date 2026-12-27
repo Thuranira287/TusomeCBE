@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-integrated-science-ushahidi-wa-mabadiliko-ya-kikemikali",
+  "grade": "8",
+  "learning_area": "Integrated Science",
+  "topic": "Evidence of chemical change in a safe classroom investigation",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Distinguish physical and chemical changes using observable evidence"
+  ],
+  "success_criteria": [
+    "Describe possible signs of chemical change",
+    "separate observations from explanations",
+    "follow safe demonstration rules."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Chemical change",
+      "meaning": "process forming new substances"
+    },
+    {
+      "term": "Physical change",
+      "meaning": "change without new substance"
+    },
+    {
+      "term": "Observation",
+      "meaning": "information collected directly."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Evidence of chemical change in a safe classroom investigation. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "A physical change alters form or state without forming a new substance. A chemical change forms one or more new substances. Possible evidence includes gas production, lasting colour change, temperature change or formation of a solid. One sign alone may not prove a reaction. Record observations first and explain cautiously."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "In a teacher-supervised demonstration, a small amount of vinegar reacts with baking soda and bubbles appear. The bubbles indicate gas production. Do not seal the container or taste materials."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Observe the demonstration from a safe distance. Record starting materials and visible changes, then distinguish observations from conclusions."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Sort teacher-provided examples into likely physical and chemical changes. State evidence and any additional information needed."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Never mix household cleaners, bleach, acids or unknown substances. Never taste materials or seal reaction vessels."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8is-p1",
+      "prompt": "What is the main difference between physical and chemical change?",
+      "expected_answer": "A chemical change forms new substances, while a physical change does not.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8is-p2",
+      "prompt": "Why record an observation before explaining it?",
+      "expected_answer": "To separate what was seen from an interpretation.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8is-p3",
+      "prompt": "Why does bubbling alone not identify the gas?",
+      "expected_answer": "Different processes can produce bubbles, so further suitable tests are needed.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8is-a1",
+      "prompt": "Describe a safe demonstration of chemical change and two observations.",
+      "expected_answer": "Teacher-supervised demonstration with accurate observations.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g8is-a2",
+      "prompt": "Give three safety rules.",
+      "expected_answer": "Teacher supervision, approved small quantities, and never taste, seal or mix cleaners/unknown chemicals.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "8048d8bc561f513496d903f110783676f883366e32c99636b2f661f679c7f0bd",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

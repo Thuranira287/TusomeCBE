@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-kiswahili-kuandika-ripoti-rasmi-yenye-taarifa-zilizopangwa",
+  "grade": "9",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika ripoti rasmi yenye taarifa zilizopangwa",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuandika ripoti fupi rasmi inayotenganisha madhumuni, mbinu, matokeo na mapendekezo"
+  ],
+  "success_criteria": [
+    "Tambua sehemu kuu za ripoti",
+    "panga taarifa kwa lugha rasmi",
+    "toa mapendekezo yanayotokana na matokeo."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Ripoti rasmi",
+      "meaning": "maandishi yenye taarifa zilizopangwa"
+    },
+    {
+      "term": "Matokeo",
+      "meaning": "taarifa zilizopatikana"
+    },
+    {
+      "term": "Pendekezo",
+      "meaning": "hatua inayopendekezwa kutokana na matokeo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Connect prior learning to the topic: Kuandika ripoti rasmi yenye taarifa zilizopangwa. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo",
+      "body": "Ripoti rasmi huwasilisha taarifa kwa uwazi. Kichwa hutaja mada; utangulizi hueleza madhumuni; mbinu hueleza hatua; matokeo huonyesha taarifa zilizorekodiwa; hitimisho hufupisha maana; mapendekezo hutaja hatua zinazofaa. Usibuni matokeo wala kuwasilisha maoni kama ukweli."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofafanuliwa",
+      "body": "Ripoti kuhusu usafi wa darasa inaweza kutaja madhumuni, maeneo yaliyochunguzwa, matokeo yaliyoonekana, hitimisho na pendekezo la kuweka ratiba. Haitaji idadi ambayo haikurekodiwa."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Chunguzeni jedwali la mfano. Pangeni taarifa chini ya madhumuni, mbinu na matokeo. Jadili tofauti kati ya matokeo na pendekezo."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Andika ripoti kuhusu shughuli iliyofanyika kweli au data ya mfano uliyopewa. Usibuni matokeo."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini binafsi",
+      "body": "Kagua kama kila pendekezo linaungwa mkono na matokeo na lugha inafaa hadhira rasmi."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9sw-p1",
+      "prompt": "Ni sehemu gani hueleza kwa nini uchunguzi ulifanywa?",
+      "expected_answer": "Madhumuni katika utangulizi.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9sw-p2",
+      "prompt": "Kwa nini matokeo yatenganishwe na mapendekezo?",
+      "expected_answer": "Matokeo ni taarifa zilizorekodiwa, huku mapendekezo ni hatua zinazotokana na matokeo.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9sw-p3",
+      "prompt": "Pendekezo linapaswa kuhusiana vipi na matokeo?",
+      "expected_answer": "Lijibu hitaji au tatizo lililoonyeshwa na matokeo.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9sw-a1",
+      "prompt": "Andika ripoti yenye madhumuni, mbinu, matokeo, hitimisho na mapendekezo.",
+      "expected_answer": "Muundo sahihi, lugha rasmi na taarifa zisizobuniwa.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9sw-a2",
+      "prompt": "Tofauti kati ya hitimisho na pendekezo ni ipi?",
+      "expected_answer": "Hitimisho hufupisha matokeo, huku pendekezo likitaja hatua inayofaa.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Maudhui haya ni somo saidizi asilia la Tusome; si nakala ya muundo rasmi wa KICD wala madai ya uidhinishaji wa KICD.",
+    "Orodha ya KICD ya darasa husika inathibitisha tu uwepo wa eneo la ujifunzaji; somo hili halijahusishwa na strand, sub-strand au matokeo mahususi yaliyothibitishwa."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "eb514d37ca21ca6125d7c2b08de9cfdb66c73ad56665716923562e4a32ed1804",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

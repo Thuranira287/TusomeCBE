@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-english-editing-for-cohesion-sentence-variety-and-paragraph-flow",
+  "grade": "9",
+  "learning_area": "English",
+  "topic": "Editing for cohesion, sentence variety and paragraph flow",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Revise a text to improve cohesion, sentence variety, paragraph links and clarity"
+  ],
+  "success_criteria": [
+    "Identify disconnected ideas",
+    "use transitions and clear pronoun references",
+    "vary sentence structures without confusing the reader."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Cohesion",
+      "meaning": "connection between ideas"
+    },
+    {
+      "term": "Transition",
+      "meaning": "word or phrase linking ideas"
+    },
+    {
+      "term": "Reference",
+      "meaning": "expression pointing to something already mentioned."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Editing for cohesion, sentence variety and paragraph flow. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Cohesion helps ideas connect. Transitions show addition, contrast, cause or sequence. Pronouns need clear references. Sentence variety can make writing engaging, but long sentences should remain clear. Editing improves meaning rather than simply replacing words with longer ones."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Draft: “The class planted trees. The class watered the trees. The class recorded growth.” Revision: “The class planted trees and watered them regularly. Afterwards, learners recorded their growth.” Them clearly refers to the trees."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Edit a repetitive paragraph together. Identify repeated nouns, unclear pronouns and missing links; suggest revisions."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Edit a teacher-provided paragraph. Improve two transitions, correct one unclear reference and vary two sentence openings without changing facts."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Read aloud and check every pronoun and transition. Ensure each expresses the intended relationship."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9en-p1",
+      "prompt": "What does cohesion help a reader do?",
+      "expected_answer": "Follow how ideas connect.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9en-p2",
+      "prompt": "Why can an unclear pronoun weaken a paragraph?",
+      "expected_answer": "The reader may not know what it refers to.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9en-p3",
+      "prompt": "Revise three repetitive sentences about a team training and winning.",
+      "expected_answer": "A revision that reduces repetition and clearly signals the result.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9en-a1",
+      "prompt": "Edit a paragraph to improve cohesion and clarity without changing facts.",
+      "expected_answer": "Suitable transitions, clear references and grammatical sentence variety.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9en-a2",
+      "prompt": "Why might a long sentence be divided?",
+      "expected_answer": "To prevent confusion and make ideas easier to follow.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "b8f785e1dcafb5c1851d9b9972d5cadbd2af31b43b0bf7675bdf6ce0b9f47af3",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
