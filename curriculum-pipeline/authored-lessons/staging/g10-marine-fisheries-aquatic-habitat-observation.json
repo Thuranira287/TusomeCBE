@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-marine-fisheries-aquatic-habitat-observation",
+  "grade": "10",
+  "learning_area": "Marine and Fisheries Technology",
+  "topic": "Observing aquatic habitats and recording field evidence",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Describe an aquatic habitat using structured observations and identify factors that may affect organisms."
+  ],
+  "success_criteria": [
+    "Describe an aquatic habitat using structured observations and identify factors that may affect organisms.",
+    "Use evidence, vocabulary or calculations to support an explanation.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "habitat",
+      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+    },
+    {
+      "term": "salinity",
+      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+    },
+    {
+      "term": "dissolved oxygen",
+      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+    },
+    {
+      "term": "field record",
+      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Consider this situation: Analyse a fictional habitat observation sheet. Identify three observations, propose two further questions and recommend one low-impact conservation action. What do you know, what evidence is needed and what should not be assumed?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Aquatic habitats include freshwater and marine environments. Organisms depend on temperature, light, dissolved oxygen, salinity, water movement, shelter and food. A field record distinguishes observation from interpretation and includes date, location context and method. Do not enter unsafe water, disturb habitats or collect organisms without permission."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A class observes a pond from a safe bank and records shade, visible plants, water movement and litter. These observations describe conditions but do not prove oxygen concentration or identify every species present."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Examine a second example of observing aquatic habitats and recording field evidence. Identify the information supplied, choose a method, record the steps and check whether the result is reasonable. Use a diagram, dataset or simulation where practical work would introduce risk."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Analyse a fictional habitat observation sheet. Identify three observations, propose two further questions and recommend one low-impact conservation action. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations and supplied data from assumptions."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Summarise the main principle, identify the evidence supporting your conclusion and state one limitation. Explain what further measurement or reliable information could improve the decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-marine-fisheries-aquatic-habitat-observation-p1",
+      "prompt": "Explain one key principle in observing aquatic habitats and recording field evidence.",
+      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
+      "explanation": "Define the principle and explain how it applies to the situation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-marine-fisheries-aquatic-habitat-observation-p2",
+      "prompt": "What evidence or calculation supports the conclusion?",
+      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
+      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-marine-fisheries-aquatic-habitat-observation-p3",
+      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
+      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
+      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-marine-fisheries-aquatic-habitat-observation-a1",
+      "prompt": "Describe the main ideas in observing aquatic habitats and recording field evidence and apply them to a new example.",
+      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-marine-fisheries-aquatic-habitat-observation-a2",
+      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
+      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Practical work must follow school risk assessment and competent supervision. Use simulations or supplied data where equipment or fieldwork could create risk."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "bba6ce251300a99379f859f3465fa3d991aef7780b77b725db3ab6b39d58bac8"
+}

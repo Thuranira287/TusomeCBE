@@ -634,6 +634,41 @@
       "subject": "Aviation",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-physics-measuring-motion",
+      "grade": "10",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-general-science-water-quality-indicators",
+      "grade": "10",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-home-science-balanced-meals-local-foods",
+      "grade": "10",
+      "subject": "Home Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-media-technology-audio-recording-levels",
+      "grade": "10",
+      "subject": "Media Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-marine-fisheries-aquatic-habitat-observation",
+      "grade": "10",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ]
 }

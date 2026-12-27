@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-general-science-water-quality-indicators",
+  "grade": "10",
+  "learning_area": "General Science",
+  "topic": "Water quality indicators and evidence",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Compare simple indicators of water quality and explain why laboratory testing may be needed."
+  ],
+  "success_criteria": [
+    "Compare simple indicators of water quality and explain why laboratory testing may be needed.",
+    "Use evidence, vocabulary or calculations to support an explanation.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "turbidity",
+      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+    },
+    {
+      "term": "pH",
+      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+    },
+    {
+      "term": "indicator",
+      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+    },
+    {
+      "term": "potable",
+      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Consider this situation: Use fictional sample cards containing colour, turbidity and pH observations. Compare the evidence and identify which conclusions require laboratory testing. What do you know, what evidence is needed and what should not be assumed?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Water quality assessment may consider appearance, odour, temperature, turbidity, pH and possible contamination. Clear appearance does not prove water is safe to drink. Different tests detect different properties; microbial and chemical hazards may be invisible. Never taste unknown water or handle untreated samples without approved procedures."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Two samples look clear, but one has an unusual pH reading and an unknown source. Visual inspection cannot establish safety. Neither should be declared potable without appropriate testing against relevant standards."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Examine a second example of water quality indicators and evidence. Identify the information supplied, choose a method, record the steps and check whether the result is reasonable. Use a diagram, dataset or simulation where practical work would introduce risk."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Use fictional sample cards containing colour, turbidity and pH observations. Compare the evidence and identify which conclusions require laboratory testing. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations and supplied data from assumptions."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Summarise the main principle, identify the evidence supporting your conclusion and state one limitation. Explain what further measurement or reliable information could improve the decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-general-science-water-quality-indicators-p1",
+      "prompt": "Explain one key principle in water quality indicators and evidence.",
+      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
+      "explanation": "Define the principle and explain how it applies to the situation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-general-science-water-quality-indicators-p2",
+      "prompt": "What evidence or calculation supports the conclusion?",
+      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
+      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-general-science-water-quality-indicators-p3",
+      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
+      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
+      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-general-science-water-quality-indicators-a1",
+      "prompt": "Describe the main ideas in water quality indicators and evidence and apply them to a new example.",
+      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-general-science-water-quality-indicators-a2",
+      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
+      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Practical work must follow school risk assessment and competent supervision. Use simulations or supplied data where equipment or fieldwork could create risk."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:20:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "0a39a0d46cde90e385a6db5d2c77f5484ceb5039cbeb5a101bc53abe10bc0598"
+}
