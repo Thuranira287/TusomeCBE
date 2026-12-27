@@ -58,21 +58,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g9-creative-arts-and-sports-exploring-creative-careers-and-enterprise-practice-1",
+      "question_id": "g9-cas-careers-p1",
       "prompt": "Name two careers connected to Creative Arts and Sports.",
       "expected_answer": "Examples include photographer, coach, designer, performer, event organiser or sports official.",
       "explanation": "The learning area supports a wide range of creative and sport-related roles.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g9-creative-arts-and-sports-exploring-creative-careers-and-enterprise-practice-2",
+      "question_id": "g9-cas-careers-p2",
       "prompt": "Why is consent important in event photography?",
       "expected_answer": "People should have a say in whether their image is captured or shared.",
       "explanation": "Ethical practice respects privacy and dignity.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g9-creative-arts-and-sports-exploring-creative-careers-and-enterprise-practice-3",
+      "question_id": "g9-cas-careers-p3",
       "prompt": "Name two factors to consider when planning a small creative enterprise.",
       "expected_answer": "Costs, audience, quality, safety, fair payment or rights to use materials.",
       "explanation": "A responsible plan considers both practical and ethical requirements.",
@@ -81,13 +81,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g9-creative-arts-and-sports-exploring-creative-careers-and-enterprise-assessment-1",
+      "question_id": "g9-cas-careers-a1",
       "prompt": "Explain the main concept in this lesson and give one relevant example.",
       "expected_answer": "Examples include photographer, coach, designer, performer, event organiser or sports official. A suitable response should explain the concept accurately and connect it to the example.",
       "mark_allocation": 4
     },
     {
-      "question_id": "g9-creative-arts-and-sports-exploring-creative-careers-and-enterprise-assessment-2",
+      "question_id": "g9-cas-careers-a2",
       "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
       "expected_answer": "People should have a say in whether their image is captured or shared. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
       "mark_allocation": 5
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "edc385c73b6f94148ea003c79aac59841706bfb40c87de8edbc5992ea8a15e17",
+  "content_hash": "2ce22cafe67100e7c8bd1c1dea790f50deba1bb13ad66224331c34c5dbceaf10",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
