@@ -423,7 +423,7 @@
       "level": "Junior School",
       "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
       "source_title": "Grade 9 Curriculum Designs",
-      "evidence": "grade_specific_online_catalogue_listing_with_religious_education_gap",
+      "evidence": "grade_specific_online_catalogue_listing_plus_official_grade_9_cre_design_pdf",
       "required_learning_areas": [
         "English",
         "Kiswahili",
@@ -435,6 +435,7 @@
         "Creative Arts and Sports"
       ],
       "religious_education_choices": [
+        "Christian Religious Education",
         "Hindu Religious Education",
         "Islamic Religious Education"
       ],
@@ -445,11 +446,20 @@
         "Indigenous Language",
         "Mandarin"
       ],
-      "unresolved_subjects": [
-        "Christian Religious Education"
-      ],
       "notes": [
-        "The current online Grade 9 catalogue page surfaced HRE and IRE but did not list CRE in the Grade 9 section. Do not infer CRE eligibility for Grade 9 from Grade 7–8 or a general subject list; verify the Grade 9 CRE design/catalogue listing before authoring or mapping CRE lessons."
+        "The current online Grade 9 catalogue page lists HRE and IRE but omits CRE. An official Grade 9 CRE design PDF is separately available on the KICD domain and its cover identifies it as Grade 9 CRE; therefore the catalogue snapshot records CRE eligibility based on that direct grade-specific design evidence.",
+        "Keep the catalogue-page omission visible for reviewer awareness. Do not infer strand or outcome alignment from subject eligibility alone; the Grade 9 CRE design must be inspected for lesson-level mapping."
+      ],
+      "grade_specific_design_evidence": [
+        {
+          "learning_area": "Christian Religious Education",
+          "title": "Christian Religious Education Grade 9 Design",
+          "url": "https://kicd.ac.ke/wp-content/uploads/2024/02/GRADE.9.CRE_.pdf",
+          "verification": "Official KICD-hosted PDF cover identifies the document as Junior School Curriculum Design, Christian Religious Education, Grade 9."
+        }
+      ],
+      "catalogue_page_omissions": [
+        "Christian Religious Education"
       ]
     }
   }

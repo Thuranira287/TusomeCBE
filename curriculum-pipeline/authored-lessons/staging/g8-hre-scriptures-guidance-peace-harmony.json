@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-hre-scriptures-guidance-peace-harmony",
+  "grade": "8",
+  "learning_area": "Hindu Religious Education",
+  "topic": "Scriptures as guidance for peace and harmonious living",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how selected scriptural teachings can guide conduct and contribute to peace and harmony while recognising the distinct traditions represented."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify a relevant action or interpretation.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
+    "I can identify an appropriate source or person to consult when a detail needs clarification."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Scripture",
+      "meaning": "A text regarded as sacred or authoritative within a religious tradition."
+    },
+    {
+      "term": "Harmony",
+      "meaning": "A condition of respectful and peaceful relationships."
+    },
+    {
+      "term": "Code of conduct",
+      "meaning": "Agreed principles that guide behaviour."
+    },
+    {
+      "term": "Tradition",
+      "meaning": "Practices and teachings passed through a community over time."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Consider this situation: A class is discussing how to resolve disagreements. A group identifies respect as a value in a selected learning resource and writes a practical rule: listen without interrupting and explain disagreement without insults. The group records which source informed the value and avoids claiming that one example represents every teaching in a tradition. Invite learners to share relevant prior experience and ask one question they would like to investigate. Establish expectations for respectful discussion and inclusion."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 8 HRE design identifies Sub-strand 2.1, Scriptural Texts, under Strand 2.0, Scriptures. It refers to selected texts including Yajur Ved, Uttaradhyayan Sutra, Mangala Sutta and Sukhmani Sahib. Learners consider how scriptures guide daily life, support peace and harmony, and inform a code of conduct. Use approved HRE resources for each text’s meaning and context; this lesson does not reproduce passages."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A class is discussing how to resolve disagreements. A group identifies respect as a value in a selected learning resource and writes a practical rule: listen without interrupting and explain disagreement without insults. The group records which source informed the value and avoids claiming that one example represents every teaching in a tradition. Ask learners to identify the decision, the evidence or source used, and one value or idea that guides the response. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Select one text from approved HRE materials. Record its tradition, the value being studied and one practical action that could express the value. Compare findings respectfully, noting similarities only where sources support them and differences where they matter."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write three short conduct statements based on values discussed in class. For each, explain how it could support peace or harmony at home, school or in the community. Label the source or class discussion that informed it. Present the response as a short explanation, labelled diagram or portfolio entry, and identify any detail that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have about scriptures as guidance for peace and harmonious living. Identify how you would check the accuracy of your next step with an appropriate teacher or approved learning resource."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-hre-scriptures-guidance-peace-harmony-practice-1",
+      "prompt": "What is the main purpose of studying selected scriptural texts in this Grade 8 HRE lesson?",
+      "expected_answer": "To consider how teachings can guide daily conduct and promote peace and harmony.",
+      "explanation": "The focus is application and understanding, not memorising isolated labels.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-hre-scriptures-guidance-peace-harmony-practice-2",
+      "prompt": "Name one item in the Grade 8 HRE design’s selected-text group.",
+      "expected_answer": "Yajur Ved, Uttaradhyayan Sutra, Mangala Sutta or Sukhmani Sahib.",
+      "explanation": "Use the names as presented in approved learning resources.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-hre-scriptures-guidance-peace-harmony-practice-3",
+      "prompt": "Why should a learner identify the tradition and source when discussing a scriptural teaching?",
+      "expected_answer": "To preserve context, avoid misattribution and show respect for the distinct tradition.",
+      "explanation": "Source awareness supports accurate and respectful comparison.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-hre-scriptures-guidance-peace-harmony-assessment-1",
+      "prompt": "Explain how a selected scriptural teaching may guide daily conduct and promote harmony.",
+      "expected_answer": "Identify a value from an approved HRE source and connect it to a practical action that supports peaceful relationships.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-hre-scriptures-guidance-peace-harmony-assessment-2",
+      "prompt": "Prepare two statements for a personal code of conduct and explain the values behind them.",
+      "expected_answer": "Statements should be practical, respectful and linked to values discussed in class, with source context identified where appropriate.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material; not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "Design reference: Strand 2.0: Scriptures; Sub-strand 2.1: Scriptural Texts. The design identifies selected texts from Sanatan/Vedic, Jain, Buddhist and Sikh traditions and their role in guidance, peace and harmony. Verify the precise wording and progression of learning outcomes, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Use teacher-approved religious education resources and invite qualified subject teachers or appropriate resource persons to clarify tradition-specific concepts. Do not reproduce protected curriculum-design or textbook passages.",
+    "Respect learners and families of different beliefs. Do not require learners to disclose personal religious affiliation or participate in devotional practices as a condition of assessment.",
+    "This is a focused supplementary lesson, not evidence of complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:00:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Hindu-Religious-Education-Grade-8-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "295cef463a26b650fc3fecc7df21daa728642c8a105dadafcdf7866af101f147",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-ire-ulumul-quran-revelation-guidance",
+  "grade": "7",
+  "learning_area": "Islamic Religious Education",
+  "topic": "The Qur’an: revelation and guidance for daily life",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe key ideas about the revelation of the Qur’an and explain how learners can study its role as guidance using appropriate IRE sources."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify a relevant action or interpretation.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
+    "I can identify an appropriate source or person to consult when a detail needs clarification."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Wahy",
+      "meaning": "Revelation communicated by Allah to a prophet."
+    },
+    {
+      "term": "Ulumul Qur’an",
+      "meaning": "The study of knowledge and disciplines related to the Qur’an."
+    },
+    {
+      "term": "Guidance",
+      "meaning": "Direction that helps a person understand how to act."
+    },
+    {
+      "term": "Hira",
+      "meaning": "The cave associated with the first revelation to Prophet Muhammad."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Consider this situation: A learner prepares a four-part note: the term wahy, the setting associated with the first revelation, the idea that revelation occurred in stages, and one way the Qur’an guides Muslim life. The learner checks each point against an approved IRE source and marks details needing teacher clarification. Invite learners to share relevant prior experience and ask one question they would like to investigate. Establish expectations for respectful discussion and inclusion."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 7 IRE design places Ulumul Qur’an in Strand 1.0, Qur’an. The design includes the rationale and stages of revelation, the first revelation at Cave Hira, and the importance of the Qur’an as guidance. Learners should organise these ideas in their own words, distinguishing historical description from personal reflection."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner prepares a four-part note: the term wahy, the setting associated with the first revelation, the idea that revelation occurred in stages, and one way the Qur’an guides Muslim life. The learner checks each point against an approved IRE source and marks details needing teacher clarification. Ask learners to identify the decision, the evidence or source used, and one value or idea that guides the response. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "In pairs, place Qur’an at the centre of a concept map. Add branches for revelation, Cave Hira, stages of revelation and guidance. Under each branch, write one accurate point from a teacher-approved source and correct unsupported claims before presenting."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a short explanation of why a Muslim learner may regard the Qur’an as a source of guidance. Include one example involving honesty, responsibility or care for others. Do not reproduce long passages from a protected source. Present the response as a short explanation, labelled diagram or portfolio entry, and identify any detail that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have about the qur’an: revelation and guidance for daily life. Identify how you would check the accuracy of your next step with an appropriate teacher or approved learning resource."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-ire-ulumul-quran-revelation-guidance-practice-1",
+      "prompt": "What is wahy in the context of IRE?",
+      "expected_answer": "Revelation communicated by Allah to a prophet.",
+      "explanation": "The term is central to studying the revelation of the Qur’an.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-ire-ulumul-quran-revelation-guidance-practice-2",
+      "prompt": "Name the place associated with the first revelation to Prophet Muhammad.",
+      "expected_answer": "Cave Hira.",
+      "explanation": "The Grade 7 IRE design identifies the first revelation at Cave Hira.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-ire-ulumul-quran-revelation-guidance-practice-3",
+      "prompt": "Why should learners check information about the Qur’an against an approved IRE source?",
+      "expected_answer": "To avoid inaccurate descriptions or taking a statement out of its religious and historical context.",
+      "explanation": "Accurate study requires reliable sources and respectful interpretation.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-ire-ulumul-quran-revelation-guidance-assessment-1",
+      "prompt": "Describe two ideas studied under Ulumul Qur’an in this lesson.",
+      "expected_answer": "The rationale for revelation, stages of revelation, the first revelation at Cave Hira, or the Qur’an as guidance.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-ire-ulumul-quran-revelation-guidance-assessment-2",
+      "prompt": "Explain how a learner can prepare a reliable presentation about the Qur’an as guidance.",
+      "expected_answer": "Consult an approved IRE source, record key ideas in their own words, distinguish fact from reflection, and ask the teacher to clarify unfamiliar details.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material; not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Qur’an; Sub-strand 1.1: Ulumul Qur’an. Focus: rationale and stages of revelation, the first revelation at Cave Hira, and the Qur’an as guidance. Verify the precise wording and progression of learning outcomes, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Use teacher-approved religious education resources and invite qualified subject teachers or appropriate resource persons to clarify tradition-specific concepts. Do not reproduce protected curriculum-design or textbook passages.",
+    "Respect learners and families of different beliefs. Do not require learners to disclose personal religious affiliation or participate in devotional practices as a condition of assessment.",
+    "This is a focused supplementary lesson, not evidence of complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:00:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Islamic-Religious-Education-Grade-7-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "6c5fc6ab8f799c46217a295e36347f8131b05ada0eddefc77633d024050313d6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

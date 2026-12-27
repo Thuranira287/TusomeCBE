@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-cre-work-responsibility-christian-ethics",
+  "grade": "9",
+  "learning_area": "Christian Religious Education",
+  "topic": "Work, responsibility and Christian work ethics",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Interpret selected biblical teachings about work and relate responsibility, integrity and personal abilities to everyday tasks and future learning choices."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify a relevant action or interpretation.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
+    "I can identify an appropriate source or person to consult when a detail needs clarification."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Stewardship",
+      "meaning": "Responsible care and use of resources entrusted to a person."
+    },
+    {
+      "term": "Integrity",
+      "meaning": "Acting honestly and consistently with sound values."
+    },
+    {
+      "term": "Work ethic",
+      "meaning": "Values and habits that guide how a person approaches responsibilities."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Consider this situation: A learner reads a selected biblical passage about work from an approved Bible, records its central idea in their own words and connects it to a school responsibility such as completing a group task. The learner identifies a value shown by the example, such as diligence or honesty, and explains how it could guide another situation. Invite learners to share relevant prior experience and ask one question they would like to investigate. Establish expectations for respectful discussion and inclusion."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 9 CRE design places Work: God Worked in Strand 1.0, Creation, Sub-strand 1.1. It guides learners to interpret scriptures on work, discuss virtues related to Christian work ethics, consider career paths in relation to gifts and abilities, and demonstrate a positive attitude to daily activities. This original lesson supports reflection without reproducing the curriculum design."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner reads a selected biblical passage about work from an approved Bible, records its central idea in their own words and connects it to a school responsibility such as completing a group task. The learner identifies a value shown by the example, such as diligence or honesty, and explains how it could guide another situation. Ask learners to identify the decision, the evidence or source used, and one value or idea that guides the response. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Choose a familiar task and identify the abilities, preparation and values needed to complete it responsibly. Discuss how learners can recognise different strengths without ranking people’s worth. Investigate training and subject requirements using reliable career guidance."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose one task you want to improve. Write the steps you will take, resources or guidance you may need, and how you will check progress. Add one interest or ability you would like to develop and a question for a teacher, guardian or career resource person. Present the response as a short explanation, labelled diagram or portfolio entry, and identify any detail that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have about work, responsibility and christian work ethics. Identify how you would check the accuracy of your next step with an appropriate teacher or approved learning resource."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-cre-work-responsibility-christian-ethics-practice-1",
+      "prompt": "Which Grade 9 CRE sub-strand is the focus of this lesson?",
+      "expected_answer": "Sub-strand 1.1: Work: God Worked, under Strand 1.0: Creation.",
+      "explanation": "The lesson uses the grade-specific design reference.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-cre-work-responsibility-christian-ethics-practice-2",
+      "prompt": "Name two values that can support responsible work.",
+      "expected_answer": "Diligence, honesty, integrity, reliability, respect or responsibility.",
+      "explanation": "A valid answer explains how the value affects conduct.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-cre-work-responsibility-christian-ethics-practice-3",
+      "prompt": "Why should career choices consider both personal abilities and reliable training information?",
+      "expected_answer": "Abilities can help identify areas of interest, while accurate training information helps a learner plan realistic next steps.",
+      "explanation": "Career exploration should be informed and open to development.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-cre-work-responsibility-christian-ethics-assessment-1",
+      "prompt": "Explain two ideas from the Grade 9 CRE focus on work and relate one to a daily responsibility.",
+      "expected_answer": "Discuss biblical teachings on work, Christian work ethics, gifts and abilities, or positive attitudes and connect one idea to a practical responsibility.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-cre-work-responsibility-christian-ethics-assessment-2",
+      "prompt": "Describe a simple plan for developing one ability that may be useful in a future learning or career pathway.",
+      "expected_answer": "Identify an ability, a realistic practice step, support or information needed, and a way to reflect on progress.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material; not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Creation; Sub-strand 1.1: Work: God Worked. Focus: interpreting scriptures on work, Christian work ethics, personal gifts and abilities, and positive attitudes to daily responsibilities. Verify the precise wording and progression of learning outcomes, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Use teacher-approved religious education resources and invite qualified subject teachers or appropriate resource persons to clarify tradition-specific concepts. Do not reproduce protected curriculum-design or textbook passages.",
+    "Respect learners and families of different beliefs. Do not require learners to disclose personal religious affiliation or participate in devotional practices as a condition of assessment.",
+    "This is a focused supplementary lesson, not evidence of complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:00:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/02/GRADE.9.CRE_.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "0be69aee34e9c8e4d8b267cbfa2917eed2a8d4df829797477375397708c53c5b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

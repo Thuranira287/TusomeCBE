@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-hre-enlightened-beings-ahimsa",
+  "grade": "7",
+  "learning_area": "Hindu Religious Education",
+  "topic": "Enlightened beings and the practice of non-violence",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how Ahimsa is presented in the selected Grade 7 HRE learning area and identify practical ways to reduce harm."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify a relevant action or interpretation.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
+    "I can identify an appropriate source or person to consult when a detail needs clarification."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Ahimsa",
+      "meaning": "A principle of non-violence and avoiding harm."
+    },
+    {
+      "term": "Compassion",
+      "meaning": "Concern for the well-being of others and living beings."
+    },
+    {
+      "term": "Reflection",
+      "meaning": "Careful thought about an idea and how it may guide action."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Consider this situation: A learner notices classmates teasing another learner. A response guided by avoiding harm would not join the teasing or retaliate. The learner could support the affected person, seek help from a trusted adult and encourage a respectful resolution. Invite learners to share relevant prior experience and ask one question they would like to investigate. Establish expectations for respectful discussion and inclusion."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 7 HRE design includes the Tirthankars’ way of non-violence (Ahimsa) within its sub-strand on enlightened beings. Learners should explore the principle through respectful study and practical reflection. Distinguish a teaching, a story about a teaching and a learner’s proposed application; do not assume that all traditions explain the idea in exactly the same way."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner notices classmates teasing another learner. A response guided by avoiding harm would not join the teasing or retaliate. The learner could support the affected person, seek help from a trusted adult and encourage a respectful resolution. Ask learners to identify the decision, the evidence or source used, and one value or idea that guides the response. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "In groups, examine fictional situations involving teasing, careless treatment of a plant and disturbance of an animal habitat. Identify who or what may be harmed, propose a safer response and explain how it shows compassion. Do not handle unfamiliar animals or enter unsafe places."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose one realistic action that could reduce harm at home, school or in the community. Describe the action, who or what it may help, and how you will know whether it was carried out safely. Present the response as a short explanation, labelled diagram or portfolio entry, and identify any detail that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have about enlightened beings and the practice of non-violence. Identify how you would check the accuracy of your next step with an appropriate teacher or approved learning resource."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-hre-enlightened-beings-ahimsa-practice-1",
+      "prompt": "What does Ahimsa encourage a learner to consider before acting?",
+      "expected_answer": "Whether an action may cause avoidable harm and what safer, more compassionate response is possible.",
+      "explanation": "The principle is applied through thoughtful choices that reduce harm.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-hre-enlightened-beings-ahimsa-practice-2",
+      "prompt": "Give one safe example of showing compassion to a living being.",
+      "expected_answer": "Protecting a plant from careless damage or asking a responsible adult to help an animal safely.",
+      "explanation": "A valid example should avoid unsafe handling and show care.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-hre-enlightened-beings-ahimsa-practice-3",
+      "prompt": "Why should learners avoid assuming all religious traditions explain a principle in exactly the same way?",
+      "expected_answer": "Traditions have distinct teachings and contexts that should be studied accurately and respectfully.",
+      "explanation": "Respectful comparison recognises both shared concerns and meaningful differences.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-hre-enlightened-beings-ahimsa-assessment-1",
+      "prompt": "Explain Ahimsa and give one safe example of how it could guide conduct at school.",
+      "expected_answer": "A learner should explain non-violence or avoiding harm and give a practical example such as stopping teasing, seeking adult help or caring for shared living spaces.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-hre-enlightened-beings-ahimsa-assessment-2",
+      "prompt": "Describe how a group could investigate a teaching about non-violence respectfully.",
+      "expected_answer": "Use an appropriate HRE resource or knowledgeable resource person, identify the teaching accurately, listen respectfully and distinguish source information from personal interpretation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material; not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Manifestation of Supreme Being (Paramatma); Sub-strand 1.1: Enlightened Beings. Focus: the Tirthankars’ way of non-violence (Ahimsa). Verify the precise wording and progression of learning outcomes, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Use teacher-approved religious education resources and invite qualified subject teachers or appropriate resource persons to clarify tradition-specific concepts. Do not reproduce protected curriculum-design or textbook passages.",
+    "Respect learners and families of different beliefs. Do not require learners to disclose personal religious affiliation or participate in devotional practices as a condition of assessment.",
+    "This is a focused supplementary lesson, not evidence of complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:00:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Hindu-Religious-Education-Grade-7-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "356ffaa42269ba7ce55ad2bbc64fc4665d7ed51726fe94558181ba7e8908e239",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

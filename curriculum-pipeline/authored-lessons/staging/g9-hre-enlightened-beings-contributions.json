@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-hre-enlightened-beings-contributions",
+  "grade": "9",
+  "learning_area": "Hindu Religious Education",
+  "topic": "Enlightened beings and their contributions to harmonious living",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe selected contributions of enlightened beings in the Grade 9 HRE design and explain how the values studied can support personal development and harmonious living."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify a relevant action or interpretation.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
+    "I can identify an appropriate source or person to consult when a detail needs clarification."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Paramatma",
+      "meaning": "A term used in HRE for the Supreme Being."
+    },
+    {
+      "term": "Ahimsa",
+      "meaning": "A principle of non-violence or avoiding harm."
+    },
+    {
+      "term": "Dharma",
+      "meaning": "Principles or duties that guide righteous living."
+    },
+    {
+      "term": "Harmony",
+      "meaning": "Respectful and peaceful coexistence among people."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Consider this situation: A learner studies a selected account from an approved HRE source and identifies a value such as compassion or non-violence. The learner explains how it could influence a real decision, for example responding calmly to a disagreement or helping a person who needs support. The learner distinguishes the source’s teaching from their own example. Invite learners to share relevant prior experience and ask one question they would like to investigate. Establish expectations for respectful discussion and inclusion."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The KICD Grade 9 HRE design includes Strand 1.0, Manifestation of Paramatma, and explores selected enlightened beings. Its focus is to help learners understand contributions and teachings that can inspire moral and social development. This original lesson is a study aid: use approved HRE sources to confirm the identity, context and teaching of each figure."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner studies a selected account from an approved HRE source and identifies a value such as compassion or non-violence. The learner explains how it could influence a real decision, for example responding calmly to a disagreement or helping a person who needs support. The learner distinguishes the source’s teaching from their own example. Ask learners to identify the decision, the evidence or source used, and one value or idea that guides the response. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Select one enlightened being covered in the Grade 9 HRE design. Using an approved learning resource, record the figure’s context, one contribution or teaching and one value learners may discuss. Share respectfully and avoid mixing details from different traditions."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose one value discussed in the lesson and plan a practical action that could support peaceful relationships at school or in the community. Explain who may benefit, how to carry it out safely and what evidence would show it was helpful. Present the response as a short explanation, labelled diagram or portfolio entry, and identify any detail that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have about enlightened beings and their contributions to harmonious living. Identify how you would check the accuracy of your next step with an appropriate teacher or approved learning resource."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-hre-enlightened-beings-contributions-practice-1",
+      "prompt": "Which strand is the focus of this Grade 9 HRE lesson?",
+      "expected_answer": "Strand 1.0: Manifestation of Paramatma.",
+      "explanation": "The lesson is based on the Grade 9 HRE design’s opening strand.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-hre-enlightened-beings-contributions-practice-2",
+      "prompt": "Give one example of a value that may be discussed when studying an enlightened being.",
+      "expected_answer": "Compassion, non-violence, humility, service or responsibility, if supported by the selected HRE source.",
+      "explanation": "Connect the value to a source rather than guessing.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-hre-enlightened-beings-contributions-practice-3",
+      "prompt": "Why should learners avoid combining stories from different traditions into one account?",
+      "expected_answer": "Each tradition has its own context, teachings and terminology; accurate study requires keeping those distinctions clear.",
+      "explanation": "Respectful learning requires careful attribution.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-hre-enlightened-beings-contributions-assessment-1",
+      "prompt": "Explain the focus of Strand 1.0 in the Grade 9 HRE design and give one way a selected teaching may guide conduct.",
+      "expected_answer": "Identify Manifestation of Paramatma, refer to a selected figure or teaching using an approved source, and connect it to a relevant value or action.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-hre-enlightened-beings-contributions-assessment-2",
+      "prompt": "Describe how a group can prepare an accurate and respectful profile of an enlightened being.",
+      "expected_answer": "Use approved HRE sources, identify the tradition and context, record a supported contribution or teaching, and distinguish source information from reflection.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material; not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Manifestation of Paramatma. Focus: selected enlightened beings and their contributions to personal development, moral and social development, and harmonious living. The PDF filename is misleading; its cover identifies it as the Grade 9 HRE design. Verify the precise wording and progression of learning outcomes, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Use teacher-approved religious education resources and invite qualified subject teachers or appropriate resource persons to clarify tradition-specific concepts. Do not reproduce protected curriculum-design or textbook passages.",
+    "Respect learners and families of different beliefs. Do not require learners to disclose personal religious affiliation or participate in devotional practices as a condition of assessment.",
+    "This is a focused supplementary lesson, not evidence of complete grade or subject coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:00:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/02/GRADE.7.HRE_.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "371e12aa62bb02f100e66008b97c66da04c4c2ca4ec983241f1615922661f603",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
