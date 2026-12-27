@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries",
+  "grade": "11",
+  "learning_area": "Essential Mathematics",
+  "topic": "Kusoma na kulinganisha muhtasari wa takwimu katika maamuzi ya kila siku",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutumia wastani, wastani wa kati na masafa kuchunguza taarifa na kuwasilisha hitimisho lenye mipaka iliyo wazi."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "muhtasari wa takwimu",
+      "meaning": "Vipimo vinavyofupisha sifa za seti ya data."
+    },
+    {
+      "term": "thamani iliyopitiliza",
+      "meaning": "Thamani iliyo mbali sana na nyingi za thamani nyingine."
+    },
+    {
+      "term": "muktadha",
+      "meaning": "Hali au mazingira yanayosaidia kutafsiri data."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kusoma na kulinganisha muhtasari wa takwimu katika maamuzi ya kila siku\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Muhtasari wa takwimu husaidia kuelewa data lakini lazima uchaguliwe kulingana na swali. Wastani hutumia thamani zote na unaweza kubadilika kwa thamani iliyopitiliza. Wastani wa kati huonyesha thamani ya katikati. Masafa huonyesha tofauti kati ya thamani kubwa na ndogo. Katika maamuzi ya kila siku, taja chanzo, kitengo na kundi lililopimwa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Muda wa safari kwa dakika ni 20, 22, 23, 24 na 61. Wastani ni 30; wastani wa kati ni 23; masafa ni 41. Safari moja ndefu imepandisha wastani. Kwa kueleza muda wa kawaida, wastani wa kati unaweza kuwa na manufaa zaidi, lakini thamani iliyopitiliza bado ni taarifa muhimu."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Linganisha data mbili za muda wa foleni. Hesabu wastani na wastani wa kati, kisha eleza kipimo kipi kinafaa zaidi kwa swali la 'muda wa kawaida' na kwa nini."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Tengeneza muhtasari wa seti ya data ya matumizi ya maji au muda wa safari. Weka hesabu, kitengo, chanzo cha data na sentensi mbili zinazoeleza mipaka ya hitimisho."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kusoma na kulinganisha muhtasari wa takwimu katika maamuzi ya kila siku\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries-p1",
+      "prompt": "Ni kipimo gani huathiriwa zaidi na thamani iliyopitiliza?",
+      "expected_answer": "Wastani wa hesabu.",
+      "explanation": "Wastani hutumia thamani zote moja kwa moja.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries-p2",
+      "prompt": "Kwa nini muktadha ni muhimu?",
+      "expected_answer": "Hueleza data inahusu nani, lini, wapi na kwa kipimo gani.",
+      "explanation": "Namba bila muktadha zinaweza kutafsiriwa vibaya.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries-p3",
+      "prompt": "Je, wastani wa kati hufuta umuhimu wa thamani iliyopitiliza?",
+      "expected_answer": "Hapana; thamani hiyo bado inaweza kuonyesha tukio muhimu au tofauti ya kundi.",
+      "explanation": "Tumia vipimo kadhaa na eleza tofauti zake.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries-a1",
+      "prompt": "Ni kipimo gani huathiriwa zaidi na thamani iliyopitiliza?",
+      "expected_answer": "Wastani wa hesabu.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries-a2",
+      "prompt": "Je, wastani wa kati hufuta umuhimu wa thamani iliyopitiliza?",
+      "expected_answer": "Hapana; thamani hiyo bado inaweza kuonyesha tukio muhimu au tofauti ya kundi.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "0ba615f923261346dae118318216b10f1d4b528d3577483831032ba8c2f7af12"
+}
