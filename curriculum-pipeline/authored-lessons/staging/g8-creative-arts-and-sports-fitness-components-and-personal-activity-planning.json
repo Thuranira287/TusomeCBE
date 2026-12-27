@@ -71,21 +71,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-practice-1",
+      "question_id": "g8-cas-fitness-components-and-personal-activity-planning-p1",
       "prompt": "Which fitness component is supported by sustained brisk walking?",
       "expected_answer": "Cardiorespiratory endurance.",
       "explanation": "Sustained movement challenges the body's ability to deliver oxygen to working muscles.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-practice-2",
+      "question_id": "g8-cas-fitness-components-and-personal-activity-planning-p2",
       "prompt": "Give one difference between muscular strength and flexibility.",
       "expected_answer": "Strength is the ability to exert force; flexibility is the comfortable range of movement at a joint.",
       "explanation": "They describe different physical capacities and are developed through different kinds of activity.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-practice-3",
+      "question_id": "g8-cas-fitness-components-and-personal-activity-planning-p3",
       "prompt": "Why should a personal activity plan include recovery?",
       "expected_answer": "Recovery helps prevent excessive fatigue and allows the body time to rest and adapt.",
       "explanation": "A balanced plan includes appropriate effort and rest rather than continuous hard activity.",
@@ -94,13 +94,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-assessment-1",
+      "question_id": "g8-cas-fitness-components-and-personal-activity-planning-a1",
       "prompt": "Identify three fitness components and give a suitable activity example for each.",
       "expected_answer": "Examples may include endurance—brisk walking; strength—teacher-approved body-weight movement; flexibility—gentle mobility; balance—supported single-leg stance or seated balance task.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-assessment-2",
+      "question_id": "g8-cas-fitness-components-and-personal-activity-planning-a2",
       "prompt": "Outline a safe and inclusive weekly activity plan and explain how it can be adjusted.",
       "expected_answer": "A suitable plan includes enjoyable activities, gradual progression, warm-up, recovery, accessible alternatives and guidance to stop and report concerning symptoms.",
       "mark_allocation": 5
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "70decfa31f49b7306d629331024b6b7b84e79a46b7583f0036f25cd2b46490f4",
+  "content_hash": "58659047f1e3225313418b4c8e437979b4d1d9ff6737341622e5497a74bba423",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
