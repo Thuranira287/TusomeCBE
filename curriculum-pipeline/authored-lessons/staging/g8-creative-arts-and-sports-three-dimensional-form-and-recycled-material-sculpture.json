@@ -71,21 +71,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture-practice-1",
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-p1",
       "prompt": "What makes an object three-dimensional?",
       "expected_answer": "It has length, width and depth and occupies space.",
       "explanation": "A three-dimensional form can be explored from different viewpoints.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture-practice-2",
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-p2",
       "prompt": "What is the purpose of an armature in sculpture?",
       "expected_answer": "It provides a supporting framework that helps hold the sculpture's form.",
       "explanation": "A framework can support materials and improve structural stability.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture-practice-3",
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-p3",
       "prompt": "Why should reusable materials be checked before an art activity?",
       "expected_answer": "To avoid sharp, contaminated, chemically unsafe or otherwise hazardous items.",
       "explanation": "Re-use must not compromise learner safety.",
@@ -94,13 +94,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture-assessment-1",
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-a1",
       "prompt": "Explain the difference between shape and form, using an example.",
       "expected_answer": "Shape is flat and has length and width; form is three-dimensional and has length, width and depth. Examples should make this distinction clear.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture-assessment-2",
+      "question_id": "g8-cas-three-dimensional-form-and-recycled-material-sculpture-a2",
       "prompt": "Describe how you would design a stable sculpture from safe reusable materials.",
       "expected_answer": "A response should include a plan, a stable base, suitable lightweight materials, safe joining methods, testing from more than one viewpoint and responsible clean-up.",
       "mark_allocation": 5
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "eefc95eb5f92303fbe26b00ec4ea8d49eb80f484884882b54832541305d35c7e",
+  "content_hash": "21988b75b0cb93dd82205864a7d853822388083feecad3cdf45e1e65b7838f6b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
