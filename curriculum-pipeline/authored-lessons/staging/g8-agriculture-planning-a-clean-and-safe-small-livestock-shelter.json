@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter",
+  "grade": "8",
+  "learning_area": "Agriculture",
+  "topic": "Kupanga makazi safi na salama ya mifugo midogo",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutambua mahitaji ya makazi ya mifugo midogo na kuchora mpango unaozingatia usafi, hewa na usalama."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "makazi",
+      "meaning": "Sehemu iliyotayarishwa kumhifadhi mnyama."
+    },
+    {
+      "term": "uingizaji hewa",
+      "meaning": "Mzunguko wa hewa safi ndani ya jengo."
+    },
+    {
+      "term": "biosecurity",
+      "meaning": "Hatua za kuzuia kuingia na kuenea kwa magonjwa katika eneo la mifugo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kupanga makazi safi na salama ya mifugo midogo\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Makazi ya mifugo yanapaswa kulinda wanyama dhidi ya mvua, joto kali, wanyama wanaowinda na majeraha. Sakafu inayoweza kusafishwa, mifereji isiyotuamisha maji, nafasi ya kutosha na uingizaji hewa hupunguza hatari za kiafya. Mahitaji halisi hutofautiana kwa aina, umri na idadi ya mifugo; fuata ushauri wa afisa mifugo na sheria za eneo."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Kwa banda dogo la kuku, mpango unaweza kuonyesha eneo kavu la kupumzika, vyombo vya maji na chakula vinavyosafishika, matundu ya hewa yasiyoelekeza upepo mkali moja kwa moja kwa ndege na sehemu ya kutenganisha mnyama mgonjwa. Vipimo na msongamano viamuliwe kwa mwongozo wa kitaalamu, si kubahatisha."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Chora ramani ya banda kwa kuonyesha mlango, sehemu ya maji, chakula, eneo kavu na njia ya kusafisha. Tumia mishale kuonyesha mzunguko wa hewa na maji ya mvua yanapotoka."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika orodha ya ukaguzi wa kila siku ya makazi ya mifugo. Jumuisha usafi wa vyombo, maji safi, hali ya sakafu, hewa, dalili za ugonjwa na hatua ya kumjulisha mtu mzima au afisa mifugo."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kupanga makazi safi na salama ya mifugo midogo\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-p1",
+      "prompt": "Taja sababu moja ya uingizaji hewa mzuri.",
+      "expected_answer": "Hupunguza hewa chafu na unyevunyevu ndani ya makazi.",
+      "explanation": "Mzunguko wa hewa husaidia kudumisha mazingira bora ya wanyama.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-p2",
+      "prompt": "Kwa nini maji yasituame karibu na banda?",
+      "expected_answer": "Maji yaliyotuama yanaweza kuongeza unyevunyevu na kuvutia wadudu au kuchafua eneo.",
+      "explanation": "Mifereji na sakafu kavu husaidia usafi na afya.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-p3",
+      "prompt": "Nani anapaswa kushauriwa kuhusu msongamano unaofaa?",
+      "expected_answer": "Afisa mifugo au mwongozo rasmi wa ufugaji wa aina husika.",
+      "explanation": "Mahitaji hutofautiana kwa spishi, umri na mazingira.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-a1",
+      "prompt": "Taja sababu moja ya uingizaji hewa mzuri.",
+      "expected_answer": "Hupunguza hewa chafu na unyevunyevu ndani ya makazi.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-a2",
+      "prompt": "Nani anapaswa kushauriwa kuhusu msongamano unaofaa?",
+      "expected_answer": "Afisa mifugo au mwongozo rasmi wa ufugaji wa aina husika.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "871b56836299c12ebbca8d4ddd6f9b447492e9926b3a9a351e41b47dad475618"
+}
