@@ -72,7 +72,7 @@
       "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-p2",
       "prompt": "Kwa nini vyombo vya kuhifadhia viwe vikavu na safi?",
       "expected_answer": "Ili kupunguza uchafuzi, ukungu na uharibifu wa bidhaa.",
-      "explanation": "Usafi na ukavu huzuia mazingira yanayoharakisha kuharibika.",
+      "explanation": "Subtract the smallest value from the largest value: 12 − 3 = 9. The difference is the spread of this data set.",
       "difficulty": "DEVELOPING"
     },
     {
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "105b11e8584521c39035143e974b7894e65df9d8d37d5aaed4b25e8f2e8ea990"
+  "content_hash": "6bdc545b3290655c14a48eb5b028946fe40ac62ec551f154036d3c0a40bdb977"
 }
