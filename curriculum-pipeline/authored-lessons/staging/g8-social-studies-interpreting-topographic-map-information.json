@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-social-studies-interpreting-topographic-map-information",
+  "grade": "8",
+  "learning_area": "Social Studies",
+  "topic": "Interpreting marginal information and scale on topographical maps",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Use map marginal information and scale to interpret mapped places and estimate real-world distances."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify my choice of action or method.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or decision."
+    },
+    {
+      "term": "reflection",
+      "meaning": "A process of reviewing what was learned and identifying a next step."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "A learner is using a topographical map to describe the distance between a school, a river and a nearby market. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "A map communicates information through its title, key, direction, scale, grid and symbols. Marginal information is printed around the map and helps the reader understand how it should be interpreted. A scale connects a measured map distance to a ground distance. With a statement scale such as 1 cm represents 2 km, a measured distance of 3.5 cm represents 7 km, provided the measurement follows the route or line being investigated. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A map states that 1 cm represents 2 km. The straight-line distance between two marked points measures 4 cm. Multiply 4 by 2 to estimate 8 km. State that this is a straight-line estimate; a road route may be longer. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Use a teacher-provided practice map with a clear scale and key. Identify its title, north direction, scale and three symbols. Measure two straight-line distances with a ruler, convert them using the scale and compare answers with a partner. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Explain why a map reader should check the scale and key before describing a place. Identify one limitation of estimating a road journey using a straight-line measurement. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-social-studies-interpreting-topographic-map-information-practice-1",
+      "prompt": "What does a map scale show?",
+      "expected_answer": "The relationship between a distance on the map and the corresponding distance on the ground.",
+      "explanation": "A scale allows map measurements to be converted into real-world estimates.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-social-studies-interpreting-topographic-map-information-practice-2",
+      "prompt": "A scale is 1 cm to 2 km. What ground distance is represented by 5 cm?",
+      "expected_answer": "10 km.",
+      "explanation": "Multiply the map distance by the ground distance represented by each centimetre.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-social-studies-interpreting-topographic-map-information-practice-3",
+      "prompt": "Why should a reader examine the map key?",
+      "expected_answer": "To understand the meaning of symbols used to represent features.",
+      "explanation": "Symbols are meaningful only when interpreted using the map key.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-social-studies-interpreting-topographic-map-information-assessment-1",
+      "prompt": "Explain the main concept in this lesson and give one relevant example.",
+      "expected_answer": "The relationship between a distance on the map and the corresponding distance on the ground. A suitable response should explain the concept accurately and connect it to the example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-social-studies-interpreting-topographic-map-information-assessment-2",
+      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
+      "expected_answer": "10 km. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 4.0: Natural and Historic Built Environments; 4.1 Map Reading and Interpretation. Verify the precise grade-specific learning outcomes, progression, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Facilitate practical work only with suitable resources, school procedures and direct supervision. Do not ask learners to handle unknown, hazardous or restricted materials.",
+    "This lesson is a focused sample, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:19:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-8-Formatted-April-2024.pdf",
+      "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "0fa002e3720b4dd52984193866f47e78bb2985c3ac0717cb93379de8200ec131",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

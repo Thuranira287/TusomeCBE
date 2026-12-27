@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-social-studies-personal-strengths-and-social-responsibility",
+  "grade": "7",
+  "learning_area": "Social Studies",
+  "topic": "Recognising personal strengths and practising social responsibility",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Recognise personal strengths and explain how responsible choices support positive relationships in school and community life."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify my choice of action or method.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or decision."
+    },
+    {
+      "term": "reflection",
+      "meaning": "A process of reviewing what was learned and identifying a next step."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "A class is preparing a group activity. Members have different strengths, responsibilities and ways of contributing. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Personal development involves understanding one's strengths, interests, values and areas for growth. Social responsibility means considering how choices affect other people and the shared environment. A strength is useful when it is applied respectfully: a confident speaker may present a group's ideas, while a careful organiser may keep records and check that everyone has a role. No single strength makes one learner more valuable than another. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner notices that she listens carefully and organises materials well. During a group task she asks each member what they can contribute, records agreed duties and checks progress without taking over. Her strengths support both the task and fair participation. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "In small groups, list different strengths that can help a class project. Match each strength to a useful responsibility, then discuss how to include a member who is quiet or needs more time. Avoid ranking people or assigning roles based on stereotypes. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a short personal development plan with one strength to use, one skill to improve and one practical action that demonstrates responsibility at school or at home. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-practice-1",
+      "prompt": "Why is it useful to recognise personal strengths?",
+      "expected_answer": "It helps a person contribute effectively and identify areas for growth.",
+      "explanation": "Self-understanding supports realistic goals and responsible choices.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-practice-2",
+      "prompt": "Give one example of social responsibility during group work.",
+      "expected_answer": "Listening to others, sharing tasks fairly or completing an agreed duty.",
+      "explanation": "Social responsibility includes considering the needs and contributions of other people.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-practice-3",
+      "prompt": "How can a group include a member who needs more time?",
+      "expected_answer": "Agree on a suitable role, allow sufficient time and provide respectful support.",
+      "explanation": "Inclusion means enabling meaningful participation without embarrassment.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-assessment-1",
+      "prompt": "Explain the main concept in this lesson and give one relevant example.",
+      "expected_answer": "It helps a person contribute effectively and identify areas for growth. A suitable response should explain the concept accurately and connect it to the example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-assessment-2",
+      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
+      "expected_answer": "Listening to others, sharing tasks fairly or completing an agreed duty. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Social Studies and Personal Development; Personal development and responsible participation. Verify the precise grade-specific learning outcomes, progression, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Facilitate practical work only with suitable resources, school procedures and direct supervision. Do not ask learners to handle unknown, hazardous or restricted materials.",
+    "This lesson is a focused sample, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:19:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/09/GRADE-7-SOCIAL-STUDIES.pdf",
+      "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "4f4edd4739a4119dff390f71d05731159b892a566e4d0396ec4ef220ba3db054",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

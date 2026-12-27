@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-agriculture-controlling-soil-pollution",
+  "grade": "7",
+  "learning_area": "Agriculture",
+  "topic": "Identifying and reducing soil pollution in the local environment",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify common sources of soil pollution and propose safe, practical actions that reduce contamination of agricultural soil."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify my choice of action or method.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or decision."
+    },
+    {
+      "term": "reflection",
+      "meaning": "A process of reviewing what was learned and identifying a next step."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Learners observe a garden where litter and poorly managed household waste may affect the soil and plants. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Soil pollution occurs when harmful substances or waste enter soil and affect its quality or the organisms living in it. Possible sources include careless disposal of plastics, used oil, batteries, chemicals and mixed household waste. The correct response depends on the material. Learners should not touch unknown chemicals, medical waste, batteries or sharp objects. They can report hazards to a responsible adult, keep ordinary litter out of growing areas and support safe waste separation and collection. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner finds plastic wrappers near a vegetable bed. The learner does not burn or bury them. Instead, the class informs the teacher, uses suitable tools and supervision to collect ordinary litter, and places it in the correct collection stream. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "With teacher supervision, observe a safe section of the school environment. Record visible waste types from a distance, identify possible pathways into soil and suggest prevention measures. Do not handle hazardous or unidentified materials. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Prepare a simple soil-protection message for the school community. Include two prevention actions and one safe reporting step for hazardous waste. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-agriculture-controlling-soil-pollution-practice-1",
+      "prompt": "Give two examples of waste that can pollute soil.",
+      "expected_answer": "Plastic waste and used oil; other examples include batteries or discarded chemicals.",
+      "explanation": "These materials can persist or release substances that harm soil and living organisms.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-agriculture-controlling-soil-pollution-practice-2",
+      "prompt": "What should a learner do after noticing an unidentified chemical container?",
+      "expected_answer": "Keep away and report it to a teacher or responsible adult.",
+      "explanation": "Unknown substances should not be touched, opened, moved or mixed by learners.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-agriculture-controlling-soil-pollution-practice-3",
+      "prompt": "Suggest one action that helps prevent soil pollution around a garden.",
+      "expected_answer": "Separate and dispose of waste through an appropriate collection system.",
+      "explanation": "Preventing waste from entering growing areas protects soil and plants.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-agriculture-controlling-soil-pollution-assessment-1",
+      "prompt": "Explain the main concept in this lesson and give one relevant example.",
+      "expected_answer": "Plastic waste and used oil; other examples include batteries or discarded chemicals. A suitable response should explain the concept accurately and connect it to the example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-agriculture-controlling-soil-pollution-assessment-2",
+      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
+      "expected_answer": "Keep away and report it to a teacher or responsible adult. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Conservation of Resources; 1.1 Controlling Soil Pollution. Verify the precise grade-specific learning outcomes, progression, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Facilitate practical work only with suitable resources, school procedures and direct supervision. Do not ask learners to handle unknown, hazardous or restricted materials.",
+    "This lesson is a focused sample, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:19:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Agriculture-Grade7-Design-Formatted-April-2024.pdf",
+      "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "cb64dd6e21aa44558c0e8d1aa2e069c3007434c283d8411c9a29da4a3bf14199",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

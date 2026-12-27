@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-pre-technical-selecting-measuring-and-marking-tools",
+  "grade": "7",
+  "learning_area": "Pre-Technical Studies",
+  "topic": "Selecting and caring for measuring and marking-out tools",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify common measuring and marking-out tools, select an appropriate tool for a simple task and describe safe care practices."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify my choice of action or method.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or decision."
+    },
+    {
+      "term": "reflection",
+      "meaning": "A process of reviewing what was learned and identifying a next step."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "A learner is preparing to measure and mark a piece of cardboard before making a classroom model. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Measuring tools help determine quantities such as length, mass, time or electrical values. Marking-out tools help transfer positions, lines or shapes to a material before work begins. A ruler or steel rule can measure short lengths, while a tape measure is useful for longer or curved surfaces. A pencil can mark cardboard; specialised workshop tools require teacher guidance and appropriate safety procedures. Tools should be stored clean and dry and used for their intended purpose. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "To mark a 12 cm line on cardboard, a learner selects a ruler and pencil. The ruler is aligned with the edge, the zero mark is placed at the starting point, and the endpoint is marked at 12 cm before the line is drawn. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Inspect teacher-approved classroom measuring tools. Match each tool to a task, practise measuring paper or cardboard, and record how each tool should be stored. Do not use sharp or powered workshop tools without direct supervision. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose suitable tools for measuring a book's length, marking a straight line on card and measuring the perimeter of a desk. Explain each choice. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-practice-1",
+      "prompt": "Which tool is suitable for measuring the length of a book?",
+      "expected_answer": "A ruler or steel rule.",
+      "explanation": "The tool should be long enough and have a clear measurement scale.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-practice-2",
+      "prompt": "What is the difference between measuring and marking out?",
+      "expected_answer": "Measuring determines a dimension; marking out transfers a line or position onto a material.",
+      "explanation": "Both steps help make production work accurate.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-practice-3",
+      "prompt": "Give one way to care for measuring tools.",
+      "expected_answer": "Keep them clean and dry, use them correctly and store them safely.",
+      "explanation": "Care reduces damage and helps maintain accuracy.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-assessment-1",
+      "prompt": "Explain the main concept in this lesson and give one relevant example.",
+      "expected_answer": "A ruler or steel rule. A suitable response should explain the concept accurately and connect it to the example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-assessment-2",
+      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
+      "expected_answer": "Measuring determines a dimension; marking out transfers a line or position onto a material. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 4.0: Tools and Production; 4.1 Measuring and Marking Out Tools. Verify the precise grade-specific learning outcomes, progression, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Facilitate practical work only with suitable resources, school procedures and direct supervision. Do not ask learners to handle unknown, hazardous or restricted materials.",
+    "This lesson is a focused sample, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:19:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Pre-Technical-Studies-Grade-7-Formatted-April-2024.pdf",
+      "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "66be1536e79c8b9a3a1ea4f5f6da6fbb0e69b6bc2f44497ac6b94f0db920b796",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
