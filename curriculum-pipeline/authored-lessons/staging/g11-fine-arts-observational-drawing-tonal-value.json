@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-fine-arts-observational-drawing-tonal-value",
+  "grade": "11",
+  "learning_area": "Fine Arts",
+  "topic": "Mchoro wa uchunguzi kwa kutumia mwanga, kivuli na thamani ya toni",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutumia mwanga na kivuli kuonyesha umbo la kitu katika mchoro wa uchunguzi."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "toni",
+      "meaning": "Kiwango cha mwanga au giza katika kazi ya sanaa."
+    },
+    {
+      "term": "kivuli",
+      "meaning": "Eneo lenye mwanga mdogo linalotokana na umbo au kitu kuzuia mwanga."
+    },
+    {
+      "term": "mchoro wa uchunguzi",
+      "meaning": "Mchoro unaotokana na kutazama kitu halisi kwa makini."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Mchoro wa uchunguzi kwa kutumia mwanga, kivuli na thamani ya toni\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Mchoro wa uchunguzi huanza kwa kutazama umbo, uwiano na mwelekeo wa mwanga. Thamani za toni huanzia sehemu nyepesi hadi nyeusi zaidi. Kuweka maeneo ya mwanga na kivuli kwa uangalifu husaidia kuonyesha ujazo. Anza kwa maumbo makubwa kabla ya maelezo madogo; tumia shinikizo tofauti la penseli na epuka kufuta mpaka wa kitu bila sababu."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Weka tunda la mviringo mbele ya chanzo kimoja cha mwanga. Chunguza sehemu iliyoangaziwa, sehemu ya kati na kivuli kinachoanguka juu ya meza. Chora duara la msingi, kisha ongeza toni hatua kwa hatua kulingana na kile unachokiona."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Wanafunzi wachore kikombe au sanduku kutoka pembe moja. Linganisha mchoro na kitu halisi kwa kuangalia uwiano, eneo la mwanga na kivuli kinachoanguka."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Tengeneza mchoro wa kitu kimoja kwa kutumia angalau viwango vitano vya toni. Andika maelezo mafupi yanayoonyesha mahali chanzo cha mwanga kilipo na uchaguzi wa toni."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Mchoro wa uchunguzi kwa kutumia mwanga, kivuli na thamani ya toni\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-fine-arts-observational-drawing-tonal-value-p1",
+      "prompt": "Toni husaidia nini katika mchoro?",
+      "expected_answer": "Huonyesha tofauti ya mwanga na giza na kusaidia kuonyesha ujazo.",
+      "explanation": "Toni huunda hisia ya umbo kwenye uso tambarare.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-fine-arts-observational-drawing-tonal-value-p2",
+      "prompt": "Kwa nini uangalie chanzo cha mwanga?",
+      "expected_answer": "Ili kuweka mwanga na vivuli katika mwelekeo unaolingana.",
+      "explanation": "Chanzo cha mwanga huathiri sehemu zinazoangaziwa na kivuli.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-fine-arts-observational-drawing-tonal-value-p3",
+      "prompt": "Kwa nini uanze na maumbo makubwa?",
+      "expected_answer": "Husaidia kuweka uwiano kabla ya kuongeza maelezo madogo.",
+      "explanation": "Muundo wa jumla ukikosewa, maelezo mengi hayawezi kurekebisha umbo.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-fine-arts-observational-drawing-tonal-value-a1",
+      "prompt": "Toni husaidia nini katika mchoro?",
+      "expected_answer": "Huonyesha tofauti ya mwanga na giza na kusaidia kuonyesha ujazo.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-fine-arts-observational-drawing-tonal-value-a2",
+      "prompt": "Kwa nini uanze na maumbo makubwa?",
+      "expected_answer": "Husaidia kuweka uwiano kabla ya kuongeza maelezo madogo.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "0088326b75598c5e9e253631d8c6b3a2ae24ef80c44e29b87945a3dee80fdd77"
+}
