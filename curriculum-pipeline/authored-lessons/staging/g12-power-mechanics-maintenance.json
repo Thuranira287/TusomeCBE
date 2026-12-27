@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "lesson_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.",
+  "lesson_id": "g12-power-mechanics-maintenance",
   "grade": "12",
-  "learning_area": "Aviation",
-  "topic": "Explain how communication, workload, fatigue and checklists contribute to aviation safety.",
+  "learning_area": "Power Mechanics",
+  "topic": "Diagnostic evidence and preventive maintenance",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply explain how communication, workload, fatigue and checklists contribute to aviation safety. using evidence, accurate terminology and safe practice."
+    "Use symptoms, operating records and inspection evidence to plan safe preventive maintenance."
   ],
   "success_criteria": [
-    "Describe the key principles of explain how communication, workload, fatigue and checklists contribute to aviation safety. accurately.",
+    "Use symptoms, operating records and inspection evidence to plan safe preventive maintenance.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
-      "term": "human factors",
-      "meaning": "A key concept used when studying aviation in this lesson."
+      "term": "preventive maintenance",
+      "meaning": "A key concept used when studying power mechanics."
     },
     {
-      "term": "checklist",
+      "term": "symptom",
       "meaning": "A term describing a process or property relevant to the topic."
     },
     {
-      "term": "workload",
+      "term": "service interval",
       "meaning": "A word that helps communicate observations and evidence precisely."
     },
     {
-      "term": "safety culture",
+      "term": "escalation",
       "meaning": "A concept supporting safe and responsible application."
     }
   ],
@@ -37,32 +37,32 @@
     {
       "section_type": "introduction",
       "heading": "A practical question",
-      "body": "Consider this situation: Analyse a fictional safety scenario and identify how communication, workload management and reporting could reduce risk. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "body": "Consider this situation: Review a fictional maintenance history and prepare a priority list that explains evidence, risk and escalation decisions. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
     },
     {
       "section_type": "explanation",
       "heading": "Principles and key ideas",
-      "body": "Human factors influence how people perceive, decide and act. Fatigue, stress, interruptions, unclear communication and excessive workload can increase error risk. Standard procedures, checklists, briefings, reporting and a just safety culture help manage risk. These controls support, but do not replace, training, competence and regulation."
+      "body": "Preventive maintenance is planned before failure and may include inspection, cleaning, lubrication, adjustment by competent staff and replacement at defined intervals. Diagnosis should distinguish symptoms from causes and use manufacturer guidance, service history and test results. Isolate unsafe equipment and refer work beyond one's competence to qualified technicians."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A fictional crew notices an inconsistent instrument indication. A clear call-out, cross-check and approved procedure help the team respond without assuming the first explanation is correct."
+      "body": "A generator's service record shows increasing vibration and overdue inspection. The correct response is to record the symptom, stop use if safety is uncertain and refer the equipment for competent inspection rather than guessing at an internal fault."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to explain how communication, workload, fatigue and checklists contribute to aviation safety.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to diagnostic evidence and preventive maintenance. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply and communicate",
-      "body": "Analyse a fictional safety scenario and identify how communication, workload management and reporting could reduce risk. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "body": "Review a fictional maintenance history and prepare a priority list that explains evidence, risk and escalation decisions. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
     },
     {
       "section_type": "real_world_application",
       "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Aviation."
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Power Mechanics."
     },
     {
       "section_type": "reflection",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.-p1",
-      "prompt": "State two important principles involved in explain how communication, workload, fatigue and checklists contribute to aviation safety..",
+      "question_id": "g12-power-mechanics-maintenance-p1",
+      "prompt": "State two important principles involved in diagnostic evidence and preventive maintenance.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.-p2",
+      "question_id": "g12-power-mechanics-maintenance-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.-p3",
+      "question_id": "g12-power-mechanics-maintenance-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.-a1",
-      "prompt": "Explain the key principles of explain how communication, workload, fatigue and checklists contribute to aviation safety. and use the worked example to illustrate them.",
+      "question_id": "g12-power-mechanics-maintenance-a1",
+      "prompt": "Explain the key principles of diagnostic evidence and preventive maintenance and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.-a2",
+      "question_id": "g12-power-mechanics-maintenance-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d18ce8b1113b15242d2ad90cb8b1371365ee56e9f638f9634d5e631fe356dc84"
+  "content_hash": "31182dd7afc225c26cc84d741708bd782f105968ba8b0beddcca54a201836589"
 }

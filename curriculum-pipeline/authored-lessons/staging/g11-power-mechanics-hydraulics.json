@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "lesson_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.",
+  "lesson_id": "g11-power-mechanics-hydraulics",
   "grade": "11",
-  "learning_area": "Wood Technology",
-  "topic": "Select a wood joint by considering the direction of load, product purpose and workmanship.",
+  "learning_area": "Power Mechanics",
+  "topic": "Hydraulic systems and pressure transmission",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply select a wood joint by considering the direction of load, product purpose and workmanship. using evidence, accurate terminology and safe practice."
+    "Explain how pressure is transmitted in a simple hydraulic system and identify system limits."
   ],
   "success_criteria": [
-    "Describe the key principles of select a wood joint by considering the direction of load, product purpose and workmanship. accurately.",
+    "Explain how pressure is transmitted in a simple hydraulic system and identify system limits.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
-      "term": "joint",
-      "meaning": "A key concept used when studying wood technology in this lesson."
+      "term": "pressure",
+      "meaning": "A key concept used when studying power mechanics."
     },
     {
-      "term": "load path",
+      "term": "piston",
       "meaning": "A term describing a process or property relevant to the topic."
     },
     {
-      "term": "racking",
+      "term": "hydraulic fluid",
       "meaning": "A word that helps communicate observations and evidence precisely."
     },
     {
-      "term": "reinforcement",
+      "term": "area ratio",
       "meaning": "A concept supporting safe and responsible application."
     }
   ],
@@ -37,32 +37,32 @@
     {
       "section_type": "introduction",
       "heading": "A practical question",
-      "body": "Consider this situation: Choose a joint for a small indoor frame from three illustrated options and justify the choice using a stated load and manufacturing constraints. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "body": "Consider this situation: Calculate output force for a fictional hydraulic model and identify two reasons actual performance may differ from the ideal result. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
     },
     {
       "section_type": "explanation",
       "heading": "Principles and key ideas",
-      "body": "Joint selection depends on the direction and magnitude of forces, the shape of the components, appearance, tools and expected service conditions. A joint should transfer load through adequate contact and appropriate reinforcement. Marking accuracy, fit and assembly sequence affect quality. Practical cutting and fastening require trained supervision and protective controls."
+      "body": "In an enclosed fluid at rest, applied pressure is transmitted throughout the fluid. Pressure is force divided by area. A hydraulic system can multiply output force when a larger output piston area is used, while displacement changes accordingly. Leaks, trapped air, fluid condition and component ratings affect operation. Study sealed diagrams or low-risk models only."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A rectangular frame is expected to resist racking. A learner compares a simple butt joint with a reinforced joint using diagrams and identifies how the joint geometry and fasteners influence strength."
+      "body": "A small piston with area 2 cm² receives 10 N, producing 5 N/cm². In an ideal system, a 10 cm² output piston can exert 50 N at the same pressure, but it moves a shorter distance for the same displaced fluid volume."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to select a wood joint by considering the direction of load, product purpose and workmanship.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to hydraulic systems and pressure transmission. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply and communicate",
-      "body": "Choose a joint for a small indoor frame from three illustrated options and justify the choice using a stated load and manufacturing constraints. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "body": "Calculate output force for a fictional hydraulic model and identify two reasons actual performance may differ from the ideal result. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
     },
     {
       "section_type": "real_world_application",
       "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Wood Technology."
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Power Mechanics."
     },
     {
       "section_type": "reflection",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-p1",
-      "prompt": "State two important principles involved in select a wood joint by considering the direction of load, product purpose and workmanship..",
+      "question_id": "g11-power-mechanics-hydraulics-p1",
+      "prompt": "State two important principles involved in hydraulic systems and pressure transmission.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-p2",
+      "question_id": "g11-power-mechanics-hydraulics-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-p3",
+      "question_id": "g11-power-mechanics-hydraulics-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-a1",
-      "prompt": "Explain the key principles of select a wood joint by considering the direction of load, product purpose and workmanship. and use the worked example to illustrate them.",
+      "question_id": "g11-power-mechanics-hydraulics-a1",
+      "prompt": "Explain the key principles of hydraulic systems and pressure transmission and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.-a2",
+      "question_id": "g11-power-mechanics-hydraulics-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "08c70ac616c909d70c4b4100a66b57f56bb1cb2cbccbf741c0cb9190a1c358e2"
+  "content_hash": "20aca71467fd893ca7cba4ad36d2b8a7c3b302ff63df6a0bc9ebd59502b23d28"
 }

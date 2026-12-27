@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "lesson_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.",
+  "lesson_id": "g11-electricity-protection-isolation",
   "grade": "11",
   "learning_area": "Electricity",
-  "topic": "Explain the purpose of fuses, circuit breakers, earthing and safe isolation.",
+  "topic": "Electrical protection and safe isolation",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply explain the purpose of fuses, circuit breakers, earthing and safe isolation. using evidence, accurate terminology and safe practice."
+    "Explain the purpose of fuses, circuit breakers, earthing and safe isolation."
   ],
   "success_criteria": [
-    "Describe the key principles of explain the purpose of fuses, circuit breakers, earthing and safe isolation. accurately.",
+    "Explain the purpose of fuses, circuit breakers, earthing and safe isolation.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
       "term": "fuse",
-      "meaning": "A key concept used when studying electricity in this lesson."
+      "meaning": "A key concept used when studying electricity."
     },
     {
       "term": "circuit breaker",
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to explain the purpose of fuses, circuit breakers, earthing and safe isolation.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to electrical protection and safe isolation. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.-p1",
-      "prompt": "State two important principles involved in explain the purpose of fuses, circuit breakers, earthing and safe isolation..",
+      "question_id": "g11-electricity-protection-isolation-p1",
+      "prompt": "State two important principles involved in electrical protection and safe isolation.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.-p2",
+      "question_id": "g11-electricity-protection-isolation-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.-p3",
+      "question_id": "g11-electricity-protection-isolation-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.-a1",
-      "prompt": "Explain the key principles of explain the purpose of fuses, circuit breakers, earthing and safe isolation. and use the worked example to illustrate them.",
+      "question_id": "g11-electricity-protection-isolation-a1",
+      "prompt": "Explain the key principles of electrical protection and safe isolation and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.-a2",
+      "question_id": "g11-electricity-protection-isolation-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d61ef94e048b193b6827747a3e7bdbd727faf287428209633ad65388587a2468"
+  "content_hash": "dbd6a1e6461c6710b13be5c14225c7bbddf1573e2ab5d6ee03430e69ad041388"
 }

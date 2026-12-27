@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "lesson_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.",
+  "lesson_id": "g12-aviation-human-factors",
   "grade": "12",
-  "learning_area": "Electricity",
-  "topic": "Analyse household electricity-use data and propose evidence-based efficiency improvements.",
+  "learning_area": "Aviation",
+  "topic": "Human factors and aviation safety management",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply analyse household electricity-use data and propose evidence-based efficiency improvements. using evidence, accurate terminology and safe practice."
+    "Explain how communication, workload, fatigue and checklists contribute to aviation safety."
   ],
   "success_criteria": [
-    "Describe the key principles of analyse household electricity-use data and propose evidence-based efficiency improvements. accurately.",
+    "Explain how communication, workload, fatigue and checklists contribute to aviation safety.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
-      "term": "kilowatt-hour",
-      "meaning": "A key concept used when studying electricity in this lesson."
+      "term": "human factors",
+      "meaning": "A key concept used when studying aviation."
     },
     {
-      "term": "tariff",
+      "term": "checklist",
       "meaning": "A term describing a process or property relevant to the topic."
     },
     {
-      "term": "demand",
+      "term": "workload",
       "meaning": "A word that helps communicate observations and evidence precisely."
     },
     {
-      "term": "consumption",
+      "term": "safety culture",
       "meaning": "A concept supporting safe and responsible application."
     }
   ],
@@ -37,32 +37,32 @@
     {
       "section_type": "introduction",
       "heading": "A practical question",
-      "body": "Consider this situation: Interpret a fictional two-month bill and rank three safe energy-saving actions by likely impact and cost. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "body": "Consider this situation: Analyse a fictional safety scenario and identify how communication, workload management and reporting could reduce risk. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
     },
     {
       "section_type": "explanation",
       "heading": "Principles and key ideas",
-      "body": "Energy bills report consumption over a billing period, usually in kilowatt-hours, alongside charges and adjustments. Compare like periods and account for changes in occupancy, appliance use and tariff. Demand, energy and cost are related but are not interchangeable. Never attempt electrical repairs as an energy-saving measure."
+      "body": "Human factors influence how people perceive, decide and act. Fatigue, stress, interruptions, unclear communication and excessive workload can increase error risk. Standard procedures, checklists, briefings, reporting and a just safety culture help manage risk. These controls support, but do not replace, training, competence and regulation."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A home uses 180 kWh in one month and 150 kWh in the next. The reduction is 30 kWh, or 30/180 × 100 = 16.7%. Before attributing the change to one appliance, compare weather, occupancy and operating hours."
+      "body": "A fictional crew notices an inconsistent instrument indication. A clear call-out, cross-check and approved procedure help the team respond without assuming the first explanation is correct."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to analyse household electricity-use data and propose evidence-based efficiency improvements.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to human factors and aviation safety management. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply and communicate",
-      "body": "Interpret a fictional two-month bill and rank three safe energy-saving actions by likely impact and cost. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "body": "Analyse a fictional safety scenario and identify how communication, workload management and reporting could reduce risk. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
     },
     {
       "section_type": "real_world_application",
       "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Electricity."
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Aviation."
     },
     {
       "section_type": "reflection",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.-p1",
-      "prompt": "State two important principles involved in analyse household electricity-use data and propose evidence-based efficiency improvements..",
+      "question_id": "g12-aviation-human-factors-p1",
+      "prompt": "State two important principles involved in human factors and aviation safety management.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.-p2",
+      "question_id": "g12-aviation-human-factors-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.-p3",
+      "question_id": "g12-aviation-human-factors-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.-a1",
-      "prompt": "Explain the key principles of analyse household electricity-use data and propose evidence-based efficiency improvements. and use the worked example to illustrate them.",
+      "question_id": "g12-aviation-human-factors-a1",
+      "prompt": "Explain the key principles of human factors and aviation safety management and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.-a2",
+      "question_id": "g12-aviation-human-factors-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "5b24ecaef79f01d2f34a117515d6fe32f2fd555e322077854ecfc3b4e6fba85f"
+  "content_hash": "bcf853a5ec5e5bdca99d2434d07e42ebfdd6b3a833a6753d81f3a273607f0fec"
 }

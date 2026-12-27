@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "lesson_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.",
-  "grade": "11",
-  "learning_area": "Power Mechanics",
-  "topic": "Explain how pressure is transmitted in a simple hydraulic system and identify system limits.",
+  "lesson_id": "g10-wood-timber-moisture",
+  "grade": "10",
+  "learning_area": "Wood Technology",
+  "topic": "Timber grain, moisture and dimensional change",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply explain how pressure is transmitted in a simple hydraulic system and identify system limits. using evidence, accurate terminology and safe practice."
+    "Explain how grain direction and moisture affect timber selection and stability."
   ],
   "success_criteria": [
-    "Describe the key principles of explain how pressure is transmitted in a simple hydraulic system and identify system limits. accurately.",
+    "Explain how grain direction and moisture affect timber selection and stability.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
-      "term": "pressure",
-      "meaning": "A key concept used when studying power mechanics in this lesson."
+      "term": "grain direction",
+      "meaning": "A key concept used when studying wood technology."
     },
     {
-      "term": "piston",
+      "term": "moisture content",
       "meaning": "A term describing a process or property relevant to the topic."
     },
     {
-      "term": "hydraulic fluid",
+      "term": "shrinkage",
       "meaning": "A word that helps communicate observations and evidence precisely."
     },
     {
-      "term": "area ratio",
+      "term": "swelling",
       "meaning": "A concept supporting safe and responsible application."
     }
   ],
@@ -37,32 +37,32 @@
     {
       "section_type": "introduction",
       "heading": "A practical question",
-      "body": "Consider this situation: Calculate output force for a fictional hydraulic model and identify two reasons actual performance may differ from the ideal result. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "body": "Consider this situation: Compare two supplied timber data cards and recommend one for an indoor panel, explaining moisture and grain considerations. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
     },
     {
       "section_type": "explanation",
       "heading": "Principles and key ideas",
-      "body": "In an enclosed fluid at rest, applied pressure is transmitted throughout the fluid. Pressure is force divided by area. A hydraulic system can multiply output force when a larger output piston area is used, while displacement changes accordingly. Leaks, trapped air, fluid condition and component ratings affect operation. Study sealed diagrams or low-risk models only."
+      "body": "Wood is a natural material whose properties vary with species, grain, defects and moisture content. It can shrink or swell as moisture changes, with movement differing across directions relative to the grain. Design should allow for expected movement and avoid assuming that all boards behave identically. Use dry, prepared samples and avoid dusty cutting activities without workshop controls."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A small piston with area 2 cm² receives 10 N, producing 5 N/cm². In an ideal system, a 10 cm² output piston can exert 50 N at the same pressure, but it moves a shorter distance for the same displaced fluid volume."
+      "body": "A board used in a dry indoor room may change dimension if installed while excessively wet. A learner records moisture information from a supplied case and explains why acclimatisation and suitable construction details matter."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to explain how pressure is transmitted in a simple hydraulic system and identify system limits.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to timber grain, moisture and dimensional change. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply and communicate",
-      "body": "Calculate output force for a fictional hydraulic model and identify two reasons actual performance may differ from the ideal result. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "body": "Compare two supplied timber data cards and recommend one for an indoor panel, explaining moisture and grain considerations. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
     },
     {
       "section_type": "real_world_application",
       "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Power Mechanics."
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Wood Technology."
     },
     {
       "section_type": "reflection",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.-p1",
-      "prompt": "State two important principles involved in explain how pressure is transmitted in a simple hydraulic system and identify system limits..",
+      "question_id": "g10-wood-timber-moisture-p1",
+      "prompt": "State two important principles involved in timber grain, moisture and dimensional change.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.-p2",
+      "question_id": "g10-wood-timber-moisture-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.-p3",
+      "question_id": "g10-wood-timber-moisture-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.-a1",
-      "prompt": "Explain the key principles of explain how pressure is transmitted in a simple hydraulic system and identify system limits. and use the worked example to illustrate them.",
+      "question_id": "g10-wood-timber-moisture-a1",
+      "prompt": "Explain the key principles of timber grain, moisture and dimensional change and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.-a2",
+      "question_id": "g10-wood-timber-moisture-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -109,7 +109,7 @@
   ],
   "teacher_notes": [
     "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
-    "The subject appears in the repository Senior School grade catalogue for Grade 11. This independent supplementary lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "The subject appears in the repository Senior School grade catalogue for Grade 10. This independent supplementary lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
     "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade appropriateness, assessment validity, accessibility and safety before administrator approval.",
     "Practical activities involving tools, electricity, machinery or aircraft are simulation/diagram based unless a qualified instructor independently approves and supervises a safe activity."
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "23f5e9ea7113e9eefc37f3bbc6d8ab5d8430806d14bb660f9583083ceb1fc02b"
+  "content_hash": "953d25f39db5a07df8851be1da3437ca930bb55d62ad6b14cd90fc4466e3f7e8"
 }

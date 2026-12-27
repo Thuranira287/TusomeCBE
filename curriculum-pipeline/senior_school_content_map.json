@@ -552,84 +552,84 @@
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g10-electrical-measurement-and-ohms-law-Measure voltage and current in a safe low-voltage circuit and use Ohm's law to relate voltage, current and resistance.",
+      "lesson_id": "g10-electricity-ohms-law",
       "grade": "10",
       "subject": "Electricity",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g11-electrical-protection-and-safe-isolation-Explain the purpose of fuses, circuit breakers, earthing and safe isolation.",
+      "lesson_id": "g11-electricity-protection-isolation",
       "grade": "11",
       "subject": "Electricity",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g12-interpreting-energy-bills-and-demand-Analyse household electricity-use data and propose evidence-based efficiency improvements.",
+      "lesson_id": "g12-electricity-energy-audit",
       "grade": "12",
       "subject": "Electricity",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g10-timber-grain-moisture-and-dimensional-change-Explain how grain direction and moisture affect timber selection and stability.",
+      "lesson_id": "g10-wood-timber-moisture",
       "grade": "10",
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g11-wood-joint-design-and-load-paths-Select a wood joint by considering the direction of load, product purpose and workmanship.",
+      "lesson_id": "g11-wood-joint-load-paths",
       "grade": "11",
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g12-production-planning-costing-and-quality-control-Prepare a simple production plan and quality checklist for a small wooden product.",
+      "lesson_id": "g12-wood-production-quality",
       "grade": "12",
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g10-levers-moments-and-mechanical-advantage-Use the principle of moments to explain how a lever can balance a load.",
+      "lesson_id": "g10-power-mechanics-levers-moments",
       "grade": "10",
       "subject": "Power Mechanics",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g11-hydraulic-systems-and-pressure-transmission-Explain how pressure is transmitted in a simple hydraulic system and identify system limits.",
+      "lesson_id": "g11-power-mechanics-hydraulics",
       "grade": "11",
       "subject": "Power Mechanics",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g12-diagnostic-evidence-and-preventive-maintenance-Use symptoms, operating records and inspection evidence to plan safe preventive maintenance.",
+      "lesson_id": "g12-power-mechanics-maintenance",
       "grade": "12",
       "subject": "Power Mechanics",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.",
+      "lesson_id": "g10-aviation-aircraft-materials",
       "grade": "10",
       "subject": "Aviation",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.",
+      "lesson_id": "g11-aviation-navigation",
       "grade": "11",
       "subject": "Aviation",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
-      "lesson_id": "g12-human-factors-and-aviation-safety-management-Explain how communication, workload, fatigue and checklists contribute to aviation safety.",
+      "lesson_id": "g12-aviation-human-factors",
       "grade": "12",
       "subject": "Aviation",
       "role": "PATHWAY_ELECTIVE",

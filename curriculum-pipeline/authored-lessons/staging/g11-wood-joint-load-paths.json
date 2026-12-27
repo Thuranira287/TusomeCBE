@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "lesson_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.",
+  "lesson_id": "g11-wood-joint-load-paths",
   "grade": "11",
-  "learning_area": "Aviation",
-  "topic": "Interpret a simplified route diagram using direction, distance, coordinates and safety margins.",
+  "learning_area": "Wood Technology",
+  "topic": "Wood-joint design and load paths",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply interpret a simplified route diagram using direction, distance, coordinates and safety margins. using evidence, accurate terminology and safe practice."
+    "Select a wood joint by considering the direction of load, product purpose and workmanship."
   ],
   "success_criteria": [
-    "Describe the key principles of interpret a simplified route diagram using direction, distance, coordinates and safety margins. accurately.",
+    "Select a wood joint by considering the direction of load, product purpose and workmanship.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
-      "term": "waypoint",
-      "meaning": "A key concept used when studying aviation in this lesson."
+      "term": "joint",
+      "meaning": "A key concept used when studying wood technology."
     },
     {
-      "term": "bearing",
+      "term": "load path",
       "meaning": "A term describing a process or property relevant to the topic."
     },
     {
-      "term": "scale",
+      "term": "racking",
       "meaning": "A word that helps communicate observations and evidence precisely."
     },
     {
-      "term": "airspace",
+      "term": "reinforcement",
       "meaning": "A concept supporting safe and responsible application."
     }
   ],
@@ -37,32 +37,32 @@
     {
       "section_type": "introduction",
       "heading": "A practical question",
-      "body": "Consider this situation: Plot a fictional route on a classroom grid and list the current information a qualified pilot would need before using any real route. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "body": "Consider this situation: Choose a joint for a small indoor frame from three illustrated options and justify the choice using a stated load and manufacturing constraints. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
     },
     {
       "section_type": "explanation",
       "heading": "Principles and key ideas",
-      "body": "Navigation uses position, direction, distance, time and current authorised information. Maps and charts use defined symbols, scales and coordinate systems. Weather, restricted areas, terrain, fuel planning and aircraft performance influence route decisions. Classroom exercises are not operational flight plans and must not replace approved charts or qualified pilot judgement."
+      "body": "Joint selection depends on the direction and magnitude of forces, the shape of the components, appearance, tools and expected service conditions. A joint should transfer load through adequate contact and appropriate reinforcement. Marking accuracy, fit and assembly sequence affect quality. Practical cutting and fastening require trained supervision and protective controls."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A paper exercise gives two waypoints on a grid and a scale. The learner estimates the straight-line distance and bearing, then explains why a real route may differ because of airspace, weather and operational constraints."
+      "body": "A rectangular frame is expected to resist racking. A learner compares a simple butt joint with a reinforced joint using diagrams and identifies how the joint geometry and fasteners influence strength."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to interpret a simplified route diagram using direction, distance, coordinates and safety margins.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to wood-joint design and load paths. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply and communicate",
-      "body": "Plot a fictional route on a classroom grid and list the current information a qualified pilot would need before using any real route. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "body": "Choose a joint for a small indoor frame from three illustrated options and justify the choice using a stated load and manufacturing constraints. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
     },
     {
       "section_type": "real_world_application",
       "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Aviation."
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Wood Technology."
     },
     {
       "section_type": "reflection",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.-p1",
-      "prompt": "State two important principles involved in interpret a simplified route diagram using direction, distance, coordinates and safety margins..",
+      "question_id": "g11-wood-joint-load-paths-p1",
+      "prompt": "State two important principles involved in wood-joint design and load paths.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.-p2",
+      "question_id": "g11-wood-joint-load-paths-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.-p3",
+      "question_id": "g11-wood-joint-load-paths-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.-a1",
-      "prompt": "Explain the key principles of interpret a simplified route diagram using direction, distance, coordinates and safety margins. and use the worked example to illustrate them.",
+      "question_id": "g11-wood-joint-load-paths-a1",
+      "prompt": "Explain the key principles of wood-joint design and load paths and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g11-navigation-coordinates-and-route-planning-basics-Interpret a simplified route diagram using direction, distance, coordinates and safety margins.-a2",
+      "question_id": "g11-wood-joint-load-paths-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "cd53953734f7046afbb32f731509f8f7e2109fe9f7dc85f585bc1271cc9e75b7"
+  "content_hash": "bc9748997d29ea9df81317924927fd9e8d06615163e4980bea6d924fd8fe82ee"
 }

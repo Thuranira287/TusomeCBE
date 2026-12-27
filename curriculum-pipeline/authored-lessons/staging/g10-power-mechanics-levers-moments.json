@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "lesson_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.",
+  "lesson_id": "g10-power-mechanics-levers-moments",
   "grade": "10",
-  "learning_area": "Aviation",
-  "topic": "Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.",
+  "learning_area": "Power Mechanics",
+  "topic": "Levers, moments and mechanical advantage",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain and apply compare common aircraft structural materials using strength, mass, durability and maintenance considerations. using evidence, accurate terminology and safe practice."
+    "Use the principle of moments to explain how a lever can balance a load."
   ],
   "success_criteria": [
-    "Describe the key principles of compare common aircraft structural materials using strength, mass, durability and maintenance considerations. accurately.",
+    "Use the principle of moments to explain how a lever can balance a load.",
     "Apply the principles to a new example and justify a decision using evidence.",
     "Identify limitations and relevant safety or sustainability controls."
   ],
   "key_vocabulary": [
     {
-      "term": "airframe",
-      "meaning": "A key concept used when studying aviation in this lesson."
+      "term": "pivot",
+      "meaning": "A key concept used when studying power mechanics."
     },
     {
-      "term": "alloy",
+      "term": "moment",
       "meaning": "A term describing a process or property relevant to the topic."
     },
     {
-      "term": "composite",
+      "term": "lever arm",
       "meaning": "A word that helps communicate observations and evidence precisely."
     },
     {
-      "term": "fatigue",
+      "term": "equilibrium",
       "meaning": "A concept supporting safe and responsible application."
     }
   ],
@@ -37,32 +37,32 @@
     {
       "section_type": "introduction",
       "heading": "A practical question",
-      "body": "Consider this situation: Use a supplied material comparison table to recommend a material for a non-critical mock-up component and explain why the result cannot certify an aircraft part. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "body": "Consider this situation: Solve a lever-balance problem and draw a labelled diagram showing the pivot, forces and perpendicular distances. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
     },
     {
       "section_type": "explanation",
       "heading": "Principles and key ideas",
-      "body": "Aircraft structures must withstand loads while keeping mass controlled. Aluminium alloys, composites and other materials have different strength-to-mass ratios, fatigue behaviour, corrosion resistance, repair requirements and costs. No material is best for every component. Learners should compare supplied data and avoid treating classroom estimates as certified engineering specifications."
+      "body": "The moment of a force about a pivot equals force multiplied by perpendicular distance from the pivot. In a balanced ideal lever, clockwise moments equal anticlockwise moments. Real systems include friction and component limits. Classroom calculations do not authorise lifting people or heavy loads with improvised equipment."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A fictional design brief compares two materials using density and strength values from a supplied table. The learner calculates a simple strength-to-mass indicator, then notes that fatigue, joining, inspection and certification also matter."
+      "body": "A 20 N force acts 0.5 m from a pivot, producing a 10 N m moment. A 10 N load at 1 m produces an equal opposite moment, so the ideal lever balances."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to compare common aircraft structural materials using strength, mass, durability and maintenance considerations.. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "body": "Work through a fictional or teacher-provided case related to levers, moments and mechanical advantage. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply and communicate",
-      "body": "Use a supplied material comparison table to recommend a material for a non-critical mock-up component and explain why the result cannot certify an aircraft part. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "body": "Solve a lever-balance problem and draw a labelled diagram showing the pivot, forces and perpendicular distances. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
     },
     {
       "section_type": "real_world_application",
       "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Aviation."
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Power Mechanics."
     },
     {
       "section_type": "reflection",
@@ -72,21 +72,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.-p1",
-      "prompt": "State two important principles involved in compare common aircraft structural materials using strength, mass, durability and maintenance considerations..",
+      "question_id": "g10-power-mechanics-levers-moments-p1",
+      "prompt": "State two important principles involved in levers, moments and mechanical advantage.",
       "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.-p2",
+      "question_id": "g10-power-mechanics-levers-moments-p2",
       "prompt": "What evidence would you collect before recommending an action in the example?",
       "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.-p3",
+      "question_id": "g10-power-mechanics-levers-moments-p3",
       "prompt": "Identify one safety or sustainability consideration and justify it.",
       "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
@@ -95,13 +95,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.-a1",
-      "prompt": "Explain the key principles of compare common aircraft structural materials using strength, mass, durability and maintenance considerations. and use the worked example to illustrate them.",
+      "question_id": "g10-power-mechanics-levers-moments-a1",
+      "prompt": "Explain the key principles of levers, moments and mechanical advantage and use the worked example to illustrate them.",
       "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g10-aircraft-structure-and-material-selection-Compare common aircraft structural materials using strength, mass, durability and maintenance considerations.-a2",
+      "question_id": "g10-power-mechanics-levers-moments-a2",
       "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
       "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
       "mark_allocation": 5
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a0353ff1918abf3b39fbfbacee080575e098a5f59fa30499c1862c0fede2ba02"
+  "content_hash": "838c8939d64674e6735fd4c0131587e97b4328cf21cdb1bb3a3f4b3027c4279f"
 }
