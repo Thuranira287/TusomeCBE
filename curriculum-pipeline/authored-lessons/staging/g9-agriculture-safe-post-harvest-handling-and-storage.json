@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-agriculture-safe-post-harvest-handling-and-storage",
+  "grade": "9",
+  "learning_area": "Agriculture",
+  "topic": "Utunzaji salama wa mazao baada ya kuvuna na uhifadhi",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuchagua hatua za kupunguza upotevu wa mazao baada ya kuvuna kwa kuzingatia usafi, ukavu na ufuatiliaji."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "baada ya mavuno",
+      "meaning": "Hatua zinazofuata baada ya zao kuvunwa."
+    },
+    {
+      "term": "uchafuzi",
+      "meaning": "Kuingia kwa vitu au viumbe visivyotakiwa kwenye chakula au bidhaa."
+    },
+    {
+      "term": "uhifadhi",
+      "meaning": "Kuweka bidhaa katika hali inayopunguza kuharibika."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Utunzaji salama wa mazao baada ya kuvuna na uhifadhi\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Mazao yanaweza kuharibika kutokana na unyevunyevu, joto, wadudu, uchafu au kuumia wakati wa kuvuna na kusafirisha. Hatua za msingi ni kutumia vyombo safi, kutenganisha mazao yaliyoharibika, kukausha kwa njia inayofaa kwa zao na kuhifadhi katika chombo safi kinachozuia wadudu. Usitumie kemikali zisizoruhusiwa au kuchanganya chakula na kemikali za kilimo."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Mahindi yaliyokaushwa vizuri na kuhifadhiwa kwenye chombo safi, kikavu na kilichofungwa yana hatari ndogo ya kuathiriwa na unyevunyevu na wadudu kuliko mahindi yaliyowekwa kwenye gunia lenye unyevunyevu. Ukaguzi wa mara kwa mara husaidia kugundua tatizo mapema."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tengeneza jedwali la zao, hatari baada ya kuvuna na hatua ya kuzuia. Linganisha mfano wa nyanya zinazohitaji utunzaji tofauti na nafaka kavu; usidhani njia moja inafaa kwa mazao yote."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Chagua zao moja la eneo lako. Andika mchakato wa hatua tano kutoka kuvuna hadi kuhifadhi, taja hatari mbili na eleza jinsi utakavyokagua ubora bila kuonja zao lililoharibika."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Utunzaji salama wa mazao baada ya kuvuna na uhifadhi\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-p1",
+      "prompt": "Taja sababu mbili za kuharibika kwa mazao baada ya kuvuna.",
+      "expected_answer": "Unyevunyevu na wadudu; pia majeraha, joto au uchafuzi.",
+      "explanation": "Hatari hutofautiana kwa zao na mazingira ya uhifadhi.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-p2",
+      "prompt": "Kwa nini vyombo vya kuhifadhia viwe vikavu na safi?",
+      "expected_answer": "Ili kupunguza uchafuzi, ukungu na uharibifu wa bidhaa.",
+      "explanation": "Usafi na ukavu huzuia mazingira yanayoharakisha kuharibika.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-p3",
+      "prompt": "Je, njia moja ya uhifadhi inafaa kwa kila zao?",
+      "expected_answer": "Hapana; njia hutegemea aina ya zao na mahitaji yake.",
+      "explanation": "Mazao mapya na nafaka kavu huhitaji mazingira tofauti.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-a1",
+      "prompt": "Taja sababu mbili za kuharibika kwa mazao baada ya kuvuna.",
+      "expected_answer": "Unyevunyevu na wadudu; pia majeraha, joto au uchafuzi.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-a2",
+      "prompt": "Je, njia moja ya uhifadhi inafaa kwa kila zao?",
+      "expected_answer": "Hapana; njia hutegemea aina ya zao na mahitaji yake.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "b36fa71df35bdae99d7f520679022f7cd02df1043fe6d9b8cd7733423892e3a6"
+}
