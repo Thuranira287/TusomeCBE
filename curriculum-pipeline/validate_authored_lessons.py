@@ -87,7 +87,7 @@ def validate_lesson(lesson: dict) -> list[str]:
         for error in validator.iter_errors(lesson)
     ]
     if not errors and lesson.get("content_hash") != canonical_content_hash(lesson):
-        errors.append(f"content_hash: does not match canonical lesson content (expected {canonical_content_hash(lesson)})")
+        errors.append("content_hash: does not match canonical lesson content")
     if not errors and lesson.get("review_status", {}).get("state") == "APPROVED":
         if not is_publishable_lesson(lesson):
             errors.append(
