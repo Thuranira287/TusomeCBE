@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-kiswahili-kuandika-aya-za-hoja",
+  "grade": "8",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika aya ya hoja yenye ushahidi",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuelewa na kutumia hoja, sababu, mifano na viunganishi katika mifano na shughuli za darasani."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza hoja, sababu, mifano na viunganishi kwa maneno yangu.",
+    "Ninaweza kutumia dhana katika mfano mpya.",
+    "Ninaweza kutoa sababu za hatua au jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Hoja",
+      "meaning": "Aya ya hoja huwasilisha msimamo kuhusu mada na kuueleza kwa sababu. Mfano unaofaa huimarisha hoja. Viunganishi kama kwa sababu, aidha na kwa hiyo husaidia kuonyesha uhusiano wa mawazo."
+    },
+    {
+      "term": "muktadha",
+      "meaning": "Hali inayosaidia kuelewa maana na matumizi ya jambo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Kuandika aya ya hoja yenye ushahidi. Aya ya hoja huwasilisha msimamo kuhusu mada na kuueleza kwa sababu. Mfano unaofaa huimarisha hoja. Viunganishi kama kwa sababu, aidha na kwa hiyo husaidia kuonyesha uhusiano wa mawazo."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo",
+      "body": "Hoja, sababu, mifano na viunganishi. Aya ya hoja huwasilisha msimamo kuhusu mada na kuueleza kwa sababu. Mfano unaofaa huimarisha hoja. Viunganishi kama kwa sababu, aidha na kwa hiyo husaidia kuonyesha uhusiano wa mawazo. Tumia istilahi muhimu kwa usahihi na uhakikishe kuwa kila hitimisho linaungwa mkono na taarifa au mfano unaofaa."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano",
+      "body": "Jadili mada ya kuweka mazingira ya shule safi. Toa hoja moja, sababu mbili na mfano mmoja. Andika aya yenye sentensi zinazofuatana kwa mantiki na zinazohusiana na mada."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Fanyeni shughuli hii kwa jozi. Mwanafunzi mmoja aeleze hatua au hoja; mwenzake aangalie kama jibu linatumia dhana sahihi. Badilishaneni majukumu na mjadili tofauti."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Andika aya kuhusu matumizi bora ya maji shuleni ukiwa na hoja na sababu mbili. Andika jibu lako kwa mpangilio na utoe sababu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini binafsi",
+      "body": "Eleza jambo moja ulilojifunza na hatua moja ambayo ungeboresha. Hakikisha unaweza kueleza kwa nini jibu lako ni sahihi."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-kiswahili-kuandika-aya-za-hoja-p1",
+      "prompt": "Kwa nini mfano unaotolewa katika aya ya hoja unapaswa kuhusiana na hoja?",
+      "expected_answer": "Ili ueleze au uunge mkono hoja badala ya kuleta wazo lisilohusiana.",
+      "explanation": "Tumia dhana kuu ya somo kueleza jibu lako.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-kiswahili-kuandika-aya-za-hoja-p2",
+      "prompt": "Taja vipengele viwili vinavyoweza kuimarisha aya ya hoja.",
+      "expected_answer": "Hoja iliyo wazi, sababu zinazofaa, ushahidi au mfano, na viunganishi vinavyofaa.",
+      "explanation": "Hakikisha jibu lako linaonyesha uhusiano kati ya dhana na mfano.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-kiswahili-kuandika-aya-za-hoja-p3",
+      "prompt": "Andika aya kuhusu matumizi bora ya maji shuleni ukiwa na hoja na sababu mbili.",
+      "expected_answer": "Aya iwe na hoja wazi, sababu zinazofaa na mtiririko mzuri.",
+      "explanation": "Jibu kwa hatua na utoe sababu zinazofaa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-kiswahili-kuandika-aya-za-hoja-a1",
+      "prompt": "Andika aya kuhusu matumizi bora ya maji shuleni ukiwa na hoja na sababu mbili.",
+      "expected_answer": "Aya iwe na hoja wazi, sababu zinazofaa na mtiririko mzuri.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g8-kiswahili-kuandika-aya-za-hoja-a2",
+      "prompt": "Eleza hatua moja muhimu katika somo hili na kwa nini inafaa.",
+      "expected_answer": "Jibu sahihi litaeleza hatua na sababu inayohusiana na hoja, sababu, mifano na viunganishi.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "3c35247ed5805cf3363e0d815d169cb3657a4639256dd5d5c8b3a7f6ba11b76b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
