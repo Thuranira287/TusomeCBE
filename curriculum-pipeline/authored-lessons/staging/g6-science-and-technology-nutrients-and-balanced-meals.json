@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-science-and-technology-nutrients-and-balanced-meals",
+  "grade": "6",
+  "learning_area": "Science and Technology",
+  "topic": "Understanding nutrients and balanced meals",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply carbohydrates, proteins, fats, vitamins, minerals and water in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Carbohydrates",
+      "meaning": "Food provides nutrients that support growth, energy and body functions. Carbohydrates are an energy source; proteins support growth and repair; fats provide stored energy; vitamins and minerals support body processes; and water is needed fo"
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Understanding nutrients and balanced meals. Food provides nutrients that support growth, energy and body functions. Carbohydrates are an energy source; proteins support growth and repair; fats provide stored energy; vitamins and minerals support body processes; and water is needed for many functions. Different foods provide different combinations of nutrients."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Carbohydrates, proteins, fats, vitamins, minerals and water. Food provides nutrients that support growth, energy and body functions. Carbohydrates are an energy source; proteins support growth and repair; fats provide stored energy; vitamins and minerals support body processes; and water is needed for many functions. Different foods provide different combinations of nutrients. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Use familiar foods to discuss a balanced meal. A meal might include a staple food, beans or another protein-rich food, vegetables and clean drinking water. No single food provides every nutrient in the amounts needed, so variety matters. Food choices should consider availability, culture and individual needs."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Prepare a simple balanced-meal example using foods available in the local community and identify the nutrients they may provide. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-science-and-technology-nutrients-and-balanced-meals-p1",
+      "prompt": "Name one nutrient group that supports growth and repair.",
+      "expected_answer": "Proteins.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-science-and-technology-nutrients-and-balanced-meals-p2",
+      "prompt": "Why is it useful to eat a variety of foods?",
+      "expected_answer": "Different foods provide different nutrients; variety helps meet the body's needs.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-science-and-technology-nutrients-and-balanced-meals-p3",
+      "prompt": "Plan a balanced meal using familiar foods and explain the contribution of at least three food groups.",
+      "expected_answer": "The meal includes varied food groups and gives accurate, simple explanations of their contributions.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-science-and-technology-nutrients-and-balanced-meals-a1",
+      "prompt": "Prepare a simple balanced-meal example using foods available in the local community and identify the nutrients they may provide.",
+      "expected_answer": "The learner selects a variety of foods, identifies likely nutrient contributions and avoids claiming that one food alone is sufficient.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g6-science-and-technology-nutrients-and-balanced-meals-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of carbohydrates, proteins, fats, vitamins, minerals and water and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "23e9c5faae76bc4eb55a6b8a8103c8509b03d7fe3f011954241dcad781dd64bb",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

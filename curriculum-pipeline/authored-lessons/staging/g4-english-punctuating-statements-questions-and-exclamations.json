@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-english-punctuating-statements-questions-and-exclamations",
+  "grade": "4",
+  "learning_area": "English",
+  "topic": "Punctuating statements, questions and exclamations",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply full stops, question marks, exclamation marks and commas in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Full stops",
+      "meaning": "Punctuation helps a reader understand how a sentence is meant to be read. A full stop ends a statement. A question mark ends a direct question. An exclamation mark can show strong feeling. Commas separate items in a list and can mark a shor"
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Punctuating statements, questions and exclamations. Punctuation helps a reader understand how a sentence is meant to be read. A full stop ends a statement. A question mark ends a direct question. An exclamation mark can show strong feeling. Commas separate items in a list and can mark a short pause."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Full stops, question marks, exclamation marks and commas. Punctuation helps a reader understand how a sentence is meant to be read. A full stop ends a statement. A question mark ends a direct question. An exclamation mark can show strong feeling. Commas separate items in a list and can mark a short pause. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Compare: 'The learners are ready.' 'Are the learners ready?' 'What a wonderful result!' The punctuation changes how each sentence is read. In a list, commas separate items: 'We packed books, pencils and rulers.'"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write four sentences: a statement, a question, an exclamation and a sentence containing a list. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-english-punctuating-statements-questions-and-exclamations-p1",
+      "prompt": "Which punctuation mark ends a direct question?",
+      "expected_answer": "A question mark.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-english-punctuating-statements-questions-and-exclamations-p2",
+      "prompt": "What does a full stop show?",
+      "expected_answer": "It shows that a statement has ended.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-english-punctuating-statements-questions-and-exclamations-p3",
+      "prompt": "Write one statement, one question and one exclamation, using correct punctuation.",
+      "expected_answer": "Each sentence has a suitable ending mark and communicates the intended meaning.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-english-punctuating-statements-questions-and-exclamations-a1",
+      "prompt": "Write four sentences: a statement, a question, an exclamation and a sentence containing a list.",
+      "expected_answer": "The sentences communicate clearly and use full stops, question marks, exclamation marks and commas appropriately.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g4-english-punctuating-statements-questions-and-exclamations-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of full stops, question marks, exclamation marks and commas and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "6d532f135dc0a8a9e6082aa1f3704f853678ac1a6236bdaaa95df9b0c3817537",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
