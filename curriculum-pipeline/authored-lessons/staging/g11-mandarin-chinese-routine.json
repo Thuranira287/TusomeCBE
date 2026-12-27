@@ -46,7 +46,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "我七点起床。我吃早饭。然后我去学校。晚上我学习。"
+      "body": "我七点起床。我吃早饭。然后我去学校。晚上我学习。 These sentences form a simple sequence: the learner wakes up, eats breakfast, goes to school and studies in the evening. The example shows how short present-tense statements can describe repeated activities in time order."
     },
     {
       "section_type": "guided_practice",
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "41221381ba4906ea78ad7a543b2853a7fbdd9505825b9b7ae9c84402c73914da"
+  "content_hash": "1492694fd94d8d04018b1d036303635e3e7fdeddda3827e3a5b8077bb374b990"
 }

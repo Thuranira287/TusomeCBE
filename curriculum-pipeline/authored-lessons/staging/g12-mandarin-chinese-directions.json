@@ -46,7 +46,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A: 请问，图书馆在哪里？B: 一直走，然后向左转。它在银行旁边。"
+      "body": "A: 请问，图书馆在哪里？B: 一直走，然后向左转。它在银行旁边。 The speaker first asks politely for the library, then receives two route instructions and a nearby landmark. Use the map to confirm the route and practise the tone and pronunciation of each phrase."
     },
     {
       "section_type": "guided_practice",
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2144d329d41e1003301da9e3223f741da414572a62e277f18df91b79bdd26625"
+  "content_hash": "a81286d9414173df20dd95e0685adb53372923101b994dfbf617f72498437e2e"
 }
