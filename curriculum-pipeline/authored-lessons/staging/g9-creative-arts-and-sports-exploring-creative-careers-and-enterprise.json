@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-creative-arts-and-sports-exploring-creative-careers-and-enterprise",
+  "grade": "9",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Exploring careers and enterprise opportunities in Creative Arts and Sports",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify a range of careers and small enterprise opportunities in creative arts and sports and relate them to skills and ethical practice."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify my choice of action or method.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or decision."
+    },
+    {
+      "term": "reflection",
+      "meaning": "A process of reviewing what was learned and identifying a next step."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "A school club is planning a showcase and wants to understand the different roles needed to prepare and present it. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Creative Arts and Sports involve many forms of work beyond performing or competing. Examples include design, photography, coaching, event organisation, technical production, craft, music support and facility management. Each role requires different skills, practice and ethical responsibilities. Enterprise planning also involves understanding an audience, costs, quality, safety, fair payment and respect for intellectual and cultural rights. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner interested in photography considers event photography as one possible area. The learner identifies skills such as composition, communication, safe equipment handling and consent before photographing people, then lists possible learning experiences and basic costs. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Choose one role in Creative Arts or Sports. Create a career profile describing its tasks, skills, tools, ethical responsibilities and one possible small enterprise opportunity. Compare profiles in groups. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Prepare a simple proposal for a low-cost school arts or sports activity. Identify roles, materials, safety needs, expected costs and how participants will be treated fairly. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-cas-careers-p1",
+      "prompt": "Name two careers connected to Creative Arts and Sports.",
+      "expected_answer": "Examples include photographer, coach, designer, performer, event organiser or sports official.",
+      "explanation": "The learning area supports a wide range of creative and sport-related roles.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-cas-careers-p2",
+      "prompt": "Why is consent important in event photography?",
+      "expected_answer": "People should have a say in whether their image is captured or shared.",
+      "explanation": "Ethical practice respects privacy and dignity.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-cas-careers-p3",
+      "prompt": "Name two factors to consider when planning a small creative enterprise.",
+      "expected_answer": "Costs, audience, quality, safety, fair payment or rights to use materials.",
+      "explanation": "A responsible plan considers both practical and ethical requirements.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-cas-careers-a1",
+      "prompt": "Explain the main concept in this lesson and give one relevant example.",
+      "expected_answer": "Examples include photographer, coach, designer, performer, event organiser or sports official. A suitable response should explain the concept accurately and connect it to the example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-cas-careers-a2",
+      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
+      "expected_answer": "People should have a say in whether their image is captured or shared. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Foundations of Creative Arts and Sports; 1.1 Careers in Creative Arts and Sports. Verify the precise grade-specific learning outcomes, progression, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Facilitate practical work only with suitable resources, school procedures and direct supervision. Do not ask learners to handle unknown, hazardous or restricted materials.",
+    "This lesson is a focused sample, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:19:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/final-grade-9-Creative-Arts-Sports-JUNE-2024-final.pdf",
+      "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "2ce22cafe67100e7c8bd1c1dea790f50deba1bb13ad66224331c34c5dbceaf10",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
