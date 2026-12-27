@@ -170,5 +170,84 @@
         "url": "https://oer.kec.ac.ke/courses/gredi-ya-1-shughuli-za-kiswahili/"
       }
     ]
-  }
+  },
+  "junior_school_religious_education_sources": [
+    {
+      "grade": "7",
+      "learning_area": "Christian Religious Education",
+      "title": "CRE Grade 7 - Revised",
+      "url": "https://drive.google.com/file/d/1Vx6Y8lWUiSpWO-MBO58nEOtPlFDM7JA3/preview",
+      "source_access": "KICD online reader",
+      "strand_mapping_status": "NOT_YET_REVIEWED",
+      "note": "The official KICD catalogue links this grade-specific reader; its full text was not available for detailed strand/sub-strand inspection in this wave."
+    },
+    {
+      "grade": "7",
+      "learning_area": "Hindu Religious Education",
+      "title": "Hindu Religious Education Grade 7 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/06/Hindu-Religious-Education-Grade-7-Design-Formatted-April-2024.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON"
+    },
+    {
+      "grade": "7",
+      "learning_area": "Islamic Religious Education",
+      "title": "Islamic Religious Education Grade 7 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/06/Islamic-Religious-Education-Grade-7-Design-Formatted-April-2024.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON"
+    },
+    {
+      "grade": "8",
+      "learning_area": "Christian Religious Education",
+      "title": "Christian Religious Education Grade 8 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/06/CRE-Grade-8-Design-Formatted-April-2024.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON"
+    },
+    {
+      "grade": "8",
+      "learning_area": "Hindu Religious Education",
+      "title": "Hindu Religious Education Grade 8 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/06/Hindu-Religious-Education-Grade-8-Design-Formatted-April-2024.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON"
+    },
+    {
+      "grade": "8",
+      "learning_area": "Islamic Religious Education",
+      "title": "Islamic Religious Education Grade 8 - July 2024",
+      "url": "https://drive.google.com/file/d/10HXITblf3E9bwYFABlcbv_qA9ZGSSod1/preview",
+      "source_access": "KICD online reader",
+      "strand_mapping_status": "NOT_YET_REVIEWED",
+      "note": "The official KICD catalogue links this grade-specific reader; its full text was not available for detailed strand/sub-strand inspection in this wave."
+    },
+    {
+      "grade": "9",
+      "learning_area": "Christian Religious Education",
+      "title": "Christian Religious Education Grade 9 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/02/GRADE.9.CRE_.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON",
+      "note": "A Grade 9 CRE PDF with a Grade 9 cover was located on the official KICD domain, although the current Junior School online catalogue page does not list CRE under Grade 9. Do not treat the omission from the page as proof that no Grade 9 design exists."
+    },
+    {
+      "grade": "9",
+      "learning_area": "Hindu Religious Education",
+      "title": "Hindu Religious Education Grade 9 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/02/GRADE.7.HRE_.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON",
+      "note": "The PDF filename contains GRADE.7.HRE, but its cover identifies the document as the Grade 9 HRE curriculum design. Preserve this discrepancy in source metadata."
+    },
+    {
+      "grade": "9",
+      "learning_area": "Islamic Religious Education",
+      "title": "Islamic Religious Education Grade 9 Design",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2024/06/Islamic-Religious-Education-Grade-9-Formatted-12.3.2024.pdf",
+      "source_access": "Official KICD PDF online reference",
+      "strand_mapping_status": "REVIEWED_FOR_SELECTED_LESSON"
+    }
+  ],
+  "junior_school_religious_education_policy": "Store only source metadata and canonical links. Do not download, parse, cache, index, embed or redistribute KICD design documents without source-specific written permission. Lessons are original Tusome supplements and remain subject to administrator review."
 }
