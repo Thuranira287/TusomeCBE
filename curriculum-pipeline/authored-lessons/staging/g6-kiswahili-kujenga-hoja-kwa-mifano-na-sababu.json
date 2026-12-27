@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu",
+  "grade": "6",
+  "learning_area": "Kiswahili",
+  "topic": "Kujenga hoja kwa kutumia mifano na sababu",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kuelewa na kutumia dai, sababu, ushahidi na mfano katika mifano na shughuli za kila siku."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu mwenyewe.",
+    "Ninaweza kutumia dhana katika mfano mpya.",
+    "Ninaweza kutoa sababu au ushahidi unaounga mkono jibu langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Dai",
+      "meaning": "Hoja ni maelezo yanayotolewa ili kuunga mkono msimamo au wazo. Hoja yenye nguvu huwa na dai lililo wazi, sababu zinazofaa na mifano au ushahidi unaohusiana na mada. Maoni pekee bila sababu hayawezi kumshawishi msomaji kwa urahisi."
+    },
+    {
+      "term": "mfano",
+      "meaning": "Hali au tukio linalosaidia kueleza au kuthibitisha wazo."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Kujenga hoja kwa kutumia mifano na sababu. Hoja ni maelezo yanayotolewa ili kuunga mkono msimamo au wazo. Hoja yenye nguvu huwa na dai lililo wazi, sababu zinazofaa na mifano au ushahidi unaohusiana na mada. Maoni pekee bila sababu hayawezi kumshawishi msomaji kwa urahisi."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Maelezo ya dhana",
+      "body": "Dai, sababu, ushahidi na mfano. Hoja ni maelezo yanayotolewa ili kuunga mkono msimamo au wazo. Hoja yenye nguvu huwa na dai lililo wazi, sababu zinazofaa na mifano au ushahidi unaohusiana na mada. Maoni pekee bila sababu hayawezi kumshawishi msomaji kwa urahisi. Tumia msamiati sahihi na uhakikishe kuwa kila wazo linaeleweka."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano ulioelezwa",
+      "body": "Dai: 'Shule zinapaswa kutunza miti.' Sababu: 'Miti hutoa kivuli na husaidia kulinda udongo.' Mfano: 'Uwanja wenye miti huwa na sehemu zenye kivuli wakati wa mapumziko.' Mfano unaeleza sababu kwa hali inayoeleweka."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Fanyeni kazi kwa jozi. Mwanafunzi mmoja aeleze jibu au hatua, na mwenzake atoe mrejesho kuhusu usahihi na mpangilio. Mwalimu asaidie pale inapohitajika."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi binafsi",
+      "body": "Andika aya ya hoja kuhusu umuhimu wa kutunza maji shuleni. Onyesha hatua zako na utoe sababu zinazofaa."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari",
+      "body": "Taja jambo moja ulilojifunza, changamoto moja uliyokutana nayo na jinsi utakavyotumia maarifa haya katika hali nyingine."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-p1",
+      "prompt": "Taja sehemu mbili zinazoweza kuimarisha hoja.",
+      "expected_answer": "Sababu na mfano au ushahidi.",
+      "explanation": "Rejelea maelezo na mfano wa somo ili kuunga mkono jibu lako.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-p2",
+      "prompt": "Kwa nini mfano unapaswa kuhusiana na dai?",
+      "expected_answer": "Ili uunge mkono dai badala ya kuleta taarifa isiyohusika.",
+      "explanation": "Eleza jinsi dhana kuu inavyohusiana na jibu lako.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-p3",
+      "prompt": "Andika hoja moja kuhusu kutunza mazingira ya shule, ukiunga mkono kwa sababu mbili.",
+      "expected_answer": "Dai liko wazi na linaungwa mkono na sababu mbili na mfano unaofaa.",
+      "explanation": "Panga jibu lako vizuri na utoe sababu au mfano unaofaa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-a1",
+      "prompt": "Andika aya ya hoja kuhusu umuhimu wa kutunza maji shuleni.",
+      "expected_answer": "Aya ina dai, sababu zinazohusiana na mfano au ushahidi unaounga mkono msimamo.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-a2",
+      "prompt": "Eleza dhana moja muhimu ya somo na utoe mfano unaoonyesha matumizi yake.",
+      "expected_answer": "Jibu linaonyesha uelewa wa dai, sababu, ushahidi na mfano na linatoa mfano unaofaa.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "a1fd9b8f094aab893907daf1e0f50042991f53a16e91cb68a1e93219010ebf02",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
