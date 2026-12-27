@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-pre-technical-computer-concepts-in-daily-life",
+  "grade": "7",
+  "learning_area": "Pre-Technical Studies",
+  "topic": "Understanding computer characteristics and uses in daily life",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe common computer characteristics, classify familiar computer devices and select a suitable device for a simple task."
+  ],
+  "success_criteria": [
+    "I can describe common characteristics of computers without confusing a device with its purpose.",
+    "I can classify familiar computer devices by their form or use.",
+    "I can select a suitable device for a task and give a reason."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "input",
+      "meaning": "Data or instructions supplied to a computer."
+    },
+    {
+      "term": "processing",
+      "meaning": "Work a computer performs on input data according to instructions."
+    },
+    {
+      "term": "output",
+      "meaning": "Information or results produced by a computer."
+    },
+    {
+      "term": "storage",
+      "meaning": "Keeping data so it can be used later."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Ask learners to name devices they have seen at school, at home or in a service centre. Discuss how the devices help people complete tasks and whether all computers look alike."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "A computer accepts input, processes data according to instructions, can store information and produces output. Computers appear in different forms, such as desktop computers, laptops, tablets and embedded computers in devices. Their characteristics and suitability depend on the task, available resources and user needs. A desktop may suit a fixed work area, while a laptop or tablet may be easier to move. Learners should consider safe use, accessibility, power and privacy when selecting a device."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A school office needs to prepare and print a long report. A desktop or laptop with a keyboard, suitable software and access to a printer may be appropriate. A tablet may also work if it supports the required applications and printing arrangement. The best choice depends on the task rather than the device being newer or more expensive."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "Create a table of familiar computer devices. For each, record its form, a task it can perform, one strength and one limitation. Discuss how a learner could use a computer to type a short document, save it and retrieve it later."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose a computer device for each of three tasks: typing a report, viewing a digital lesson and recording information while moving around a school. Explain each choice using task requirements, portability, input method and available resources."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain how input, processing, output and storage relate to a task you have completed. Identify one skill you would like to practise when using a computer responsibly."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-pre-technical-computer-concepts-in-daily-life-p1",
+      "prompt": "Name two forms of computer commonly used in everyday life.",
+      "expected_answer": "Desktop computer, laptop and tablet are suitable examples.",
+      "explanation": "Computers can have different physical forms while performing data-processing tasks.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-pre-technical-computer-concepts-in-daily-life-p2",
+      "prompt": "What is the difference between input and output?",
+      "expected_answer": "Input is data or instructions supplied to a computer; output is the information or result produced.",
+      "explanation": "Understanding the basic process helps learners explain how a computer is used to complete tasks.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-pre-technical-computer-concepts-in-daily-life-p3",
+      "prompt": "Why might a laptop be more suitable than a desktop for a learner who moves between classrooms?",
+      "expected_answer": "A laptop is portable and can be carried between suitable work locations, provided it is used and stored safely.",
+      "explanation": "Device selection should be based on task requirements and user context.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-pre-technical-computer-concepts-in-daily-life-a1",
+      "prompt": "Describe four basic functions involved when a computer completes a task.",
+      "expected_answer": "A suitable response explains input, processing, output and storage with a simple example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-pre-technical-computer-concepts-in-daily-life-a2",
+      "prompt": "Choose a suitable computer device for preparing a report and for recording observations while moving around a school. Justify both choices.",
+      "expected_answer": "A desktop or laptop may suit report preparation; a laptop or tablet may suit mobile recording. Justifications should refer to keyboard/input needs, portability, software and available resources.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Foundations of Pre-Technical Studies; Sub-strand 1.3 Computer Concepts. The design focuses on explaining characteristics of a computer in a user environment, classifying computers used in daily life and using a computer to perform tasks. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Pre-Technical-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "0bbf26e501523f4f9744d4c7026119014f3d76b2a986b15d02a83205c8152fdd",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

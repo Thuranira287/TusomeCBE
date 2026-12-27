@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-creative-arts-and-sports-elements-of-a-play",
+  "grade": "9",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Understanding theme, characters, plot and conflict in a play",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe the main elements of a play and explain how they work together to communicate an idea to an audience."
+  ],
+  "success_criteria": [
+    "I can identify theme, characters and setting in a short play extract.",
+    "I can describe how plot, conflict and resolution shape a play.",
+    "I can explain how language supports the meaning and performance of a scene."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "plot",
+      "meaning": "The sequence of events in a story or play."
+    },
+    {
+      "term": "conflict",
+      "meaning": "A problem, disagreement or struggle that drives action in a play."
+    },
+    {
+      "term": "resolution",
+      "meaning": "The way a central problem or conflict is settled or left open."
+    },
+    {
+      "term": "dialogue",
+      "meaning": "Spoken words exchanged by characters in a play."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Ask learners to recall a short performance they have watched or acted in. What helped them understand what was happening? Introduce the idea that a play uses several connected elements to communicate with an audience."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 9 Creative Arts and Sports design identifies theme, characters, plot, conflict, resolution, setting and language as elements of a play. Theme is the central idea; characters take part in the action; plot organises events; conflict creates a challenge; resolution shows how the challenge is addressed; setting establishes time and place; and language shapes dialogue and meaning. A play can communicate its ideas through spoken words, movement, props and staging. This lesson uses original examples rather than copying a published script."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "In an original classroom scene, two learners disagree about how to organise a shared art display. Their disagreement is the conflict. The plot follows their discussion and attempts to solve the problem. They agree to share tasks, creating the resolution. The setting is the classroom, the characters are the two learners, and cooperation is the theme."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "In groups, read a short original scene prepared by the teacher. Identify the characters, setting, central theme, main events, conflict and resolution. Discuss how a change in dialogue or stage direction could alter the audience’s understanding."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a brief original scene with two or three characters. Include a clear setting, a central problem, a sequence of events and a believable resolution. Annotate the elements and explain the theme."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain which element of a play most strongly helped you understand the scene and why. Identify one revision that could make the dialogue or resolution clearer."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-elements-of-a-play-p1",
+      "prompt": "What is the theme of a play?",
+      "expected_answer": "The central idea or message explored through the play.",
+      "explanation": "Theme helps an audience understand what the creative work is about.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-elements-of-a-play-p2",
+      "prompt": "What is the difference between conflict and resolution?",
+      "expected_answer": "Conflict is the problem or struggle in the play; resolution is how that problem is addressed or settled.",
+      "explanation": "Both elements help organise the plot and give the scene direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-elements-of-a-play-p3",
+      "prompt": "How can setting influence a play?",
+      "expected_answer": "Setting establishes where and when events happen and can affect characters, actions, props and the audience’s understanding.",
+      "explanation": "A clear setting helps make the performance coherent.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-elements-of-a-play-a1",
+      "prompt": "Identify and explain at least five elements of a play using an original or teacher-provided scene.",
+      "expected_answer": "The response should correctly describe elements such as theme, characters, plot, conflict, resolution, setting and language with evidence from the scene.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-elements-of-a-play-a2",
+      "prompt": "Create a short outline for an original play scene that includes a theme, setting, characters, conflict and resolution.",
+      "expected_answer": "The outline should show connected events, a clear problem and a plausible resolution; the learner should explain how the elements work together.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Foundations of Creative Arts and Sports; Sub-strand 1.2 Components of Creative Arts and Sports. The Grade 9 design identifies elements of a play: theme, characters, plot, conflict, resolution, setting and language. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/FG9-Creative-Arts-Sports-26-6-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "7a7ca617a8b90f3068e65b4059a62a7adf6b6551b9836f6bd75284cdf7b3df37",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

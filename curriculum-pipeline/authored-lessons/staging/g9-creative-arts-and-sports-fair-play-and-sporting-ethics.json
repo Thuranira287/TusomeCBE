@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics",
+  "grade": "9",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Fair play, sporting ethics and responsible performance",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain why ethical sporting practice matters and evaluate choices that promote fairness, safety and respect in sport."
+  ],
+  "success_criteria": [
+    "I can identify behaviours that show fair play and respect for rules.",
+    "I can explain why using prohibited performance-enhancing substances is unethical and unsafe.",
+    "I can evaluate a sporting scenario and suggest a fair response."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "fair play",
+      "meaning": "Participating honestly, respecting rules and treating others fairly."
+    },
+    {
+      "term": "sportsmanship",
+      "meaning": "Respectful conduct toward teammates, opponents, officials and the game."
+    },
+    {
+      "term": "anti-doping",
+      "meaning": "Measures and principles intended to prevent prohibited performance-enhancing substances or methods in sport."
+    },
+    {
+      "term": "integrity",
+      "meaning": "Acting honestly and consistently with ethical principles."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Present a fictional match in which a player notices that a teammate is considering an unfair shortcut to gain an advantage. Ask what makes a sporting result trustworthy and how athletes should respond to pressure."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 9 Creative Arts and Sports design includes analysis of creative arts and sports and asks learners to examine ethical practices in sport, including anti-doping. Ethical sport involves respecting rules, opponents, officials and teammates; avoiding cheating, intimidation and deliberate harm; and making choices that protect health and fair competition. Anti-doping is about preventing prohibited performance-enhancing substances or methods. Learners should not attempt to identify or use substances; questions about medicines or health must be referred to qualified adults and relevant sport authorities."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A learner is offered an unknown supplement before a competition. The learner refuses to take it, tells a responsible coach or guardian and checks any health-related question with a qualified professional. The learner chooses to improve performance through safe training, rest, nutrition and skill development under appropriate guidance."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "Analyse three fictional sporting situations: arguing with an official, deliberately injuring an opponent and being offered an unknown performance product. For each, identify the ethical issue, who may be affected and a fair, safe response. Explain how rules and trusted adults support integrity."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a short code of fair play for a school team. Include rules for respecting opponents and officials, safe participation, honest performance and seeking advice before using any medicine or supplement."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain why fair play protects both the meaning of competition and the well-being of participants. Identify one action you can take to support ethical conduct in a game."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics-p1",
+      "prompt": "What is fair play?",
+      "expected_answer": "Participating honestly, respecting rules and treating others fairly.",
+      "explanation": "Fair play helps make sporting activities safe, trustworthy and respectful.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics-p2",
+      "prompt": "What is anti-doping intended to prevent?",
+      "expected_answer": "The use of prohibited performance-enhancing substances or methods in sport.",
+      "explanation": "The Grade 9 design includes anti-doping as an ethical issue for learners to examine.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics-p3",
+      "prompt": "Why should a learner refuse an unknown performance product and seek qualified guidance?",
+      "expected_answer": "The product may be unsafe or prohibited; a qualified adult or professional can provide appropriate guidance.",
+      "explanation": "Ethical sport requires protecting health and avoiding unfair or prohibited advantages.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics-a1",
+      "prompt": "Describe four behaviours that demonstrate fair play in a school sporting activity.",
+      "expected_answer": "Examples include following rules, respecting officials, treating opponents fairly, avoiding dangerous conduct, accepting decisions and supporting teammates.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics-a2",
+      "prompt": "A player is offered an unknown performance product before a competition. Explain an ethical and safe response.",
+      "expected_answer": "The player should not take it, should tell a responsible coach or guardian and should seek qualified guidance about any health-related question. The response should mention fairness and safety.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 3.0 Appreciation in Creative Arts and Sports; Sub-strand 3.1 Analysis of Creative Arts and Sports. The design includes examining ethical practices in sports, including anti-doping, as part of analysing and appreciating Creative Arts and Sports. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/FG9-Creative-Arts-Sports-26-6-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "e66decabf07bd8656c77cf605d709bea00ea4e1f621434f5e2c6453845b02183",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

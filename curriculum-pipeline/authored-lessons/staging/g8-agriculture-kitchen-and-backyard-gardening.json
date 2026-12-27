@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-agriculture-kitchen-and-backyard-gardening",
+  "grade": "8",
+  "learning_area": "Agriculture",
+  "topic": "Planning a productive kitchen or backyard garden",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain the value of kitchen and backyard gardens and prepare a realistic plan for establishing one with locally available resources."
+  ],
+  "success_criteria": [
+    "I can explain two benefits of a kitchen or backyard garden.",
+    "I can select a suitable crop based on space, season, water and household needs.",
+    "I can prepare a simple garden plan that includes care and resource use."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "kitchen garden",
+      "meaning": "A small garden near a home used to grow food for household use."
+    },
+    {
+      "term": "backyard garden",
+      "meaning": "A food-growing area within or near a home compound."
+    },
+    {
+      "term": "seedbed",
+      "meaning": "A prepared area where seeds are started before transplanting or further growth."
+    },
+    {
+      "term": "mulch",
+      "meaning": "Material placed on soil to help conserve moisture and reduce weed growth."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Invite learners to think of vegetables or herbs that households use regularly. Ask how a small garden might make fresh food more accessible and what a family would need to consider before planting."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 8 Agriculture design identifies kitchen and backyard gardening as part of food production processes. Such gardens can provide fresh food, make produce readily accessible and help households manage food costs. Planning begins with available space, sunlight, water, soil condition, suitable crops and the time available for care. A garden should not block paths, contaminate water sources or use unsafe chemicals. Learners should select crops appropriate to local conditions and seek teacher or agricultural guidance where needed."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A household has a small sunny space near a water point. The family chooses a short-season leafy vegetable suited to local conditions, prepares a small bed, uses suitable compost and plans regular watering. They keep the garden away from waste areas and make sure stored tools are safe."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "Use a simple site plan to mark sunlight, water access, paths and possible planting space. In groups, compare two crop choices and explain which better fits the available space, season and household use. Estimate what care each crop will need."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Design a kitchen or backyard garden using a labelled sketch. Include the chosen crop, planting area, water source, soil-improvement method, access path and a simple care schedule. Explain how the garden could support fresh food access."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Identify one factor that could cause a garden plan to fail and explain how planning can reduce that risk. State what local information should be checked before planting."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-agriculture-kitchen-and-backyard-gardening-p1",
+      "prompt": "Give two benefits of a kitchen or backyard garden.",
+      "expected_answer": "It can provide fresh healthy food, make food readily accessible and may help households save money.",
+      "explanation": "The Grade 8 design identifies food access and household savings as reasons for gardening.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-agriculture-kitchen-and-backyard-gardening-p2",
+      "prompt": "Name two factors to consider when selecting a site for a small garden.",
+      "expected_answer": "Sunlight, water access, soil condition, space, safe access and distance from waste areas are suitable examples.",
+      "explanation": "A garden plan should respond to local site conditions and intended use.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-agriculture-kitchen-and-backyard-gardening-p3",
+      "prompt": "Why should a crop be selected after considering the season and available water?",
+      "expected_answer": "Different crops have different growing needs; selecting a suitable crop improves the chance of healthy growth without wasting scarce water.",
+      "explanation": "Good planning matches crop requirements to available resources.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-agriculture-kitchen-and-backyard-gardening-a1",
+      "prompt": "Explain three benefits of establishing a kitchen or backyard garden.",
+      "expected_answer": "A suitable answer may include access to fresh food, household savings and availability of produce near the home.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-agriculture-kitchen-and-backyard-gardening-a2",
+      "prompt": "Prepare a short plan for a small garden. Identify the site, crop, water source, soil preparation and care routine.",
+      "expected_answer": "The plan should be realistic, consider local conditions and include safe access and responsible use of water and materials.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 2.0 Food Production Processes; Sub-strand 2.1 Kitchen and Backyard Gardening. The design focuses on explaining the role of kitchen/backyard gardens and establishing a garden for fresh, healthy and readily accessible food and household savings. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Agriculture-Grade-8-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "3b74eadb1a877c617f19a6342f5ab18fb5d4b56d7c29cac20f05c2c3513cb15e",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

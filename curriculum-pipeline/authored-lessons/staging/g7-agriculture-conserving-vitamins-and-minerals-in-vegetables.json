@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-agriculture-conserving-vitamins-and-minerals-in-vegetables",
+  "grade": "7",
+  "learning_area": "Agriculture",
+  "topic": "Conserving vitamins and minerals when preparing vegetables",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe practical food-handling and preparation choices that help conserve vitamins and minerals in vegetables."
+  ],
+  "success_criteria": [
+    "I can identify preparation steps that may affect nutrients in vegetables.",
+    "I can explain why washing, peeling, cutting, cooking time and covering matter.",
+    "I can suggest a hygienic and safe preparation sequence."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "nutrients",
+      "meaning": "Substances in food that the body needs for growth and normal functioning."
+    },
+    {
+      "term": "vitamins",
+      "meaning": "Nutrients needed in small amounts for healthy body functions."
+    },
+    {
+      "term": "minerals",
+      "meaning": "Nutrients such as iron and calcium that support body processes."
+    },
+    {
+      "term": "overcooking",
+      "meaning": "Cooking food for longer or at a higher intensity than needed."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Show learners two ways of preparing the same vegetable: one carefully handled and one left soaking or overcooked in a demonstration image. Ask what differences they notice and why food preparation choices matter for health and reducing waste."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 7 Agriculture design includes conserving vitamins and minerals in vegetables. It highlights washing, peeling, cutting, cooking time and covering as preparation choices to consider. Wash vegetables with safe clean water before cutting; remove only inedible or damaged parts where possible; cut appropriately rather than into unnecessarily tiny pieces; and use a suitable cooking method and time. Nutrient retention varies by vegetable and method, so learners should avoid claiming that one rule guarantees all nutrients are preserved. Food hygiene and safe cooking remain essential."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "A household prepares leafy vegetables. The vegetables are washed with clean water before chopping. Only damaged portions are removed, the pieces are cut shortly before cooking, and the vegetables are cooked for an appropriate time in a covered pot according to the recipe. The cook uses clean utensils and checks that the food is properly prepared."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "In groups, arrange picture cards showing washing, peeling, cutting, cooking and serving into a safe preparation sequence. For each step, identify one choice that may help reduce nutrient loss and one hygiene precaution. Discuss why vegetables should not be left soaking for an unnecessarily long time."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Create a short illustrated guide for preparing one locally available vegetable. Include the order of washing, trimming, cutting and cooking, and explain two choices that may help conserve nutrients while maintaining food safety."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one preparation choice you would change after this lesson and why. Identify a food-safety question that should be checked with a teacher or responsible adult before practical cooking."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-agriculture-conserving-vitamins-and-minerals-in-vegetables-p1",
+      "prompt": "Name two preparation steps that the Grade 7 Agriculture design highlights when conserving nutrients in vegetables.",
+      "expected_answer": "Washing, peeling, cutting, controlling cooking time and covering are acceptable examples.",
+      "explanation": "These steps influence how vegetables are handled and cooked before serving.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-agriculture-conserving-vitamins-and-minerals-in-vegetables-p2",
+      "prompt": "Why should vegetables be washed with clean water before cutting?",
+      "expected_answer": "Washing first helps remove dirt from the outside before a knife or cutting surface contacts the vegetable.",
+      "explanation": "Safe handling reduces the chance of transferring dirt to the cut surfaces.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-agriculture-conserving-vitamins-and-minerals-in-vegetables-p3",
+      "prompt": "Why is it not accurate to say that one cooking method preserves every nutrient in every vegetable?",
+      "expected_answer": "Different vegetables and nutrients respond differently to handling, water, heat and cooking time.",
+      "explanation": "A careful explanation recognises that nutrient retention depends on the food and preparation method.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-agriculture-conserving-vitamins-and-minerals-in-vegetables-a1",
+      "prompt": "Describe a safe sequence for preparing vegetables and explain two choices that may help conserve vitamins and minerals.",
+      "expected_answer": "A suitable sequence includes washing with clean water before cutting, removing only damaged or inedible parts, cutting appropriately and cooking for a suitable time. Explanations should connect choices to nutrient conservation and hygiene.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-agriculture-conserving-vitamins-and-minerals-in-vegetables-a2",
+      "prompt": "A learner leaves chopped vegetables soaking in water for a long time before cooking. Explain one improvement and why it may help.",
+      "expected_answer": "The learner could wash vegetables before cutting and avoid unnecessary soaking. This reduces prolonged contact of cut surfaces with water and supports better handling.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Conservation of Resources; Sub-strand 1.3 Conserving Food Nutrients. The design identifies ways of conserving vitamins and minerals in vegetables through washing, peeling, cutting, cooking time and covering. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Agriculture-Grade7-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "c860ce7ae4aa1c4ef05c38c251fb998519048ee6a87505dbe4dfcb0813bbde11",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}

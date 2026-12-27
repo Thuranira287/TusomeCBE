@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-creative-arts-and-sports-elements-of-a-verse",
+  "grade": "8",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Identifying character, theme and setting in a verse",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify and describe character, theme and setting in a short verse and explain how these elements shape its meaning."
+  ],
+  "success_criteria": [
+    "I can identify who or what a verse is about and where it takes place.",
+    "I can describe the central idea or theme using evidence from the verse.",
+    "I can explain how character, theme and setting work together."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "verse",
+      "meaning": "A short piece of writing arranged in lines, often using rhythm or poetic language."
+    },
+    {
+      "term": "character",
+      "meaning": "A person, animal or imagined figure presented in a creative work."
+    },
+    {
+      "term": "theme",
+      "meaning": "The central idea or message explored in a creative work."
+    },
+    {
+      "term": "setting",
+      "meaning": "The time and place in which a creative work occurs."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a familiar situation",
+      "body": "Read a short original verse aloud or display one written by the teacher. Ask learners what they can tell about the figure in the verse, where the action happens and what idea the verse may communicate."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the curriculum focus",
+      "body": "The Grade 8 Creative Arts and Sports design includes character, theme and setting as elements of a verse. Character refers to who or what appears in the verse. Setting refers to the time and place. Theme is the central idea that the verse explores. Learners should support interpretations with words or details from the text rather than guessing from the title alone. A verse may suggest more than one reasonable interpretation when evidence supports it."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through an example",
+      "body": "Consider this original verse: “At dawn Amina tends the seedling; cool rain darkens the garden soil; she waits for green leaves to rise.” Amina is the character, the garden at dawn is the setting, and care or patience in growing plants may be a theme. The explanation uses details from the verse to support each identification."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise with guidance",
+      "body": "In groups, read an original short verse supplied by the teacher. Underline words that identify the character, circle details that suggest the setting and write a one-sentence theme supported by evidence. Compare interpretations and explain where the text supports more than one answer."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a four-to-six-line original verse about a familiar place or activity. Add a character, a clear setting and a central idea. Annotate the verse to identify each element and explain one writing choice."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain how the setting can influence the actions of a character or the meaning of a verse. Identify one way you can improve the evidence used to support an interpretation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-p1",
+      "prompt": "What is a character in a verse?",
+      "expected_answer": "A person, animal or imagined figure presented in the verse.",
+      "explanation": "Identifying the character helps a reader understand who or what the verse focuses on.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-p2",
+      "prompt": "How can a reader identify the setting?",
+      "expected_answer": "Look for details that indicate where and when the events or description take place.",
+      "explanation": "Setting details may be stated directly or suggested through words in the verse.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-p3",
+      "prompt": "Why should a learner use evidence from the verse when describing its theme?",
+      "expected_answer": "Evidence connects the interpretation to the actual words and details rather than an unsupported guess.",
+      "explanation": "A theme is an interpretation that should be justified from the creative work.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-a1",
+      "prompt": "Read a short verse provided by the teacher and identify its character, setting and possible theme. Support each answer with a detail from the verse.",
+      "expected_answer": "The response should correctly identify the character, a plausible time/place setting and a theme supported by a specific word or detail.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-a2",
+      "prompt": "Write a short original verse and annotate its character, setting and theme.",
+      "expected_answer": "The verse should contain a recognisable character, a setting and a central idea. Annotations should explain each element.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0 Foundations of Creative Arts and Sports; Sub-strand 1.2 Components of Creative Arts and Sports. The Grade 8 design identifies elements of a verse: character, theme and setting, and expects learners to describe those elements. Confirm precise learning-outcome wording, progression and assessment expectations against the linked grade-specific KICD design during administrator review.",
+    "Adapt the activity for learner accessibility, available resources and local conditions. Practical work must follow school safety procedures and be supervised by a qualified teacher or responsible adult.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored lesson with independently written explanations, examples, learning activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected KICD design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T17:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/FG8-Creative-Arts-Sports-June-26-6-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "c90d490f68aa40117aac534a975e2a60413cf06fb0c9a08e4a89259ec3face1b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review by an authorized Tusome administrator against the exact content hash. Do not publish until the curriculum mapping, accuracy, accessibility and assessment suitability have been reviewed and approved."
+  }
+}
