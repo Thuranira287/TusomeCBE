@@ -71,21 +71,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g7-creative-arts-and-sports-safe-warm-ups-and-fundamental-movement-skills-practice-1",
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-p1",
       "prompt": "Why should a warm-up begin with light activity?",
       "expected_answer": "It gradually prepares the body for more active movement and gives participants time to assess how they feel.",
       "explanation": "A sudden start can be uncomfortable; gradual preparation supports safer participation.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g7-creative-arts-and-sports-safe-warm-ups-and-fundamental-movement-skills-practice-2",
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-p2",
       "prompt": "Name one locomotor movement and one stability skill.",
       "expected_answer": "Walking or hopping is a locomotor movement; balancing is a stability skill.",
       "explanation": "The two examples involve travelling and controlling body position respectively.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g7-creative-arts-and-sports-safe-warm-ups-and-fundamental-movement-skills-practice-3",
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-p3",
       "prompt": "What should a learner do if they feel pain or dizziness during an activity?",
       "expected_answer": "Stop, move to a safe place and tell the teacher or responsible adult.",
       "explanation": "Pain or dizziness should not be ignored or treated as a challenge to push through.",
@@ -94,13 +94,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g7-creative-arts-and-sports-safe-warm-ups-and-fundamental-movement-skills-assessment-1",
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-a1",
       "prompt": "Describe two features of a safe, progressive warm-up.",
       "expected_answer": "It begins with light movement, increases activity gradually, uses a safe surface and spacing, and is adapted to participants' needs.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g7-creative-arts-and-sports-safe-warm-ups-and-fundamental-movement-skills-assessment-2",
+      "question_id": "g7-cas-safe-warm-ups-and-fundamental-movement-skills-a2",
       "prompt": "Plan a short warm-up and explain how you would make it inclusive and safe.",
       "expected_answer": "A suitable plan includes a gradual start, controlled movement, safe spacing, accessible alternatives, hydration or rest as appropriate, and a stop-and-report rule for concerning symptoms.",
       "mark_allocation": 5
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "b56752ec74a0e655f103ac366f453bdc8d695f49c775662763937398be29b027",
+  "content_hash": "f814262aa83054b7e7a1b74cf3aabfaa6187913a6c93c83801c7a1d844e87154",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
