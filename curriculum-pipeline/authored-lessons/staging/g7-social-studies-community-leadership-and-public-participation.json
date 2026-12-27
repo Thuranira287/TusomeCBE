@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-social-studies-community-leadership-and-public-participation",
+  "grade": "7",
+  "learning_area": "Social Studies",
+  "topic": "Uongozi wa jamii na ushiriki wa wananchi katika maamuzi",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kueleza majukumu ya viongozi wa jamii na kuchagua njia za kushiriki kwa uwajibikaji katika maamuzi ya pamoja."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "ushiriki",
+      "meaning": "Kuchangia mawazo au juhudi katika shughuli ya pamoja."
+    },
+    {
+      "term": "uwajibikaji",
+      "meaning": "Kukubali wajibu na kueleza matokeo ya maamuzi au matendo."
+    },
+    {
+      "term": "uwazi",
+      "meaning": "Kutoa taarifa muhimu kwa njia inayoeleweka na inayoweza kuchunguzwa."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Uongozi wa jamii na ushiriki wa wananchi katika maamuzi\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Jamii hufanya maamuzi kuhusu huduma na rasilimali zinazotumiwa kwa pamoja. Uongozi unaowajibika husikiliza maoni, hutoa taarifa na kueleza sababu za maamuzi. Wananchi wanaweza kushiriki kwa mikutano ya wazi, maoni yaliyoandikwa, mijadala ya shule au njia rasmi za kutoa mrejesho. Ushiriki wenye heshima hutenganisha ushahidi na uvumi na hulinda faragha ya watu."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Wakazi wanapendekeza kuwekwa kwa sehemu salama ya kuvukia karibu na shule. Wanaweza kueleza tatizo, kuwasilisha uchunguzi wa nyakati zenye msongamano na kuuliza mamlaka husika kuhusu hatua zinazowezekana. Pendekezo linakuwa na nguvu zaidi likiwa na ushahidi na suluhisho linalotekelezeka."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia mfano wa kuboresha usafi wa soko. Orodhesha wadau, taarifa wanazohitaji na njia salama ya kusikiliza maoni yao. Hakikisha hakuna mwanafunzi anayelazimishwa kufichua taarifa binafsi au msimamo wa familia."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika pendekezo fupi la kuboresha huduma moja ya shule au jamii. Jumuisha tatizo, ushahidi unaoweza kukusanywa, wadau wa kushauriwa na njia ya kutoa mrejesho."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Uongozi wa jamii na ushiriki wa wananchi katika maamuzi\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-social-studies-community-leadership-and-public-participation-p1",
+      "prompt": "Taja sifa mbili za uongozi unaowajibika.",
+      "expected_answer": "Uwazi na kusikiliza maoni; pia kueleza sababu na kuwajibika kwa maamuzi.",
+      "explanation": "Uongozi unaowajibika hujenga imani kwa kutoa taarifa na kupokea mrejesho.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-social-studies-community-leadership-and-public-participation-p2",
+      "prompt": "Kwa nini ushahidi ni muhimu katika pendekezo?",
+      "expected_answer": "Husaidia kuthibitisha tatizo na kuchagua hatua inayofaa.",
+      "explanation": "Ushahidi hupunguza utegemezi wa uvumi au hisia pekee.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-social-studies-community-leadership-and-public-participation-p3",
+      "prompt": "Taja njia moja ya ushiriki wa wananchi.",
+      "expected_answer": "Kuhudhuria mkutano wa wazi au kuwasilisha maoni kupitia njia rasmi.",
+      "explanation": "Ushiriki unaweza kufanyika kwa njia tofauti na zenye heshima.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-social-studies-community-leadership-and-public-participation-a1",
+      "prompt": "Taja sifa mbili za uongozi unaowajibika.",
+      "expected_answer": "Uwazi na kusikiliza maoni; pia kueleza sababu na kuwajibika kwa maamuzi.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-social-studies-community-leadership-and-public-participation-a2",
+      "prompt": "Taja njia moja ya ushiriki wa wananchi.",
+      "expected_answer": "Kuhudhuria mkutano wa wazi au kuwasilisha maoni kupitia njia rasmi.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "a6750e7700528fd43f1f17c8f61b51f8f204d83aa6cef9969e8a292d7ab76b03"
+}
