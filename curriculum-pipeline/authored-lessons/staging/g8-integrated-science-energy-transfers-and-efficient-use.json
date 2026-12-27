@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-integrated-science-energy-transfers-and-efficient-use",
+  "grade": "8",
+  "learning_area": "Integrated Science",
+  "topic": "Energy transfers and efficient use in everyday devices",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Identify common forms of energy in everyday situations.",
+    "Describe how energy is transferred and transformed in a simple device.",
+    "Explain why useful output and unwanted energy transfers matter when choosing devices."
+  ],
+  "success_criteria": [
+    "I can name the main energy input and useful output for a device.",
+    "I can identify at least one unwanted energy transfer.",
+    "I can suggest a practical action that reduces avoidable energy waste."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Energy transfer",
+      "meaning": "The movement of energy from one object or place to another."
+    },
+    {
+      "term": "Energy transformation",
+      "meaning": "A change from one form of energy to another form."
+    },
+    {
+      "term": "Useful output",
+      "meaning": "The intended energy output that helps a device perform its task."
+    },
+    {
+      "term": "Efficiency",
+      "meaning": "A comparison of useful energy output with total energy input."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Where does the energy go?",
+      "body": "A lamp receives electrical energy and produces light, but it also warms its surroundings. A moving fan transfers energy to moving air and produces sound. Ask learners to identify what the device is intended to do and what other effects they can observe."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Energy forms and transformations",
+      "body": "Energy can be described as chemical, electrical, thermal, light, sound, kinetic or gravitational potential energy. Devices transfer energy between stores and surroundings. A battery-powered torch transfers energy from the battery's chemical store to electrical energy in the circuit, then to light and thermal energy. Energy is not destroyed in these transfers, although some spreads into the surroundings and is less useful for the intended task. Efficiency compares useful energy output with total energy input."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Choosing a lamp for a task",
+      "body": "A lamp's useful output is light. Some input energy is also transferred as heating. If two lamps provide suitable light but one uses less electrical energy for the same task, it may be a more efficient choice. A fair comparison must consider brightness, operating time and energy use rather than relying only on appearance."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Trace energy in familiar devices",
+      "body": "Choose a torch, hand-operated fan or small battery-powered toy. Draw arrows showing the energy input, the useful output and at least one other output such as heat or sound. Discuss where the energy spreads and why that output may be less useful for the device's purpose."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Plan an energy-saving action",
+      "body": "Observe one energy-using activity at school or home, such as lighting an empty room or leaving a device running unnecessarily. Describe the energy service needed and propose one safe action that reduces avoidable use without creating a hazard."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Efficiency and responsible decisions",
+      "body": "A device is not automatically efficient because it is new or expensive. Compare devices under similar conditions and consider the service they provide. Do not open electrical appliances or attempt repairs; report damaged equipment to a responsible adult."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-energy-p1",
+      "prompt": "What is the useful output of an electric lamp?",
+      "expected_answer": "Light.",
+      "explanation": "A lamp is intended to provide light, although it also transfers some energy as heat.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-energy-p2",
+      "prompt": "Why can a device become warm while operating?",
+      "expected_answer": "Some energy is transferred to thermal energy in the device and surroundings.",
+      "explanation": "Energy transfers can produce both useful output and less useful heating.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-energy-p3",
+      "prompt": "Why should two lamps be compared under similar brightness and operating conditions?",
+      "expected_answer": "To make the comparison fair and relate energy use to the same lighting service.",
+      "explanation": "A fair comparison controls the service provided and the time of use.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-energy-a1",
+      "prompt": "Describe the energy transfers in a battery-powered torch and identify its useful output.",
+      "expected_answer": "Chemical energy in the battery is transferred through the circuit to light and thermal energy; light is the useful output.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g8-energy-a2",
+      "prompt": "Suggest two safe ways to reduce avoidable energy use at school.",
+      "expected_answer": "Switch off unneeded lights or devices where appropriate; use daylight; report faulty equipment rather than repairing it.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "Use only low-risk classroom materials. Learners must not taste samples, drink experimental water, connect circuits to mains electricity, or handle exposed wires. The teacher should check materials and supervise practical work.",
+    "Do not open appliances or handle mains-powered equipment. Base observations on intact devices and teacher-approved demonstrations.",
+    "This original supplementary lesson is not mapped to a verified KICD strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary learning material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations, exercises or protected curriculum-design wording is reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T12:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "7784ce76e87817295fc5b6af38cef1ba2160d70b7d5e8e986d74ffaf16d20b8c"
+}
