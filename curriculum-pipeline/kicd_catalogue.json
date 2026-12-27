@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "publisher": "Kenya Institute of Curriculum Development (KICD)",
-  "checked_at": "2026-12-23",
+  "checked_at": "2026-12-27",
   "access_policy": {
     "public_access": "Online reference through official KICD curriculum libraries",
     "redistribution": "Prior written permission required before reproducing or storing curriculum designs in Tusome CBE retrieval systems",
@@ -220,7 +220,8 @@
       "url": "https://drive.google.com/file/d/10HXITblf3E9bwYFABlcbv_qA9ZGSSod1/preview",
       "source_access": "KICD online reader",
       "strand_mapping_status": "NOT_YET_REVIEWED",
-      "note": "The official KICD catalogue links this grade-specific reader; its full text was not available for detailed strand/sub-strand inspection in this wave."
+      "note": "The KICD 2026 broadcast timetable also lists IRE Grade 8, corroborating the subject offering. The linked grade-specific curriculum design remains available only through the KICD Google Drive reader, whose text could not be inspected here; keep strand_mapping_status NOT_YET_REVIEWED and do not author a mapped lesson until the design is reviewed.",
+      "corroborating_official_source_url": "https://kicd.ac.ke/wp-content/uploads/2026/04/KICD-RADIO-LESSONS-TIMETABLE-2026-term-2-1.pdf"
     },
     {
       "grade": "9",
