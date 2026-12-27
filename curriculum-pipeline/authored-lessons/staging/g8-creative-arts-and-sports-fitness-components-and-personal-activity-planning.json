@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning",
+  "grade": "8",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Recognising fitness components and planning balanced physical activity",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Identify selected health-related and skill-related fitness components and plan a balanced, achievable activity routine."
+  ],
+  "success_criteria": [
+    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
+    "I can plan, practise or analyse the task and explain the choices I made.",
+    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "cardiorespiratory endurance",
+      "meaning": "The ability of the heart and lungs to support sustained physical activity."
+    },
+    {
+      "term": "muscular strength",
+      "meaning": "The ability of muscles to exert force."
+    },
+    {
+      "term": "flexibility",
+      "meaning": "The range of movement available at a joint."
+    },
+    {
+      "term": "agility",
+      "meaning": "The ability to change direction efficiently while maintaining control."
+    },
+    {
+      "term": "recovery",
+      "meaning": "Time or lower-intensity activity that allows the body to rest and adapt."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Different activities need different abilities",
+      "body": "A long walk, a balance task and a quick change of direction do not challenge the body in exactly the same way. Ask learners what abilities each activity uses. Emphasise that fitness is not measured by one test or by comparing bodies."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Identify components of fitness",
+      "body": "Cardiorespiratory endurance supports sustained activities such as brisk walking. Muscular strength involves producing force, while flexibility concerns comfortable range of movement. Skill-related components include agility, balance, coordination and reaction time. Activities can develop more than one component. A balanced plan should match a learner's age, experience, interests, health needs and available space. It should include gradual progression, suitable rest and enjoyable movement. Fitness scores, body size and appearance should not be used to shame or rank learners. Stop and tell a responsible adult if activity causes pain, dizziness, chest discomfort or unusual breathlessness."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Match an activity to a fitness component",
+      "body": "A learner chooses comfortable brisk walking to practise cardiorespiratory endurance and a slow, supported balance task to practise balance. The learner begins with a manageable duration, records how the activity felt and allows recovery before repeating it. The plan is adjusted if the learner feels unwell or the activity is not accessible."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Classify movement activities",
+      "body": "In groups, classify teacher-selected activities such as walking, gentle stretching, controlled stepping around markers and a supported balance hold. More than one component may be involved. Explain the reasoning and suggest an adaptation for a participant who needs a lower-impact or seated option."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a balanced personal plan",
+      "body": "Create a simple weekly activity plan with several enjoyable movement opportunities, a gradual warm-up, a manageable main activity and recovery. Identify which fitness component each activity may develop. Include rest days or lighter days and an accessible alternative. Do not set a weight-loss target or compare your plan with another learner's body."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review the plan responsibly",
+      "body": "Explain how you will know whether the plan is manageable. Identify a safe way to adjust duration or intensity gradually. State when you would pause activity and seek help from a teacher or responsible adult."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-practice-1",
+      "prompt": "Which fitness component is supported by sustained brisk walking?",
+      "expected_answer": "Cardiorespiratory endurance.",
+      "explanation": "Sustained movement challenges the body's ability to deliver oxygen to working muscles.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-practice-2",
+      "prompt": "Give one difference between muscular strength and flexibility.",
+      "expected_answer": "Strength is the ability to exert force; flexibility is the comfortable range of movement at a joint.",
+      "explanation": "They describe different physical capacities and are developed through different kinds of activity.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-practice-3",
+      "prompt": "Why should a personal activity plan include recovery?",
+      "expected_answer": "Recovery helps prevent excessive fatigue and allows the body time to rest and adapt.",
+      "explanation": "A balanced plan includes appropriate effort and rest rather than continuous hard activity.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-assessment-1",
+      "prompt": "Identify three fitness components and give a suitable activity example for each.",
+      "expected_answer": "Examples may include endurance—brisk walking; strength—teacher-approved body-weight movement; flexibility—gentle mobility; balance—supported single-leg stance or seated balance task.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-creative-arts-and-sports-fitness-components-and-personal-activity-planning-assessment-2",
+      "prompt": "Outline a safe and inclusive weekly activity plan and explain how it can be adjusted.",
+      "expected_answer": "A suitable plan includes enjoyable activities, gradual progression, warm-up, recovery, accessible alternatives and guidance to stop and report concerning symptoms.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "This lesson deliberately makes no claim about KICD strand, sub-strand or specific learning-outcome alignment. Verify progression and suitability against authorized grade-specific curriculum material during administrator review.",
+    "Adapt practical work for learner accessibility, available resources and local conditions. Follow school safety procedures and provide direct teacher supervision.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area.",
+    "Avoid maximal fitness testing, body-composition measurements, weight-loss framing and public ranking. Adapt tasks for disability, chronic needs, weather, space and individual readiness."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, images, exercises or protected curriculum-design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:40:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "70decfa31f49b7306d629331024b6b7b84e79a46b7583f0036f25cd2b46490f4",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
