@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions",
+  "grade": "10",
+  "learning_area": "History and Citizenship",
+  "topic": "Evidence, civic values and public decision-making",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Examine how evidence, consultation and civic values improve community decisions."
+  ],
+  "success_criteria": [
+    "I can examine how evidence, consultation and civic values improve community decisions.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "public participation",
+      "meaning": "People contributing views to decisions"
+    },
+    {
+      "term": "accountability",
+      "meaning": "The duty to explain decisions"
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information supporting or evaluating a claim"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce evidence, civic values and public decision-making through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "A fair community process identifies an issue, gathers reliable information, invites affected groups and explains the decision. Participation does not require adopting every proposal; decision-makers should give reasons, protect minority interests and remain accountable."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Residents disagree about a shared water point. A committee maps households, checks access constraints, listens to affected groups and publishes reasons for its choice."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Review a fictional proposal. Identify missing evidence, people to consult and questions decision-makers should answer publicly."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Recommend a community improvement using two pieces of fictional evidence, groups to consult and an accountability measure."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain evidence, civic values and public decision-making in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-p1",
+      "prompt": "Why is public participation important?",
+      "expected_answer": "It brings in information and views decision-makers may otherwise miss.",
+      "explanation": "Participation can improve fairness and evidence.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-p2",
+      "prompt": "Must every suggestion be adopted?",
+      "expected_answer": "No; decision-makers should consider views and explain their reasons.",
+      "explanation": "Consultation informs decisions but does not remove responsibility.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-p3",
+      "prompt": "How can accountability be strengthened?",
+      "expected_answer": "Publish reasons, records and follow-up responsibilities.",
+      "explanation": "Transparent records allow decisions to be reviewed.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-a1",
+      "prompt": "Why is public participation important?",
+      "expected_answer": "It brings in information and views decision-makers may otherwise miss.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-a2",
+      "prompt": "How can accountability be strengthened?",
+      "expected_answer": "Publish reasons, records and follow-up responsibilities.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "c7bff803e78aa68c02f8ef634ad7c52f07f7c5ffe49ef0595ce3ce30e7651484"
+}

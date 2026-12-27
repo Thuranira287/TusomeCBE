@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-fine-arts-curating-portfolio-artist-statement",
+  "grade": "12",
+  "learning_area": "Fine Arts",
+  "topic": "Curating an art portfolio and writing an artist statement",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Select and sequence original artworks to communicate an idea and explain artistic choices."
+  ],
+  "success_criteria": [
+    "I can select and sequence original artworks to communicate an idea and explain artistic choices.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "portfolio",
+      "meaning": "Selected collection showing process and development"
+    },
+    {
+      "term": "curation",
+      "meaning": "Purposeful selection and arrangement"
+    },
+    {
+      "term": "artist statement",
+      "meaning": "Short explanation of artwork ideas and methods"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce curating an art portfolio and writing an artist statement through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "A portfolio is more than finished pieces. Selection should show intention, development and relevant decisions. A coherent sequence helps viewers understand relationships. An artist statement identifies the idea, materials, process and choices without dictating every interpretation. Credit collaborators and present only work you may share."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A learner selects three original drawings showing observation, experimentation and a final composition. The sequence shows how early studies informed later choices."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Review five fictional artworks. Select three, order them and explain the connection."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Curate a four-piece portfolio and write a 100–150 word statement describing theme, materials, process and one revised decision."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain curating an art portfolio and writing an artist statement in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-fine-arts-curating-portfolio-artist-statement-p1",
+      "prompt": "What makes a portfolio coherent?",
+      "expected_answer": "A purposeful selection and sequence communicating ideas and development.",
+      "explanation": "It communicates more than quantity.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-fine-arts-curating-portfolio-artist-statement-p2",
+      "prompt": "What should an artist statement explain?",
+      "expected_answer": "The idea, materials, process and artistic choices.",
+      "explanation": "It guides interpretation without dictating it.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-fine-arts-curating-portfolio-artist-statement-p3",
+      "prompt": "Why credit collaborators?",
+      "expected_answer": "It recognises contributions and clarifies authorship.",
+      "explanation": "Attribution supports ethical presentation.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-fine-arts-curating-portfolio-artist-statement-a1",
+      "prompt": "What makes a portfolio coherent?",
+      "expected_answer": "A purposeful selection and sequence communicating ideas and development.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-fine-arts-curating-portfolio-artist-statement-a2",
+      "prompt": "Why credit collaborators?",
+      "expected_answer": "It recognises contributions and clarifies authorship.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "fd193b65b7ceeec2e36e2ed9300edaa5654334174e1247130139dfbd8443b7e7"
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-literature-in-english-character-motivation-through-dialogue",
+  "grade": "10",
+  "learning_area": "Literature in English",
+  "topic": "Interpreting character motivation through dialogue",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use dialogue and events to infer motivation while distinguishing evidence from assumption."
+  ],
+  "success_criteria": [
+    "I can use dialogue and events to infer motivation while distinguishing evidence from assumption.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "motivation",
+      "meaning": "A reason explaining a character's actions"
+    },
+    {
+      "term": "dialogue",
+      "meaning": "Words spoken by characters"
+    },
+    {
+      "term": "inference",
+      "meaning": "A reasoned interpretation from clues"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce interpreting character motivation through dialogue through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "A character's words may reveal goals, fears or conflict, but dialogue must be read in context. Consider who speaks, what happened before and whether actions support the words. A convincing interpretation cites textual clues and recognises alternative explanations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "In an original scene, a learner says they will stay until a garden is safe, then asks others to repair a fence. Words and actions suggest responsibility for shared space."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Highlight a statement suggesting a goal, a reply creating tension and an action supporting or challenging the speaker."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a paragraph explaining a character's motivation in an original class text, citing two clues and one alternative interpretation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain interpreting character motivation through dialogue in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-literature-in-english-character-motivation-through-dialogue-p1",
+      "prompt": "What is character motivation?",
+      "expected_answer": "A reason that helps explain a character's choices or actions.",
+      "explanation": "Motivation concerns why a character acts.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-literature-in-english-character-motivation-through-dialogue-p2",
+      "prompt": "Why read dialogue with surrounding events?",
+      "expected_answer": "Context can change a statement's meaning and show whether words match actions.",
+      "explanation": "Interpretation depends on the whole situation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-literature-in-english-character-motivation-through-dialogue-p3",
+      "prompt": "What makes an inference convincing?",
+      "expected_answer": "Textual evidence, clear reasoning and awareness of alternatives.",
+      "explanation": "Support claims with clues, not assumption.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-literature-in-english-character-motivation-through-dialogue-a1",
+      "prompt": "What is character motivation?",
+      "expected_answer": "A reason that helps explain a character's choices or actions.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-literature-in-english-character-motivation-through-dialogue-a2",
+      "prompt": "What makes an inference convincing?",
+      "expected_answer": "Textual evidence, clear reasoning and awareness of alternatives.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "7fa294c146e155d15ab960538af9aa8ab7e25d6c02ea781749b82e58bb1ee9e8"
+}

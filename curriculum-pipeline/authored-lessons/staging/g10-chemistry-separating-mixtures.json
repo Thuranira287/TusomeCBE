@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-chemistry-separating-mixtures",
+  "grade": "10",
+  "learning_area": "Chemistry",
+  "topic": "Separating mixtures and selecting suitable methods",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Choose a separation method using differences in particle size, solubility, magnetism and boiling point."
+  ],
+  "success_criteria": [
+    "I can choose a separation method using differences in particle size, solubility, magnetism and boiling point.",
+    "I can support my explanation with evidence and identify one limitation or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "mixture",
+      "meaning": "A physical combination of substances"
+    },
+    {
+      "term": "filtration",
+      "meaning": "Separating an insoluble solid from a liquid"
+    },
+    {
+      "term": "distillation",
+      "meaning": "Separating substances using boiling-point differences"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce separating mixtures and selecting suitable methods through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Filtration removes insoluble solids; evaporation can recover a dissolved solid; distillation can collect a solvent; a magnet removes a magnetic component. The method must match the properties of the mixture."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Sand and salt can be separated by dissolving salt in water, filtering out sand and evaporating the filtrate. This works because salt dissolves but sand does not."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Compare sand-water, salt solution and iron filings mixed with sand. Identify the property that makes each method suitable."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Design a safe method to separate iron filings, sand and salt. List the equipment, method order and recovered component."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain separating mixtures and selecting suitable methods in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-chemistry-separating-mixtures-p1",
+      "prompt": "What property allows filtration to separate sand from water?",
+      "expected_answer": "Sand is insoluble and its particles are retained while water passes through.",
+      "explanation": "Filtration depends on particle size and insolubility.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-chemistry-separating-mixtures-p2",
+      "prompt": "Why add water to a sand-and-salt mixture?",
+      "expected_answer": "Salt dissolves in water but sand does not.",
+      "explanation": "Different solubility allows filtration.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-chemistry-separating-mixtures-p3",
+      "prompt": "When is distillation preferable to evaporation?",
+      "expected_answer": "When the solvent must also be collected.",
+      "explanation": "Distillation condenses vapour for collection.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-chemistry-separating-mixtures-a1",
+      "prompt": "What property allows filtration to separate sand from water?",
+      "expected_answer": "Sand is insoluble and its particles are retained while water passes through.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-chemistry-separating-mixtures-a2",
+      "prompt": "When is distillation preferable to evaporation?",
+      "expected_answer": "When the solvent must also be collected.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "The learning-area label is listed in the repository's grade-specific KICD catalogue. This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome.",
+    "Review subject accuracy, language quality, learner level, accessibility, safety and assessment validity before administrator approval. This lesson remains PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "e767ac7718152f4a20f3a397ae0d6ed588b202e19318191f03a2b39004c3da2f"
+}

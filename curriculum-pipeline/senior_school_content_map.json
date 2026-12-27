@@ -172,6 +172,132 @@
       "subject": "Sports and Recreation",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-chemistry-separating-mixtures",
+      "grade": "10",
+      "subject": "Chemistry",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-agriculture-soil-moisture-conservation",
+      "grade": "10",
+      "subject": "Agriculture",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-literature-in-english-character-motivation-through-dialogue",
+      "grade": "10",
+      "subject": "Literature in English",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions",
+      "grade": "10",
+      "subject": "History and Citizenship",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-fine-arts-perspective-proportion-depth",
+      "grade": "10",
+      "subject": "Fine Arts",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-sports-and-recreation-inclusive-small-sided-games",
+      "grade": "10",
+      "subject": "Sports and Recreation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g11-biology-ecosystem-sampling-population-data",
+      "grade": "11",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-physics-energy-transfer-efficiency",
+      "grade": "11",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-geography-settlement-patterns-land-use",
+      "grade": "11",
+      "subject": "Geography",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-business-studies-cost-revenue-cash-flow",
+      "grade": "11",
+      "subject": "Business Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-music-and-dance-ensemble-arrangement-musical-texture",
+      "grade": "11",
+      "subject": "Music and Dance",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g11-theatre-and-film-directing-scenes-blocking",
+      "grade": "11",
+      "subject": "Theatre and Film",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g12-general-science-environmental-investigation-evidence",
+      "grade": "12",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-home-science-food-hygiene-preservation-meal-planning",
+      "grade": "12",
+      "subject": "Home Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-literature-in-english-narrative-perspective-reliability",
+      "grade": "12",
+      "subject": "Literature in English",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-geography-urban-growth-service-access",
+      "grade": "12",
+      "subject": "Geography",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-fine-arts-curating-portfolio-artist-statement",
+      "grade": "12",
+      "subject": "Fine Arts",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g12-music-and-dance-choreographing-movement-sequences",
+      "grade": "12",
+      "subject": "Music and Dance",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
     }
   ]
 }
