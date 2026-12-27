@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play",
+  "grade": "9",
+  "learning_area": "Creative Arts and Sports",
+  "topic": "Using space and support play to make team-game decisions",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Analyse how creating space, supporting a teammate and communicating can improve decisions in a modified team game."
+  ],
+  "success_criteria": [
+    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
+    "I can plan, practise or analyse the task and explain the choices I made.",
+    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "support play",
+      "meaning": "Movement or positioning that gives a teammate a safe and useful passing option."
+    },
+    {
+      "term": "space",
+      "meaning": "An area of the playing field or court that is available for movement or action."
+    },
+    {
+      "term": "marking",
+      "meaning": "Positioning to limit an opponent's available options while following the rules."
+    },
+    {
+      "term": "transition",
+      "meaning": "The change from attacking to defending or from defending to attacking."
+    },
+    {
+      "term": "communication",
+      "meaning": "Sharing clear information through agreed words, signals or gestures."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Why do teams move when they do not have the ball?",
+      "body": "In a team game, a player without the ball can still help by moving into a useful space, offering support or communicating. Ask learners to describe how a team can keep possession without relying on one player."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Use space and support responsibly",
+      "body": "Team tactics are decisions made to achieve a shared purpose while respecting rules and safety. Creating space can involve moving away from a crowded area, changing direction or spreading out. Support play gives the teammate in possession more than one safe option. Defenders can communicate and mark opponents without pushing, holding or making dangerous contact. When possession changes, players recognise the transition and adjust their roles. Good tactical decisions depend on observing the game, communicating clearly and respecting opponents, officials and different ability levels."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Choose a safer passing option",
+      "body": "In a modified passing game, the player with the ball is closely marked. A teammate moves into an open space and shows a clear hand signal. The player passes to the teammate rather than forcing a risky pass through a crowd. The team then spreads out again. Ask learners to identify the observation, decision and result."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Play a modified keep-possession activity",
+      "body": "In small teams, use a soft ball and a clearly marked area. Players pass to teammates while moving into open spaces. Defenders intercept only; no tackling, pushing or contact is allowed. Limit the number of steps with the ball if appropriate. Pause the activity to discuss spacing and communication. Offer walking, seated passing or larger-space adaptations so everyone can participate."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Analyse a game situation",
+      "body": "Draw a simple playing area and show the position of four attackers and two defenders. Mark one open space and draw a movement arrow for a supporting player. Write a short explanation of why the movement gives the player in possession a useful option. Include one rule that keeps the activity safe and fair."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review tactical choices",
+      "body": "Describe one moment when moving into space helped a team. Explain how communication supported the decision. Identify a safe adaptation for a learner who needs a different movement role."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-practice-1",
+      "prompt": "What is support play?",
+      "expected_answer": "Movement or positioning that gives a teammate a useful and safe option.",
+      "explanation": "Support play helps the player in possession make a decision.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-practice-2",
+      "prompt": "Why should players spread out when appropriate?",
+      "expected_answer": "To create space, reduce crowding and provide clearer passing options.",
+      "explanation": "Good spacing can make team play more organised and reduce unnecessary contact.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-practice-3",
+      "prompt": "What should defenders avoid during a modified game?",
+      "expected_answer": "Pushing, holding, dangerous contact or any action prohibited by the agreed rules.",
+      "explanation": "Defending should challenge fairly while protecting participants from injury.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-assessment-1",
+      "prompt": "Explain how creating space and support play can help a team keep possession.",
+      "expected_answer": "A response should describe moving into an open area, communicating and providing the player with the ball a safe passing option.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-assessment-2",
+      "prompt": "Analyse a team-game situation and recommend a tactical decision with a safety rule.",
+      "expected_answer": "A suitable response identifies what the player observes, a useful movement or pass, a reason for the decision and a rule such as no contact, safe spacing or use of a soft ball.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "This lesson deliberately makes no claim about KICD strand, sub-strand or specific learning-outcome alignment. Verify progression and suitability against authorized grade-specific curriculum material during administrator review.",
+    "Adapt practical work for learner accessibility, available resources and local conditions. Follow school safety procedures and provide direct teacher supervision.",
+    "This is a focused supplementary lesson, not evidence of complete coverage of the learning area.",
+    "Use a soft ball, non-slip surface and clearly defined boundaries. Avoid contact drills and adapt the game to the abilities and needs of all learners."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, images, exercises or protected curriculum-design passages are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T21:40:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "1c952f9da94bb31037f3e04f1382ab7284ffabb9376069cb47ed085a7800ccd5",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
