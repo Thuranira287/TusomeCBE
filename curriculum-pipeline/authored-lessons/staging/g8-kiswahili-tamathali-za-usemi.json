@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g8-kiswahili-tamathali-za-usemi-practice-1",
+      "question_id": "g8sw-p1",
       "prompt": "Ni maneno gani yanaweza kuonyesha tashbihi?",
       "expected_answer": "Kama au mithili ya.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-kiswahili-tamathali-za-usemi-practice-2",
+      "question_id": "g8sw-p2",
       "prompt": "Tofauti kuu kati ya tashbihi na sitiari ni ipi?",
       "expected_answer": "Tashbihi huonyesha ulinganisho wa wazi, ilhali sitiari hulinganisha moja kwa moja.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g8-kiswahili-tamathali-za-usemi-practice-3",
+      "question_id": "g8sw-p3",
       "prompt": "Fasiri “moyo wake ni jiwe” kwa muktadha wa mtu asiyejali wengine.",
       "expected_answer": "Sitiari inayoonyesha kutokuwa na huruma.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g8-kiswahili-tamathali-za-usemi-assessment-1",
+      "question_id": "g8sw-a1",
       "prompt": "Tunga tashbihi na sitiari moja moja na ueleze maana.",
       "expected_answer": "Mifano sahihi na maelezo yanayoonyesha tofauti.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g8-kiswahili-tamathali-za-usemi-assessment-2",
+      "question_id": "g8sw-a2",
       "prompt": "Kwa nini muktadha ni muhimu?",
       "expected_answer": "Husaidia kubaini maana iliyokusudiwa.",
       "mark_allocation": 3
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5f51a8cb6c5e88c83cc4aedd2b7b44dfe7fd9f6b186325e04a1e8593aa065fa3",
+  "content_hash": "ccbd0dd5c8eef43f48a88d7e89364c5b9bb02c586b37f19cf4b4b74490de8104",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-practice-1",
+      "question_id": "g7en-p1",
       "prompt": "What should a reader do before deciding what an unfamiliar word means?",
       "expected_answer": "Read nearby sentences and find clues.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-practice-2",
+      "question_id": "g7en-p2",
       "prompt": "How can a contrast clue help?",
       "expected_answer": "It shows how an unfamiliar idea differs from a known one.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-practice-3",
+      "question_id": "g7en-p3",
       "prompt": "Why check a guessed meaning in the whole sentence?",
       "expected_answer": "To ensure it fits the context and does not distort meaning.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-assessment-1",
+      "question_id": "g7en-a1",
       "prompt": "Infer a word's meaning and identify two clues.",
       "expected_answer": "A reasonable meaning supported by relevant clues.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-assessment-2",
+      "question_id": "g7en-a2",
       "prompt": "When may context be insufficient?",
       "expected_answer": "When clues are limited or several meanings are possible, consult a dictionary or teacher.",
       "mark_allocation": 3
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1fee45002223e58c09ff9c367e131b95efe688758351b87fa2c79279815e3bb8",
+  "content_hash": "bb068b91881ee9a5ae9b8561be0f1d7f6f9adfa556f45ccc49266f70594aa80b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

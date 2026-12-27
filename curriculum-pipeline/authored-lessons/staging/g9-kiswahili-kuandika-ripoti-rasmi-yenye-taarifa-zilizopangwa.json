@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g9-kiswahili-kuandika-ripoti-rasmi-yenye-taarifa-zilizopangwa-practice-1",
+      "question_id": "g9sw-p1",
       "prompt": "Ni sehemu gani hueleza kwa nini uchunguzi ulifanywa?",
       "expected_answer": "Madhumuni katika utangulizi.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g9-kiswahili-kuandika-ripoti-rasmi-yenye-taarifa-zilizopangwa-practice-2",
+      "question_id": "g9sw-p2",
       "prompt": "Kwa nini matokeo yatenganishwe na mapendekezo?",
       "expected_answer": "Matokeo ni taarifa zilizorekodiwa, huku mapendekezo ni hatua zinazotokana na matokeo.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g9-kiswahili-kuandika-ripoti-rasmi-yenye-taarifa-zilizopangwa-practice-3",
+      "question_id": "g9sw-p3",
       "prompt": "Pendekezo linapaswa kuhusiana vipi na matokeo?",
       "expected_answer": "Lijibu hitaji au tatizo lililoonyeshwa na matokeo.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g9-kiswahili-kuandika-ripoti-rasmi-yenye-taarifa-zilizopangwa-assessment-1",
+      "question_id": "g9sw-a1",
       "prompt": "Andika ripoti yenye madhumuni, mbinu, matokeo, hitimisho na mapendekezo.",
       "expected_answer": "Muundo sahihi, lugha rasmi na taarifa zisizobuniwa.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g9-kiswahili-kuandika-ripoti-rasmi-yenye-taarifa-zilizopangwa-assessment-2",
+      "question_id": "g9sw-a2",
       "prompt": "Tofauti kati ya hitimisho na pendekezo ni ipi?",
       "expected_answer": "Hitimisho hufupisha matokeo, huku pendekezo likitaja hatua inayofaa.",
       "mark_allocation": 2
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "d8175e99c0876fa5522664d260d3a22b39abeb7961c8fb4ab5f7af776a995984",
+  "content_hash": "eb514d37ca21ca6125d7c2b08de9cfdb66c73ad56665716923562e4a32ed1804",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

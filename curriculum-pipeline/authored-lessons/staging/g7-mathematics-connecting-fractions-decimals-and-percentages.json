@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-practice-1",
+      "question_id": "g7ma-p1",
       "prompt": "Write 0.25 as a percentage.",
       "expected_answer": "25%.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-practice-2",
+      "question_id": "g7ma-p2",
       "prompt": "Convert 3/5 to a decimal and percentage.",
       "expected_answer": "0.6 and 60%.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-practice-3",
+      "question_id": "g7ma-p3",
       "prompt": "12 of 30 learners join a club. Give the simplest fraction and percentage.",
       "expected_answer": "2/5 and 40%.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-assessment-1",
+      "question_id": "g7ma-a1",
       "prompt": "Express 3/4 as a decimal and percentage and show your method.",
       "expected_answer": "0.75 and 75%, with correct working.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-assessment-2",
+      "question_id": "g7ma-a2",
       "prompt": "Explain why 0.4 and 4% are not equivalent.",
       "expected_answer": "0.4 is 40%, while 4% is 0.04.",
       "mark_allocation": 3
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "805c77ab4a17f0ca118569c07118186b63985cee73b1dc863d685f75083366c3",
+  "content_hash": "7fcdbd8841f915c3d8b02fb5a62e234e8034bd837b88858d4eec9666b9bc08cb",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

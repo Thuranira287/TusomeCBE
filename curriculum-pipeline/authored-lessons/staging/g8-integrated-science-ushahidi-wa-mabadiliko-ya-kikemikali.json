@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g8-integrated-science-ushahidi-wa-mabadiliko-ya-kikemikali-practice-1",
+      "question_id": "g8is-p1",
       "prompt": "What is the main difference between physical and chemical change?",
       "expected_answer": "A chemical change forms new substances, while a physical change does not.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-integrated-science-ushahidi-wa-mabadiliko-ya-kikemikali-practice-2",
+      "question_id": "g8is-p2",
       "prompt": "Why record an observation before explaining it?",
       "expected_answer": "To separate what was seen from an interpretation.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g8-integrated-science-ushahidi-wa-mabadiliko-ya-kikemikali-practice-3",
+      "question_id": "g8is-p3",
       "prompt": "Why does bubbling alone not identify the gas?",
       "expected_answer": "Different processes can produce bubbles, so further suitable tests are needed.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g8-integrated-science-ushahidi-wa-mabadiliko-ya-kikemikali-assessment-1",
+      "question_id": "g8is-a1",
       "prompt": "Describe a safe demonstration of chemical change and two observations.",
       "expected_answer": "Teacher-supervised demonstration with accurate observations.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g8-integrated-science-ushahidi-wa-mabadiliko-ya-kikemikali-assessment-2",
+      "question_id": "g8is-a2",
       "prompt": "Give three safety rules.",
       "expected_answer": "Teacher supervision, approved small quantities, and never taste, seal or mix cleaners/unknown chemicals.",
       "mark_allocation": 3
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "a7e5580fd4986d905c8ba022bc1edad72ed27dff4446cba6d1ae6c6bbd41c050",
+  "content_hash": "8048d8bc561f513496d903f110783676f883366e32c99636b2f661f679c7f0bd",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

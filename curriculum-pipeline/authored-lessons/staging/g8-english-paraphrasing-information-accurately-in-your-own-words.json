@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-practice-1",
+      "question_id": "g8en-p1",
       "prompt": "What must remain unchanged when paraphrasing?",
       "expected_answer": "The original meaning and factual accuracy.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-practice-2",
+      "question_id": "g8en-p2",
       "prompt": "Why is changing only a few words insufficient?",
       "expected_answer": "The sentence may still copy the source structure and expression.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-practice-3",
+      "question_id": "g8en-p3",
       "prompt": "How can you check a paraphrase?",
       "expected_answer": "Compare it with the source to ensure key facts and meaning are preserved.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-assessment-1",
+      "question_id": "g8en-a1",
       "prompt": "Paraphrase a teacher-provided paragraph and identify its source.",
       "expected_answer": "Clear restatement, preserved facts and source acknowledgement.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-assessment-2",
+      "question_id": "g8en-a2",
       "prompt": "Give one difference between paraphrasing and quoting.",
       "expected_answer": "Paraphrasing restates an idea, while quoting reproduces exact words and marks them as a quotation.",
       "mark_allocation": 2
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "0bfdf228c0816983ade276dd769484c9eb9a1bff940dc906cfe9f42eb0daa68e",
+  "content_hash": "e83d78b5b74a65f51688256753e5c5c621e468d53c7ab1c8a974b0ad9c695704",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

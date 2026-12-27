@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g7-integrated-science-heat-transfer-and-choosing-suitable-insulators-practice-1",
+      "question_id": "g7is-p1",
       "prompt": "Which heat transfer can occur from the Sun through space?",
       "expected_answer": "Radiation.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g7-integrated-science-heat-transfer-and-choosing-suitable-insulators-practice-2",
+      "question_id": "g7is-p2",
       "prompt": "Why can a dry insulating layer slow cooling?",
       "expected_answer": "It reduces the rate of thermal energy transfer.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g7-integrated-science-heat-transfer-and-choosing-suitable-insulators-practice-3",
+      "question_id": "g7is-p3",
       "prompt": "Name two variables to keep constant in an insulation test.",
       "expected_answer": "Same water volume, starting temperature, container or measurement times.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g7-integrated-science-heat-transfer-and-choosing-suitable-insulators-assessment-1",
+      "question_id": "g7is-a1",
       "prompt": "Describe the three heat-transfer processes with one example each.",
       "expected_answer": "Correct descriptions and suitable examples.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g7-integrated-science-heat-transfer-and-choosing-suitable-insulators-assessment-2",
+      "question_id": "g7is-a2",
       "prompt": "Give two safety rules for a warm-water investigation.",
       "expected_answer": "Use warm not hot water, teacher handles filling, and do not touch hot equipment.",
       "mark_allocation": 2
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "a53ad6b52edba1279d44724cd5d6c58dc81ae3cf6d85bf7eca2b83affaaaf99c",
+  "content_hash": "fa4d76b097e7f941bf0d2ac7991c74e7413fec9028ed347a8df4de4b99b2c448",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-practice-1",
+      "question_id": "g8ma-p1",
       "prompt": "If two pens cost KSh 40, what do five cost at the same price?",
       "expected_answer": "KSh 100.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-practice-2",
+      "question_id": "g8ma-p2",
       "prompt": "Six equal-speed workers take eight hours. How long for twelve?",
       "expected_answer": "Four hours.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-practice-3",
+      "question_id": "g8ma-p3",
       "prompt": "Why does doubling speed halve time for a fixed distance?",
       "expected_answer": "Time equals distance divided by speed, assuming constant speed.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-assessment-1",
+      "question_id": "g8ma-a1",
       "prompt": "Solve one direct and one inverse proportion problem and show your model.",
       "expected_answer": "Correct model, calculations, units and reasoning.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-assessment-2",
+      "question_id": "g8ma-a2",
       "prompt": "Why may a real worker-time problem not be exactly inverse?",
       "expected_answer": "Different skills, space or coordination delays can affect time.",
       "mark_allocation": 2
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "3bb76291cddd73ef7512cb49da5a7b8039473aa6028ccf106011d3e3c03ca1a7",
+  "content_hash": "b6bec302bc252e57f4e1d9619670dac83e572c9fd70cbcb86b7fadb1f4538c23",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

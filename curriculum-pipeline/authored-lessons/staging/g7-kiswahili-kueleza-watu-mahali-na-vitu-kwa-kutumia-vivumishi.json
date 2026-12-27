@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g7-kiswahili-kueleza-watu-mahali-na-vitu-kwa-kutumia-vivumishi-practice-1",
+      "question_id": "g7sw-p1",
       "prompt": "Kwa nini maelezo yapangwe kabla ya kuandika?",
       "expected_answer": "Ili mawazo yawe na mtiririko na msomaji ayaelewe.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g7-kiswahili-kueleza-watu-mahali-na-vitu-kwa-kutumia-vivumishi-practice-2",
+      "question_id": "g7sw-p2",
       "prompt": "Taja kazi moja ya kivumishi.",
       "expected_answer": "Kutoa sifa au taarifa zaidi kuhusu nomino.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g7-kiswahili-kueleza-watu-mahali-na-vitu-kwa-kutumia-vivumishi-practice-3",
+      "question_id": "g7sw-p3",
       "prompt": "Andika sentensi mbili zenye vivumishi vinavyofaa.",
       "expected_answer": "Sentensi sahihi zinazoeleza kitu kwa usahihi.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g7-kiswahili-kueleza-watu-mahali-na-vitu-kwa-kutumia-vivumishi-assessment-1",
+      "question_id": "g7sw-a1",
       "prompt": "Andika aya mbili kuhusu mahali unapoipenda na utumie vivumishi.",
       "expected_answer": "Aya zenye mpangilio na lugha sahihi.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g7-kiswahili-kueleza-watu-mahali-na-vitu-kwa-kutumia-vivumishi-assessment-2",
+      "question_id": "g7sw-a2",
       "prompt": "Eleza marekebisho mawili uliyofanya.",
       "expected_answer": "Kutambua marudio, mpangilio au uchaguzi wa maneno.",
       "mark_allocation": 3
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5cd8f5729686905d8b4582b3c5a4ae525d0eaac3478693e5b8de0c1b1f6618b0",
+  "content_hash": "61298ba1cc8bbfdc4a4b77822d5133f366bc77319b76270d79352d23863b0009",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

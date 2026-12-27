@@ -63,21 +63,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g9-integrated-science-viashiria-asili-asidi-na-besi-practice-1",
+      "question_id": "g9is-p1",
       "prompt": "What is the role of an indicator?",
       "expected_answer": "It changes colour to provide evidence about acidity or basicity.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g9-integrated-science-viashiria-asili-asidi-na-besi-practice-2",
+      "question_id": "g9is-p2",
       "prompt": "Why use a teacher-provided reference key?",
       "expected_answer": "It supports consistent interpretation of colour changes.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g9-integrated-science-viashiria-asili-asidi-na-besi-practice-3",
+      "question_id": "g9is-p3",
       "prompt": "Why does colour not identify the exact substance?",
       "expected_answer": "Different substances can produce similar responses, so further suitable tests are needed.",
       "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
@@ -86,13 +86,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g9-integrated-science-viashiria-asili-asidi-na-besi-assessment-1",
+      "question_id": "g9is-a1",
       "prompt": "Describe how to compare approved samples with a natural indicator and state one limitation.",
       "expected_answer": "Correct procedure, accurate recording and cautious interpretation.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g9-integrated-science-viashiria-asili-asidi-na-besi-assessment-2",
+      "question_id": "g9is-a2",
       "prompt": "Give three safety rules.",
       "expected_answer": "Use labelled teacher-approved samples, never taste unknown liquids, never mix cleaners, and follow disposal instructions.",
       "mark_allocation": 2
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "a73eadc3864b525462fdffd783c3ce87f0eec044377ecb391bd82b202196ddbf",
+  "content_hash": "008b5d4e32da64f7d51ab3afc32cfaf377fd49297a499182d92b0617c897f30c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
