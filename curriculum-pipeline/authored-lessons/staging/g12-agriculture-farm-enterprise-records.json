@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-agriculture-farm-enterprise-records",
+  "grade": "12",
+  "learning_area": "Agriculture",
+  "topic": "Using farm records to evaluate an enterprise",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use production, input and sales records to calculate enterprise results."
+  ],
+  "success_criteria": [
+    "Use production, input and sales records to calculate enterprise results.",
+    "Use evidence, vocabulary or calculations to support an explanation.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "gross income",
+      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+    },
+    {
+      "term": "variable cost",
+      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+    },
+    {
+      "term": "gross margin",
+      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+    },
+    {
+      "term": "ledger",
+      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Consider this situation: Analyse a fictional farm ledger. Calculate gross margin, identify one missing record and suggest an evidence-based decision. What do you know, what evidence is needed and what should not be assumed?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Farm records support decisions about costs, output, sales, labour, stock and resource use. Gross income is sales revenue before costs; gross margin is gross income less variable costs for a defined enterprise. Records need dates, units, quantities and consistent categories. A positive gross margin does not prove the whole farm is profitable because fixed costs remain."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "An enterprise records sales of KES 18,000 and variable costs of KES 11,500. Gross margin = 18,000 − 11,500 = KES 6,500. This excludes fixed costs such as long-term equipment and some overheads."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Examine another example of using farm records to evaluate an enterprise. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Analyse a fictional farm ledger. Calculate gross margin, identify one missing record and suggest an evidence-based decision. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-agriculture-farm-enterprise-records-p1",
+      "prompt": "Explain one key principle in using farm records to evaluate an enterprise.",
+      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
+      "explanation": "Define the principle and explain how it applies to the situation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-agriculture-farm-enterprise-records-p2",
+      "prompt": "What evidence or calculation supports the conclusion?",
+      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
+      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-agriculture-farm-enterprise-records-p3",
+      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
+      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
+      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-agriculture-farm-enterprise-records-a1",
+      "prompt": "Describe the main ideas in using farm records to evaluate an enterprise and apply them to a new example.",
+      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-agriculture-farm-enterprise-records-a2",
+      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
+      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Practical work must follow school risk assessment and competent supervision. Use simulations or supplied data where equipment or site work could create risk."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:25:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "2299235756dfbe80d33e345c56cafac049e7d1b9f18441d96bad8d41a81376de"
+}

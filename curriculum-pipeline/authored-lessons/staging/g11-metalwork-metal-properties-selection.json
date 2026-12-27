@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-metalwork-metal-properties-selection",
+  "grade": "11",
+  "learning_area": "Metalwork",
+  "topic": "Selecting metals by material properties",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Compare metals using strength, ductility, hardness, corrosion resistance, density and intended use."
+  ],
+  "success_criteria": [
+    "Compare metals using strength, ductility, hardness, corrosion resistance, density and intended use.",
+    "Use evidence, vocabulary or calculations to support an explanation.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "ductility",
+      "meaning": "A key term for explaining selecting metals by material properties accurately."
+    },
+    {
+      "term": "hardness",
+      "meaning": "A key term for explaining selecting metals by material properties accurately."
+    },
+    {
+      "term": "corrosion",
+      "meaning": "A key term for explaining selecting metals by material properties accurately."
+    },
+    {
+      "term": "alloy",
+      "meaning": "A key term for explaining selecting metals by material properties accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Consider this situation: Compare three fictional material data cards for a small non-load-bearing outdoor item. Recommend a material using four criteria. What do you know, what evidence is needed and what should not be assumed?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Metal selection depends on product function and environment. Strength describes resistance to applied forces; hardness relates to resistance to indentation; ductility is ability to deform in tension without breaking; corrosion resistance concerns environmental degradation. Cost, availability, joining and recyclability also matter."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "An outdoor sign bracket needs low mass, adequate strength and corrosion resistance. Compare supplied data for two metals and consider coating, maintenance and cost. The comparison is not engineering certification."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Examine another example of selecting metals by material properties. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Compare three fictional material data cards for a small non-load-bearing outdoor item. Recommend a material using four criteria. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-metalwork-metal-properties-selection-p1",
+      "prompt": "Explain one key principle in selecting metals by material properties.",
+      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
+      "explanation": "Define the principle and explain how it applies to the situation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-metalwork-metal-properties-selection-p2",
+      "prompt": "What evidence or calculation supports the conclusion?",
+      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
+      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-metalwork-metal-properties-selection-p3",
+      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
+      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
+      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-metalwork-metal-properties-selection-a1",
+      "prompt": "Describe the main ideas in selecting metals by material properties and apply them to a new example.",
+      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-metalwork-metal-properties-selection-a2",
+      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
+      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Practical work must follow school risk assessment and competent supervision. Use simulations or supplied data where equipment or site work could create risk."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:25:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "157653050a02add4ed862e77415350b47149cb845b72fdbca88a4536f12ccaab"
+}
