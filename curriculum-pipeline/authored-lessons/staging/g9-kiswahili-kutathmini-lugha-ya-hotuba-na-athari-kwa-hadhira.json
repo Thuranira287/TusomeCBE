@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira",
+  "grade": "9",
+  "learning_area": "Kiswahili",
+  "topic": "Kutathmini matumizi ya lugha katika hotuba na athari kwa hadhira",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuchambua uchaguzi wa maneno, mifano na mpangilio wa hotuba na kueleza athari zake kwa hadhira."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hadhira",
+      "meaning": "Watu wanaosikiliza au kusoma ujumbe."
+    },
+    {
+      "term": "toni",
+      "meaning": "Namna sauti au lugha inavyoonyesha mtazamo wa mzungumzaji."
+    },
+    {
+      "term": "msisitizo",
+      "meaning": "Mbinu ya kuonyesha wazo kuwa muhimu zaidi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kutathmini matumizi ya lugha katika hotuba na athari kwa hadhira\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Hotuba yenye matokeo huzingatia kusudi na hadhira. Mzungumzaji huchagua msamiati, mifano na toni inayofaa mazingira. Maswali ya balagha, marudio na takwimu vinaweza kusisitiza hoja, lakini matumizi yake lazima yawe ya kweli na yasiyopotosha. Tathmini hotuba kwa kuangalia kama lugha inasaidia ujumbe, inaheshimu hadhira na ina ushahidi unaoaminika."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Katika hotuba kuhusu usalama barabarani, msemaji anaweza kutumia mfano wa kuvuka barabara kwa uangalifu na takwimu kutoka chanzo kinachoaminika. Kurudia kauli 'usalama ni jukumu letu sote' kunaweza kusisitiza wajibu wa pamoja, lakini hakuchukui nafasi ya ushahidi."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Soma hotuba fupi ya kubuniwa kuhusu utunzaji wa mazingira. Weka alama kwa kauli kuu, maneno yenye hisia, mfano na sentensi ya msisitizo. Jadili kama kila mbinu inafaa kwa hadhira iliyokusudiwa."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika tathmini ya maneno 150–180 ya hotuba fupi. Taja mbinu mbili za lugha, nukuu vipande vifupi vya matini ya darasani na eleza athari zake bila kudhani kuwa kila hadhira itaitikia sawa."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kutathmini matumizi ya lugha katika hotuba na athari kwa hadhira\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-p1",
+      "prompt": "Hadhira huathirije uchaguzi wa lugha?",
+      "expected_answer": "Mzungumzaji huchagua msamiati, mifano na toni kulingana na maarifa na mazingira ya wasikilizaji.",
+      "explanation": "Lugha inayofaa huongeza uelewekaji na heshima.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-p2",
+      "prompt": "Je, marudio peke yake huthibitisha ukweli wa dai?",
+      "expected_answer": "Hapana; dai linahitaji ushahidi unaoaminika.",
+      "explanation": "Msisitizo wa lugha si mbadala wa uthibitisho.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-p3",
+      "prompt": "Taja kipengele kimoja cha kutathmini toni.",
+      "expected_answer": "Iwapo toni inafaa kusudi na hadhira na haidhalilishi wasikilizaji.",
+      "explanation": "Toni huathiri namna ujumbe unavyopokelewa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-a1",
+      "prompt": "Hadhira huathirije uchaguzi wa lugha?",
+      "expected_answer": "Mzungumzaji huchagua msamiati, mifano na toni kulingana na maarifa na mazingira ya wasikilizaji.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-a2",
+      "prompt": "Taja kipengele kimoja cha kutathmini toni.",
+      "expected_answer": "Iwapo toni inafaa kusudi na hadhira na haidhalilishi wasikilizaji.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "f217e88f9a5decfa53219eca6cf3951847081b5d85ad9a228ec656510bddd297"
+}
