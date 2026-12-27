@@ -71,21 +71,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-practice-1",
+      "question_id": "g9-cas-stage-production-design-light-sound-and-costume-p1",
       "prompt": "What is a cue sheet used for?",
       "expected_answer": "It records planned cues, their timing and who is responsible for carrying them out.",
       "explanation": "A cue sheet helps the production team coordinate technical and performance actions.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-practice-2",
+      "question_id": "g9-cas-stage-production-design-light-sound-and-costume-p2",
       "prompt": "Give one way lighting can support a performance.",
       "expected_answer": "It can direct audience attention or help communicate a change in mood or setting.",
       "explanation": "Lighting should clarify the scene without making the space unsafe.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-practice-3",
+      "question_id": "g9-cas-stage-production-design-light-sound-and-costume-p3",
       "prompt": "Why should a sound cue remain at a comfortable level?",
       "expected_answer": "To protect hearing, avoid distress and ensure dialogue or other important sounds remain clear.",
       "explanation": "Sound should support rather than overwhelm the performance.",
@@ -94,13 +94,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-assessment-1",
+      "question_id": "g9-cas-stage-production-design-light-sound-and-costume-a1",
       "prompt": "Describe how lighting, sound and costume can each support a performance.",
       "expected_answer": "Lighting can direct attention or suggest mood; sound can establish atmosphere or signal transitions; costume can communicate role or setting while allowing movement.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g9-creative-arts-and-sports-stage-production-design-light-sound-and-costume-assessment-2",
+      "question_id": "g9-cas-stage-production-design-light-sound-and-costume-a2",
       "prompt": "Prepare a safe production plan for a short scene and justify two design choices.",
       "expected_answer": "A suitable plan identifies audience and purpose, practical cues, responsible people, accessible choices, safe equipment use, clear sightlines and unobstructed exits.",
       "mark_allocation": 6
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "d8591cc3f8735ab2a8aedcf3e8166ed2ebb408a78dce344c3b504bc816b74b57",
+  "content_hash": "70e1fa4fe4bae4b57f55de81a5704fab215e62f0f627b22545f4b44ee228d623",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
