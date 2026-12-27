@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-social-studies-constitution-and-national-values-in-daily-life",
+  "grade": "7",
+  "learning_area": "Social Studies",
+  "topic": "The Constitution of Kenya and national values in daily life",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain why a constitution is important and give practical examples of upholding national values and responsible citizenship."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "constitution",
+      "meaning": "The foundational legal framework for a country's governance and rights."
+    },
+    {
+      "term": "accountability",
+      "meaning": "The duty to explain and take responsibility for actions."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Present a classroom scenario in which learners need fair rules for sharing resources and resolving disagreements. Ask why agreed rules should apply to everyone."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "A constitution is the foundational legal framework for governance. It establishes public institutions and their powers and sets out rights, responsibilities and principles. Kenya's Constitution identifies national values and principles of governance including participation, human dignity, equity, social justice, inclusiveness, equality, human rights, non-discrimination, good governance, integrity, transparency and accountability. These guide public institutions and citizens. Learners should distinguish constitutional principles from personal preferences and understand that protecting the Constitution includes respecting lawful processes and other people's rights."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A class agrees how to allocate shared learning materials. A fair rule is discussed openly, applies consistently, allows concerns to be raised and identifies how decisions can be reviewed. The example illustrates participation, fairness and accountability without claiming classroom rules have the same legal status as the national Constitution."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Analyse fictional situations involving exclusion, misuse of shared resources or decisions made without consultation. Identify a relevant national value and propose a lawful, respectful action. Do not disclose private family or political information."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a paragraph explaining two reasons a country needs a constitution. Give two examples of how a learner can demonstrate national values at school or in the community."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-practice-1",
+      "prompt": "What is the main purpose of a constitution?",
+      "expected_answer": "It provides the foundational legal framework for governance, institutions, rights and responsibilities.",
+      "explanation": "A constitution sets rules and principles for public authority and citizenship.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-practice-2",
+      "prompt": "Give two examples of national values in Kenya.",
+      "expected_answer": "Examples include human dignity, equity, social justice, inclusiveness, equality, human rights, integrity, transparency and accountability.",
+      "explanation": "The Constitution identifies values that guide public affairs and citizenship.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-practice-3",
+      "prompt": "How can a learner demonstrate accountability with shared school resources?",
+      "expected_answer": "Use them responsibly, follow procedures, report damage honestly and return them as required.",
+      "explanation": "Accountability means accepting responsibility for actions and their effects.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-assessment-1",
+      "prompt": "Explain three reasons a country needs a constitution.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-assessment-2",
+      "prompt": "Describe two actions that uphold national values and explain the value shown in each.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 5.0 Political Development and Governance; 5.2 The Constitution of Kenya. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "77f711707238ebf8065efa79a527953a97ae486432adcad820de34a840eade68",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

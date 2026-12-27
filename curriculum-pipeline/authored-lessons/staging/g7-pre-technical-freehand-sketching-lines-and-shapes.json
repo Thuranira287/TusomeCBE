@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-pre-technical-freehand-sketching-lines-and-shapes",
+  "grade": "7",
+  "learning_area": "Pre-Technical Studies",
+  "topic": "Free-hand sketching of lines and two-dimensional shapes",
+  "sequence": 5,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Apply basic free-hand sketching techniques to produce clear lines and two-dimensional shapes."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "proportion",
+      "meaning": "The relative size of parts of a drawing."
+    },
+    {
+      "term": "hatching",
+      "meaning": "A series of lines used to suggest tone or surface."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Ask how a designer could quickly record an idea when drawing instruments are unavailable. Explain that a sketch can be refined later."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Free-hand sketching is drawing without relying on instruments to construct every line. It develops observation, proportion and quick communication of ideas. A steady posture, light initial guide lines and controlled pencil movement improve clarity. Learners practise horizontal, vertical, diagonal and curved lines before combining them into shapes. Box or centreline methods can help establish proportion and alignment. Hatching and cross-hatching can suggest tone or surface but should not obscure the outline. A sketch is approximate unless dimensions and tolerances are separately specified."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "To sketch a rectangle, a learner lightly marks approximate width and height, draws opposite sides with steady strokes and checks that corners and proportions are consistent. The learner darkens the final outline after checking the shape."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Practise parallel lines, diagonals, circles, triangles and rectangles on plain paper. Use light guide lines, compare proportions with a partner and try hatching in a separate area. Feedback focuses on clarity and improvement."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Produce a sketch sheet containing three line types and three labelled two-dimensional shapes. Add a note describing one technique that helped keep the shapes proportionate."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-practice-1",
+      "prompt": "What is free-hand sketching?",
+      "expected_answer": "Drawing by hand without using instruments to construct every line.",
+      "explanation": "It is useful for quickly communicating visual ideas.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-practice-2",
+      "prompt": "Why are light guide lines useful?",
+      "expected_answer": "They help establish position and proportion and can be adjusted before the final outline is darkened.",
+      "explanation": "Planning lightly makes correction easier.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-practice-3",
+      "prompt": "Why should a sketch not automatically be treated as a measured production drawing?",
+      "expected_answer": "A free-hand sketch is usually approximate unless dimensions and tolerances are separately specified.",
+      "explanation": "A sketch communicates an idea but may not contain all manufacturing information.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-assessment-1",
+      "prompt": "Describe three techniques that can improve free-hand sketching.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-assessment-2",
+      "prompt": "Produce a clear free-hand sketch of two labelled 2D shapes and explain how you checked proportion.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 2.0 Communication in Pre-Technical Studies; 2.2 Free-hand sketching. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Pre-Technical-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "a3a13572be1050362d273a0f3bb6a9652c6cb49945560cf49d2b58ee37c5ea79",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

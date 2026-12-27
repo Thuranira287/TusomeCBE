@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-social-studies-peaceful-conflict-resolution",
+  "grade": "8",
+  "learning_area": "Social Studies",
+  "topic": "Peaceful conflict resolution in communities",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify causes of interpersonal conflict and apply respectful, non-violent steps for resolving disagreements."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "mediation",
+      "meaning": "A process in which an impartial person helps parties discuss a disagreement."
+    },
+    {
+      "term": "de-escalation",
+      "meaning": "Actions that reduce tension and risk during conflict."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Describe a fictional disagreement over the use of a shared school space. Ask what each person may need and how the disagreement could be handled safely."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Conflict can arise from different needs, interests, beliefs, expectations or access to resources. A disagreement need not become violence. Peaceful approaches include listening without interruption, identifying the issue rather than attacking a person, checking facts, expressing needs respectfully, generating options, agreeing on a fair action and reviewing the agreement. An impartial mediator may help when participants cannot reach agreement. Threats, bullying, discrimination and abuse require safeguarding and adult support; learners should not mediate unsafe situations themselves."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "Two groups want to use the same room. Each explains its need, checks the timetable and considers alternatives. They agree on a schedule and a review point. The solution addresses the issue without labelling either group as bad."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Practise an agreed listening sequence using low-risk fictional scenarios. Observers note whether each person states the issue, listens, summarises the other view and proposes a non-violent option. Stop any role-play that becomes personal or unsafe."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a five-step plan for resolving a minor disagreement respectfully. Add one example of a situation that must be referred to a trusted adult rather than handled by learners alone."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-1",
+      "prompt": "Give one common cause of conflict.",
+      "expected_answer": "Different needs, interests, beliefs, expectations or competition over resources can cause conflict.",
+      "explanation": "Recognising causes helps people address issues rather than blame individuals.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-2",
+      "prompt": "Why is active listening useful during a disagreement?",
+      "expected_answer": "It helps each person understand the other's concern and reduces misunderstanding.",
+      "explanation": "Listening supports accurate communication and fair problem-solving.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-3",
+      "prompt": "When should a learner seek adult support instead of mediating?",
+      "expected_answer": "When there are threats, bullying, abuse, discrimination, violence or a safety risk.",
+      "explanation": "Safeguarding takes priority"
+    },
+    {
+      "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-4",
+      "prompt": " learners should not handle unsafe situations alone.",
+      "expected_answer": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-social-studies-peaceful-conflict-resolution-assessment-1",
+      "prompt": "Describe four steps in a peaceful conflict-resolution process.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-social-studies-peaceful-conflict-resolution-assessment-2",
+      "prompt": "Explain one situation that requires adult or safeguarding support and why.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 3.0 People and Relationships; Peaceful Conflict Resolutions. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-8-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "abe28e9ba5c815ce3a0eb9c8de23de6145285e4b9932176ff338a39b26cc76b1",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

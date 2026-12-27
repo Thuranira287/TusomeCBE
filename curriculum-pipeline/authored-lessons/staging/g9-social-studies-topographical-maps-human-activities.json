@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-social-studies-topographical-maps-human-activities",
+  "grade": "9",
+  "learning_area": "Social Studies",
+  "topic": "Reading topographical maps to interpret human activities",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Interpret selected symbols, relief and human activities represented on a topographical map."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "contour line",
+      "meaning": "A line joining points of equal elevation on a map."
+    },
+    {
+      "term": "map key",
+      "meaning": "A guide explaining the symbols used on a map."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Display a teacher-provided topographical map extract. Ask what clues could show where people live, travel, farm or work."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "A topographical map represents selected natural and human-made features using conventional symbols, contour lines, grid references and other map information. Human activities may be inferred from settlements, roads, railways, bridges, cultivated land, dams, quarries or service facilities. Contour lines help describe relief: close spacing generally indicates a steeper slope, while wider spacing generally indicates a gentler slope. Interpretation requires checking the key, scale, direction and date. A map shows selected information at a particular scale and time; it does not reveal every activity or explain why a feature exists."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A map extract shows a settlement near a road and cultivated plots on gently spaced contours. Learners identify the evidence and cautiously infer that access and terrain may influence land use. They distinguish visible symbols from explanations."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Use a practice map key to identify three human-made and two physical features. Describe one relationship between a physical feature and a human activity, supporting it with map evidence and a grid reference."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Select two human activities shown on a practice map. Describe their symbols, identify one environmental factor that may influence each and state one limitation of drawing conclusions from a map alone."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-social-studies-topographical-maps-human-activities-practice-1",
+      "prompt": "What do contour lines represent?",
+      "expected_answer": "They join points of equal elevation and help represent relief.",
+      "explanation": "Contour patterns help readers understand the shape and steepness of land.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-social-studies-topographical-maps-human-activities-practice-2",
+      "prompt": "What does close spacing of contour lines usually indicate?",
+      "expected_answer": "A steep slope.",
+      "explanation": "A greater elevation change over a shorter horizontal distance indicates steeper terrain.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-social-studies-topographical-maps-human-activities-practice-3",
+      "prompt": "Why should a map reader use the key?",
+      "expected_answer": "The key explains conventional symbols and reduces the risk of misidentifying features.",
+      "explanation": "Symbols must be interpreted using the map's own legend.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-social-studies-topographical-maps-human-activities-assessment-1",
+      "prompt": "Explain how a topographical map can identify and describe human activities.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g9-social-studies-topographical-maps-human-activities-assessment-2",
+      "prompt": "Interpret one relationship between relief and land use from a supplied map extract, using evidence.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 4.0 Natural and Historic Built Environments; 4.1 Topographical Maps. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://drive.google.com/file/d/1gMXIzQnV-F1a7n_dJ82QU2-BTtw3B-NW/preview",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "2d48f8e36c17ab5e9c8bfd65944c6cd378c2991113d70a69d7fee932df2319d9",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

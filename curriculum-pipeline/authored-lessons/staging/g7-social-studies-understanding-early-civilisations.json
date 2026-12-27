@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-social-studies-understanding-early-civilisations",
+  "grade": "7",
+  "learning_area": "Social Studies",
+  "topic": "Understanding early civilisations and their contributions",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Describe features of early civilisations and explain how selected developments influenced later societies."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "civilisation",
+      "meaning": "An organised human society with developed social, economic and cultural systems."
+    },
+    {
+      "term": "archaeological evidence",
+      "meaning": "Objects and remains studied to learn about past societies."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Compare familiar community practices with evidence about organised life in early societies. Ask what evidence historians might use to understand the past."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Early civilisations were organised societies with features such as settled communities, food production, specialised work, trade, leadership, belief systems and record keeping. These features developed differently across regions and periods. Reliable water, fertile land, food production and exchange supported some settlements. Historians use material remains, buildings, tools, written records and carefully interpreted oral traditions. Evidence must be distinguished from interpretation, and societies should be compared in context rather than ranked as superior or inferior."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A drawing shows an ancient settlement with homes, fields, a storage area and a meeting place. Learners identify visible evidence of settled life and propose that food production and cooperation supported the settlement. They label observations separately from interpretations."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Compare two teacher-provided descriptions of early settlements. Create a chart about food, work, trade, leadership and cultural life. Explain one similarity, one difference and one question the evidence cannot answer."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Explain two features of an early civilisation and one way farming, trade, specialised work or record keeping influenced later societies. Support each statement with an example."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-social-studies-understanding-early-civilisations-practice-1",
+      "prompt": "Name two features of an early civilisation.",
+      "expected_answer": "Examples include organised settlements, food production, specialised work, trade, leadership, belief systems or record keeping.",
+      "explanation": "These features help historians describe social and economic organisation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-social-studies-understanding-early-civilisations-practice-2",
+      "prompt": "Why is archaeological evidence useful?",
+      "expected_answer": "Objects and remains provide evidence about tools, homes, food, work and exchange.",
+      "explanation": "Material evidence helps researchers test explanations about the past.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-social-studies-understanding-early-civilisations-practice-3",
+      "prompt": "Why should early civilisations be compared in context rather than ranked?",
+      "expected_answer": "They developed under different environmental and historical conditions"
+    },
+    {
+      "question_id": "g7-social-studies-understanding-early-civilisations-practice-4",
+      "prompt": " comparisons should use evidence and avoid assuming one universal path.",
+      "expected_answer": "Historical comparison should be evidence-based and avoid cultural stereotypes.",
+      "explanation": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-social-studies-understanding-early-civilisations-assessment-1",
+      "prompt": "Describe three features of an early civilisation and explain one contribution to later society.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g7-social-studies-understanding-early-civilisations-assessment-2",
+      "prompt": "Distinguish an observation from an interpretation using one example of historical evidence.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 2.0 People and Relationships; 2.2 Early Civilisation. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "d37c7c6bf1fc76c58402e5607d84c54ffba5e19484fbe665637a7ec1824461b0",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

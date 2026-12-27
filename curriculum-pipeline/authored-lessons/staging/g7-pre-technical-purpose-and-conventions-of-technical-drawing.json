@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing",
+  "grade": "7",
+  "learning_area": "Pre-Technical Studies",
+  "topic": "Purpose and basic conventions of technical drawing",
+  "sequence": 4,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how technical drawings communicate information and identify basic conventions used in simple designs."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "dimension",
+      "meaning": "A measurement describing the size of an object."
+    },
+    {
+      "term": "technical drawing",
+      "meaning": "A visual method for communicating design information."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Show a simple labelled sketch of a classroom object beside a photograph. Ask what information the sketch communicates clearly."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Technical drawing communicates the shape, size and arrangement of an object or idea using agreed visual conventions. A drawing may use clear outlines, labels, dimensions, simple views and appropriate instruments. Lines should be neat, labels readable and dimensions should include units. A drawing is not automatically a complete manufacturing instruction. The reader must understand its title, view, scale where provided and notes. Drawing instruments should be used carefully and stored safely."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner prepares a front-view drawing of a rectangular storage box. The learner adds a title, straight outline, two dimensions with units and labels for the lid and base. The drawing communicates selected information without claiming to show every construction detail."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Compare two simple drawings of the same object. Identify which has clearer title, outline, labels and dimensions, then improve a basic sketch using a ruler and pencil."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Draw a simple front view of a familiar non-electrical object. Add a title, at least two labels and two dimensions with units. Explain how the drawing helps another person understand the object."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-practice-1",
+      "prompt": "What is one main purpose of technical drawing?",
+      "expected_answer": "To communicate information about the shape, size or arrangement of an object or idea.",
+      "explanation": "A drawing communicates design information for others to interpret.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-practice-2",
+      "prompt": "Why should dimensions include units?",
+      "expected_answer": "Units show whether a measurement is in millimetres, centimetres or another unit and prevent ambiguity.",
+      "explanation": "A number without a unit may be misunderstood.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-practice-3",
+      "prompt": "How can a drawing be made clearer?",
+      "expected_answer": "Use a title, neat lines, readable labels, appropriate views and dimensions with units.",
+      "explanation": "Clear conventions make a drawing easier to interpret.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-assessment-1",
+      "prompt": "State four features that make a simple technical drawing clear and useful.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-assessment-2",
+      "prompt": "Produce a labelled drawing of a familiar object with two correctly written dimensions.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 2.0 Communication in Pre-Technical Studies; 2.1 Introduction to Drawing. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Pre-Technical-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "be140a82f603b4e02de1b069bfeebdad6890dae630d612d0aea51222cc943ea3",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

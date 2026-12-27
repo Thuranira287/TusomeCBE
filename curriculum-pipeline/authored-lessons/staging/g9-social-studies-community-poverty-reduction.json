@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-social-studies-community-poverty-reduction",
+  "grade": "9",
+  "learning_area": "Social Studies",
+  "topic": "Community strategies for reducing poverty sustainably",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how education, skills, prudent resource use and community initiatives can contribute to poverty reduction."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "multidimensional poverty",
+      "meaning": "Disadvantage involving several aspects of life, not income alone."
+    },
+    {
+      "term": "livelihood",
+      "meaning": "The means by which a person or household supports life."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Present a fictional community with limited access to markets and services. Ask learners to identify strengths and resources the community could build on."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Poverty is multidimensional: it can involve inadequate income as well as limited access to education, health care, safe water, housing, decent work and opportunities to participate. Strategies may include skills development, appropriate financial services, fair markets, infrastructure, social protection, local enterprise, cooperative action and sustainable management of natural resources. Solutions should be shaped by evidence and community participation. Over-exploitation of land, forests, fisheries or water may provide short-term gains but undermine livelihoods over time. Poverty should not be explained by blaming individuals or groups."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A farming community loses produce because it spoils before reaching buyers. Learners consider better storage, shared transport, value addition and reliable market information. They compare costs, benefits, inclusion and environmental effects rather than assuming one solution fits every community."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Select a fictional local challenge and map its causes, community assets, possible partners and two realistic interventions. Identify who may benefit, who may be excluded and what evidence would show whether the intervention works."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a short proposal for one sustainable poverty-reduction initiative. State the problem, resources needed, expected benefits, possible risks and one measure for evaluating progress."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-social-studies-community-poverty-reduction-practice-1",
+      "prompt": "Why is poverty described as multidimensional?",
+      "expected_answer": "It can involve income and access to services, opportunities, safe living conditions and participation.",
+      "explanation": "A single income measure may not describe all forms of disadvantage.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-social-studies-community-poverty-reduction-practice-2",
+      "prompt": "Give two community strategies that may support poverty reduction.",
+      "expected_answer": "Skills development, local enterprise, improved storage or market access, infrastructure, cooperatives or social protection.",
+      "explanation": "Strategies should address identified barriers and local conditions.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-social-studies-community-poverty-reduction-practice-3",
+      "prompt": "Why should a poverty-reduction project consider environmental sustainability?",
+      "expected_answer": "Depleting soil, water, forests or other resources can damage future livelihoods and worsen vulnerability.",
+      "explanation": "Long-term outcomes depend on responsible resource use.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-social-studies-community-poverty-reduction-assessment-1",
+      "prompt": "Explain four factors that may contribute to poverty and identify two possible responses.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9-social-studies-community-poverty-reduction-assessment-2",
+      "prompt": "Propose a sustainable community initiative and justify how its progress could be assessed.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 3.0 People and Relationships; 3.3 Poverty Reduction. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://drive.google.com/file/d/1gMXIzQnV-F1a7n_dJ82QU2-BTtw3B-NW/preview",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "b20f4855bcf82798ec495be26df87365b136d19c8b5fe8fc38fae10d92369c52",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
