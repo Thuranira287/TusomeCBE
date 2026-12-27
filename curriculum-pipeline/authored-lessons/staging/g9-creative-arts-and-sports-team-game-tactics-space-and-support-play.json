@@ -71,21 +71,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-practice-1",
+      "question_id": "g9-cas-team-game-tactics-space-and-support-play-p1",
       "prompt": "What is support play?",
       "expected_answer": "Movement or positioning that gives a teammate a useful and safe option.",
       "explanation": "Support play helps the player in possession make a decision.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-practice-2",
+      "question_id": "g9-cas-team-game-tactics-space-and-support-play-p2",
       "prompt": "Why should players spread out when appropriate?",
       "expected_answer": "To create space, reduce crowding and provide clearer passing options.",
       "explanation": "Good spacing can make team play more organised and reduce unnecessary contact.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-practice-3",
+      "question_id": "g9-cas-team-game-tactics-space-and-support-play-p3",
       "prompt": "What should defenders avoid during a modified game?",
       "expected_answer": "Pushing, holding, dangerous contact or any action prohibited by the agreed rules.",
       "explanation": "Defending should challenge fairly while protecting participants from injury.",
@@ -94,13 +94,13 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-assessment-1",
+      "question_id": "g9-cas-team-game-tactics-space-and-support-play-a1",
       "prompt": "Explain how creating space and support play can help a team keep possession.",
       "expected_answer": "A response should describe moving into an open area, communicating and providing the player with the ball a safe passing option.",
       "mark_allocation": 5
     },
     {
-      "question_id": "g9-creative-arts-and-sports-team-game-tactics-space-and-support-play-assessment-2",
+      "question_id": "g9-cas-team-game-tactics-space-and-support-play-a2",
       "prompt": "Analyse a team-game situation and recommend a tactical decision with a safety rule.",
       "expected_answer": "A suitable response identifies what the player observes, a useful movement or pass, a reason for the decision and a rule such as no contact, safe spacing or use of a soft ball.",
       "mark_allocation": 6
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1c952f9da94bb31037f3e04f1382ab7284ffabb9376069cb47ed085a7800ccd5",
+  "content_hash": "5c633c045f325df641068b6359d79de5f0506ca039c03f8b3dc477e14355f0ef",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
