@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-cre-stewardship-over-animals-fish-birds",
+  "grade": "7",
+  "learning_area": "Christian Religious Education",
+  "topic": "Stewardship over animals, fish and birds",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain the responsibilities associated with stewardship over animals, fish and birds and propose safe ways to protect them in the local environment."
+  ],
+  "success_criteria": [
+    "I can explain stewardship in the context of caring for living creatures.",
+    "I can identify practical actions that protect animals, fish and birds.",
+    "I can distinguish safe observation and care from actions that may harm wildlife or people."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Stewardship",
+      "meaning": "Responsible care and management of something entrusted to a person."
+    },
+    {
+      "term": "Habitat",
+      "meaning": "The natural or managed place where a living organism finds what it needs."
+    },
+    {
+      "term": "Welfare",
+      "meaning": "The health, safety and well-being of a living creature."
+    },
+    {
+      "term": "Conservation",
+      "meaning": "Protecting and using natural resources responsibly so they can continue to support life."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Notice the living things around us",
+      "body": "Ask learners to name animals, fish and birds they may observe at home, school or in the wider environment. Discuss how these living creatures depend on suitable food, water, shelter and safe surroundings. Establish that learners must observe wildlife from a safe distance and must not handle unknown animals."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand stewardship",
+      "body": "The Grade 7 CRE design places stewardship over animals, fish and birds in Strand 2.0, Creation, Sub-strand 2.2. It guides learners to explain responsibilities over creation, discuss ways to protect animals, fish and birds, practise good stewardship and appreciate the environment. In this original supplementary lesson, stewardship means responsible care rather than ownership or uncontrolled use. Learners should study the biblical references identified by their teacher in an approved Bible and express the ideas in their own words."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Respond to an animal-welfare concern",
+      "body": "Suppose a learner sees a domestic animal without clean water. A responsible response is to tell the owner or another trusted adult and ask how help can be provided safely. The learner should not approach an unfamiliar or distressed animal alone. The example shows that care includes recognising a problem, respecting safety and involving someone able to act."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Plan a safe protection action",
+      "body": "In groups, choose one fictional situation involving animals, fish or birds: litter near a pond, destruction of a nesting area, or a domestic animal without suitable shelter. Identify the possible harm, suggest a safe preventive action and name the adult or responsible organisation that could help. Do not enter water, disturb nests, feed wildlife or handle animals as part of this activity."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create a stewardship message",
+      "body": "Prepare a short poster, message or oral presentation encouraging one practical action that protects animals, fish or birds. Include the problem, the safe action and one reason it matters. Use respectful language and avoid making unsupported claims about local wildlife."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review responsibility and safety",
+      "body": "Explain one way a learner can show stewardship in everyday life. Identify one action that should only be carried out by a trained or responsible adult. Reflect on how caring for living creatures can contribute to a healthier environment and a more responsible community."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-cre-stewardship-over-animals-fish-birds-practice-1",
+      "prompt": "What does stewardship mean in this lesson?",
+      "expected_answer": "Responsible care and management of living creatures and the environment entrusted to people.",
+      "explanation": "Stewardship involves responsibility, care and safe use rather than careless treatment.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-cre-stewardship-over-animals-fish-birds-practice-2",
+      "prompt": "Give one safe action a learner could take after noticing litter near a pond.",
+      "expected_answer": "Tell a teacher or responsible adult and, if the area is declared safe, join an organised clean-up using suitable supervision and protective equipment.",
+      "explanation": "Learners should not enter water or handle unknown waste; safe action involves responsible supervision.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-cre-stewardship-over-animals-fish-birds-practice-3",
+      "prompt": "Why should learners avoid disturbing birds' nests?",
+      "expected_answer": "Disturbing nests can harm birds, eggs or chicks and interfere with their habitat.",
+      "explanation": "Protecting wildlife includes observing from a safe distance and avoiding interference.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-cre-stewardship-over-animals-fish-birds-assessment-1",
+      "prompt": "Explain stewardship over animals, fish and birds and give two practical examples.",
+      "expected_answer": "Stewardship is responsible care for living creatures. Examples include preventing litter from reaching water, reporting animal-welfare concerns to adults, protecting habitats and observing wildlife without disturbance.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-cre-stewardship-over-animals-fish-birds-assessment-2",
+      "prompt": "A learner finds an unfamiliar injured bird. Describe a safe and responsible response.",
+      "expected_answer": "Keep a safe distance, do not touch or attempt treatment, and inform a responsible adult who can contact an appropriate wildlife or animal-welfare service.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material; not an official KICD publication, textbook reproduction or claim of KICD endorsement.",
+    "Design reference: Strand 2.0: Creation; Sub-strand 2.2: Stewardship over Creation. Focus on responsibilities over animals, fish and birds, safe protection and environmental care. Verify the exact learning outcomes and assessment expectations against the Grade 7 design before approval.",
+    "Use the biblical references identified in the design only through an approved Bible and teacher guidance. Do not reproduce protected curriculum-design or textbook passages.",
+    "Do not ask learners to handle unknown, injured or wild animals, disturb nests, enter water or approach unsafe locations. Use supervised observation and adult referral.",
+    "Respect learners and families of different beliefs. Do not require personal religious disclosure or devotional participation as a condition of assessment.",
+    "This is a focused supplementary lesson, not evidence of complete Grade 7 CRE coverage."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:00:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/CRE-Grade-7-Design-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "4d27f37f1bb0a404904389b4b491bcc38723b710e57f68c282b4f11d5a09f1c0",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
