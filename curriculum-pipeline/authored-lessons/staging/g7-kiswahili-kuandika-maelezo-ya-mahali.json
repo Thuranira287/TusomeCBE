@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-kiswahili-kuandika-maelezo-ya-mahali",
+  "grade": "7",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika maelezo ya mahali kwa mpangilio na lugha bainifu",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuandika aya zinazomwelekeza msomaji kutambua mahali kwa kutumia mpangilio, maelezo sahihi na msamiati bainifu."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "maelezo",
+      "meaning": "Maneno yanayofafanua sifa za mtu, kitu au mahali."
+    },
+    {
+      "term": "mpangilio",
+      "meaning": "Utaratibu unaosaidia mawazo kufuatana kwa kueleweka."
+    },
+    {
+      "term": "bainifu",
+      "meaning": "Lugha inayotaja sifa maalumu kwa uwazi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kuandika maelezo ya mahali kwa mpangilio na lugha bainifu\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Maelezo mazuri ya mahali humsaidia msomaji kujenga picha akilini. Anza kwa kutaja mahali na kusudi la maelezo. Kisha panga maelezo kutoka eneo la jumla hadi sehemu maalumu, au kutoka lango hadi sehemu za ndani. Tumia vivumishi vinavyoweza kuthibitishwa, maneno ya mahali na sentensi zinazoungana. Epuka kurudia sifa ileile au kutumia maneno yasiyoeleweka kama 'pazuri sana' bila ushahidi."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Mfano: 'Maktaba ya shule iko karibu na ofisi. Mlango wake wa bluu hufunguka kuelekea chumba chenye rafu ndefu. Meza nne zimepangwa katikati, huku madirisha mapana yakitoa mwanga wa kutosha.' Maelezo yanafuata kutoka mahali lilipo hadi ndani yake na yanataja sifa zinazoonekana."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Chunguza darasa au eneo la shule. Kwa pamoja, taja mahali lilipo, vitu vitatu vinavyoonekana na mpangilio wake. Panga hoja hizo kwenye jedwali la 'mahali—sifa—nafasi' kabla ya kuandika sentensi."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Andika aya ya maneno 100–130 kuhusu sehemu moja ya shule au jamii. Tumia angalau maneno manne ya mahali, panga maelezo kwa mfuatano na usitumie taarifa binafsi za watu bila ruhusa."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kuandika maelezo ya mahali kwa mpangilio na lugha bainifu\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-p1",
+      "prompt": "Ni kwa nini maelezo yapangwe kwa utaratibu?",
+      "expected_answer": "Ili msomaji afuatilie picha ya mahali bila kuchanganyikiwa.",
+      "explanation": "Mpangilio huunganisha maelezo kutoka jumla hadi sehemu maalumu.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-p2",
+      "prompt": "Taja mfano mmoja wa neno linaloonyesha nafasi.",
+      "expected_answer": "Karibu na, nyuma ya, mbele ya au katikati ya.",
+      "explanation": "Maneno ya nafasi huonyesha uhusiano wa vitu katika eneo.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-p3",
+      "prompt": "Ni nini kinachofanya kivumishi kiwe bainifu?",
+      "expected_answer": "Hutaja sifa maalumu inayoonekana au inayoweza kuthibitishwa.",
+      "explanation": "Maelezo mahususi humsaidia msomaji kuelewa badala ya kutumia sifa za jumla.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-a1",
+      "prompt": "Ni kwa nini maelezo yapangwe kwa utaratibu?",
+      "expected_answer": "Ili msomaji afuatilie picha ya mahali bila kuchanganyikiwa.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-a2",
+      "prompt": "Ni nini kinachofanya kivumishi kiwe bainifu?",
+      "expected_answer": "Hutaja sifa maalumu inayoonekana au inayoweza kuthibitishwa.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "5ff0ff204def5c3374c5188d43b434335c219142f3ccbd00653d7db4820bd986"
+}
