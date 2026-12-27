@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-integrated-science-classifying-materials",
+  "grade": "7",
+  "learning_area": "Integrated Science",
+  "topic": "Classifying materials by observable properties",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Understand and apply observable properties, sorting and material selection in classroom examples and activities."
+  ],
+  "success_criteria": [
+    "I can explain observable properties, sorting and material selection in my own words.",
+    "I can apply the concept to a new example.",
+    "I can justify my method or answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Observable properties",
+      "meaning": "Materials can be compared by observable properties such as texture, hardness, flexibility, transparency and water absorption. Sort samples using one stated property at a time."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or answer."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Classifying materials by observable properties. Materials can be compared by observable properties such as texture, hardness, flexibility, transparency and water absorption. Sort samples using one stated property at a time."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Observable properties, sorting and material selection. Materials can be compared by observable properties such as texture, hardness, flexibility, transparency and water absorption. Sort samples using one stated property at a time. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Examine safe classroom samples such as paper, cloth, clear plastic and a wooden block. Record observations, then explain why one material may suit a particular everyday use. Use only teacher-supervised, low-risk tests."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Classify four safe materials using two properties and justify one material choice. Write your response in an organised way and include the reasoning that supports it."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-integrated-science-classifying-materials-p1",
+      "prompt": "Why is a transparent material useful for a window?",
+      "expected_answer": "It allows light to pass through and people to see through it.",
+      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-integrated-science-classifying-materials-p2",
+      "prompt": "Name two observable properties used to classify materials.",
+      "expected_answer": "Examples include texture, hardness, flexibility, transparency or water absorption.",
+      "explanation": "Make sure your answer connects the concept to the example.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-integrated-science-classifying-materials-p3",
+      "prompt": "Classify four safe materials using two properties and justify one material choice.",
+      "expected_answer": "Accurate observations, clear sorting criteria and a reason linking a property to a use.",
+      "explanation": "Answer in clear steps and give relevant reasons.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-integrated-science-classifying-materials-a1",
+      "prompt": "Classify four safe materials using two properties and justify one material choice.",
+      "expected_answer": "Accurate observations, clear sorting criteria and a reason linking a property to a use.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-integrated-science-classifying-materials-a2",
+      "prompt": "Explain one important step in this lesson and why it is appropriate.",
+      "expected_answer": "A correct response explains the step and links the reason to observable properties, sorting and material selection.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally appropriate examples, check learner understanding and adapt pacing. Do not present this lesson as official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "aec2789ae300764b0769b6eddf2995c7edd818afaf2596e9297b04163164d321",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
