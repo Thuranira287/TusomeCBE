@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g5-english-writing-clear-step-by-step-instructions",
+  "grade": "5",
+  "learning_area": "English",
+  "topic": "Writing clear step-by-step instructions",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply imperative verbs, sequence words and precise steps in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Imperative verbs",
+      "meaning": "Instructions explain how to complete a task. Good instructions use clear action verbs, short sentences and a logical order. Sequence words such as first, next, then and finally help the reader follow the steps. Safety information should be "
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Writing clear step-by-step instructions. Instructions explain how to complete a task. Good instructions use clear action verbs, short sentences and a logical order. Sequence words such as first, next, then and finally help the reader follow the steps. Safety information should be included where necessary."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Imperative verbs, sequence words and precise steps. Instructions explain how to complete a task. Good instructions use clear action verbs, short sentences and a logical order. Sequence words such as first, next, then and finally help the reader follow the steps. Safety information should be included where necessary. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "To organise a study space: First, clear the desk. Next, place the books and writing materials within reach. Then, arrange a comfortable seat. Finally, check that the space has enough light and is free from hazards."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write five ordered instructions for preparing materials before a lesson. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g5-english-writing-clear-step-by-step-instructions-p1",
+      "prompt": "What is the purpose of an instruction text?",
+      "expected_answer": "To explain how to complete a task or process.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g5-english-writing-clear-step-by-step-instructions-p2",
+      "prompt": "Give two words that show sequence.",
+      "expected_answer": "First, next, then or finally.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g5-english-writing-clear-step-by-step-instructions-p3",
+      "prompt": "Write four steps for keeping a classroom reading corner tidy.",
+      "expected_answer": "Steps are clear, safe, ordered logically and use action verbs.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g5-english-writing-clear-step-by-step-instructions-a1",
+      "prompt": "Write five ordered instructions for preparing materials before a lesson.",
+      "expected_answer": "The instructions use precise action verbs, logical order and relevant safety or care reminders.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-english-writing-clear-step-by-step-instructions-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of imperative verbs, sequence words and precise steps and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "45af86bbb5dedbf5fe6c0db65f8e328ad5788e89ade1919f0b864426339769a6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
