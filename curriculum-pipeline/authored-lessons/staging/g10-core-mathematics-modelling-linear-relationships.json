@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-core-mathematics-modelling-linear-relationships",
+  "grade": "10",
+  "learning_area": "Core Mathematics",
+  "topic": "Kutumia mahusiano ya mstari kuunda modeli ya gharama",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kuwakilisha hali ya gharama yenye kiasi kisichobadilika na gharama kwa kila kipimo kwa kutumia usemi na jedwali."
+  ],
+  "success_criteria": [
+    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
+    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "modeli",
+      "meaning": "Uwakilishi rahisi wa hali halisi unaosaidia kuchunguza uhusiano."
+    },
+    {
+      "term": "kiwango kisichobadilika",
+      "meaning": "Kiasi kinachobaki sawa bila kujali idadi ya vipimo."
+    },
+    {
+      "term": "mteremko",
+      "meaning": "Mabadiliko ya thamani moja kwa kila ongezeko la kipimo kingine."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kuanza na swali la maisha halisi",
+      "body": "Anza kwa kuhusisha mada ya \"Kutumia mahusiano ya mstari kuunda modeli ya gharama\" na hali inayoweza kuchunguzwa shuleni au katika jamii. Wanafunzi waeleze wanachojua, swali linalohitaji kujibiwa na taarifa ambazo bado hazijulikani. Kumbusha kuwa mifano katika somo hili ni nyenzo asilia za Tusome na si dondoo kutoka kitabu au muundo rasmi wa KICD."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kuelewa dhana",
+      "body": "Baadhi ya gharama zina sehemu ya kudumu na sehemu inayotegemea matumizi. Ikiwa ada ya kuanzia ni KSh 50 na kila kitengo cha ziada ni KSh 20, gharama ya jumla inaweza kuwakilishwa kwa C = 50 + 20n. Hapa n ni idadi ya vitengo. Modeli ni makadirio yenye masharti; lazima ueleze kitengo, muda na iwapo ada au viwango vinabadilika."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofanyiwa kazi",
+      "body": "Kwa n = 3, C = 50 + 20(3) = KSh 110. Jedwali la n = 0, 1, 2, 3 hutoa C = 50, 70, 90, 110. Kila ongezeko la kitengo kimoja huongeza gharama kwa KSh 20, huku gharama ya kuanzia ikibaki KSh 50."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia mfano wa huduma yenye ada ya kuanzia KSh 80 na KSh 15 kwa kila kitengo. Jaza jedwali la vitengo 0 hadi 4, andika usemi na eleza maana ya namba 80 na 15."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Mazoezi ya binafsi",
+      "body": "Buni hali ya gharama yenye ada ya kuanzia na kiwango kwa kila kitengo. Andika modeli, tengeneza jedwali la thamani nne na eleza ni lini modeli inaweza kuacha kuwa sahihi."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na kujikagua",
+      "body": "Eleza kwa maneno yako dhana kuu ya \"Kutumia mahusiano ya mstari kuunda modeli ya gharama\". Taja ushahidi au hatua iliyokusaidia kufikia jibu, kosa moja linaloweza kutokea na namna ya kulikagua. Usidai kuwa somo hili pekee linawakilisha mada nzima au matokeo rasmi ya mtaala."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-core-mathematics-modelling-linear-relationships-p1",
+      "prompt": "Katika C = 50 + 20n, 50 inawakilisha nini?",
+      "expected_answer": "Gharama ya kuanzia isiyotegemea idadi ya vitengo.",
+      "explanation": "Neno lisilobadilika huonyesha sehemu ya gharama inayokuwepo hata n ikiwa sifuri.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-core-mathematics-modelling-linear-relationships-p2",
+      "prompt": "Hesabu C wakati n = 4.",
+      "expected_answer": "130.",
+      "explanation": "50 + 20 × 4 = 130.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-core-mathematics-modelling-linear-relationships-p3",
+      "prompt": "Ni kwa nini modeli inahitaji masharti yaliyo wazi?",
+      "expected_answer": "Kwa sababu ada, viwango au mazingira halisi yanaweza kubadilika.",
+      "explanation": "Modeli hufanya kazi ndani ya dhana ilizotumia.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-core-mathematics-modelling-linear-relationships-a1",
+      "prompt": "Katika C = 50 + 20n, 50 inawakilisha nini?",
+      "expected_answer": "Gharama ya kuanzia isiyotegemea idadi ya vitengo.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-core-mathematics-modelling-linear-relationships-a2",
+      "prompt": "Ni kwa nini modeli inahitaji masharti yaliyo wazi?",
+      "expected_answer": "Kwa sababu ada, viwango au mazingira halisi yanaweza kubadilika.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Nyenzo asilia ya ziada iliyoandikwa na Tusome; si nakala ya kitabu, KICD curriculum design au uthibitisho wa uidhinishaji wa KICD.",
+    "Hakuna madai ya strand, sub-strand au learning outcome rasmi yaliyofanywa. Linganisha na muundo rasmi wa darasa husika wakati chanzo na ruhusa vinapopatikana.",
+    "Kagua usahihi wa somo, kiwango cha lugha, usalama na tathmini kabla ya idhini ya msimamizi. Maudhui haya yanasalia PENDING_REVIEW."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T19:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "e994c84e9d9c2d0836ccd56772ec2d05ddc4570cdc3fda105f4389ee0b98197b"
+}
