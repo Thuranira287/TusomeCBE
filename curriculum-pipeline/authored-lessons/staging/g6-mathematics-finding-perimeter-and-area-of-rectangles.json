@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles",
+  "grade": "6",
+  "learning_area": "Mathematics",
+  "topic": "Finding the perimeter and area of rectangles",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply length, width, perimeter and square units in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Length",
+      "meaning": "Perimeter is the distance around a two-dimensional shape. For a rectangle, add all four sides or use 2 multiplied by (length + width). Area measures the surface covered inside the rectangle and is found by multiplying length by width. Area "
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Finding the perimeter and area of rectangles. Perimeter is the distance around a two-dimensional shape. For a rectangle, add all four sides or use 2 multiplied by (length + width). Area measures the surface covered inside the rectangle and is found by multiplying length by width. Area is written in square units."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Length, width, perimeter and square units. Perimeter is the distance around a two-dimensional shape. For a rectangle, add all four sides or use 2 multiplied by (length + width). Area measures the surface covered inside the rectangle and is found by multiplying length by width. Area is written in square units. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A rectangular garden is 8 metres long and 3 metres wide. Its perimeter is 2 multiplied by (8 + 3) = 22 metres. Its area is 8 multiplied by 3 = 24 square metres. Notice that perimeter uses metres while area uses square metres."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Draw a rectangle with labelled length and width, then calculate both its perimeter and area. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles-p1",
+      "prompt": "What does perimeter measure?",
+      "expected_answer": "The total distance around a shape.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles-p2",
+      "prompt": "Find the area of a rectangle 6 cm long and 4 cm wide.",
+      "expected_answer": "24 square centimetres.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles-p3",
+      "prompt": "A rectangular mat is 5 m long and 2 m wide. Find its perimeter and area.",
+      "expected_answer": "Perimeter = 14 m; area = 10 square metres.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles-a1",
+      "prompt": "Draw a rectangle with labelled length and width, then calculate both its perimeter and area.",
+      "expected_answer": "The correct formulas are used, working is shown and linear units are distinguished from square units.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of length, width, perimeter and square units and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "05722669bee9a3702f6badf97e0f9dbe6c361d75c0e31b4f7443c355df472847",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
