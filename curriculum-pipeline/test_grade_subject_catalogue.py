@@ -27,10 +27,15 @@ class GradeSubjectCatalogueTests(unittest.TestCase):
             self.assertIn("Pre-Technical Studies", subjects)
             self.assertNotIn("Science and Technology", subjects)
 
-    def test_grade_nine_cre_gap_is_not_inferred_from_other_grades(self):
+    def test_grade_nine_cre_is_supported_by_direct_design_evidence(self):
         subjects = subjects_for_grade("9", self.catalogue)
-        self.assertNotIn("Christian Religious Education", subjects)
-        self.assertIn("Christian Religious Education", self.catalogue["grades"]["9"]["unresolved_subjects"])
+        self.assertIn("Christian Religious Education", subjects)
+        self.assertIn(
+            "Christian Religious Education",
+            self.catalogue["grades"]["9"]["catalogue_page_omissions"],
+        )
+        evidence = self.catalogue["grades"]["9"]["grade_specific_design_evidence"]
+        self.assertTrue(any(item["learning_area"] == "Christian Religious Education" for item in evidence))
 
     def test_senior_school_core_and_electives_are_separate(self):
         senior = self.catalogue["senior_school"]
