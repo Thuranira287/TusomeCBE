@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings",
+  "grade": "7",
+  "learning_area": "English",
+  "topic": "Using context clues to infer unfamiliar word meanings",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Infer meanings of unfamiliar vocabulary from surrounding words and sentences"
+  ],
+  "success_criteria": [
+    "Identify nearby clues",
+    "test a possible meaning against the whole sentence",
+    "use a dictionary when context is insufficient."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Context clue",
+      "meaning": "nearby information that helps explain a word"
+    },
+    {
+      "term": "Inference",
+      "meaning": "a conclusion reached from clues"
+    },
+    {
+      "term": "Synonym",
+      "meaning": "a word with a similar meaning."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Using context clues to infer unfamiliar word meanings. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Read the whole sentence and nearby sentences. Look for a definition, example, contrast or synonym. Suggest a meaning, replace the unfamiliar word and check whether the sentence still makes sense. Context supports an inference but may not prove an exact dictionary definition."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "In “The path was slippery; after the rain, Amina moved cautiously to avoid falling”, the phrase “to avoid falling” suggests cautiously means carefully."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Read a teacher-prepared paragraph in pairs. Underline an unfamiliar word, circle clues and explain the inferred meaning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write three original sentences with enough context for a classmate to infer one less familiar word in each."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Check whether the inferred meaning fits the whole sentence. If several meanings remain possible, consult a reliable dictionary."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-practice-1",
+      "prompt": "What should a reader do before deciding what an unfamiliar word means?",
+      "expected_answer": "Read nearby sentences and find clues.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-practice-2",
+      "prompt": "How can a contrast clue help?",
+      "expected_answer": "It shows how an unfamiliar idea differs from a known one.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-practice-3",
+      "prompt": "Why check a guessed meaning in the whole sentence?",
+      "expected_answer": "To ensure it fits the context and does not distort meaning.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-assessment-1",
+      "prompt": "Infer a word's meaning and identify two clues.",
+      "expected_answer": "A reasonable meaning supported by relevant clues.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-english-using-context-clues-to-infer-unfamiliar-word-meanings-assessment-2",
+      "prompt": "When may context be insufficient?",
+      "expected_answer": "When clues are limited or several meanings are possible, consult a dictionary or teacher.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "1fee45002223e58c09ff9c367e131b95efe688758351b87fa2c79279815e3bb8",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

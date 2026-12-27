@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-mathematics-connecting-fractions-decimals-and-percentages",
+  "grade": "7",
+  "learning_area": "Mathematics",
+  "topic": "Connecting fractions, decimals and percentages",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Represent the same quantity as a fraction, decimal and percentage"
+  ],
+  "success_criteria": [
+    "Convert common fractions to decimals and percentages",
+    "convert decimals to percentages",
+    "compare equivalent representations."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Equivalent forms",
+      "meaning": "different representations of the same value"
+    },
+    {
+      "term": "Percentage",
+      "meaning": "parts per hundred"
+    },
+    {
+      "term": "Decimal",
+      "meaning": "number written using place value and a decimal point."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Connecting fractions, decimals and percentages. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Fractions, decimals and percentages can describe the same part of a whole. Divide numerator by denominator to obtain a decimal. Multiply a decimal by 100 to obtain a percentage; divide a percentage by 100 to obtain a decimal. Always identify the whole."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "One half is 1/2. Since 1 ÷ 2 = 0.5, and 0.5 × 100 = 50%, then 1/2 = 0.5 = 50%."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Convert 1/5, 1/4 and 3/5 together. Explain each step and check that a proper fraction gives a percentage below 100%."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "A class has 40 learners and 10 are in a reading group. Express the group as a fraction, decimal and percentage."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Estimate first and check that all three forms represent the same part of the stated whole."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-practice-1",
+      "prompt": "Write 0.25 as a percentage.",
+      "expected_answer": "25%.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-practice-2",
+      "prompt": "Convert 3/5 to a decimal and percentage.",
+      "expected_answer": "0.6 and 60%.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-practice-3",
+      "prompt": "12 of 30 learners join a club. Give the simplest fraction and percentage.",
+      "expected_answer": "2/5 and 40%.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-assessment-1",
+      "prompt": "Express 3/4 as a decimal and percentage and show your method.",
+      "expected_answer": "0.75 and 75%, with correct working.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g7-mathematics-connecting-fractions-decimals-and-percentages-assessment-2",
+      "prompt": "Explain why 0.4 and 4% are not equivalent.",
+      "expected_answer": "0.4 is 40%, while 4% is 0.04.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "805c77ab4a17f0ca118569c07118186b63985cee73b1dc863d685f75083366c3",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

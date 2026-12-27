@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-english-paraphrasing-information-accurately-in-your-own-words",
+  "grade": "8",
+  "learning_area": "English",
+  "topic": "Paraphrasing information accurately in your own words",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Paraphrase short factual information while preserving meaning and acknowledging the source"
+  ],
+  "success_criteria": [
+    "Identify key ideas",
+    "change vocabulary and sentence structure",
+    "check accuracy and acknowledge the source."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Paraphrase",
+      "meaning": "restate information while keeping its meaning"
+    },
+    {
+      "term": "Source",
+      "meaning": "where information comes from"
+    },
+    {
+      "term": "Accuracy",
+      "meaning": "faithfulness to facts."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Paraphrasing information accurately in your own words. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "A paraphrase expresses an idea using new wording and sentence structure. Understand the source first, look away and explain the idea in your own words. Compare your version with the source to ensure the facts remain accurate. Replacing only a few words while retaining the original structure is not a strong paraphrase. Acknowledge the source using the class method."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Original lesson sentence: “Tree roots help hold soil in place and reduce erosion.” A paraphrase is: “Roots bind the ground, making it less likely that soil will be washed away.”"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Read a short teacher-created information card. Cover it, state the main idea aloud, then write a paraphrase and compare meaning and wording."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Paraphrase a short factual paragraph supplied by the teacher. Record the source title or author details provided."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "If an exact phrase must be retained, mark it as a quotation and follow the teacher's source-acknowledgement method."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-practice-1",
+      "prompt": "What must remain unchanged when paraphrasing?",
+      "expected_answer": "The original meaning and factual accuracy.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-practice-2",
+      "prompt": "Why is changing only a few words insufficient?",
+      "expected_answer": "The sentence may still copy the source structure and expression.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-practice-3",
+      "prompt": "How can you check a paraphrase?",
+      "expected_answer": "Compare it with the source to ensure key facts and meaning are preserved.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-assessment-1",
+      "prompt": "Paraphrase a teacher-provided paragraph and identify its source.",
+      "expected_answer": "Clear restatement, preserved facts and source acknowledgement.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-english-paraphrasing-information-accurately-in-your-own-words-assessment-2",
+      "prompt": "Give one difference between paraphrasing and quoting.",
+      "expected_answer": "Paraphrasing restates an idea, while quoting reproduces exact words and marks them as a quotation.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "0bfdf228c0816983ade276dd769484c9eb9a1bff940dc906cfe9f42eb0daa68e",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}

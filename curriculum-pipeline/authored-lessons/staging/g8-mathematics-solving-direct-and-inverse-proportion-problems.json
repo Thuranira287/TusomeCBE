@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems",
+  "grade": "8",
+  "learning_area": "Mathematics",
+  "topic": "Solving direct and inverse proportion problems",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Recognise direct and inverse proportion and solve simple contextual problems"
+  ],
+  "success_criteria": [
+    "Identify a constant ratio in direct proportion",
+    "identify a constant product in inverse proportion",
+    "state assumptions."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Direct proportion",
+      "meaning": "quantities change by the same factor"
+    },
+    {
+      "term": "Inverse proportion",
+      "meaning": "one increases as the other decreases with constant product"
+    },
+    {
+      "term": "Unit rate",
+      "meaning": "amount for one unit."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Connect prior learning to the topic: Solving direct and inverse proportion problems. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "In direct proportion, if one quantity doubles, the other doubles and their ratio remains constant. In inverse proportion, one quantity increases as the other decreases so their product remains constant. A worker-time model is inverse only when workers have comparable skills and share the work efficiently."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Three notebooks cost KSh 90, so one costs KSh 30 and six cost KSh 180. Four equal-speed workers taking six hours represent 24 worker-hours; eight workers would take three hours under the model."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Complete tables for quantity and total cost at a fixed unit price, then for equal-speed workers and time on a fixed task."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "A tap fills five identical containers in ten minutes. Find the time for eight at the same rate, then solve a worker-time example and list assumptions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "Check units and assumptions. Real tasks may not follow exact inverse proportion if conditions change."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-practice-1",
+      "prompt": "If two pens cost KSh 40, what do five cost at the same price?",
+      "expected_answer": "KSh 100.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-practice-2",
+      "prompt": "Six equal-speed workers take eight hours. How long for twelve?",
+      "expected_answer": "Four hours.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-practice-3",
+      "prompt": "Why does doubling speed halve time for a fixed distance?",
+      "expected_answer": "Time equals distance divided by speed, assuming constant speed.",
+      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-assessment-1",
+      "prompt": "Solve one direct and one inverse proportion problem and show your model.",
+      "expected_answer": "Correct model, calculations, units and reasoning.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-mathematics-solving-direct-and-inverse-proportion-problems-assessment-2",
+      "prompt": "Why may a real worker-time problem not be exactly inverse?",
+      "expected_answer": "Different skills, space or coordination delays can affect time.",
+      "mark_allocation": 2
+    }
+  ],
+  "teacher_notes": [
+    "This is original supplementary Tusome material, not a reproduction of a textbook or KICD curriculum design and not a claim of official KICD endorsement.",
+    "The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T07:45:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "3bb76291cddd73ef7512cb49da5a7b8039473aa6028ccf106011d3e3c03ca1a7",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
