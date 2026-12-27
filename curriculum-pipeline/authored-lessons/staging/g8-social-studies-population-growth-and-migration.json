@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-social-studies-population-growth-and-migration",
+  "grade": "8",
+  "learning_area": "Social Studies",
+  "topic": "Population growth, migration and their effects in Africa",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify causes and effects of population growth and migration and interpret simple demographic information."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "migration",
+      "meaning": "Movement of people from one place to another."
+    },
+    {
+      "term": "demography",
+      "meaning": "The study of population characteristics and change."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Present a fictional community that has grown over several years. Ask what information would help explain changes in its population."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Population change is influenced by births, deaths and migration. Growth can increase demand for housing, schools, health services, water, transport and employment, while also expanding markets and the workforce. Migration may be voluntary or forced and may occur within a country or across borders. People move for work, education, family, safety or environmental pressures. Effects differ according to local conditions and planning. Demographic information must be interpreted with attention to its date, population covered and definitions; estimates should not be presented as current census facts unless sourced."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A fictional town grows from 10,000 to 12,000 residents over a stated period. Learners calculate the increase as 2,000 people, then identify possible service needs without assuming growth alone explains every change in demand."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Sort fictional migration examples by voluntary or forced movement and internal or international movement. Identify possible causes and effects for sending and receiving communities, then suggest how reliable population data could inform planning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Create a cause-and-effect table with two causes of population growth, two reasons for migration and three possible community effects. Include one opportunity and one planning challenge."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-social-studies-population-growth-and-migration-practice-1",
+      "prompt": "Name the three basic components of population change.",
+      "expected_answer": "Births, deaths and migration.",
+      "explanation": "Population totals change when people are born, die or move.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-social-studies-population-growth-and-migration-practice-4",
+      "prompt": "Why should a population chart include its date and source?",
+      "expected_answer": "Figures change over time and the source explains how information was collected and what population it covers.",
+      "explanation": "Context is necessary for responsible interpretation.",
+      "difficulty": "PROFICIENT"
+    },
+    {
+      "question_id": "g8-social-studies-population-growth-and-migration-practice-3",
+      "prompt": "Explain one important idea from \"Population growth, migration and their effects in Africa\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of population growth, migration and their effects in africa accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-social-studies-population-growth-and-migration-assessment-1",
+      "prompt": "Explain three factors that influence population change and give examples.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-social-studies-population-growth-and-migration-assessment-2",
+      "prompt": "Discuss two possible effects of migration on a sending or receiving community.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 3.0 People and Relationships; 3.4 Population Growth in Africa. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-8-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "708b887912ded8164c804e52a43f24e8567f3af595c92c40de103abc4b7065a0",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

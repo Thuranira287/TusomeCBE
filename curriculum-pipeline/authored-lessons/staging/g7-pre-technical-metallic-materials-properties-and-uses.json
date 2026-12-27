@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-pre-technical-metallic-materials-properties-and-uses",
+  "grade": "7",
+  "learning_area": "Pre-Technical Studies",
+  "topic": "Identifying metallic materials and relating properties to uses",
+  "sequence": 6,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify common metallic materials, describe selected physical properties and relate those properties to everyday uses."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "alloy",
+      "meaning": "A material made by combining a metal with one or more other elements."
+    },
+    {
+      "term": "conductivity",
+      "meaning": "The ability of a material to transfer heat or electrical current."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Show safe, clean examples or photographs of steel, aluminium and copper. Ask what differences can be observed without touching sharp, hot or powered objects."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Metallic materials are used because their properties suit different purposes. Steel is often selected where strength and durability are important. Aluminium is relatively light and resists corrosion under many conditions. Copper conducts electricity and heat well and is used in suitable wiring and components. Alloys, coatings, thickness and manufacturing processes affect performance. A magnet attracts many iron-containing steels but not all metals; magnetism alone cannot identify every material. Investigations should use safe samples, teacher supervision and no mains electricity, flames or sharp edges."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner compares a clean aluminium can, a steel spoon and a copper-coloured wire sample supplied by the teacher. The learner records appearance and magnet response where safe, then links likely properties to uses without assuming colour proves composition."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Complete a teacher-prepared table with material, observable property, possible use and evidence. If samples are unavailable, use labelled photographs. Do not cut, heat, bend sharply or connect samples to a power source."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose two common metallic materials. For each, describe one property, one everyday use and why the property is suitable. Add one caution about identifying a metal from appearance alone."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-practice-1",
+      "prompt": "Name two metallic materials used in everyday products.",
+      "expected_answer": "Steel, aluminium and copper are examples.",
+      "explanation": "These materials are used in tools, structures, containers and electrical applications.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-practice-2",
+      "prompt": "Why is copper commonly used in electrical wiring?",
+      "expected_answer": "Copper has high electrical conductivity and can be formed into suitable wires.",
+      "explanation": "Conductivity makes it useful in designed electrical systems.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-practice-3",
+      "prompt": "Explain one important idea from \"Identifying metallic materials and relating properties to uses\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of identifying metallic materials and relating properties to uses accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-assessment-1",
+      "prompt": "Compare steel, aluminium and copper using one property and one suitable use for each.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-assessment-2",
+      "prompt": "Explain why colour alone is not reliable evidence for identifying a metallic material.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 3.0 Materials for Production; 3.2 Metallic Materials. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Pre-Technical-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "bb236c02a392a02ab77854c284620b0d93c4387a3c02161f9038584bbad0c3e7",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

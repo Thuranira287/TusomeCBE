@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g8-social-studies-east-african-coastal-civilisation",
+  "grade": "8",
+  "learning_area": "Social Studies",
+  "topic": "Early visitors and the growth of East African coastal civilisation",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain selected factors that encouraged interaction along the East African coast and describe evidence of cultural and commercial exchange."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "monsoon",
+      "meaning": "A seasonal wind pattern that influences weather and sailing."
+    },
+    {
+      "term": "cultural exchange",
+      "meaning": "Sharing and adaptation of ideas and practices between communities."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Show a simple map of the East African coast and ask why coastal settlements might attract visitors from other regions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "The East African coast formed part of wider Indian Ocean networks. Seasonal monsoon winds, sailing knowledge, coastal ports and demand for goods supported contact among communities from the African interior and visitors from across the ocean. Trade and settlement encouraged exchange of languages, ideas, technologies, beliefs, foods and artistic practices. Swahili culture developed through long-term interaction involving African coastal communities and other visitors; it should not be reduced to a single outside origin. Historical explanations should use several kinds of evidence and recognise local agency and continuity."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A port settlement has access to the sea, nearby farming communities and routes linking inland markets. Learners infer that it could become a place where goods and ideas were exchanged, then identify evidence needed before concluding which groups or goods were involved."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Annotate a teacher-provided map showing the East African coast and broad Indian Ocean connections. Make a cause-and-effect diagram linking winds, ports, trade and cultural exchange. Discuss why coastal African communities remained active participants."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Explain two factors that supported interaction along the East African coast and give two examples of how long-term exchange can influence culture. State why historical claims need evidence."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g8-social-studies-east-african-coastal-civilisation-practice-1",
+      "prompt": "What natural pattern helped sailing across the Indian Ocean?",
+      "expected_answer": "Seasonal monsoon winds.",
+      "explanation": "Seasonal wind patterns influenced when and how sailing routes could be used.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g8-social-studies-east-african-coastal-civilisation-practice-2",
+      "prompt": "Give two forms of exchange that may occur through trade and contact.",
+      "expected_answer": "Goods, language, ideas, technologies, beliefs, foods or artistic practices.",
+      "explanation": "Interaction can influence many parts of community life.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g8-social-studies-east-african-coastal-civilisation-practice-3",
+      "prompt": "Explain one important idea from \"Early visitors and the growth of East African coastal civilisation\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of early visitors and the growth of east african coastal civilisation accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g8-social-studies-east-african-coastal-civilisation-assessment-1",
+      "prompt": "Explain three factors that encouraged interaction along the East African coast.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g8-social-studies-east-african-coastal-civilisation-assessment-2",
+      "prompt": "Describe two effects of cultural or commercial exchange with examples.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 3.0 People and Relationships; Early Civilisations. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-8-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "5bf6bfee03d28bff1859f38f6067bf4ed3006ac056017cb6731d973eadd12327",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

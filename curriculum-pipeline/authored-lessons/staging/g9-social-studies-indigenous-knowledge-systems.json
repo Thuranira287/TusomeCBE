@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-social-studies-indigenous-knowledge-systems",
+  "grade": "9",
+  "learning_area": "Social Studies",
+  "topic": "Indigenous knowledge systems and sustainable community life",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Identify forms of indigenous knowledge and explain how knowledge can support sustainable practices while being assessed responsibly."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "indigenous knowledge",
+      "meaning": "Knowledge and practices developed and transmitted within a community."
+    },
+    {
+      "term": "sustainability",
+      "meaning": "Using resources in ways that consider present and future needs."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Invite learners to consider how communities observe seasons, conserve resources or pass practical knowledge between generations. Do not require disclosure of private cultural or family knowledge."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Indigenous knowledge systems are bodies of knowledge, practices and values developed and transmitted within communities over generations. They may relate to agriculture, medicine, weather and climate, technology, education, environmental conservation, astronomy, religion and the arts. Such knowledge can support identity, adaptation and sustainable resource use. It is diverse and changes over time; no single practice represents every African community. Claims about health, safety or environmental effects should be evaluated carefully. Respectful research recognises knowledge holders, consent, context and limits of available evidence."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A community uses local observations of seasonal rainfall alongside recorded weather information when planning planting. Learners identify the knowledge sources, explain how they may complement one another and note that neither should be treated as infallible."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Choose a non-sensitive example such as soil conservation, food preservation or seasonal observation. Map who holds the knowledge, how it is shared, what purpose it serves and what evidence would help assess its effectiveness."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Explain two forms of indigenous knowledge and describe how each may contribute to sustainable community life. Include one precaution for evaluating claims and one way to show respect for knowledge holders."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-social-studies-indigenous-knowledge-systems-practice-1",
+      "prompt": "What is an indigenous knowledge system?",
+      "expected_answer": "Knowledge, practices and values developed and transmitted within a community over generations.",
+      "explanation": "The term describes accumulated community knowledge rather than one fixed practice.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-social-studies-indigenous-knowledge-systems-practice-2",
+      "prompt": "Name two fields in which indigenous knowledge may be applied.",
+      "expected_answer": "Agriculture, medicine, climate observation, technology, environmental conservation, astronomy or arts.",
+      "explanation": "Knowledge systems can address many aspects of community life.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-social-studies-indigenous-knowledge-systems-practice-3",
+      "prompt": "Explain one important idea from \"Indigenous knowledge systems and sustainable community life\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of indigenous knowledge systems and sustainable community life accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-social-studies-indigenous-knowledge-systems-assessment-1",
+      "prompt": "Describe three forms of indigenous knowledge and explain one contribution to sustainability.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g9-social-studies-indigenous-knowledge-systems-assessment-2",
+      "prompt": "Explain two principles for researching community knowledge respectfully and responsibly.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 3.0 People and Relationships; 3.2 Indigenous Knowledge Systems in African Societies. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://drive.google.com/file/d/1gMXIzQnV-F1a7n_dJ82QU2-BTtw3B-NW/preview",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "5c72bd1c3f885a16fcfb29930a1cf28ae27ac11c66fc668be0b00490c4f806a2",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}

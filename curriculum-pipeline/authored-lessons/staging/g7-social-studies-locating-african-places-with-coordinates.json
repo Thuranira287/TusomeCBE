@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g7-social-studies-locating-african-places-with-coordinates",
+  "grade": "7",
+  "learning_area": "Social Studies",
+  "topic": "Locating places in Africa using latitude and longitude",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Use latitude and longitude to describe the location of selected places in Africa and interpret simple map coordinates."
+  ],
+  "success_criteria": [
+    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
+    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "latitude",
+      "meaning": "Angular distance north or south of the Equator."
+    },
+    {
+      "term": "longitude",
+      "meaning": "Angular distance east or west of the Prime Meridian."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "Display a map or globe with the Equator and Prime Meridian. Ask how a person can describe a place accurately when several places have similar names."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Latitude measures angular distance north or south of the Equator. Longitude measures angular distance east or west of the Prime Meridian. Lines of latitude run east–west; lines of longitude run from pole to pole. Coordinates are normally written latitude first, then longitude, with degrees and direction indicators. A grid, labels and scale help interpret location. Coordinates should be read carefully rather than guessed from a place name."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A practice map marks a point at 1° south, 37° east. The first value places it south of the Equator and the second east of the Prime Meridian. Learners state the coordinate in the correct order and locate the intersection."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "Use a teacher-provided outline map of Africa with a coordinate grid. Locate the Equator and Prime Meridian, read coordinates for three marked points and record the direction of each. Partners check the order of values."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Choose two labelled places from a practice map. Record their coordinates, describe their position relative to the Equator and Prime Meridian, and explain why coordinates are more precise than a broad regional description."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g7-social-studies-locating-african-places-with-coordinates-practice-1",
+      "prompt": "What does latitude measure?",
+      "expected_answer": "Angular distance north or south of the Equator.",
+      "explanation": "The Equator is the reference line for latitude.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g7-social-studies-locating-african-places-with-coordinates-practice-2",
+      "prompt": "In what order are coordinates normally written?",
+      "expected_answer": "Latitude first, followed by longitude.",
+      "explanation": "Keeping the order consistent prevents location errors.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g7-social-studies-locating-african-places-with-coordinates-practice-3",
+      "prompt": "Explain one important idea from \"Locating places in Africa using latitude and longitude\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of locating places in africa using latitude and longitude accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g7-social-studies-locating-african-places-with-coordinates-assessment-1",
+      "prompt": "Explain the difference between latitude and longitude and identify their reference lines.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g7-social-studies-locating-african-places-with-coordinates-assessment-2",
+      "prompt": "Interpret two coordinates from a supplied grid and describe each point.",
+      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: 4.0 Natural and Historic Built Environments in Africa; 4.3 Maps and map work. This is a focused supplementary lesson, not a claim of complete strand coverage.",
+    "For Grade 9 Social Studies, the accessible KICD design used for strand mapping is linked through the official KICD Junior School Designs catalogue; administrator review should compare the standard learner edition.",
+    "Use age-appropriate, accessible learning resources. Practical activities must follow school safety procedures and direct teacher supervision.",
+    "This lesson remains unavailable to learners until an authorized administrator reviews and approves the exact content hash."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T18:45:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/wp-content/uploads/2024/06/Social-Studies-Grade-7-Formatted-April-2024.pdf",
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "6dd7fa54847d94bd5f6c669344791b30b52b526bde1d92af383687ca7b9a0fc2",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
