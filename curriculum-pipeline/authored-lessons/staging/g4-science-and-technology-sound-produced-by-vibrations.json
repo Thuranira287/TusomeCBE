@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g4-science-and-technology-sound-produced-by-vibrations",
+  "grade": "4",
+  "learning_area": "Science and Technology",
+  "topic": "Exploring how sound is produced by vibrations",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Understand and apply sound sources, vibrations and safe listening in examples and everyday activities."
+  ],
+  "success_criteria": [
+    "I can explain the key idea in my own words.",
+    "I can apply the concept to a new example.",
+    "I can give reasons or evidence to support my answer."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Sound sources",
+      "meaning": "Sound is produced when an object vibrates. A vibration is a repeated back-and-forth movement. Vibrations can travel through materials such as air and reach our ears, where we hear sound. Different objects can produce sounds with different p"
+    },
+    {
+      "term": "evidence",
+      "meaning": "A detail or observation that supports an explanation or conclusion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Introduction",
+      "body": "Exploring how sound is produced by vibrations. Sound is produced when an object vibrates. A vibration is a repeated back-and-forth movement. Vibrations can travel through materials such as air and reach our ears, where we hear sound. Different objects can produce sounds with different pitches and loudness."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Explanation",
+      "body": "Sound sources, vibrations and safe listening. Sound is produced when an object vibrates. A vibration is a repeated back-and-forth movement. Vibrations can travel through materials such as air and reach our ears, where we hear sound. Different objects can produce sounds with different pitches and loudness. Use accurate vocabulary and connect explanations to examples, observations or calculations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Stretch a rubber band around an empty box with teacher guidance. Pluck the band gently and observe its movement. The moving band vibrates and produces sound. Do not stretch the band towards anyone or make loud sounds close to ears."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Work in pairs. One learner explains an answer or procedure while the partner checks accuracy and clarity. The teacher should support learners where needed."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Investigate one safe sound source and explain what is vibrating. Show your steps and include reasons or evidence that support your response."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection",
+      "body": "State one idea you learned, one challenge you encountered and how you could use this knowledge in another situation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g4-science-and-technology-sound-produced-by-vibrations-p1",
+      "prompt": "What movement produces sound?",
+      "expected_answer": "Vibration, which is repeated back-and-forth movement.",
+      "explanation": "Use the lesson explanation and example to support your answer.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g4-science-and-technology-sound-produced-by-vibrations-p2",
+      "prompt": "Name one material through which sound can travel.",
+      "expected_answer": "Air, water or a solid material.",
+      "explanation": "Explain how the main concept supports your answer.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g4-science-and-technology-sound-produced-by-vibrations-p3",
+      "prompt": "Describe a safe activity that shows a vibrating object producing sound.",
+      "expected_answer": "Gently pluck a safely secured rubber band and observe its vibration and sound.",
+      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g4-science-and-technology-sound-produced-by-vibrations-a1",
+      "prompt": "Investigate one safe sound source and explain what is vibrating.",
+      "expected_answer": "The learner identifies the vibrating part and connects its movement to the sound heard.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g4-science-and-technology-sound-produced-by-vibrations-a2",
+      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
+      "expected_answer": "The response demonstrates understanding of sound sources, vibrations and safe listening and gives a relevant example.",
+      "mark_allocation": 3
+    }
+  ],
+  "teacher_notes": [
+    "Original supplementary Tusome content. The grade-specific KICD catalogue confirms the learning-area listing only; this lesson is not mapped to a verified strand, sub-strand or learning outcome.",
+    "Use locally familiar examples and adapt the pace to learner readiness. Check understanding before independent practice. This is not official KICD wording."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "da4ea803384d2aceadfbe636e9ac9bd1df14165134572a7564844624eca6c3f9",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by a Tusome administrator before learner publication."
+  }
+}
