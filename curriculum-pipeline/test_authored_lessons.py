@@ -1,4 +1,6 @@
 import copy
+import contextlib
+import io
 import hashlib
 import json
 import unittest
@@ -164,6 +166,41 @@ class AuthoredLessonValidationTests(unittest.TestCase):
         errors = lessons.validate_lesson(lesson)
         self.assertTrue(any("practice_questions" in error for error in errors))
         self.assertTrue(any("assessment_questions" in error for error in errors))
+
+    def test_duplicate_lesson_ids_fail_directory_validation_even_when_pending(self):
+        lesson = make_lesson()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "first.json").write_text(json.dumps(lesson), encoding="utf-8")
+            (root / "second.json").write_text(json.dumps(lesson), encoding="utf-8")
+            output = io.StringIO()
+            with contextlib.redirect_stdout(output):
+                total, failures = lessons.validate_directory(root)
+            self.assertEqual(2, total)
+            self.assertEqual(2, failures)
+            self.assertEqual(2, output.getvalue().count("duplicate staged identifier"))
+
+    def test_duplicate_id_in_pending_file_blocks_publication_of_approved_copy(self):
+        approved = make_lesson()
+        approved["review_status"] = {
+            "state": "APPROVED",
+            "reviewed_by": "independent-reviewer@tusome.example",
+            "reviewed_at": datetime.now(timezone.utc).isoformat(),
+            "reviewed_content_hash": None,
+            "notes": "Academic review completed."
+        }
+        approved["content_hash"] = lessons.canonical_content_hash(approved)
+        approved["review_status"]["reviewed_content_hash"] = approved["content_hash"]
+        pending = make_lesson()
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            staging = root / "staging"
+            output = root / "published"
+            staging.mkdir()
+            (staging / "approved.json").write_text(json.dumps(approved), encoding="utf-8")
+            (staging / "pending.json").write_text(json.dumps(pending), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Duplicate staged authored lesson_id"):
+                lessons.build_published_index(staging, output)
 
     def test_published_manifest_contains_only_independently_approved_lessons(self):
         pending = make_lesson()
