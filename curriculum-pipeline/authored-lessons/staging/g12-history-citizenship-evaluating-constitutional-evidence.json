@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-history-citizenship-evaluating-constitutional-evidence",
+  "grade": "12",
+  "learning_area": "History and Citizenship",
+  "topic": "Evaluating evidence in a constitutional and civic debate",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Analyse evaluating evidence in a constitutional and civic debate using relevant subject concepts and evidence."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in evaluating evidence in a constitutional and civic debate accurately.",
+    "Interpret or apply supplied evidence using a clear method.",
+    "Identify a limitation and justify a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "primary source",
+      "meaning": "A source created at the time or by a participant in an event."
+    },
+    {
+      "term": "secondary source",
+      "meaning": "A later account that analyses or interprets events using evidence."
+    },
+    {
+      "term": "corroboration",
+      "meaning": "Checking a claim against independent sources."
+    },
+    {
+      "term": "bias",
+      "meaning": "A perspective or preference shaping selection or presentation of information."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A fictional county debate concerns public participation in a local development decision. Learners receive meeting minutes, a resident statement and a later newspaper analysis. Which claims can each source support?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Sources answer different questions. Minutes may record motions but omit informal views. A participant statement offers experience but reflects one perspective. A later analysis may compare events but depends on its evidence and method. Evaluate authorship, date, purpose, audience, proximity, omissions and corroboration. Reliability is claim-specific."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "The minutes confirm that a motion was recorded. A resident describes concerns about access to the meeting. A newspaper says attendance was low but provides no register. The attendance claim needs corroboration; the resident's account remains evidence of that person's experience."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Complete a source matrix: what each document can establish, what it cannot, its perspective or limitation and what could corroborate it. Separate direct evidence from inference."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Write a balanced response using at least two sources. Identify a limitation, corroborate one factual claim and distinguish a constitutional principle from an opinion about its application."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Apply source evaluation to public information online. Check the original document, date and issuing body before sharing a claim; do not present an allegation as established fact."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Which claim required the strongest corroboration? Explain how source purpose and omissions changed your conclusion."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-p1",
+      "prompt": "What is corroboration?",
+      "expected_answer": "Checking a claim against another independent source or record.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-p2",
+      "prompt": "Can minutes prove how every participant felt?",
+      "expected_answer": "No. They may record formal proceedings but not every participant's experience.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-p3",
+      "prompt": "Why is reliability claim-specific?",
+      "expected_answer": "A source may be strong evidence for one detail but limited for another.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-a1",
+      "prompt": "Explain the key concepts in evaluating evidence in a constitutional and civic debate and apply them to a new example.",
+      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-a2",
+      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
+      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject and grade are recorded in the Senior School subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Adapt activities to learner needs and school resources. Practical, field, laboratory, sport and performance activities require appropriate supervision, risk assessment and participant consent."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T03:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "3da14e660a55e7119363726426b6bc86d4343d5ceb1f765eb3a909b40fff850c"
+}
