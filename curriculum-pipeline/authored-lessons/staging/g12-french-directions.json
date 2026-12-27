@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-french-directions",
+  "grade": "12",
+  "learning_area": "French",
+  "topic": "Asking for and giving directions",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use French phrases to ask for and give simple directions."
+  ],
+  "success_criteria": [
+    "Use French phrases to ask for and give simple directions.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Excusez-moi, où se trouve la bibliothèque ?",
+      "meaning": "Excuse me, where is the library?"
+    },
+    {
+      "term": "Allez tout droit",
+      "meaning": "Go straight ahead"
+    },
+    {
+      "term": "Tournez à gauche",
+      "meaning": "Turn left"
+    },
+    {
+      "term": "C'est près de la banque",
+      "meaning": "It is near the bank"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce asking for and giving directions through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Excusez-moi begins a polite request. Où se trouve asks where a place is. Tout droit, à gauche and à droite give direction information. Use landmarks to check a route."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A: Excusez-moi, où se trouve la bibliothèque ? B: Allez tout droit et tournez à gauche. Elle est près de la banque."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Use a simple map to ask for a place and give two directions."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write a short dialogue asking for directions to a public place."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain asking for and giving directions in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-french-directions-p1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "Excuse me, where is the library?",
+      "explanation": "Use the phrase and its context to explain the meaning.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-french-directions-p2",
+      "prompt": "Why practise pronunciation as well as meaning?",
+      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "explanation": "Listening and speaking support communication.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-french-directions-p3",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "explanation": "Context and feedback help prevent errors.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-french-directions-a1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "Excuse me, where is the library?",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g12-french-directions-a2",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "a411659442a62c15d66096ce2c8ae3f84db7959d6f7490fbbf57477cc773fb46"
+}

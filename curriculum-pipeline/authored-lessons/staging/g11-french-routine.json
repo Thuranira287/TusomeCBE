@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-french-routine",
+  "grade": "11",
+  "learning_area": "French",
+  "topic": "Describing a daily routine",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Use French phrases to describe a familiar daily routine."
+  ],
+  "success_criteria": [
+    "Use French phrases to describe a familiar daily routine.",
+    "I can explain a relevant example and identify one limitation, context or safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "Je me lève à sept heures",
+      "meaning": "I get up at seven"
+    },
+    {
+      "term": "Je prends le petit-déjeuner",
+      "meaning": "I have breakfast"
+    },
+    {
+      "term": "Je vais à l'école",
+      "meaning": "I go to school"
+    },
+    {
+      "term": "Le soir, j'étudie",
+      "meaning": "In the evening, I study"
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect to a real situation",
+      "body": "Introduce describing a daily routine through a familiar school, home or community situation. Ask learners what they already know and what context would help them understand it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key idea",
+      "body": "Present-tense verbs and time expressions describe routines. Use d'abord, ensuite and enfin to show sequence; à sept heures gives a specific time."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "D'abord, je me lève à sept heures. Ensuite, je prends le petit-déjeuner. Je vais à l'école. Le soir, j'étudie."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Arrange routine cards in time order and match each sentence to an activity."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent practice",
+      "body": "Write five connected sentences about a school day using two time expressions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check",
+      "body": "Explain describing a daily routine in your own words. Identify one point that needs careful checking and describe how you would check it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-french-routine-p1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "I get up at seven",
+      "explanation": "Use the phrase and its context to explain the meaning.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-french-routine-p2",
+      "prompt": "Why practise pronunciation as well as meaning?",
+      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "explanation": "Listening and speaking support communication.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-french-routine-p3",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "explanation": "Context and feedback help prevent errors.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-french-routine-a1",
+      "prompt": "What does one of the key phrases mean?",
+      "expected_answer": "I get up at seven",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g11-french-routine-a2",
+      "prompt": "What should a learner do when unsure about a phrase?",
+      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "The subject name is present in the repository Senior School grade-subject catalogue and the public KICD Senior School subject directory. This lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review subject accuracy, language quality, cultural and religious sensitivity, learner level, accessibility, safety and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T00:50:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "af9de3012c4503d48abd9ab3fcfe8f19a5e699fe513774cff9258023c6ac8033"
+}
