@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g9-agriculture-planning-a-small-integrated-farm",
+  "grade": "9",
+  "learning_area": "Agriculture",
+  "topic": "Planning a small integrated farm using complementary enterprises",
+  "sequence": 1,
+  "language": "en",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Explain how selected farm enterprises can complement one another and develop a simple resource-conscious integrated farm plan."
+  ],
+  "success_criteria": [
+    "I can explain the main idea using an example and justify my choice of action or method.",
+    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "evidence",
+      "meaning": "Information or an observation used to support an explanation or decision."
+    },
+    {
+      "term": "reflection",
+      "meaning": "A process of reviewing what was learned and identifying a next step."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Connect with a familiar situation",
+      "body": "A household has limited land and wants to combine crop production with a small livestock activity while using resources carefully. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand the key ideas",
+      "body": "Integrated farming combines compatible farm enterprises so that resources and outputs can support more than one activity. For example, crop residues may be considered as livestock feed only when they are safe and suitable, while properly managed animal manure may be composted for crop production. Planning must consider space, water, labour, animal welfare, hygiene, costs and local conditions. Integration does not mean every by-product is automatically safe to reuse. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Study a worked example",
+      "body": "A learner sketches a small vegetable plot and a poultry unit placed with suitable separation and hygiene controls. The plan shows a clean water source, secure feed storage, a manure-composting area managed by adults and a route that prevents contamination of food crops. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Practise collaboratively",
+      "body": "In groups, design a small hypothetical farm with two compatible enterprises. Label inputs, outputs, shared resources, hygiene controls and one possible risk. Explain how the plan could be adapted where water is limited. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply the learning",
+      "body": "Write a short justification for the enterprises selected. Identify one resource-saving opportunity and one risk that must be managed before implementation. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflect and check understanding",
+      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g9-agriculture-planning-a-small-integrated-farm-practice-1",
+      "prompt": "What is integrated farming?",
+      "expected_answer": "Combining compatible farm enterprises and managing their resources and outputs together.",
+      "explanation": "The aim is to improve resource use while maintaining safety and productivity.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g9-agriculture-planning-a-small-integrated-farm-practice-2",
+      "prompt": "Give one example of a possible link between crop and livestock enterprises.",
+      "expected_answer": "Suitable crop residues may be used as feed, or properly managed manure may be composted for crops.",
+      "explanation": "Reuse must be based on safety, suitability and proper management.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g9-agriculture-planning-a-small-integrated-farm-practice-3",
+      "prompt": "Name two factors to consider when planning integrated farming.",
+      "expected_answer": "Water availability, space, labour, hygiene, animal welfare or cost.",
+      "explanation": "A realistic plan accounts for both resources and risks.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g9-agriculture-planning-a-small-integrated-farm-assessment-1",
+      "prompt": "Explain the main concept in this lesson and give one relevant example.",
+      "expected_answer": "Combining compatible farm enterprises and managing their resources and outputs together. A suitable response should explain the concept accurately and connect it to the example.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g9-agriculture-planning-a-small-integrated-farm-assessment-2",
+      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
+      "expected_answer": "Suitable crop residues may be used as feed, or properly managed manure may be composted for crops. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary learning material. It is not an official KICD publication, a textbook reproduction or a claim of KICD endorsement.",
+    "Design reference: Strand 1.0: Conservation of Resources; 1.3 Integrated Farming. Verify the precise grade-specific learning outcomes, progression, assessment expectations and accessibility adaptations against the linked design before approval.",
+    "Facilitate practical work only with suitable resources, school procedures and direct supervision. Do not ask learners to handle unknown, hazardous or restricted materials.",
+    "This lesson is a focused sample, not evidence of complete coverage of the learning area."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-27T13:19:00+03:00",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": [
+      "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/",
+      "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
+    ]
+  },
+  "content_hash": "0096ddd02ed4d6ca38863edc48a155c0452a0438cb7e9ef709829a8d5e419e38",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator against the exact content hash before learner publication."
+  }
+}
