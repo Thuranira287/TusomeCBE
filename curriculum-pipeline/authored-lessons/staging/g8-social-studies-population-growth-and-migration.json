@@ -65,21 +65,17 @@
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g8-social-studies-population-growth-and-migration-practice-2",
-      "prompt": "What is the difference between internal and international migration?",
-      "expected_answer": "Internal migration occurs within a country's borders"
-    },
-    {
-      "question_id": "g8-social-studies-population-growth-and-migration-practice-3",
-      "prompt": " international migration involves movement between countries.",
-      "expected_answer": "The distinction depends on whether a national border is crossed.",
-      "explanation": "DEVELOPING"
-    },
-    {
       "question_id": "g8-social-studies-population-growth-and-migration-practice-4",
       "prompt": "Why should a population chart include its date and source?",
       "expected_answer": "Figures change over time and the source explains how information was collected and what population it covers.",
       "explanation": "Context is necessary for responsible interpretation.",
+      "difficulty": "PROFICIENT"
+    },
+    {
+      "question_id": "g8-social-studies-population-growth-and-migration-practice-3",
+      "prompt": "Explain one important idea from \"Population growth, migration and their effects in Africa\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of population growth, migration and their effects in africa accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -116,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "d19fc122ff200e2e74099b25d1a231605eeb3800f8db16bad01a1596d13ae40b",
+  "content_hash": "708b887912ded8164c804e52a43f24e8567f3af595c92c40de103abc4b7065a0",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -73,14 +73,10 @@
     },
     {
       "question_id": "g9-social-studies-indigenous-knowledge-systems-practice-3",
-      "prompt": "Why should a traditional health practice be evaluated before recommendation?",
-      "expected_answer": "Its safety and effectiveness need appropriate evidence"
-    },
-    {
-      "question_id": "g9-social-studies-indigenous-knowledge-systems-practice-4",
-      "prompt": " tradition alone does not establish that a practice is safe or effective.",
-      "expected_answer": "Respect for culture can coexist with responsible evidence and safety checks.",
-      "explanation": "PROFICIENT"
+      "prompt": "Explain one important idea from \"Indigenous knowledge systems and sustainable community life\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of indigenous knowledge systems and sustainable community life accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
@@ -116,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "5d15ed2231e026d40b674c366fb48f956d12193ca53e6a5c9e78b8175b70258e",
+  "content_hash": "5c72bd1c3f885a16fcfb29930a1cf28ae27ac11c66fc668be0b00490c4f806a2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

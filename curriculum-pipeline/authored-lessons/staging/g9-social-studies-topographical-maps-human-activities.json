@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g9-social-studies-topographical-maps-human-activities-practice-3",
-      "prompt": "Why should a map reader use the key?",
-      "expected_answer": "The key explains conventional symbols and reduces the risk of misidentifying features.",
-      "explanation": "Symbols must be interpreted using the map's own legend.",
+      "prompt": "Explain one important idea from \"Reading topographical maps to interpret human activities\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of reading topographical maps to interpret human activities accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "2d48f8e36c17ab5e9c8bfd65944c6cd378c2991113d70a69d7fee932df2319d9",
+  "content_hash": "daef67b61a222b9d1c62846a96afdf84e3eceeaf7ef86330c14fe439230b6783",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

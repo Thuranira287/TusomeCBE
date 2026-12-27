@@ -73,14 +73,10 @@
     },
     {
       "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-practice-3",
-      "prompt": "Why is a magnet test not enough to identify every metal?",
-      "expected_answer": "Not all metals are magnetic, and some steel alloys respond differently"
-    },
-    {
-      "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-practice-4",
-      "prompt": " other evidence is needed.",
-      "expected_answer": "A single test cannot reliably identify all metallic materials.",
-      "explanation": "PROFICIENT"
+      "prompt": "Explain one important idea from \"Identifying metallic materials and relating properties to uses\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of identifying metallic materials and relating properties to uses accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
@@ -116,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "26a5a74159c458ff6213c004f53f5c93f076800a2bdaaff80da36c72cd84f214",
+  "content_hash": "bb236c02a392a02ab77854c284620b0d93c4387a3c02161f9038584bbad0c3e7",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

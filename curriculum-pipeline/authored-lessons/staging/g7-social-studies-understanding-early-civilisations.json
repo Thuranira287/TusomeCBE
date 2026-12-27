@@ -73,14 +73,10 @@
     },
     {
       "question_id": "g7-social-studies-understanding-early-civilisations-practice-3",
-      "prompt": "Why should early civilisations be compared in context rather than ranked?",
-      "expected_answer": "They developed under different environmental and historical conditions"
-    },
-    {
-      "question_id": "g7-social-studies-understanding-early-civilisations-practice-4",
-      "prompt": " comparisons should use evidence and avoid assuming one universal path.",
-      "expected_answer": "Historical comparison should be evidence-based and avoid cultural stereotypes.",
-      "explanation": "PROFICIENT"
+      "prompt": "Explain one important idea from \"Understanding early civilisations and their contributions\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of understanding early civilisations and their contributions accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
@@ -116,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "d37c7c6bf1fc76c58402e5607d84c54ffba5e19484fbe665637a7ec1824461b0",
+  "content_hash": "3f7f2b174cbfd0af43f17035ca3ab555fa5e68b27f6673c63284da96411b15ad",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

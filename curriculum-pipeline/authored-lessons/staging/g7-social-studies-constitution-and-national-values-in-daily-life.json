@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-practice-3",
-      "prompt": "How can a learner demonstrate accountability with shared school resources?",
-      "expected_answer": "Use them responsibly, follow procedures, report damage honestly and return them as required.",
-      "explanation": "Accountability means accepting responsibility for actions and their effects.",
+      "prompt": "Explain one important idea from \"The Constitution of Kenya and national values in daily life\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of the constitution of kenya and national values in daily life accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "77f711707238ebf8065efa79a527953a97ae486432adcad820de34a840eade68",
+  "content_hash": "e8336a8c7e96a10af8ee8598b4bb4d6c0036d3895b6e0d45435673b9160b33e6",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

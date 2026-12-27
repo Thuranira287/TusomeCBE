@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g8-social-studies-east-african-coastal-civilisation-practice-3",
-      "prompt": "Why is it inaccurate to describe Swahili culture as having only one outside origin?",
-      "expected_answer": "It developed through long-term interaction involving African coastal communities and visitors, with local communities shaping and sustaining it.",
-      "explanation": "Historical development recognises local agency and multiple influences.",
+      "prompt": "Explain one important idea from \"Early visitors and the growth of East African coastal civilisation\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of early visitors and the growth of east african coastal civilisation accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "6d5ed40592af1a851eab0547e440c00c22655314dcda59319619f9e4fba48ace",
+  "content_hash": "5bf6bfee03d28bff1859f38f6067bf4ed3006ac056017cb6731d973eadd12327",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

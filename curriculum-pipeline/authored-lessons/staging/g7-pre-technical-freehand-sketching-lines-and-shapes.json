@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-practice-3",
-      "prompt": "Why should a sketch not automatically be treated as a measured production drawing?",
-      "expected_answer": "A free-hand sketch is usually approximate unless dimensions and tolerances are separately specified.",
-      "explanation": "A sketch communicates an idea but may not contain all manufacturing information.",
+      "prompt": "Explain one important idea from \"Free-hand sketching of lines and two-dimensional shapes\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of free-hand sketching of lines and two-dimensional shapes accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "a3a13572be1050362d273a0f3bb6a9652c6cb49945560cf49d2b58ee37c5ea79",
+  "content_hash": "84ed10aab97d272ef30924a9d822b35d5c15ffbe916f175f34da9b2008a3b94d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

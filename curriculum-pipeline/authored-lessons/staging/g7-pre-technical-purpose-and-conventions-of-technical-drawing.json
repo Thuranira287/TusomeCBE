@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-practice-3",
-      "prompt": "How can a drawing be made clearer?",
-      "expected_answer": "Use a title, neat lines, readable labels, appropriate views and dimensions with units.",
-      "explanation": "Clear conventions make a drawing easier to interpret.",
+      "prompt": "Explain one important idea from \"Purpose and basic conventions of technical drawing\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of purpose and basic conventions of technical drawing accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "be140a82f603b4e02de1b069bfeebdad6890dae630d612d0aea51222cc943ea3",
+  "content_hash": "9965683bbaa55c794638a1dfd4f32acac10cb29b05e7fd9e12341c5aa8521ffa",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

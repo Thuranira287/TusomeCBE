@@ -73,14 +73,10 @@
     },
     {
       "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-3",
-      "prompt": "When should a learner seek adult support instead of mediating?",
-      "expected_answer": "When there are threats, bullying, abuse, discrimination, violence or a safety risk.",
-      "explanation": "Safeguarding takes priority"
-    },
-    {
-      "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-4",
-      "prompt": " learners should not handle unsafe situations alone.",
-      "expected_answer": "PROFICIENT"
+      "prompt": "Explain one important idea from \"Peaceful conflict resolution in communities\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of peaceful conflict resolution in communities accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
@@ -116,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "abe28e9ba5c815ce3a0eb9c8de23de6145285e4b9932176ff338a39b26cc76b1",
+  "content_hash": "981f7bb637864383008c3dd82eab0314c212c6ade661d919d1bed820db7e405e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

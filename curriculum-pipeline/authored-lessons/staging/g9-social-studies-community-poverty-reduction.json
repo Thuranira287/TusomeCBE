@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g9-social-studies-community-poverty-reduction-practice-3",
-      "prompt": "Why should a poverty-reduction project consider environmental sustainability?",
-      "expected_answer": "Depleting soil, water, forests or other resources can damage future livelihoods and worsen vulnerability.",
-      "explanation": "Long-term outcomes depend on responsible resource use.",
+      "prompt": "Explain one important idea from \"Community strategies for reducing poverty sustainably\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of community strategies for reducing poverty sustainably accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "b20f4855bcf82798ec495be26df87365b136d19c8b5fe8fc38fae10d92369c52",
+  "content_hash": "e0181964c5c8d3d10e23d639da0f69ba75993c6285d40138fac2ceda1cedc51f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

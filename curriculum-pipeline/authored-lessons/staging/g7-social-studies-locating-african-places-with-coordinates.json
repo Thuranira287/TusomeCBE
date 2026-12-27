@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-social-studies-locating-african-places-with-coordinates-practice-3",
-      "prompt": "A point is at 3° north, 40° east. Describe its position.",
-      "expected_answer": "It is north of the Equator and east of the Prime Meridian.",
-      "explanation": "Direction indicators show the position relative to reference lines.",
+      "prompt": "Explain one important idea from \"Locating places in Africa using latitude and longitude\" and support it with a relevant example.",
+      "expected_answer": "The learner should explain the central idea of locating places in africa using latitude and longitude accurately and support the explanation with a relevant example from the lesson or a familiar context.",
+      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "93134f0557df7ebcfd9bc98e168f013f031cc5878f784e8b872bd294cc3bc22d",
+  "content_hash": "6dd7fa54847d94bd5f6c669344791b30b52b526bde1d92af383687ca7b9a0fc2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
