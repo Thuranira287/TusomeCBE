@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-theatre-film-rehearsal-directing-performance-notes",
+  "grade": "12",
+  "learning_area": "Theatre and Film",
+  "topic": "Using rehearsal evidence to refine a staged scene",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Analyse using rehearsal evidence to refine a staged scene using relevant subject concepts and evidence."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in using rehearsal evidence to refine a staged scene accurately.",
+    "Interpret or apply supplied evidence using a clear method.",
+    "Identify a limitation and justify a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "blocking",
+      "meaning": "The planned movement and positioning of performers."
+    },
+    {
+      "term": "objective",
+      "meaning": "What a character is trying to achieve in a scene."
+    },
+    {
+      "term": "subtext",
+      "meaning": "Underlying meaning beneath spoken words."
+    },
+    {
+      "term": "rehearsal note",
+      "meaning": "Specific feedback recorded to guide a later performance attempt."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "An original short scene shows two friends disagreeing about revealing a mistake. The dialogue is clear, but the audience cannot understand the changing relationship. What could movement and performance choices communicate?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "A director interprets dramatic intention through voice, pace, gesture, focus, space and blocking. A character objective gives an actor a playable intention. Subtext creates tension between words and behaviour. Useful rehearsal notes identify an observable moment, its effect and a practical adjustment rather than judging a performer personally."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "The characters initially stand far apart. When one apologises, the other turns away; after a pause, the distance narrows. This blocking can suggest hesitation and a cautious change. The director tests the choice with performers and checks whether the audience reads the intended shift."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Mark a simple ground plan. Identify each character's objective at the beginning and end. Rehearse two movement choices and collect audience observations about what changed and what remained unclear."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Submit a revised scene plan with a director's statement, annotated blocking, two specific rehearsal notes and an explanation of how a performance choice communicates subtext. Obtain consent for recordings and agree on respectful feedback rules."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how the scene could be adapted for a classroom stage or simple camera frame. Consider sightlines, sound, accessibility, resources and permission for music, images or recordings."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Identify one change made after feedback and evidence that it improved communication. State one limitation of audience feedback and how another rehearsal could test the revision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-p1",
+      "prompt": "What is blocking?",
+      "expected_answer": "The planned movement and positioning of performers.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-p2",
+      "prompt": "How does a character objective help an actor?",
+      "expected_answer": "It gives the actor a clear intention to pursue during the scene.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-p3",
+      "prompt": "What makes a rehearsal note useful?",
+      "expected_answer": "It identifies an observable moment, its effect and a practical adjustment.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-a1",
+      "prompt": "Explain the key concepts in using rehearsal evidence to refine a staged scene and apply them to a new example.",
+      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-a2",
+      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
+      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject and grade are recorded in the Senior School subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Adapt activities to learner needs and school resources. Practical, field, laboratory, sport and performance activities require appropriate supervision, risk assessment and participant consent."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T03:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "d20928bd0ed156b5d6e02967260efc9be2ab8b3f181c517e5847a639e38e5410"
+}

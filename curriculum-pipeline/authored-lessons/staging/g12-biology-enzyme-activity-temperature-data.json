@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-biology-enzyme-activity-temperature-data",
+  "grade": "12",
+  "learning_area": "Biology",
+  "topic": "Interpreting the effect of temperature on enzyme activity",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Analyse interpreting the effect of temperature on enzyme activity using relevant subject concepts and evidence."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in interpreting the effect of temperature on enzyme activity accurately.",
+    "Interpret or apply supplied evidence using a clear method.",
+    "Identify a limitation and justify a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "enzyme",
+      "meaning": "A biological catalyst that increases reaction rate."
+    },
+    {
+      "term": "substrate",
+      "meaning": "The substance on which an enzyme acts."
+    },
+    {
+      "term": "active site",
+      "meaning": "The region of an enzyme where the substrate binds."
+    },
+    {
+      "term": "denaturation",
+      "meaning": "A change in protein structure that reduces or prevents normal function."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A laboratory class compares temperature effects on an enzyme reaction using supplied data. The rate rises and then falls. What pattern can be described, and what explanations fit the evidence?"
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Enzyme activity depends on temperature and pH. Within a suitable range, increasing temperature can increase particle movement and successful collisions. Beyond an enzyme's optimum range, protein structure may change and the active site may no longer function normally. The optimum differs among enzymes. A fair investigation controls pH, concentrations, timing and measurement method."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional dataset gives relative rates 2, 5, 9, 12, 8 and 1 units at 10, 20, 30, 40, 50 and 60 degrees Celsius. The highest recorded rate is at 40 degrees. This supports a peak near 40 degrees under these conditions, not a universal optimum."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Plot rate against temperature, label axes and units, identify the peak and describe the trend. Mark variables that must remain constant and explain how one uncontrolled variable could distort results."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Write a method using supplied data or a teacher-supervised simulation. State independent and dependent variables, at least three controls, repeat measurements and how to calculate a mean."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Relate enzyme activity to digestion while distinguishing a classroom model from the complexity of a living organism."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why one dataset's peak is not a universal value. Identify one improvement that would make the evidence more reliable."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-biology-enzyme-activity-temperature-data-p1",
+      "prompt": "Which variable belongs on the horizontal axis?",
+      "expected_answer": "Temperature, the independent variable.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-biology-enzyme-activity-temperature-data-p2",
+      "prompt": "What does the peak rate suggest?",
+      "expected_answer": "The highest measured activity under the tested conditions.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-biology-enzyme-activity-temperature-data-p3",
+      "prompt": "Why control pH?",
+      "expected_answer": "pH can affect enzyme structure and activity, confounding the temperature comparison.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-biology-enzyme-activity-temperature-data-a1",
+      "prompt": "Explain the key concepts in interpreting the effect of temperature on enzyme activity and apply them to a new example.",
+      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-biology-enzyme-activity-temperature-data-a2",
+      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
+      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject and grade are recorded in the Senior School subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Adapt activities to learner needs and school resources. Practical, field, laboratory, sport and performance activities require appropriate supervision, risk assessment and participant consent."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T03:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "ae09e8315e80fd14506f7939c22dd5313fa98ffa711124b57e24d71160cdfdbb"
+}

@@ -739,6 +739,48 @@
       "subject": "Building Construction",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-marine-fisheries-estuary-salinity-zonation",
+      "grade": "11",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-literature-in-english-symbolism-and-interpretive-evidence",
+      "grade": "11",
+      "subject": "Literature in English",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-sports-recreation-monitoring-training-load-recovery",
+      "grade": "11",
+      "subject": "Sports and Recreation",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g12-biology-enzyme-activity-temperature-data",
+      "grade": "12",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-history-citizenship-evaluating-constitutional-evidence",
+      "grade": "12",
+      "subject": "History and Citizenship",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-theatre-film-rehearsal-directing-performance-notes",
+      "grade": "12",
+      "subject": "Theatre and Film",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "ARTS_AND_SPORTS_SCIENCE"
     }
   ]
 }

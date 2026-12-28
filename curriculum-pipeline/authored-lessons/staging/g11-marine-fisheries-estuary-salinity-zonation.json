@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-marine-fisheries-estuary-salinity-zonation",
+  "grade": "11",
+  "learning_area": "Marine and Fisheries Technology",
+  "topic": "Comparing salinity and habitat zones in an estuary",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Analyse comparing salinity and habitat zones in an estuary using relevant subject concepts and evidence."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in comparing salinity and habitat zones in an estuary accurately.",
+    "Interpret or apply supplied evidence using a clear method.",
+    "Identify a limitation and justify a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "estuary",
+      "meaning": "A coastal area where freshwater mixes with seawater."
+    },
+    {
+      "term": "salinity",
+      "meaning": "The concentration of dissolved salts in water."
+    },
+    {
+      "term": "transect",
+      "meaning": "A line along which observations are systematically recorded."
+    },
+    {
+      "term": "tolerance range",
+      "meaning": "The range of conditions within which an organism can survive."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A river enters the sea beside a mangrove coast. A fictional dataset gives measurements at upstream, middle and mouth stations. Predict which values may differ and why one station cannot represent the whole estuary."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Tides, river flow, rainfall and evaporation affect estuary conditions. Salinity is often lower where river water dominates and higher where seawater influence is stronger, but the pattern varies with tide and season. Temperature, dissolved oxygen and substrate also affect habitat suitability. Record location, time and tidal state when comparing observations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional dataset records salinity values of 4, 15 and 29 at upstream, middle and mouth stations during one outgoing tide. The values show an increasing gradient in this sample, not a permanent pattern for every tide or season."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Plot the values against station position. Mark units, describe the trend and list two variables not measured. Compare a second fictional high-tide dataset and explain why it may differ."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a safe field or virtual transect plan. Specify station spacing, tidal information, measurements, recording table and equipment checks. Include a rule against entering unsafe water or disturbing restricted habitats."
+    },
+    {
+      "section_type": "real_world_application",
+      "heading": "Application in context",
+      "body": "Explain how repeated, low-impact observations could inform community discussion about habitat change. Distinguish a measured change from a claim about its cause."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "State what the dataset supports, what it cannot prove and which repeat measurements would strengthen the interpretation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-marine-fisheries-estuary-salinity-zonation-p1",
+      "prompt": "Why might salinity vary along an estuary?",
+      "expected_answer": "River flow, seawater mixing, tides, rainfall and evaporation change salt concentration.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-marine-fisheries-estuary-salinity-zonation-p2",
+      "prompt": "What does a transect help an investigator do?",
+      "expected_answer": "Record observations systematically along a defined line or sequence of stations.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-marine-fisheries-estuary-salinity-zonation-p3",
+      "prompt": "Why record tidal state?",
+      "expected_answer": "Tides affect seawater mixing and can change measured salinity and habitat conditions.",
+      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-marine-fisheries-estuary-salinity-zonation-a1",
+      "prompt": "Explain the key concepts in comparing salinity and habitat zones in an estuary and apply them to a new example.",
+      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-marine-fisheries-estuary-salinity-zonation-a2",
+      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
+      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary lesson. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject and grade are recorded in the Senior School subject catalogue. No verified KICD strand, sub-strand or learning-outcome mapping is claimed.",
+    "No protected KICD design was downloaded, parsed, cached, indexed or used to draft this lesson. Verify technical accuracy, grade suitability, accessibility and assessment quality before approval.",
+    "Adapt activities to learner needs and school resources. Practical, field, laboratory, sport and performance activities require appropriate supervision, risk assessment and participant consent."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T03:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "87b93651e1f1043dce9721b0e944c47a8b32f709253237990a448307ad36c2e4"
+}
