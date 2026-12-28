@@ -18,6 +18,13 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g10-arabic-reading-public-notices",
+      "grade": "10",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-aviation-aircraft-materials",
       "grade": "10",
       "subject": "Aviation",
@@ -68,6 +75,13 @@
     },
     {
       "lesson_id": "g10-christian-religious-education-ethical-choices",
+      "grade": "10",
+      "subject": "Christian Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-cre-parable-interpretation-evidence",
       "grade": "10",
       "subject": "Christian Religious Education",
       "role": "PATHWAY_ELECTIVE",
@@ -149,6 +163,13 @@
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
     },
     {
+      "lesson_id": "g10-french-event-planning",
+      "grade": "10",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-french-greetings",
       "grade": "10",
       "subject": "French",
@@ -177,7 +198,21 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g10-german-product-comparison",
+      "grade": "10",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-hindu-religious-education-dharma-responsible-action",
+      "grade": "10",
+      "subject": "Hindu Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-hre-purusharthas-life-choices",
       "grade": "10",
       "subject": "Hindu Religious Education",
       "role": "PATHWAY_ELECTIVE",
@@ -201,6 +236,13 @@
       "lesson_id": "g10-indigenous-languages-mapping-language-resources",
       "grade": "10",
       "subject": "Indigenous Languages",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-ire-shura-consultation-decisions",
+      "grade": "10",
+      "subject": "Islamic Religious Education",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
     },
@@ -232,6 +274,13 @@
     },
     {
       "lesson_id": "g10-mandarin-chinese-greetings",
+      "grade": "10",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-mandarin-timetable-appointments",
       "grade": "10",
       "subject": "Mandarin Chinese",
       "role": "PATHWAY_ELECTIVE",
