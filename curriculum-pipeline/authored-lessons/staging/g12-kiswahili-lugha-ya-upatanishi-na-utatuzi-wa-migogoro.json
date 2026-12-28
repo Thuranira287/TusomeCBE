@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-kiswahili-lugha-ya-upatanishi-na-utatuzi-wa-migogoro",
+  "grade": "12",
+  "learning_area": "Kiswahili",
+  "topic": "Lugha ya upatanishi na utatuzi wa migogoro",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Kutumia lugha ya heshima kusikiliza na kufafanua mitazamo tofauti wakati wa kutatua mgogoro mdogo.",
+    "Kupendekeza hatua za mazungumzo zinazolinda usalama, utu na haki za wahusika."
+  ],
+  "success_criteria": [
+    "Kutofautisha lugha ya kulaumu na lugha inayoeleza tatizo bila kushambulia mtu.",
+    "Kusikiliza, kufupisha na kuthibitisha ujumbe wa upande mwingine kwa usahihi.",
+    "Kutambua wakati mgogoro unahitaji msaada wa mtu mzima au mamlaka husika badala ya upatanishi wa wanafunzi."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "upatanishi",
+      "meaning": "Mchakato wa kusaidia wahusika kuzungumza na kutafuta suluhu kwa hiari na kwa heshima."
+    },
+    {
+      "term": "mgogoro",
+      "meaning": "Hali ya kutokubaliana au mvutano kati ya watu au makundi."
+    },
+    {
+      "term": "kusikiliza kwa makini",
+      "meaning": "Kutoa umakini, kutofuatilia kwa upendeleo na kuthibitisha uelewa wa ujumbe."
+    },
+    {
+      "term": "suluhu",
+      "meaning": "Hatua au makubaliano yanayoshughulikia tatizo kwa njia inayokubalika na salama."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Lugha inaweza kupunguza au kuongeza mvutano",
+      "body": "Watu wanapotofautiana, maneno ya kejeli, vitisho na lawama yanaweza kuongeza mvutano. Lugha ya utulivu na heshima husaidia wahusika kueleza kilichotokea na kusikilizana. Somo hili linahusu migogoro midogo na isiyo hatari inayoweza kujadiliwa chini ya mwongozo wa mwalimu; si kila mgogoro unafaa kutatuliwa na wanafunzi."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Tumia hatua za mazungumzo yenye staha",
+      "body": "Anza kwa kueleza tatizo kwa maneno yanayoeleza kitendo au hali badala ya kumshambulia mtu. Tumia kauli kama “Nilielewa kuwa…” au “Nilihisi…” badala ya “Wewe kila mara…”. Sikiliza bila kukatiza, kisha rudia kwa ufupi kile ulichosikia na muulize mwenzako kama umeelewa. Tenganisha ukweli unaojulikana na hisia au dhana. Wahusika wakikubali kwa hiari, wanaweza kutaja mahitaji yao na kupendekeza hatua inayowezekana. Makubaliano yawe wazi, ya haki na yasiyomlazimisha mtu kukubali jambo lisilo salama."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Kuboresha mazungumzo kuhusu kazi ya kikundi",
+      "body": "Kauli ya kulaumu: “Hujali kazi na unaharibu kila kitu.” Kauli yenye staha: “Sehemu ya ripoti haijakamilika na muda wa kuwasilisha unakaribia. Naomba tuelewane ni kazi gani imebaki na tugawane majukumu.” Kauli ya pili inaeleza tatizo linaloonekana, inaepuka kumdhalilisha mtu na kuelekeza mazungumzo kwenye hatua inayofuata."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Sikiliza na ufafanue",
+      "body": "Katika jozi, tumieni hali ya kubuni kuhusu kutokubaliana kwa ratiba ya kazi ya kikundi. Mzungumzaji aeleze tatizo kwa sentensi mbili. Msikilizaji afupishe ujumbe bila kuongeza lawama na aulize swali la kufafanua. Badilishaneni nafasi, kisha pendekezeni hatua moja ya haki ambayo wote wanaweza kuikubali kwa hiari."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andika mazungumzo ya upatanishi",
+      "body": "Andika mazungumzo mafupi ya kubuni kati ya wanafunzi wawili waliokosa kuelewana kuhusu matumizi ya vifaa vya kikundi. Jumuisha kueleza tatizo, kusikiliza, kufafanua mitazamo miwili na kupendekeza suluhu. Tumia lugha ya heshima na epuka vitisho, kejeli au kulazimisha msamaha."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tambua mipaka ya upatanishi",
+      "body": "Upatanishi wa wanafunzi haufai pale ambapo kuna vitisho, vurugu, unyanyasaji, ubaguzi, shinikizo, tofauti kubwa ya mamlaka au hatari ya usalama. Katika hali hizo, simamisha mazungumzo na mweleze mwalimu au mtu mzima anayewajibika kwa usalama. Usimlazimishe aliyeathirika kukutana na mtu anayemdhuru au kufichua taarifa nyeti mbele ya wengine."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-swa-upatanishi-practice-1",
+      "prompt": "Kwa nini ni bora kueleza kitendo kuliko kumshambulia mtu wakati wa mgogoro?",
+      "expected_answer": "Kwa sababu husaidia kuelekeza mazungumzo kwenye tatizo linaloweza kushughulikiwa bila kuongeza aibu au hasira.",
+      "explanation": "Lugha isiyodhalilisha huweka nafasi ya kusikilizana na kutafuta hatua inayofaa.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-swa-upatanishi-practice-2",
+      "prompt": "Msikilizaji anawezaje kuthibitisha kuwa ameelewa ujumbe wa mwenzake?",
+      "expected_answer": "Anaweza kufupisha alichosikia kwa maneno yake na kuuliza kama ameelewa kwa usahihi.",
+      "explanation": "Kufafanua huzuia dhana na kutokuelewana kuendelea.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-swa-upatanishi-practice-3",
+      "prompt": "Taja hali mbili ambazo hazifai kushughulikiwa kwa upatanishi wa wanafunzi pekee.",
+      "expected_answer": "Vitisho, vurugu, unyanyasaji, ubaguzi, shinikizo au hatari ya usalama; hali hizo zihusishwe na mtu mzima anayewajibika.",
+      "explanation": "Usalama na ulinzi wa mhusika ni muhimu kuliko kufikia makubaliano ya haraka.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-swa-upatanishi-assess-1",
+      "prompt": "Badilisha kauli ya kulaumu “Wewe huharibu kazi ya kikundi” iwe kauli yenye heshima inayotaja tatizo na hatua inayopendekezwa.",
+      "expected_answer": "Mfano: “Sehemu hii ya kazi bado haijakamilika; tunaweza kukagua kilichobaki na kugawana majukumu?”",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-swa-upatanishi-assess-2",
+      "prompt": "Eleza hatua nne za mazungumzo ya upatanishi salama na utaje hali moja inayohitaji msaada wa mtu mzima.",
+      "expected_answer": "Kueleza tatizo bila mashambulizi, kusikiliza, kufafanua ujumbe, kupendekeza hatua kwa hiari; vitisho au vurugu vinahitaji msaada wa mtu mzima.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Tumia hali za kubuni, zisizo nyeti na zisizohusisha migogoro halisi ya wanafunzi darasani.",
+    "Usifanye upatanishi wa rika kuwa mbadala wa taratibu za ulinzi wa mtoto, kuripoti unyanyasaji au hatua za usalama.",
+    "Hili ni somo saidizi lililoandikwa kwa asili; halidai ulinganifu mahususi wa matokeo ya KICD."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook passages, illustrations, exercises or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T11:31:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "55a253dedc90772015c5ecd99fa64f6330b0a331024c251f40913e0eac4adf2e",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}
