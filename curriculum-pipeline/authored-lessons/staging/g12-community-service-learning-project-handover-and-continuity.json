@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-community-service-learning-project-handover-and-continuity",
+  "grade": "12",
+  "learning_area": "Community Service Learning",
+  "topic": "Sustainable project handover and continuity",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Prepare a practical handover plan that clarifies ownership, responsibilities and safe custody of project records.",
+    "Identify realistic steps for maintaining a community service outcome after the learner team completes its activity."
+  ],
+  "success_criteria": [
+    "Identify the authorised recipient and obtain agreement before handover.",
+    "Document essential tasks, resources, risks and maintenance responsibilities.",
+    "Protect personal information and explain how continuity will be reviewed."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "handover",
+      "meaning": "A planned transfer of agreed responsibilities, information or resources to an authorised recipient."
+    },
+    {
+      "term": "continuity",
+      "meaning": "The ability to sustain an activity or benefit after the initial team or support period ends."
+    },
+    {
+      "term": "stewardship",
+      "meaning": "Responsible care and management of resources entrusted to a person or group."
+    },
+    {
+      "term": "maintenance",
+      "meaning": "Planned actions that keep an asset or service safe and useful over time."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A project should not end without a responsible next step",
+      "body": "A community service activity may create a useful resource, routine or improvement. Its benefit can disappear if nobody knows who is responsible after the learner team finishes. A handover plan identifies an authorised recipient, explains what is being transferred and records realistic next steps. The lesson uses a fictional project and does not authorise learners to transfer property or personal information."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Plan an agreed and safe handover",
+      "body": "First identify who is authorised to receive responsibility, and ask whether that person or organisation agrees to the proposed role. Describe the project outcome, its current condition and any tasks still outstanding. List maintenance needs, required skills, estimated resources and foreseeable risks. Agree who will check progress and when. Keep only records necessary for continuity. Remove or securely dispose of personal information that is not needed, and never transfer confidential learner, household or beneficiary records as ordinary project files. Any equipment or funds must be handled by authorised adults under the host organisation's procedures."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Handover of a fictional reading corner",
+      "body": "A learner team has helped organise a reading corner. Its handover note identifies the teacher who has agreed to oversee it, lists the shelves and labelled folders, explains a weekly tidying routine and notes that damaged items should be reported rather than repaired by learners. The note records the next review date and where approved non-personal inventory information is kept. It does not include learner borrowing histories or private details."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Check whether a handover is complete",
+      "body": "Review a fictional handover note that names no recipient, gives no maintenance routine and includes a list of beneficiaries with phone numbers. Identify three problems. Suggest a safer recipient agreement, a simple maintenance task and a way to remove or protect unnecessary personal data."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a continuity checklist",
+      "body": "For a teacher-approved fictional service activity, create a checklist with outcome, authorised recipient, recipient agreement, outstanding tasks, maintenance steps, required resources, risks, review date and safe record location. Mark any item that needs adult authorisation. Do not contact an organisation, transfer equipment or collect personal information as part of this classroom exercise."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review sustainability and responsibility",
+      "body": "Ask whether the next person has the time, authority and resources to continue the activity. If not, revise the plan rather than making an unrealistic promise. Explain what should happen if the activity becomes unsafe, the resource is no longer needed or the receiving organisation withdraws its agreement."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-csl-handover-practice-1",
+      "prompt": "Why should a recipient agree before a project team hands over responsibility?",
+      "expected_answer": "The recipient must understand and accept the role and have suitable authority and capacity to carry it out.",
+      "explanation": "A handover without agreement can leave responsibilities unclear and the project unsupported.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-csl-handover-practice-2",
+      "prompt": "Name two details that help another team maintain a project outcome.",
+      "expected_answer": "A maintenance routine, outstanding tasks, required resources, responsible contact role or review date.",
+      "explanation": "Clear operational information supports continuity beyond the original team.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-csl-handover-practice-3",
+      "prompt": "Why should beneficiary phone numbers not be copied into a general handover note?",
+      "expected_answer": "They are personal information and should not be transferred unless there is a lawful, necessary and authorised reason with appropriate safeguards.",
+      "explanation": "Continuity planning should minimise personal data and protect privacy.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-csl-handover-assess-1",
+      "prompt": "Prepare a five-point handover checklist for a fictional school-community service project.",
+      "expected_answer": "Include an agreed authorised recipient, project status and outstanding tasks, maintenance and resource needs, risks and responsibilities, and a review date with safe record handling.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-csl-handover-assess-2",
+      "prompt": "A draft handover includes beneficiary names and phone numbers but the receiving team only needs to know the number of items delivered. Explain how to revise the record.",
+      "expected_answer": "Remove names and phone numbers and provide an aggregate item count; retain only necessary non-identifying information and use approved secure procedures for any essential personal data.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use fictional projects and records; do not transfer real equipment, funds or personal data during the exercise.",
+    "Any real handover must be authorised by the host organisation and supervised by responsible adults.",
+    "This original supplementary lesson does not claim a specific KICD outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook passages, illustrations, exercises or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T11:31:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "198b96be108c9d97fa6b12aa14927b36ba26b1c82fb343187eae38c733083c69",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}
