@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-english-professional-application-package-cv-and-cover-letter",
+  "grade": "12",
+  "learning_area": "English",
+  "topic": "Preparing a professional application package: CV and cover letter",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Prepare a clear, truthful and relevant curriculum vitae for a stated opportunity.",
+    "Write a focused cover letter connecting verified experience and skills to an opportunity."
+  ],
+  "success_criteria": [
+    "Select relevant information without exaggerating qualifications or experience.",
+    "Organise a readable CV using consistent headings and concise evidence.",
+    "Address a cover letter to the stated opportunity and explain a credible contribution."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "curriculum vitae",
+      "meaning": "A structured summary of a person's education, skills, experience and relevant achievements."
+    },
+    {
+      "term": "cover letter",
+      "meaning": "A formal letter explaining an applicant's interest and suitability for a particular opportunity."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A verifiable example that supports a statement about a skill or achievement."
+    },
+    {
+      "term": "tailoring",
+      "meaning": "Selecting and presenting relevant information for a particular opportunity."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "An application is a professional explanation",
+      "body": "A CV and cover letter serve related but different purposes. A CV organises a person's relevant background, while a cover letter explains why the applicant is responding to a particular opportunity. Both documents should be accurate, readable and appropriate for the audience. Use a fictional applicant profile for this lesson rather than sharing private personal details."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Build a truthful, relevant CV",
+      "body": "Read the opportunity carefully and identify its required skills, qualifications and responsibilities. Organise the CV with clear headings such as profile, education, relevant experience, skills and achievements. Put the most relevant information where it is easy to find. Describe actions and outcomes precisely: “assisted with checking network cables” is more accurate than claiming to have managed an entire network. Use consistent dates and formatting. Do not invent qualifications, employment, references or results. Include contact information only in a real application sent through an appropriate secure channel."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Adapt a fictional applicant profile",
+      "body": "A fictional applicant has completed a school technology club project, helped classmates organise digital files and attended a basic computer maintenance workshop. For a junior ICT support opportunity, the CV can highlight file organisation, teamwork and supervised troubleshooting practice. It should not claim professional certification or paid ICT employment. A short profile might state: “Learner with practical experience supporting school technology activities and an interest in developing ICT support skills.”"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Match evidence to the opportunity",
+      "body": "Read a fictional notice seeking a trainee who can communicate clearly, organise records and work cooperatively. From a supplied fictional profile, select one truthful example for each requirement. Discuss whether the example demonstrates the skill directly, partly or not at all. Rewrite any exaggerated claim so that its scope matches the evidence."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Draft a CV and cover letter",
+      "body": "Using a teacher-provided fictional profile and opportunity notice, prepare a one- or two-page CV and a concise cover letter. The letter should name the opportunity, explain interest, connect two relevant examples to its requirements and close professionally. Check spelling, dates, consistency and accuracy. Do not include real phone numbers, home addresses, identity numbers or personal references in classroom drafts."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check accuracy, relevance and privacy",
+      "body": "Review both documents as if you were the recipient. Can each claim be supported by an example? Is irrelevant information removed? Does the letter explain why the applicant fits this particular opportunity rather than repeat the CV? Check that private information is not exposed in a classroom submission or shared public folder."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-eng-application-practice-1",
+      "prompt": "What is the main difference between a CV and a cover letter?",
+      "expected_answer": "A CV organises background, skills and experience; a cover letter explains interest and suitability for a particular opportunity.",
+      "explanation": "The documents complement one another and should not simply duplicate the same information.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-eng-application-practice-2",
+      "prompt": "A learner helped organise files during a school activity. Why should the learner not describe this as managing an organisation's records system?",
+      "expected_answer": "That wording exaggerates the responsibility; the learner should describe the actual supervised task accurately.",
+      "explanation": "Professional applications must represent the scale and nature of experience truthfully.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-eng-application-practice-3",
+      "prompt": "Name two ways to tailor an application without inventing experience.",
+      "expected_answer": "Prioritise relevant skills and examples, use the opportunity's language accurately, and explain how verified experience relates to the role.",
+      "explanation": "Tailoring is selection and clear explanation, not fabrication.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-eng-application-assess-1",
+      "prompt": "Using a fictional profile, write a short CV profile statement for a trainee ICT support opportunity. Include two supported strengths and avoid unsupported claims.",
+      "expected_answer": "A concise statement naming two evidenced strengths such as communication and supervised troubleshooting practice, without claiming qualifications or experience not supplied.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-eng-application-assess-2",
+      "prompt": "Write a cover-letter paragraph connecting two examples from a fictional applicant profile to the requirements of a stated opportunity.",
+      "expected_answer": "A focused paragraph naming the opportunity, using two relevant and accurate examples, explaining their relevance and maintaining a professional tone.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use fictional profiles and contact details only; do not ask learners to disclose identity numbers, home addresses, private phone numbers or personal references.",
+    "Assess accuracy, relevance, organisation and language rather than the prestige of a learner's actual background.",
+    "This is original supplementary writing practice and does not claim a specific KICD outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook passages, illustrations, exercises or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T11:31:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "23c218fd9262b6dd366d93fbdc669f9e48ac8f0c129a1a216fb9ebfe469b90aa",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}

@@ -910,6 +910,24 @@
       "grade": "11",
       "subject": "Community Service Learning",
       "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-english-professional-application-package-cv-and-cover-letter",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-kiswahili-lugha-ya-heshima-kutatua-migogoro",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-community-service-learning-project-handover-and-continuity",
+      "grade": "12",
+      "subject": "Community Service Learning",
+      "role": "COMPULSORY_CORE"
     }
   ],
   "core_selection_groups": [
