@@ -137,11 +137,6 @@ def validate_directory(directory: Path) -> tuple[int, int]:
             print(f"FAIL {path.relative_to(directory)}")
             for error in errors:
                 print(f"  - {error}")
-            if isinstance(lesson, dict) and any(
-                error.startswith("content_hash: does not match canonical lesson content")
-                for error in errors
-            ):
-                print(f"  - expected canonical hash: {canonical_content_hash(lesson)}")
         else:
             state = lesson.get("review_status", {}).get("state", "UNKNOWN")
             publication = "PUBLISHABLE" if is_publishable_lesson(lesson) else "NOT PUBLISHED"
