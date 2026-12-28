@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-core-mathematics-function-model-comparison",
+  "grade": "11",
+  "learning_area": "Core Mathematics",
+  "topic": "Comparing function models using graphs and rates of change",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret linear models using tables, graphs, intersections and stated assumptions."
+  ],
+  "success_criteria": [
+    "Interpret linear models using tables, graphs, intersections and stated assumptions.",
+    "Apply the principle to a new example using correct units or evidence.",
+    "Identify a limitation and relevant safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "key concept",
+      "meaning": "A term used to explain comparing function models using graphs and rates of change accurately."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A term used to explain comparing function models using graphs and rates of change accurately."
+    },
+    {
+      "term": "limitation",
+      "meaning": "A term used to explain comparing function models using graphs and rates of change accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "Model A = 100 + 20x and B = 40 + 30x intersect at x = 6. Below 6 units B costs less; above 6 units A costs less, subject to assumptions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Interpret linear models using tables, graphs, intersections and stated assumptions. Use consistent units, identify assumptions and distinguish measured evidence from estimates."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Model A = 100 + 20x and B = 40 + 30x intersect at x = 6. Below 6 units B costs less; above 6 units A costs less, subject to assumptions."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Prepare a table for x = 0, 2, 4, 6 and 8; solve the intersection and explain why extrapolation may be unreliable."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Complete the following task independently: Prepare a table for x = 0, 2, 4, 6 and 8; solve the intersection and explain why extrapolation may be unreliable. Present your method and identify one limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used and identify one unresolved question. Explain how further measurement or an authorised source could resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-p1",
+      "prompt": "Explain the main principle in comparing function models using graphs and rates of change.",
+      "expected_answer": "Interpret linear models using tables, graphs, intersections and stated assumptions.",
+      "explanation": "Model A = 100 + 20x and B = 40 + 30x intersect at x = 6. Below 6 units B costs less; above 6 units A costs less, subject to assumptions.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-p2",
+      "prompt": "What evidence would you collect before making a decision?",
+      "expected_answer": "Relevant observations or measurements, units, method and limitations.",
+      "explanation": "Recommendations should follow recorded evidence.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-p3",
+      "prompt": "Identify one limitation or safety consideration.",
+      "expected_answer": "A relevant limitation or precaution linked to the example.",
+      "explanation": "Explain who or what could be affected and how risk is controlled.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-a1",
+      "prompt": "Explain comparing function models using graphs and rates of change using the worked example.",
+      "expected_answer": "An accurate explanation with an appropriate application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-a2",
+      "prompt": "Evaluate a decision by discussing evidence, limitations and safety.",
+      "expected_answer": "A reasoned response that distinguishes evidence from assumptions and identifies a relevant limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning outcome or sequence. Subject classification is based on the grade-specific catalogue snapshot only.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review accuracy, grade appropriateness, accessibility, assessment validity and safety before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "8b6baf27b473a5cc93e88b3b6d1470400a821b1911adb1fb48f3076047d97cb0"
+}

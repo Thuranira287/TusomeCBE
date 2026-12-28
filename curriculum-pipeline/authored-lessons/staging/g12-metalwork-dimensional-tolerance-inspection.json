@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-metalwork-dimensional-tolerance-inspection",
+  "grade": "12",
+  "learning_area": "Metalwork",
+  "topic": "Dimensional tolerance and inspection of a metal component",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret nominal dimensions and tolerance and classify supplied measurements."
+  ],
+  "success_criteria": [
+    "Interpret nominal dimensions and tolerance and classify supplied measurements.",
+    "Apply the principle to a new example using correct units or evidence.",
+    "Identify a limitation and relevant safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "key concept",
+      "meaning": "A term used to explain dimensional tolerance and inspection of a metal component accurately."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A term used to explain dimensional tolerance and inspection of a metal component accurately."
+    },
+    {
+      "term": "limitation",
+      "meaning": "A term used to explain dimensional tolerance and inspection of a metal component accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "For 40.0 mm ±0.5 mm, the acceptable range is 39.5–40.5 mm. Readings of 39.7 and 40.4 are within range; 40.7 is outside."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Interpret nominal dimensions and tolerance and classify supplied measurements. Use consistent units, identify assumptions and distinguish measured evidence from estimates."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For 40.0 mm ±0.5 mm, the acceptable range is 39.5–40.5 mm. Readings of 39.7 and 40.4 are within range; 40.7 is outside."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Classify 24.6, 25.0 and 25.4 mm against 25.0 mm ±0.3 mm. Prepare an inspection record with instrument, units and date."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Complete the following task independently: Classify 24.6, 25.0 and 25.4 mm against 25.0 mm ±0.3 mm. Prepare an inspection record with instrument, units and date. Present your method and identify one limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used and identify one unresolved question. Explain how further measurement or an authorised source could resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-p1",
+      "prompt": "Explain the main principle in dimensional tolerance and inspection of a metal component.",
+      "expected_answer": "Interpret nominal dimensions and tolerance and classify supplied measurements.",
+      "explanation": "For 40.0 mm ±0.5 mm, the acceptable range is 39.5–40.5 mm. Readings of 39.7 and 40.4 are within range; 40.7 is outside.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-p2",
+      "prompt": "What evidence would you collect before making a decision?",
+      "expected_answer": "Relevant observations or measurements, units, method and limitations.",
+      "explanation": "Recommendations should follow recorded evidence.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-p3",
+      "prompt": "Identify one limitation or safety consideration.",
+      "expected_answer": "A relevant limitation or precaution linked to the example.",
+      "explanation": "Explain who or what could be affected and how risk is controlled.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-a1",
+      "prompt": "Explain dimensional tolerance and inspection of a metal component using the worked example.",
+      "expected_answer": "An accurate explanation with an appropriate application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-a2",
+      "prompt": "Evaluate a decision by discussing evidence, limitations and safety.",
+      "expected_answer": "A reasoned response that distinguishes evidence from assumptions and identifies a relevant limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning outcome or sequence. Subject classification is based on the grade-specific catalogue snapshot only.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review accuracy, grade appropriateness, accessibility, assessment validity and safety before administrator approval.",
+    "Practical work is diagram- or simulation-based unless an appropriately qualified instructor approves and directly supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "b241183ca4eb1782c851bd602f4859c27ea1d7f7d0310241fbf54539a508f779"
+}

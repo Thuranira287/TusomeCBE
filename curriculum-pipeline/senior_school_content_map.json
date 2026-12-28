@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "Every Grade 10–12 authored lesson must be classified as COMPULSORY_CORE or PATHWAY_ELECTIVE. Core lessons have no pathway tag. Elective lessons must name exactly one KICD pathway and are never included in the compulsory-core set.",
+  "policy": "Every Grade 10–12 authored lesson is classified as COMPULSORY_CORE or PATHWAY_ELECTIVE. Core Mathematics and Essential Mathematics are mutually exclusive learner-level options in MATHEMATICS_CORE_OPTION: Core Mathematics is for STEM; Essential Mathematics is for Social Sciences and Arts and Sports Science. Both may exist in the school catalogue and lesson library, but a learner must not be enrolled in both. Other core lessons have no pathway tag. Electives name exactly one KICD pathway.",
   "source": "https://kicd.ac.ke/wp-content/uploads/2025/12/DOC-20251216-WA0023.pdf",
   "entries": [
     {
@@ -96,7 +96,11 @@
       "lesson_id": "g10-core-mathematics-modelling-linear-relationships",
       "grade": "10",
       "subject": "Core Mathematics",
-      "role": "COMPULSORY_CORE"
+      "role": "COMPULSORY_CORE",
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "eligible_pathways": [
+        "STEM"
+      ]
     },
     {
       "lesson_id": "g10-biology-observing-variation-and-fair-sampling",
@@ -123,7 +127,12 @@
       "lesson_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries",
       "grade": "11",
       "subject": "Essential Mathematics",
-      "role": "COMPULSORY_CORE"
+      "role": "COMPULSORY_CORE",
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "eligible_pathways": [
+        "SOCIAL_SCIENCES",
+        "ARTS_AND_SPORTS_SCIENCE"
+      ]
     },
     {
       "lesson_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change",
@@ -150,7 +159,11 @@
       "lesson_id": "g12-core-mathematics-using-probability-to-assess-risk",
       "grade": "12",
       "subject": "Core Mathematics",
-      "role": "COMPULSORY_CORE"
+      "role": "COMPULSORY_CORE",
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "eligible_pathways": [
+        "STEM"
+      ]
     },
     {
       "lesson_id": "g12-physics-electrical-power-and-energy-in-household-circuits",
@@ -781,6 +794,38 @@
       "subject": "Theatre and Film",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-essential-mathematics-proportional-reasoning",
+      "grade": "10",
+      "subject": "Essential Mathematics",
+      "role": "COMPULSORY_CORE",
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "eligible_pathways": [
+        "SOCIAL_SCIENCES",
+        "ARTS_AND_SPORTS_SCIENCE"
+      ]
+    },
+    {
+      "lesson_id": "g11-core-mathematics-function-model-comparison",
+      "grade": "11",
+      "subject": "Core Mathematics",
+      "role": "COMPULSORY_CORE",
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "eligible_pathways": [
+        "STEM"
+      ]
+    },
+    {
+      "lesson_id": "g12-essential-mathematics-financial-planning-interest",
+      "grade": "12",
+      "subject": "Essential Mathematics",
+      "role": "COMPULSORY_CORE",
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "eligible_pathways": [
+        "SOCIAL_SCIENCES",
+        "ARTS_AND_SPORTS_SCIENCE"
+      ]
     }
   ]
 }

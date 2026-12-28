@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-essential-mathematics-financial-planning-interest",
+  "grade": "12",
+  "learning_area": "Essential Mathematics",
+  "topic": "Financial planning and simple interest",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use percentages, simple interest and a budget to compare savings plans."
+  ],
+  "success_criteria": [
+    "Use percentages, simple interest and a budget to compare savings plans.",
+    "Apply the principle to a new example using correct units or evidence.",
+    "Identify a limitation and relevant safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "key concept",
+      "meaning": "A term used to explain financial planning and simple interest accurately."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A term used to explain financial planning and simple interest accurately."
+    },
+    {
+      "term": "limitation",
+      "meaning": "A term used to explain financial planning and simple interest accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "KSh 5,000 at 6% simple interest for two years earns I = 5,000 × 0.06 × 2 = KSh 600 before fees."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Use percentages, simple interest and a budget to compare savings plans. Use consistent units, identify assumptions and distinguish measured evidence from estimates."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "KSh 5,000 at 6% simple interest for two years earns I = 5,000 × 0.06 × 2 = KSh 600 before fees."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Calculate interest on KSh 8,000 at 5% for nine months. Convert the time to a fraction of a year and identify excluded fees."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Complete the following task independently: Calculate interest on KSh 8,000 at 5% for nine months. Convert the time to a fraction of a year and identify excluded fees. Present your method and identify one limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used and identify one unresolved question. Explain how further measurement or an authorised source could resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-p1",
+      "prompt": "Explain the main principle in financial planning and simple interest.",
+      "expected_answer": "Use percentages, simple interest and a budget to compare savings plans.",
+      "explanation": "KSh 5,000 at 6% simple interest for two years earns I = 5,000 × 0.06 × 2 = KSh 600 before fees.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-p2",
+      "prompt": "What evidence would you collect before making a decision?",
+      "expected_answer": "Relevant observations or measurements, units, method and limitations.",
+      "explanation": "Recommendations should follow recorded evidence.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-p3",
+      "prompt": "Identify one limitation or safety consideration.",
+      "expected_answer": "A relevant limitation or precaution linked to the example.",
+      "explanation": "Explain who or what could be affected and how risk is controlled.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-a1",
+      "prompt": "Explain financial planning and simple interest using the worked example.",
+      "expected_answer": "An accurate explanation with an appropriate application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-a2",
+      "prompt": "Evaluate a decision by discussing evidence, limitations and safety.",
+      "expected_answer": "A reasoned response that distinguishes evidence from assumptions and identifies a relevant limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning outcome or sequence. Subject classification is based on the grade-specific catalogue snapshot only.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review accuracy, grade appropriateness, accessibility, assessment validity and safety before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "4f292d3ad17012d7f17741457452a6b04edf35743841ceee136c3d0230614e04"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-building-construction-setting-out-from-drawings",
+  "grade": "10",
+  "learning_area": "Building Construction",
+  "topic": "Setting out a building footprint from a scaled drawing",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret a scaled plan and calculate dimensions, area and diagonal checks."
+  ],
+  "success_criteria": [
+    "Interpret a scaled plan and calculate dimensions, area and diagonal checks.",
+    "Apply the principle to a new example using correct units or evidence.",
+    "Identify a limitation and relevant safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "key concept",
+      "meaning": "A term used to explain setting out a building footprint from a scaled drawing accurately."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A term used to explain setting out a building footprint from a scaled drawing accurately."
+    },
+    {
+      "term": "limitation",
+      "meaning": "A term used to explain setting out a building footprint from a scaled drawing accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "A 6 cm by 4 cm rectangle at 1:100 represents 6 m by 4 m, area 24 m² and diagonal about 7.21 m. This is not permission for real site work."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Interpret a scaled plan and calculate dimensions, area and diagonal checks. Use consistent units, identify assumptions and distinguish measured evidence from estimates."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A 6 cm by 4 cm rectangle at 1:100 represents 6 m by 4 m, area 24 m² and diagonal about 7.21 m. This is not permission for real site work."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Convert a 5 cm by 3 cm plan at 1:50; calculate area and diagonal; list boundary, underground-service and supervision checks."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Complete the following task independently: Convert a 5 cm by 3 cm plan at 1:50; calculate area and diagonal; list boundary, underground-service and supervision checks. Present your method and identify one limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used and identify one unresolved question. Explain how further measurement or an authorised source could resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-p1",
+      "prompt": "Explain the main principle in setting out a building footprint from a scaled drawing.",
+      "expected_answer": "Interpret a scaled plan and calculate dimensions, area and diagonal checks.",
+      "explanation": "A 6 cm by 4 cm rectangle at 1:100 represents 6 m by 4 m, area 24 m² and diagonal about 7.21 m. This is not permission for real site work.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-p2",
+      "prompt": "What evidence would you collect before making a decision?",
+      "expected_answer": "Relevant observations or measurements, units, method and limitations.",
+      "explanation": "Recommendations should follow recorded evidence.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-p3",
+      "prompt": "Identify one limitation or safety consideration.",
+      "expected_answer": "A relevant limitation or precaution linked to the example.",
+      "explanation": "Explain who or what could be affected and how risk is controlled.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-a1",
+      "prompt": "Explain setting out a building footprint from a scaled drawing using the worked example.",
+      "expected_answer": "An accurate explanation with an appropriate application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-a2",
+      "prompt": "Evaluate a decision by discussing evidence, limitations and safety.",
+      "expected_answer": "A reasoned response that distinguishes evidence from assumptions and identifies a relevant limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning outcome or sequence. Subject classification is based on the grade-specific catalogue snapshot only.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review accuracy, grade appropriateness, accessibility, assessment validity and safety before administrator approval.",
+    "Practical work is diagram- or simulation-based unless an appropriately qualified instructor approves and directly supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "a97922dc4cad15111f7d62b543a94a6b9984f863bfaf450a1b55a9f4b60c9f36"
+}

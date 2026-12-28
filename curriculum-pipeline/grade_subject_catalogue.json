@@ -50,7 +50,7 @@
         ]
       }
     ],
-    "mathematics_selection_rule": "Select exactly one: Core Mathematics for STEM or Essential Mathematics for non-STEM pathways. Do not enrol learners in both as compulsory core subjects.",
+    "mathematics_selection_rule": "At learner enrolment, select exactly one option in MATHEMATICS_CORE_OPTION: Core Mathematics for STEM or Essential Mathematics for Social Sciences/Arts and Sports Science. Both options may exist in the school's catalogue and lesson library; never assign both to the same learner.",
     "universal_programmes": [
       {
         "name": "Physical Education",
@@ -127,7 +127,8 @@
       "The 2024 subject-design prefaces also describe PE as compulsory; the later December 2025 addendum presents PE as a universal provision outside the four core learning areas. The current mapping follows the later addendum and preserves PE as a universal programme.",
       "KICD online grade sections list subjects by category. A catalogue listing alone does not prove that every subject is offered by every school or that a learner is enrolled in it.",
       "Pathway elective eligibility must be checked against the current grade-specific design and the school's approved subject offering before learner assignment.",
-      "Kenya Sign Language is shown as an alternative to Kiswahili in the KICD Grade 10 addendum's core-subject table; do not treat it as an elective."
+      "Kenya Sign Language is shown as an alternative to Kiswahili in the KICD Grade 10 addendum's core-subject table; do not treat it as an elective.",
+      "Tusome enrolment model supports recording Kenya Sign Language alongside Kiswahili as an additional language/accessibility support rather than automatically replacing Kiswahili. This is an app capability, not a claim that KICD has confirmed universal concurrent subject eligibility. Verify learner-specific eligibility, accommodations and qualified specialist staffing before formal subject assignment."
     ],
     "catalogue_subjects_by_grade": {
       "10": [
@@ -264,6 +265,40 @@
       "subject": "Kenya Sign Language",
       "alternative_to": "Kiswahili",
       "eligibility": "KSL learners where applicable; requires learner accessibility/accommodation configuration before selection."
+    },
+    "mathematics_selection_model": {
+      "selection_group": "MATHEMATICS_CORE_OPTION",
+      "selection_scope": "per_learner_per_grade",
+      "exactly_one": true,
+      "options": [
+        {
+          "subject": "Core Mathematics",
+          "eligible_pathways": [
+            "STEM"
+          ]
+        },
+        {
+          "subject": "Essential Mathematics",
+          "eligible_pathways": [
+            "SOCIAL_SCIENCES",
+            "ARTS_AND_SPORTS_SCIENCE"
+          ]
+        }
+      ],
+      "reject_if_multiple_selected": true,
+      "reject_if_no_eligible_option": true,
+      "allow_school_catalogue_to_contain_both": true
+    },
+    "language_access_model": {
+      "kiswahili_remains_compulsory_core": true,
+      "kenya_sign_language_can_be_recorded_alongside_kiswahili": true,
+      "sign_language_is_not_automatically_a_replacement_for_kiswahili": true,
+      "eligibility_and_support_requirements": "Pending confirmation against applicable KICD guidance, learner accommodation needs and availability of a suitably qualified sign-language teacher/interpreter. Do not auto-enrol, infer proficiency or claim pathway eligibility until verified.",
+      "separate_records": [
+        "Kiswahili core subject enrolment",
+        "Kenya Sign Language accessibility/language-support enrolment",
+        "Sign Language pathway subject enrolment, if separately verified"
+      ]
     }
   },
   "grades": {

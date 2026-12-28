@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-essential-mathematics-proportional-reasoning",
+  "grade": "10",
+  "learning_area": "Essential Mathematics",
+  "topic": "Proportional reasoning and unit rates",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use ratios and unit rates to compare quantities with consistent units."
+  ],
+  "success_criteria": [
+    "Use ratios and unit rates to compare quantities with consistent units.",
+    "Apply the principle to a new example using correct units or evidence.",
+    "Identify a limitation and relevant safety consideration."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "key concept",
+      "meaning": "A term used to explain proportional reasoning and unit rates accurately."
+    },
+    {
+      "term": "evidence",
+      "meaning": "A term used to explain proportional reasoning and unit rates accurately."
+    },
+    {
+      "term": "limitation",
+      "meaning": "A term used to explain proportional reasoning and unit rates accurately."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question",
+      "body": "A 500 g pack costs KSh 90; a 1 kg pack costs KSh 160. Their unit prices are KSh 180/kg and KSh 160/kg. Quality and actual need still matter."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and key ideas",
+      "body": "Use ratios and unit rates to compare quantities with consistent units. Use consistent units, identify assumptions and distinguish measured evidence from estimates."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A 500 g pack costs KSh 90; a 1 kg pack costs KSh 160. Their unit prices are KSh 180/kg and KSh 160/kg. Quality and actual need still matter."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Compare a 250 g pack costing KSh 50 with a 1 kg pack costing KSh 180. Show unit conversions and one limitation."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Complete the following task independently: Compare a 250 g pack costing KSh 50 with a 1 kg pack costing KSh 180. Show unit conversions and one limitation. Present your method and identify one limitation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review your reasoning",
+      "body": "Summarise the principle, cite the evidence used and identify one unresolved question. Explain how further measurement or an authorised source could resolve it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-p1",
+      "prompt": "Explain the main principle in proportional reasoning and unit rates.",
+      "expected_answer": "Use ratios and unit rates to compare quantities with consistent units.",
+      "explanation": "A 500 g pack costs KSh 90; a 1 kg pack costs KSh 160. Their unit prices are KSh 180/kg and KSh 160/kg. Quality and actual need still matter.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-p2",
+      "prompt": "What evidence would you collect before making a decision?",
+      "expected_answer": "Relevant observations or measurements, units, method and limitations.",
+      "explanation": "Recommendations should follow recorded evidence.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-p3",
+      "prompt": "Identify one limitation or safety consideration.",
+      "expected_answer": "A relevant limitation or precaution linked to the example.",
+      "explanation": "Explain who or what could be affected and how risk is controlled.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-a1",
+      "prompt": "Explain proportional reasoning and unit rates using the worked example.",
+      "expected_answer": "An accurate explanation with an appropriate application supported by evidence.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-a2",
+      "prompt": "Evaluate a decision by discussing evidence, limitations and safety.",
+      "expected_answer": "A reasoned response that distinguishes evidence from assumptions and identifies a relevant limitation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning outcome or sequence. Subject classification is based on the grade-specific catalogue snapshot only.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review accuracy, grade appropriateness, accessibility, assessment validity and safety before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T02:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "e03a3649e64a4925d01e95fc0182a91fab8bc46cc6ca256fa493d328b91cab62"
+}
