@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-community-service-learning-budgeting-and-accountability",
+  "grade": "11",
+  "learning_area": "Community Service Learning",
+  "topic": "Budgeting and accountability in a service project",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Prepare a simple, transparent project budget that links each cost to an approved activity and realistic quantity.",
+    "Explain how a team can record, review and report the use of resources responsibly."
+  ],
+  "success_criteria": [
+    "Separate essential costs from optional items and state assumptions.",
+    "Calculate quantities, unit costs and totals accurately.",
+    "Describe approval, record-keeping and reporting safeguards."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "budget",
+      "meaning": "A plan estimating the resources and costs needed for an activity."
+    },
+    {
+      "term": "unit cost",
+      "meaning": "The cost of one item or unit of service."
+    },
+    {
+      "term": "variance",
+      "meaning": "The difference between a planned amount and actual spending."
+    },
+    {
+      "term": "accountability",
+      "meaning": "Being able to explain and evidence how resources were used."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Resources require responsible decisions",
+      "body": "A community service idea may be worthwhile but still fail if its resource needs are unclear. A simple budget helps a team plan within available means and explain decisions. Learners should use fictional amounts or a teacher-approved scenario; they must not collect or handle real project money as part of this exercise."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Build and monitor a simple budget",
+      "body": "List activities first, then identify the resources each activity needs. Record quantity, estimated unit cost and total. Separate essential items from optional improvements and state assumptions, such as whether transport is already provided. Include a small contingency only when the supervising organisation permits it. Before spending, obtain the required approval. Keep receipts or approved records, record actual spending promptly and compare it with the plan. A variance should be explained rather than hidden. Never use personal accounts or collect contributions outside authorised procedures."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Budget a fictional reading-corner activity",
+      "body": "A fictional team estimates: labels, 2 packs at KES 120 each = KES 240; storage folders, 3 at KES 80 = KES 240; cleaning cloths, 2 at KES 50 = KES 100. Estimated total = KES 580. If one folder is unavailable and the team buys a substitute costing KES 110, it records the actual cost and explains the KES 30 increase for that line. The team does not change the record to make it match the estimate."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Find and explain a budget variance",
+      "body": "A team planned to buy four reusable containers at KES 150 each but bought four at KES 165 each after the supervisor approved the change. Calculate the planned total, actual total and variance. Explain what should appear in the record and who should review it."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a supervised project budget",
+      "body": "Using a fictional service activity, create a table with item, purpose, quantity, estimated unit cost, total and whether it is essential. Add assumptions and identify who would approve purchases and check records. Do not solicit money, buy items or contact suppliers for this classroom task."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Make resource use transparent",
+      "body": "Check each cost against an activity and verify the arithmetic. Ask whether the plan is realistic and whether a less costly option would still meet the need. Explain how a team would report unused funds, missing receipts or an unexpected cost through the supervising organisation's procedures."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-csl-budget-account-practice-1",
+      "prompt": "How is a budget total calculated for an item?",
+      "expected_answer": "Multiply the quantity by the estimated unit cost, then add the item totals.",
+      "explanation": "This makes the assumptions and calculations visible for checking.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-csl-budget-account-practice-2",
+      "prompt": "A team planned four containers at KES 150 each but bought them for KES 165 each. What is the variance?",
+      "expected_answer": "Planned total KES 600; actual total KES 660; increase KES 60.",
+      "explanation": "Comparing planned and actual costs identifies a variance that needs an explanation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-csl-budget-account-practice-3",
+      "prompt": "Why should a team not hide an overspend by changing the original estimate?",
+      "expected_answer": "It would make the record misleading and prevent an honest review of what changed.",
+      "explanation": "Accountability requires preserving the plan and explaining actual differences.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-csl-budget-account-assessment-1",
+      "prompt": "Prepare a budget calculation for three items: 2 packs at KES 120, 3 folders at KES 80 and 2 cloths at KES 50. Show each line total and the overall total.",
+      "expected_answer": "KES 240, KES 240 and KES 100; overall total KES 580. Marks for correct multiplication and addition.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-csl-budget-account-assessment-2",
+      "prompt": "State four accountability safeguards for a supervised service project budget.",
+      "expected_answer": "Any four: prior approval, clear purpose for each cost, quantity and unit-cost record, receipts or approved evidence, prompt actual-spend recording, independent review, variance explanation, secure record storage, authorised handling of funds.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use fictional amounts only. Learners must not collect, hold, transfer or spend real project funds during this exercise.",
+    "Any actual project finance must be managed by the authorised adult or organisation under its financial controls.",
+    "This original supplementary lesson does not claim a specific KICD outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original supplementary material independently authored for Tusome. No third-party textbook passages, exercises, illustrations or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T09:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "8c91e6d1c81577abee03ac7b2404241782fe2dc238b0cf0eeeaae6ef8f822606",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}

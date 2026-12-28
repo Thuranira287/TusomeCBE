@@ -892,6 +892,24 @@
       "grade": "10",
       "subject": "Community Service Learning",
       "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-english-evaluating-evidence-and-counterclaims-in-an-argument",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-kiswahili-kutathmini-hoja-na-ushahidi-katika-mjadala",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-community-service-learning-budgeting-and-accountability",
+      "grade": "11",
+      "subject": "Community Service Learning",
+      "role": "COMPULSORY_CORE"
     }
   ],
   "core_selection_groups": [
