@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-community-service-learning-project-handover-and-continuity",
+  "grade": "12",
+  "learning_area": "Community Service Learning",
+  "topic": "Planning a responsible project handover and continuity",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Prepare a responsible handover that clarifies ownership, permissions, resources, records and follow-up responsibilities.",
+    "Recommend a realistic continuity plan that protects community choice, privacy and the safety of participants."
+  ],
+  "success_criteria": [
+    "Identify who has authority to accept or continue a project activity.",
+    "Prepare a concise handover record with agreed responsibilities and outstanding issues.",
+    "Distinguish a sustainable commitment from an unsupported promise of permanent impact."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "handover",
+      "meaning": "A planned transfer of agreed information, resources or responsibilities to an authorised recipient."
+    },
+    {
+      "term": "continuity",
+      "meaning": "The responsible continuation of an activity after the original team steps back."
+    },
+    {
+      "term": "custodian",
+      "meaning": "A person or organisation authorised to care for an item or record."
+    },
+    {
+      "term": "exit plan",
+      "meaning": "A clear process for ending or transferring a project responsibly."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A project needs a responsible ending",
+      "body": "A service project does not automatically continue when its original learner team finishes. Equipment, records, permissions and responsibilities may need to be transferred, reviewed or closed. A responsible handover prevents confusion and avoids leaving a community with obligations it did not accept."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Agree on ownership before transferring anything",
+      "body": "Start by asking the authorised school or community partner whether continuation is wanted and feasible. Identify the person or organisation with authority to receive any approved resource. List what exists, its condition, any restrictions and unresolved tasks. Confirm who will maintain it, what resources are available and when the arrangement will be reviewed. Transfer only records and items that the recipient is authorised to receive. Remove unnecessary personal information and follow the organisation's retention and privacy rules. Do not hand over passwords, private learner data, money or property informally. If no suitable recipient agrees, plan a safe closure and return or dispose of resources through approved procedures."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Handing over a reading-corner activity",
+      "body": "A learner team has organised a supervised reading-corner activity. The school agrees that the library coordinator may take responsibility for the approved book-location list and the room-use schedule. The handover records the items and their condition, the coordinator's acceptance, the next review date and one unresolved repair request. It does not include learner borrowing histories or private contact details. If the coordinator cannot continue, the team records that the activity will pause until the school identifies an authorised alternative."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Identify a safe and complete handover",
+      "body": "Review a fictional handover note that lists donated materials but names no recipient, maintenance plan or approval. Identify the missing decisions. Add an acceptance section, a responsible custodian, an agreed review date and a process for handling any item that cannot be accepted."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a continuity and closure plan",
+      "body": "Using a fictional project, prepare a one-page handover with purpose, approved items or records, recipient, acceptance evidence, responsibilities, resources, privacy checks, outstanding risks, review date and closure option. Do not contact organisations, transfer real property or collect personal information for this exercise."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check that continuation is wanted and realistic",
+      "body": "Explain how the receiving partner's consent, capacity and authority shape the plan. Identify one condition that would require pausing or closing the activity. A responsible team reports what has been agreed and does not promise ongoing services without confirmed ownership and resources."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-csl-handover-practice-1",
+      "prompt": "Why should a project team confirm an authorised recipient before transferring resources?",
+      "expected_answer": "To ensure the recipient has agreed and has authority and capacity to take responsibility for the resources.",
+      "explanation": "A handover without acceptance can leave property and duties unmanaged.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-csl-handover-practice-2",
+      "prompt": "Name two types of information that should normally be excluded from a general project handover unless specifically authorised and necessary.",
+      "expected_answer": "Private learner contact details, passwords, identifiable participant records or unnecessary personal information.",
+      "explanation": "Data minimisation protects privacy and reduces the risk of misuse.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-csl-handover-practice-3",
+      "prompt": "What should a team do if no partner agrees to continue the activity?",
+      "expected_answer": "Plan an approved and safe closure, return or dispose of resources through authorised procedures, and record the decision without making unsupported continuation promises.",
+      "explanation": "Responsible closure is preferable to leaving unowned obligations.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-csl-handover-assessment-1",
+      "prompt": "List five essential elements of a responsible project handover.",
+      "expected_answer": "Any five: recipient and acceptance, authority/permission, item or record inventory and condition, assigned responsibilities, available resources, privacy safeguards, outstanding risks, review date and closure process.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-csl-handover-assessment-2",
+      "prompt": "A partner cannot maintain a project resource after the learner team leaves. Explain two responsible next steps.",
+      "expected_answer": "Pause or close the activity through approved procedures; consult the school or authorised sponsor for an alternative recipient; return or dispose of resources appropriately; document the decision and avoid transferring responsibility without consent.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use fictional scenarios only; learners must not transfer real money, property, accounts, credentials or identifiable records as part of this activity.",
+    "Any actual handover must be authorised and supervised by the school or responsible community organisation.",
+    "Do not treat continuation as automatically desirable; recipient consent, capacity, safety and resources must be confirmed.",
+    "This original supplementary lesson does not claim a specific KICD strand or learning-outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original supplementary material independently authored for Tusome. No third-party textbook passages, exercises, illustrations or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T11:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "ae1c79a6683b266764280a513c56ddd54c1fb96418edffd0e50d050d41f70cba",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}

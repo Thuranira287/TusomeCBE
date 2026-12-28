@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-kiswahili-lugha-ya-heshima-kutatua-migogoro",
+  "grade": "12",
+  "learning_area": "Kiswahili",
+  "topic": "Kutumia lugha ya heshima katika kutatua migogoro",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Kutumia lugha ya staha kusikiliza mitazamo tofauti na kueleza mahitaji wakati wa kutatua mgogoro.",
+    "Kuandaa mazungumzo ya upatanishi yenye maswali ya wazi, muhtasari wa hoja na makubaliano yanayotekelezeka."
+  ],
+  "success_criteria": [
+    "Kutambua kauli zinazochochea au kupunguza mvutano.",
+    "Kueleza mtazamo bila matusi, vitisho au shutuma za jumla.",
+    "Kupendekeza hatua za hiari na salama za kutatua tofauti."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "upatanishi",
+      "meaning": "Mchakato wa kusaidia wahusika kuzungumza na kutafuta suluhu kwa hiari."
+    },
+    {
+      "term": "staha",
+      "meaning": "Heshima na adabu katika usemi na mwenendo."
+    },
+    {
+      "term": "msimamo",
+      "meaning": "Mtazamo au jambo ambalo mtu analipa umuhimu katika suala."
+    },
+    {
+      "term": "makubaliano",
+      "meaning": "Uamuzi ambao wahusika wamekubali kwa hiari."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Lugha inaweza kupunguza au kuongeza mvutano",
+      "body": "Tofauti za maoni hutokea katika vikundi, shule na jamii. Namna watu wanavyozungumza inaweza kusaidia kuelewana au kuongeza mgogoro. Somo hili linatumia hali za kubuni na zisizo nyeti kujifunza kusikiliza, kuuliza na kujibu kwa heshima. Si mafunzo ya kushughulikia ukatili, vitisho au hatari; hali hizo zinahitaji msaada wa mtu mzima au huduma husika."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Hatua za mazungumzo yenye staha",
+      "body": "Anza kwa kuweka lengo la mazungumzo na kuhakikisha washiriki wanakubali kushiriki. Kila mtu apewe nafasi bila kukatizwa. Tumia kauli za nafsi ya kwanza, kama “Nilielewa tofauti na nilihitaji ufafanuzi,” badala ya lawama kama “Wewe huwa...” Uliza maswali ya wazi: “Unaweza kueleza kilichokuwa muhimu kwako?” Rudia kwa ufupi ulichosikia ili kuthibitisha uelewa. Tofautisha tukio lililoonekana na tafsiri ya tukio hilo. Tafuteni chaguo kadhaa, kisha kubalianeni juu ya hatua ndogo, muda wa kuipitia na namna ya kuomba msaada ikishindikana. Hakuna anayepaswa kulazimishwa kusamehe, kukutana au kukubali suluhu."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Kutatua tofauti kuhusu matumizi ya vifaa",
+      "body": "Wanafunzi wawili wa kikundi cha kubuni hawakubaliani kuhusu nani atatumia kifaa cha pamoja kwanza. Mmoja anasema: “Hunipi nafasi kamwe.” Kauli mbadala ni: “Nilitaka kutumia kifaa kwa kazi yangu, lakini tulikuwa hatujapanga zamu. Tunaweza kuandika ratiba inayowapa wote muda?” Mwezeshaji anauliza kila mmoja mahitaji yake, anafupisha makubaliano na kuhakikisha ratiba inakubaliwa kwa hiari."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Badili shutuma kuwa kauli za kujenga",
+      "body": "Mwalimu atoe kauli za kubuni kama “Husikilizi kamwe” au “Kila kitu ni kosa lako.” Wanafunzi wazibadilishe kuwa maelezo ya tukio, hisia au hitaji bila kumdhalilisha mtu. Kisha watunge maswali mawili ya wazi yanayoweza kusaidia kuelewa mitazamo yote."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andaa mazungumzo mafupi ya upatanishi",
+      "body": "Katika vikundi, tumieni mgogoro wa kubuni kuhusu kupanga shughuli ya klabu. Andaa mazungumzo yenye ufunguzi wa heshima, nafasi sawa ya kuzungumza, maswali ya wazi, muhtasari wa mitazamo na pendekezo la hiari. Msitumie majina au migogoro halisi ya wanafunzi. Mwanafunzi yeyote anaweza kuchagua jukumu la mtazamaji badala ya kuigiza."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tathmini usalama na heshima",
+      "body": "Jadili kama kila mshiriki alisikilizwa, kama lugha iliepuka vitisho na kama hatua iliyopendekezwa ilikuwa ya hiari. Tambua ishara zinazohitaji kusitisha mazungumzo na kumwita mwalimu au mtu mzima anayehusika. Usijaribu kupatanisha hali za unyanyasaji, ubaguzi, vitisho au madhara bila usaidizi unaofaa."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-swa-upatanishi-practice-1",
+      "prompt": "Kwa nini ni bora kutumia kauli ya nafsi ya kwanza badala ya shutuma ya jumla?",
+      "expected_answer": "Hueleza uzoefu au hitaji la msemaji bila kumshambulia au kumhukumu mtu mwingine.",
+      "explanation": "Lugha hiyo husaidia mazungumzo kubaki kwenye suala badala ya lawama.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-swa-upatanishi-practice-2",
+      "prompt": "Taja sifa mbili za swali la wazi linalosaidia kuelewa mtazamo wa mtu.",
+      "expected_answer": "Hutoa nafasi ya maelezo, halijibu kwa ndiyo au hapana pekee, na halina shutuma iliyofichwa.",
+      "explanation": "Maswali ya wazi husaidia kupata maelezo badala ya kuongeza mabishano.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-swa-upatanishi-practice-3",
+      "prompt": "Ni wakati gani mazungumzo ya upatanishi yanapaswa kusitishwa na msaada kuitwa?",
+      "expected_answer": "Pale panapokuwa na vitisho, ukatili, unyanyasaji, hofu au hatari; mwalimu au mtu mzima anayehusika anapaswa kusaidia.",
+      "explanation": "Usalama ni muhimu kuliko kuendeleza mazungumzo au kulazimisha makubaliano.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-swa-upatanishi-assessment-1",
+      "prompt": "Badili kauli “Wewe huheshimu mawazo ya wengine” iwe kauli ya heshima inayotaja tukio au hitaji.",
+      "expected_answer": "Mfano: “Nilipokatizwa nilishindwa kueleza wazo langu; naomba kila mmoja apewe nafasi ya kumaliza.” Majibu mengine yenye staha yanakubalika.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-swa-upatanishi-assessment-2",
+      "prompt": "Eleza hatua nne za kuendesha mazungumzo salama ya kutatua tofauti ndogo ya kupanga shughuli ya kikundi.",
+      "expected_answer": "Kubali kushiriki kwa hiari, sikiliza kila upande bila kukatiza, uliza maswali ya wazi na fupisha uelewa, kisha pendekeza hatua inayokubaliwa na panga mapitio; taja kusitisha na kutafuta msaada ikiwa kuna hatari.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Tumia mifano ya kubuni na isiyo nyeti; usiwaombe wanafunzi wafichue migogoro yao binafsi.",
+    "Usitumie upatanishi wa rika kwa vitisho, ukatili, unyanyasaji, ubaguzi au mazingira yasiyo salama; fuata taratibu za ulinzi na mwongozo wa shule.",
+    "Wanafunzi washiriki kwa hiari na wanaweza kuchagua kutazama badala ya kuigiza.",
+    "Hili ni somo saidizi lililoandikwa kwa asili; halidai ulinganifu mahususi wa matokeo ya KICD."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original supplementary material independently authored for Tusome. No third-party textbook passages, exercises, illustrations or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T11:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "0094cada5871667f9c5b71c623abc9f83c349d03f56281c0e12364861f60f1b6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}
