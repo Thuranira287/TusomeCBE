@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-english-evaluating-evidence-and-counterclaims-in-an-argument",
+  "grade": "11",
+  "learning_area": "English",
+  "topic": "Evaluating evidence and counterclaims in an argument",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Evaluate the relevance, sufficiency and reliability of evidence used to support a claim.",
+    "Develop a fair counterclaim and response without misrepresenting an opposing position."
+  ],
+  "success_criteria": [
+    "Distinguish a claim, supporting reason and evidence.",
+    "Identify a weakness in evidence and explain why it matters.",
+    "Present a counterclaim fairly and respond with relevant support."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "claim",
+      "meaning": "A statement that a writer seeks to establish."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information used to support or challenge a claim."
+    },
+    {
+      "term": "counterclaim",
+      "meaning": "A reasoned position that challenges or qualifies a main claim."
+    },
+    {
+      "term": "relevance",
+      "meaning": "How directly information relates to the point being considered."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Strong arguments do more than sound convincing",
+      "body": "An argument can be confidently written yet poorly supported. Readers need to ask whether its reasons address the question and whether the evidence is suitable. This lesson examines how to test support and respond fairly to another position."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Test evidence before accepting a claim",
+      "body": "First identify the claim. Then inspect the evidence: Is its source identifiable? Is it current enough for the issue? Does it represent a suitable group or only a few examples? Is the information directly related to the claim? A personal story may illustrate an experience but cannot by itself establish what happens to everyone. A statistic needs context, including what was counted and when. A counterclaim should express a genuine alternative, not a distorted version. A response may concede a valid point, qualify the claim or explain why stronger evidence supports the original position."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "A claim about a school reading period",
+      "body": "Claim: “Every learner would benefit from a longer reading period.” Evidence: “Three learners in one club requested more time.” The evidence shows that some club members want more time, but it does not establish what every learner prefers. A fair counterclaim is that a longer period may reduce time for another planned activity. A measured response would propose a trial and gather feedback from a wider, voluntarily participating group before making a school-wide decision."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Diagnose the support",
+      "body": "Consider: “The school should add more shaded seating because two visitors said the courtyard is uncomfortable.” Identify the claim, evidence and one limitation. Improve the reasoning by suggesting what additional information could be collected safely and fairly."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Write a balanced argument paragraph",
+      "body": "Choose a low-risk school topic supplied by the teacher. Write a paragraph containing a clear claim, two relevant reasons, suitable evidence or clearly labelled examples, one fair counterclaim and a reasoned response. Do not invent statistics, quotations or sources. If evidence is unavailable, state what would need to be checked."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review strength and fairness",
+      "body": "Underline the claim, label each piece of evidence and mark the counterclaim. Ask whether the evidence actually supports the claim and whether the opposing position has been represented accurately. Revise any sentence that exaggerates certainty."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-eng-evidence-practice-1",
+      "prompt": "Why is a personal example not always enough to prove a claim about everyone?",
+      "expected_answer": "It describes one experience and may not represent a wider group.",
+      "explanation": "The scope of a conclusion must not exceed what the evidence can reasonably show.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-eng-evidence-practice-2",
+      "prompt": "What is one question to ask when checking a statistic?",
+      "expected_answer": "What was counted, who was included, when the data was collected or where it came from.",
+      "explanation": "Context helps readers judge relevance, reliability and possible limitations.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-eng-evidence-practice-3",
+      "prompt": "How can a writer respond fairly to a counterclaim?",
+      "expected_answer": "Acknowledge its valid point, qualify the main claim or explain the stronger evidence supporting the response.",
+      "explanation": "Fair treatment avoids misrepresentation and makes reasoning more credible.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-eng-evidence-assessment-1",
+      "prompt": "A writer claims that all students prefer digital notes because six students in one club said so. Identify one evidence limitation and rewrite the claim cautiously.",
+      "expected_answer": "The small club sample may not represent all students. Cautious claim: “Six students in one club said they preferred digital notes; wider feedback would be needed before drawing a conclusion about all students.”",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-eng-evidence-assessment-2",
+      "prompt": "Write a short argument structure on a teacher-approved school topic, including a claim, evidence, counterclaim and response.",
+      "expected_answer": "Award for a focused claim, relevant and honestly represented evidence, a fair counterclaim and a logical response; unsupported invented facts should not receive evidence credit.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use teacher-approved, non-sensitive topics; do not collect identifiable learner opinions or publish responses without authorisation.",
+    "Require learners to label hypothetical examples clearly and never invent sources, quotations or statistics.",
+    "Original supplementary writing practice; no exact KICD outcome mapping is claimed."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original supplementary material independently authored for Tusome. No third-party textbook passages, exercises, illustrations or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T09:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "3a839742d9bf3becc46d04ac45a67a21e93e62126b47c678001744903f7f6225",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}

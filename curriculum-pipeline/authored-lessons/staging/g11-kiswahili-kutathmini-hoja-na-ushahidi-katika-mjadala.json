@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-kiswahili-kutathmini-hoja-na-ushahidi-katika-mjadala",
+  "grade": "11",
+  "learning_area": "Kiswahili",
+  "topic": "Kutathmini hoja na ushahidi katika mjadala",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kutofautisha dai, sababu na ushahidi katika matini ya mjadala.",
+    "Kutathmini ubora wa ushahidi na kujibu hoja pinzani kwa haki na lugha yenye staha."
+  ],
+  "success_criteria": [
+    "Kutambua dai kuu na sababu zinazoliunga mkono.",
+    "Kueleza udhaifu au umuhimu wa ushahidi kwa kutumia mantiki.",
+    "Kuwasilisha hoja pinzani bila kuipotosha na kutoa jibu lenye msingi."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "dai",
+      "meaning": "Kauli inayotolewa ili ikubaliwe au ijadiliwe."
+    },
+    {
+      "term": "ushahidi",
+      "meaning": "Taarifa au mifano inayotumiwa kuunga mkono dai."
+    },
+    {
+      "term": "hoja pinzani",
+      "meaning": "Mtazamo unaopinga au kuweka mipaka kwa dai kuu."
+    },
+    {
+      "term": "uhusiano",
+      "meaning": "Namna ushahidi unavyohusiana moja kwa moja na dai."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Kwa nini hoja huhitaji ushahidi",
+      "body": "Katika mjadala, mtu anaweza kutoa dai kwa kujiamini lakini akakosa ushahidi wa kutosha. Msomaji au msikilizaji anapaswa kuchunguza kama sababu zinaunga mkono dai na kama ushahidi unafaa. Somo hili linakuza uwezo wa kutathmini hoja bila kudharau mitazamo tofauti."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Kutathmini dai na ushahidi",
+      "body": "Tambua dai kuu kwanza. Kisha chunguza chanzo cha ushahidi, wakati ulipokusanywa na kundi lililohusika. Je, taarifa inahusiana moja kwa moja na dai? Mfano wa mtu mmoja unaweza kueleza uzoefu wake lakini hauwezi kuthibitisha hali ya kila mtu. Takwimu zinahitaji muktadha: nini kilihesabiwa, lini na kwa nani? Hoja pinzani inapaswa kuwasilishwa kwa usahihi. Jibu linaweza kukubali sehemu yenye msingi, kuweka mpaka kwa dai au kueleza kwa nini ushahidi mwingine una nguvu zaidi."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Kuchunguza dai kuhusu muda wa kusoma",
+      "body": "Dai: “Wanafunzi wote wanahitaji muda mrefu zaidi wa kusoma.” Ushahidi: “Wanafunzi watatu wa klabu moja waliomba muda zaidi.” Ushahidi huu unaonyesha maoni ya baadhi ya wanachama lakini hauwakilishi lazima wanafunzi wote. Hoja pinzani inaweza kusema kuwa kuongeza muda kunaweza kupunguza nafasi ya shughuli nyingine. Jibu lenye uwiano ni kupendekeza jaribio linalosimamiwa na kupata maoni mapana kabla ya kufanya uamuzi wa jumla."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Changanua hoja fupi",
+      "body": "Soma dai hili: “Shule iongeze viti vyenye kivuli kwa sababu wageni wawili walisema ua hauna starehe.” Tambua dai, ushahidi na mpaka mmoja wa ushahidi huo. Pendekeza taarifa nyingine inayoweza kusaidia tathmini bila kukusanya taarifa binafsi."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andika aya ya mjadala",
+      "body": "Chagua mada isiyo nyeti uliyopewa na mwalimu. Andika aya yenye dai, sababu mbili, ushahidi unaofaa au mifano iliyotambuliwa wazi, hoja pinzani moja na jibu lake. Usibuni takwimu, nukuu au vyanzo. Ikiwa ushahidi haupo, eleza taarifa inayohitaji kuthibitishwa."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Kagua usahihi na heshima",
+      "body": "Pigia mstari dai, weka alama kwenye ushahidi na tambua hoja pinzani. Jiulize kama ushahidi unaunga mkono dai na kama mtazamo tofauti umeelezwa kwa haki. Rekebisha sentensi zinazozidisha uhakika."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-swa-hoja-ushahidi-practice-1",
+      "prompt": "Kwa nini mfano wa mtu mmoja hauwezi kuthibitisha dai kuhusu watu wote?",
+      "expected_answer": "Kwa sababu unaeleza uzoefu mmoja na huenda usiwakilishe kundi pana.",
+      "explanation": "Hitimisho halipaswi kuwa pana kuliko ushahidi unaopatikana.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-swa-hoja-ushahidi-practice-2",
+      "prompt": "Taja swali moja la kuuliza unapochunguza takwimu.",
+      "expected_answer": "Nini kilihesabiwa, nani alihusishwa, taarifa zilikusanywa lini au chanzo chake ni kipi?",
+      "explanation": "Muktadha husaidia kutathmini uaminifu na umuhimu wa takwimu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-swa-hoja-ushahidi-practice-3",
+      "prompt": "Mwandishi anawezaje kujibu hoja pinzani kwa haki?",
+      "expected_answer": "Anaweza kukubali sehemu yenye msingi, kuweka mpaka kwa dai au kueleza ushahidi wenye nguvu zaidi.",
+      "explanation": "Kuwasilisha hoja pinzani kwa usahihi huimarisha mantiki na heshima ya mjadala.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-swa-hoja-ushahidi-assessment-1",
+      "prompt": "Mwandishi anadai kuwa wanafunzi wote wanapendelea maandishi ya kidijitali kwa sababu wanafunzi sita wa klabu moja walisema hivyo. Eleza udhaifu mmoja wa ushahidi na uandike dai kwa tahadhari.",
+      "expected_answer": "Kundi dogo la klabu moja huenda haliwakilishi wanafunzi wote. Dai la tahadhari: “Wanafunzi sita wa klabu moja walisema wanapendelea maandishi ya kidijitali; maoni mapana zaidi yanahitajika kabla ya kuhitimisha kuhusu wanafunzi wote.”",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-swa-hoja-ushahidi-assessment-2",
+      "prompt": "Andika muundo mfupi wa hoja kuhusu mada ya shule uliyopewa na mwalimu. Jumuisha dai, ushahidi, hoja pinzani na jibu.",
+      "expected_answer": "Tathmini dai lililo wazi, ushahidi unaofaa na usiotungwa, hoja pinzani iliyowasilishwa kwa haki na jibu lenye mantiki.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Tumia mada zisizo nyeti zilizoidhinishwa na mwalimu; usikusanye au kuchapisha maoni yanayomtambulisha mwanafunzi bila ruhusa.",
+    "Wanafunzi watambue mifano ya kubuni na wasibuni takwimu, nukuu au vyanzo.",
+    "Hili ni somo saidizi lililoandikwa kwa asili; halidai ulinganifu mahususi wa matokeo ya KICD."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original supplementary material independently authored for Tusome. No third-party textbook passages, exercises, illustrations or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T09:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "01ca11634ff37d2e618e7ee91de2b2c80c649601f7b7568e6f9a450d7c2874f6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; validation does not constitute approval."
+  }
+}
