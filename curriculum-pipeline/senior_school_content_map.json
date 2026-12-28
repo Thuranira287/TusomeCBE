@@ -826,6 +826,27 @@
         "SOCIAL_SCIENCES",
         "ARTS_AND_SPORTS_SCIENCE"
       ]
+    },
+    {
+      "lesson_id": "g10-building-construction-setting-out-from-drawings",
+      "grade": "10",
+      "subject": "Building Construction",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-electricity-diagnosing-low-voltage-circuit-faults",
+      "grade": "11",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-metalwork-dimensional-tolerance-inspection",
+      "grade": "12",
+      "subject": "Metalwork",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ]
 }
