@@ -127,3 +127,36 @@ Priority order for the next authoring wave:
 - The catalogue snapshot is metadata evidence only. It does not authorize downloading, parsing, storing, indexing or redistributing KICD curriculum designs or OER content.
 - Subject pathway eligibility and school offering must be checked against the applicable grade-specific design and authorized school subject offering before learner enrolment.
 
+
+
+## Post-Grade-12 update — 28 December 2026
+
+This addendum supersedes the counts and depth-gap snapshot above. It was generated from the current `senior_school_content_map.json` at commit `de91640b6a1e056c19c96e33c6005d2bf29bbb51`, after PRs #40, #41 and #42 merged.
+
+- Grade 10: **44** mapped lessons across 37 subjects.
+- Grade 11: **45** mapped lessons across 37 subjects.
+- Grade 12: **45** mapped lessons across 37 subjects.
+- Total: **134** mapped Senior School lessons.
+- English, Kiswahili and Community Service Learning now have two mapped lessons in each grade. Both Mathematics selection options remain present in every grade.
+
+### Current technical-subject counts
+
+| Subject | Grade 10 | Grade 11 | Grade 12 | Current depth signal |
+|---|---:|---:|---:|---|
+| Aviation | 1 | 2 | 2 | Grade 10 remains thinnest |
+| Building Construction | 2 | 1 | 2 | Grade 11 remains thinnest |
+| Electricity | 2 | 2 | 1 | Grade 12 remains thinnest |
+| Marine and Fisheries Technology | 1 | 1 | 2 | Grades 10–11 remain thinnest |
+| Media Technology | 2 | 1 | 1 | Grades 11–12 remain thinnest |
+| Metalwork | 2 | 2 | 1 | Grade 12 remains thinnest |
+| Power Mechanics | 1 | 1 | 3 | Grades 10–11 remain thinnest |
+| Wood Technology | 1 | 3 | 1 | Grades 10 and 12 remain thinnest |
+
+### Next technical coverage priorities
+
+1. Address thin Grade 10 Aviation and Grade 11 Building Construction coverage with distinct skills, not another generic introduction.
+2. Strengthen Grade 12 Electricity and Metalwork with applied analysis that does not require unsupervised live electrical or hot-work activity.
+3. Expand Grade 11 Media Technology and Grade 10/12 Wood Technology using different production/design decisions from existing lessons.
+4. Balance Grade 10–11 Power Mechanics and Grade 10–11 Marine and Fisheries Technology while avoiding duplication of Grade 12 transmission, aquaculture and resource-monitoring lessons.
+
+The counts measure mapped lesson presence only. They do not establish full curriculum coverage, KICD alignment, school offering or learner eligibility. All future additions remain original supplementary content and `PENDING_REVIEW`; the existing rights gates for Sign Language, Kenya Sign Language, Information Communication Technology, Grade 8 IRE and Grades 8–9 Pre-Technical Studies remain unchanged.
