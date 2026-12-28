@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons",
+  "grade": "10",
+  "learning_area": "Essential Mathematics",
+  "topic": "Using percentages and ratios to compare everyday budget choices",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use percentages, ratios and unit costs to compare two realistic budget choices and explain assumptions."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "unit cost",
+      "meaning": "The cost of one item or one stated unit of a service."
+    },
+    {
+      "term": "percentage change",
+      "meaning": "The size of an increase or decrease expressed as a percentage of the starting amount."
+    },
+    {
+      "term": "budget limit",
+      "meaning": "The maximum amount available for a planned set of expenses."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A learner group has a fixed amount for a class activity and must compare two supplier offers. Each offer includes different quantities, discounts and delivery charges. Before calculating, list the quantities, units, fixed charges and conditions that must be compared fairly."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "A percentage is a rate per hundred. To find p percent of an amount A, calculate p/100 multiplied by A. A percentage discount must be applied to the stated eligible price; fixed charges such as delivery are then added if the offer requires them. Unit cost is total comparable cost divided by the number of usable units. Compare like with like and state whether taxes, transport or quality differences are included."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Offer A lists 24 exercise books at KSh 45 each with a 10% discount and KSh 100 delivery. The book subtotal is 24 x 45 = KSh 1,080. The discount is KSh 108, so the discounted subtotal is KSh 972. Total cost is KSh 1,072 and cost per book is about KSh 44.67. A second offer must be calculated using the same scope before deciding which is better value."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a teacher-provided comparison table for two fictional offers. Calculate each subtotal, discount, additional charge, final total and unit cost. Ask a partner to check that both offers cover the same number and type of items."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Create two fictional mobile-data or stationery offers with different bundle sizes, discounts and one fixed charge. Calculate the effective cost per unit, identify the lower-cost option and explain one non-price factor that could change the decision."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why the largest discount does not always produce the lowest final cost. Identify one assumption in your comparison and describe how you would verify it."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons-p1",
+      "prompt": "A price of KSh 800 is reduced by 15%. What is the discount?",
+      "expected_answer": "KSh 120.",
+      "explanation": "15/100 x 800 = 120.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons-p2",
+      "prompt": "A package costs KSh 540 for 12 units. What is the unit cost?",
+      "expected_answer": "KSh 45 per unit.",
+      "explanation": "540 divided by 12 equals 45.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons-p3",
+      "prompt": "Why should fixed delivery charges be included before comparing offers?",
+      "expected_answer": "They affect the final amount paid and may change which offer is cheaper.",
+      "explanation": "A fair comparison uses the full comparable cost, not only the advertised unit price.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons-a1",
+      "prompt": "A price of KSh 800 is reduced by 15%. What is the discount?",
+      "expected_answer": "KSh 120.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons-a2",
+      "prompt": "A package costs KSh 540 for 12 units. What is the unit cost?",
+      "expected_answer": "KSh 45 per unit.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 10. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "c01b531584615157f5f37d17877b9f5ce508eeb2bd8804e2595c229b417d4955"
+}

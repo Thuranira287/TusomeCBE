@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-aviation-weather-data-and-operational-risk-decisions",
+  "grade": "12",
+  "learning_area": "Aviation",
+  "topic": "Interpreting weather observations for aviation risk awareness",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret a simplified weather observation and explain how changing conditions can affect an operational risk decision."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "visibility",
+      "meaning": "The distance at which objects can be clearly seen under stated conditions."
+    },
+    {
+      "term": "wind direction",
+      "meaning": "The direction from which the wind is blowing."
+    },
+    {
+      "term": "crosswind",
+      "meaning": "Wind with a component across the direction of travel or runway."
+    },
+    {
+      "term": "operational decision",
+      "meaning": "A decision to proceed, delay or stop an activity based on requirements and evidence."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "Learners examine a fictional weather observation for a training scenario. They identify what the report states, what it does not state and why decisions must follow approved aviation procedures and qualified judgement."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Weather information may include wind direction and speed, visibility, cloud, precipitation and temperature. Conditions can change, and local hazards may not be represented by a single observation. A classroom exercise can identify questions and risk factors, but it cannot determine whether a real flight is safe. Real operations require current official information, aircraft and airport limitations, regulations and qualified pilot or operational authority."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional report gives wind from 240 degrees at 18 knots, visibility 4 km and showers nearby. Learners record the facts and list follow-up checks, including the runway orientation, current official forecast, trend and applicable operating limits. They do not issue a go/no-go decision for a real aircraft."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Compare two teacher-created weather summaries. Highlight changing values, identify missing information and write questions that a qualified flight crew would need to resolve under approved procedures."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Create a weather-risk briefing for a simulated training exercise. Separate observed data from forecasts and assumptions, identify uncertainties and recommend that the responsible qualified authority consult current approved sources before any operational decision."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why one weather observation cannot establish that a flight is safe. Identify the difference between interpreting data for learning and making an authorised operational decision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-p1",
+      "prompt": "Name two weather elements that may affect aviation operations.",
+      "expected_answer": "Visibility and wind; cloud, precipitation and temperature are also valid.",
+      "explanation": "Weather risk is assessed from several relevant observations.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-p2",
+      "prompt": "Why is runway orientation relevant when interpreting wind?",
+      "expected_answer": "It helps determine the crosswind and headwind components.",
+      "explanation": "The same wind can affect different runway directions differently.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-p3",
+      "prompt": "Can a classroom weather exercise authorise a real flight?",
+      "expected_answer": "No. Real operations require current approved information and qualified operational judgement.",
+      "explanation": "The lesson develops data interpretation, not flight authority.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-a1",
+      "prompt": "Name two weather elements that may affect aviation operations.",
+      "expected_answer": "Visibility and wind; cloud, precipitation and temperature are also valid.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-a2",
+      "prompt": "Why is runway orientation relevant when interpreting wind?",
+      "expected_answer": "It helps determine the crosswind and headwind components.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 12. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "18dfc228682d25e60fafb308a7ec88344a2a0aafb17d3c86b778a43c5a02acff"
+}

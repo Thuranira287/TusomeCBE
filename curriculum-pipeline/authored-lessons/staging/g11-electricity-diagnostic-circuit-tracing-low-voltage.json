@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage",
+  "grade": "11",
+  "learning_area": "Electricity",
+  "topic": "Tracing and diagnosing faults in a simulated low-voltage circuit",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use a circuit diagram and simulated measurements to locate a simple open-circuit fault while applying strict low-voltage safety rules."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "open circuit",
+      "meaning": "A break in a circuit that interrupts current flow."
+    },
+    {
+      "term": "continuity",
+      "meaning": "An unbroken conducting path between two points."
+    },
+    {
+      "term": "test point",
+      "meaning": "A specified location where a measurement is taken."
+    },
+    {
+      "term": "isolation",
+      "meaning": "Making equipment safe by disconnecting it from its energy source before work."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A battery-powered classroom model does not operate as expected. Learners receive a circuit diagram and a table of simulated measurements. They must reason from the evidence rather than repeatedly changing components."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "A simple series circuit needs a complete path from the source through the load and back to the source. An open switch, disconnected wire or failed connection can interrupt the path. Diagnosis begins by reading the diagram, confirming the source is appropriate, isolating the circuit before inspection and following the teacher's approved procedure. This lesson uses diagrams and simulated data only; it does not authorise work on mains electricity."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A model has a 6 V battery, switch, lamp and connecting wires. The supplied simulation shows voltage at the source but no current in the loop and an open reading across one connector. The evidence points to a break at that connector. The learner records the result and proposes a supervised replacement of the model lead after isolation."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Study a diagram with three possible fault locations and a teacher-provided measurement table. Identify which readings support each possibility and explain why one measurement alone may not prove the cause."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Create a fault-finding decision table for a simulated low-voltage series circuit. Include the symptom, safe initial checks, test point, expected evidence, possible interpretation and when to stop and request qualified help."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why fault-finding should proceed from a diagram and recorded evidence. State why household mains circuits are outside this learner activity and require qualified persons."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage-p1",
+      "prompt": "What happens to current in a simple series circuit with an open connection?",
+      "expected_answer": "The current stops because the conducting path is broken.",
+      "explanation": "A complete loop is required for current to flow.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage-p2",
+      "prompt": "Why isolate a circuit before inspecting a connection?",
+      "expected_answer": "To remove the energy source and reduce the risk of electric shock or unintended operation.",
+      "explanation": "Isolation is a safety step before inspection or repair.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage-p3",
+      "prompt": "Why is one measurement not always enough to identify a fault?",
+      "expected_answer": "Different faults can produce similar readings, so evidence must be checked at relevant test points.",
+      "explanation": "Diagnosis uses a sequence of measurements and the circuit diagram.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage-a1",
+      "prompt": "What happens to current in a simple series circuit with an open connection?",
+      "expected_answer": "The current stops because the conducting path is broken.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage-a2",
+      "prompt": "Why isolate a circuit before inspecting a connection?",
+      "expected_answer": "To remove the energy source and reduce the risk of electric shock or unintended operation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 11. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "961c4f2fbb6e80bccb7383cbba02f49de12848032d340c146349d04aff78c69f"
+}

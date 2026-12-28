@@ -263,7 +263,47 @@
     "core_language_alternative": {
       "subject": "Kenya Sign Language",
       "alternative_to": "Kiswahili",
-      "eligibility": "KSL learners where applicable; requires learner accessibility/accommodation configuration before selection."
+      "eligibility": "KSL learners where applicable; requires learner accessibility/accommodation configuration before selection.",
+      "availability": "METADATA_ONLY_PENDING_ELIGIBILITY_AND_ACCESSIBILITY_CONFIRMATION",
+      "note": "This is a distinct possible core-language alternative, not the Sign Language pathway elective. Do not enable substitution or learner enrolment until exact eligibility and specialist/accessibility requirements are verified."
+    },
+    "core_selection_groups": [
+      {
+        "group_id": "mathematics_core",
+        "requirement": "EXACTLY_ONE",
+        "selection_rule": "Select exactly one mathematics core option for each learner.",
+        "options": [
+          {
+            "subject": "Core Mathematics",
+            "option_id": "CORE_MATHEMATICS",
+            "eligible_pathways": [
+              "STEM"
+            ]
+          },
+          {
+            "subject": "Essential Mathematics",
+            "option_id": "ESSENTIAL_MATHEMATICS",
+            "eligible_pathways": [
+              "SOCIAL_SCIENCES",
+              "ARTS_AND_SPORTS_SCIENCE"
+            ]
+          }
+        ]
+      }
+    ],
+    "sign_language_readiness": {
+      "subject": "Sign Language",
+      "role": "SOCIAL_SCIENCES_PATHWAY_ELECTIVE",
+      "availability": "METADATA_ONLY_PENDING_SPECIALIST_REVIEW",
+      "may_be_studied_alongside": "Kiswahili",
+      "is_kiswahili_replacement": false,
+      "requirements": [
+        "Confirm the exact sign-language variety and intended learner group.",
+        "Confirm qualified sign-language teaching and assessment specialists.",
+        "Confirm accessible learning resources and assessment methods.",
+        "Do not create lessons or claim curriculum strand alignment until specialist requirements are confirmed."
+      ],
+      "distinction": "Keep Sign Language as a separate elective subject. Kenya Sign Language listed as a possible core-language alternative is a distinct catalogue record and remains unconfigured pending eligibility confirmation."
     }
   },
   "grades": {

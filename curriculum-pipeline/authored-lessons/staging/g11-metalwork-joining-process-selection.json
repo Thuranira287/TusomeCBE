@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-metalwork-joining-process-selection",
+  "grade": "11",
+  "learning_area": "Metalwork",
+  "topic": "Selecting a joining method for a metal product",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Compare mechanical fastening, brazing and welding at a conceptual level and justify a suitable joining method from stated design needs."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "joint",
+      "meaning": "A connection between two or more components."
+    },
+    {
+      "term": "mechanical fastener",
+      "meaning": "A component such as a bolt, nut or rivet used to hold parts together."
+    },
+    {
+      "term": "brazing",
+      "meaning": "A joining process that uses a filler metal drawn into a close-fitting joint without melting the base metals."
+    },
+    {
+      "term": "weld",
+      "meaning": "A joint formed by fusing material, usually with or without filler material."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A design brief describes a small metal frame that may need maintenance and occasional disassembly. Learners compare joining options using strength needs, access, material, cost and repairability."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Joining methods serve different purposes. Bolted joints can be inspected and dismantled but need suitable holes and locking methods. Rivets create permanent mechanical joints. Brazing uses a filler metal and requires control of heat and joint clearance. Welding can create strong permanent joints but requires process selection, qualified supervision, suitable equipment and strict controls. A classroom comparison does not qualify learners to perform hot work."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A removable equipment guard is required for routine inspection. A bolted joint may be appropriate because it can be removed for maintenance. A permanently sealed support frame may require a different engineered connection. The final choice depends on load, material, environment, standards and competent design."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a comparison matrix to assess three fictional products: a removable guard, a small display frame and a sealed support assembly. Rate each joining method against permanence, access, inspection and safety constraints."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Write a short design recommendation for a metal product. Select a joining method, state the assumptions, explain two advantages and one limitation, and identify which operations require a qualified workshop supervisor."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why a joining method should be selected from the design requirements rather than convenience alone. Identify one risk that must be controlled before any practical joining activity."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-metalwork-joining-process-selection-p1",
+      "prompt": "Which joint is usually easier to dismantle for maintenance: a suitable bolted joint or a welded joint?",
+      "expected_answer": "A suitable bolted joint.",
+      "explanation": "Bolts can be removed using the correct tools and procedure.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-metalwork-joining-process-selection-p2",
+      "prompt": "What distinguishes brazing from welding?",
+      "expected_answer": "Brazing uses a filler metal without melting the base metals; welding fuses the base material.",
+      "explanation": "The processes have different heat and joint requirements.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-metalwork-joining-process-selection-p3",
+      "prompt": "Why must hot work be supervised by a qualified person?",
+      "expected_answer": "It can create fire, burns, fumes and equipment hazards requiring trained controls.",
+      "explanation": "A conceptual lesson does not authorise learners to perform hot work.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-metalwork-joining-process-selection-a1",
+      "prompt": "Which joint is usually easier to dismantle for maintenance: a suitable bolted joint or a welded joint?",
+      "expected_answer": "A suitable bolted joint.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-metalwork-joining-process-selection-a2",
+      "prompt": "What distinguishes brazing from welding?",
+      "expected_answer": "Brazing uses a filler metal without melting the base metals; welding fuses the base material.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 11. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "c107d6f9f40fc5b4b3a9527850c334844d0156e6ddc07370045464804e6d46b2"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "policy": "Every Grade 10–12 authored lesson must be classified as COMPULSORY_CORE or PATHWAY_ELECTIVE. Core lessons have no pathway tag. Elective lessons must name exactly one KICD pathway and are never included in the compulsory-core set.",
+  "policy": "Every Grade 10-12 authored lesson must be classified as COMPULSORY_CORE, CORE_SELECTION_OPTION or PATHWAY_ELECTIVE. English, Kiswahili and Community Service Learning are required core lessons. Mathematics is a mutually exclusive core selection: exactly one of Core Mathematics (STEM) or Essential Mathematics (non-STEM). Core lessons and core options have no elective pathway tag. Electives name exactly one approved KICD pathway.",
   "source": "https://kicd.ac.ke/wp-content/uploads/2025/12/DOC-20251216-WA0023.pdf",
   "entries": [
     {
@@ -96,7 +96,9 @@
       "lesson_id": "g10-core-mathematics-modelling-linear-relationships",
       "grade": "10",
       "subject": "Core Mathematics",
-      "role": "COMPULSORY_CORE"
+      "role": "CORE_SELECTION_OPTION",
+      "selection_group": "mathematics_core",
+      "selection_option": "CORE_MATHEMATICS"
     },
     {
       "lesson_id": "g10-biology-observing-variation-and-fair-sampling",
@@ -123,7 +125,9 @@
       "lesson_id": "g11-essential-mathematics-reading-and-comparing-statistical-summaries",
       "grade": "11",
       "subject": "Essential Mathematics",
-      "role": "COMPULSORY_CORE"
+      "role": "CORE_SELECTION_OPTION",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
     },
     {
       "lesson_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change",
@@ -150,7 +154,9 @@
       "lesson_id": "g12-core-mathematics-using-probability-to-assess-risk",
       "grade": "12",
       "subject": "Core Mathematics",
-      "role": "COMPULSORY_CORE"
+      "role": "CORE_SELECTION_OPTION",
+      "selection_group": "mathematics_core",
+      "selection_option": "CORE_MATHEMATICS"
     },
     {
       "lesson_id": "g12-physics-electrical-power-and-energy-in-household-circuits",
@@ -781,6 +787,145 @@
       "subject": "Theatre and Film",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons",
+      "grade": "10",
+      "role": "CORE_SELECTION_OPTION",
+      "subject": "Essential Mathematics",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
+    },
+    {
+      "lesson_id": "g11-core-mathematics-quadratic-patterns-and-models",
+      "grade": "11",
+      "role": "CORE_SELECTION_OPTION",
+      "subject": "Core Mathematics",
+      "selection_group": "mathematics_core",
+      "selection_option": "CORE_MATHEMATICS"
+    },
+    {
+      "lesson_id": "g12-essential-mathematics-loan-cost-and-repayment-comparisons",
+      "grade": "12",
+      "role": "CORE_SELECTION_OPTION",
+      "subject": "Essential Mathematics",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
+    },
+    {
+      "lesson_id": "g10-building-construction-setting-out-and-dimension-checks",
+      "grade": "10",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Building Construction",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-metalwork-measuring-marking-and-layout-accuracy",
+      "grade": "10",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Metalwork",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-media-technology-microphone-placement-and-signal-flow",
+      "grade": "10",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Media Technology",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage",
+      "grade": "11",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Electricity",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-metalwork-joining-process-selection",
+      "grade": "11",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Metalwork",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-wood-technology-moisture-movement-and-finish-selection",
+      "grade": "11",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Wood Technology",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-power-mechanics-transmission-ratio-and-efficiency",
+      "grade": "12",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Power Mechanics",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-aviation-weather-data-and-operational-risk-decisions",
+      "grade": "12",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Aviation",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-marine-fisheries-aquaculture-water-quality-management",
+      "grade": "12",
+      "role": "PATHWAY_ELECTIVE",
+      "subject": "Marine and Fisheries Technology",
+      "pathway": "STEM"
+    }
+  ],
+  "core_selection_groups": [
+    {
+      "group_id": "mathematics_core",
+      "requirement": "EXACTLY_ONE",
+      "options": [
+        {
+          "option_id": "CORE_MATHEMATICS",
+          "subject": "Core Mathematics",
+          "eligible_pathways": [
+            "STEM"
+          ]
+        },
+        {
+          "option_id": "ESSENTIAL_MATHEMATICS",
+          "subject": "Essential Mathematics",
+          "eligible_pathways": [
+            "SOCIAL_SCIENCES",
+            "ARTS_AND_SPORTS_SCIENCE"
+          ]
+        }
+      ]
+    }
+  ],
+  "subject_readiness": [
+    {
+      "subject": "Sign Language",
+      "grade_scope": [
+        "10",
+        "11",
+        "12"
+      ],
+      "catalogue_role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES",
+      "availability": "METADATA_ONLY_PENDING_SPECIALIST_REVIEW",
+      "may_be_studied_alongside": "Kiswahili",
+      "is_kiswahili_replacement": false,
+      "publication_gate": "Do not author or publish learner lessons until language variety, target learner group, qualified specialist requirements, accessibility and assessment standards are confirmed."
+    },
+    {
+      "subject": "Kenya Sign Language",
+      "grade_scope": [
+        "10",
+        "11",
+        "12"
+      ],
+      "catalogue_role": "CORE_LANGUAGE_ALTERNATIVE",
+      "availability": "METADATA_ONLY_PENDING_ELIGIBILITY_AND_ACCESSIBILITY_CONFIRMATION",
+      "may_be_studied_alongside": "Kiswahili",
+      "is_kiswahili_replacement": false,
+      "publication_gate": "Keep separate from Sign Language pathway elective. Do not configure as a core substitute until the exact learner eligibility and specialist/accessibility requirements are confirmed."
     }
   ]
 }

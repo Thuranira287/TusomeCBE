@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-building-construction-setting-out-and-dimension-checks",
+  "grade": "10",
+  "learning_area": "Building Construction",
+  "topic": "Checking dimensions and setting out from a simple plan",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret a simple plan, transfer dimensions to a safe simulated layout and check right angles and measurement consistency."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "datum",
+      "meaning": "A fixed reference point or line from which measurements are taken."
+    },
+    {
+      "term": "setting out",
+      "meaning": "Transferring positions and dimensions from a plan to a defined work area."
+    },
+    {
+      "term": "tolerance",
+      "meaning": "The permitted variation from a specified dimension."
+    },
+    {
+      "term": "diagonal check",
+      "meaning": "A comparison of diagonals used to check the squareness of a rectangular layout."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A classroom team receives a fictional rectangular floor plan and must mark its outline on paper or a tabletop grid. The team must agree on a datum, units and a checking method before placing any marks."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "A plan communicates dimensions and relationships. Setting out begins by identifying the correct drawing, scale, units, datum and reference edges. A rectangle with equal opposite sides and equal diagonals is a useful basic check for squareness. A classroom drawing is a learning model; real construction setting out requires approved drawings, site verification and competent supervision."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A rectangular practice layout is specified as 6 m by 4 m. On a 1:100 drawing, the represented dimensions are 6 cm by 4 cm. The diagonal is sqrt(6^2 + 4^2) = sqrt(52), about 7.21 cm on the drawing. Equal diagonals support the rectangular check, but do not replace checking the drawing and site conditions."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use graph paper to mark a 6 cm by 4 cm rectangle from a stated scale. Label the datum, sides and units. Measure both diagonals and record the difference, then discuss possible marking or measurement error."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a labelled setting-out record for a fictional rectangular room. Include the source plan, scale, datum, dimensions, diagonal measurements, checks and one reason that site measurements must be confirmed before work begins."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain how a wrong scale or missing datum can cause errors. State why learners should not transfer a classroom exercise directly into a live construction site."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-building-construction-setting-out-and-dimension-checks-p1",
+      "prompt": "What is the purpose of a datum?",
+      "expected_answer": "It provides a fixed reference from which measurements are taken.",
+      "explanation": "A common reference reduces inconsistent measurements.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-and-dimension-checks-p2",
+      "prompt": "On a 1:100 drawing, what length represents 4 m?",
+      "expected_answer": "4 cm.",
+      "explanation": "4 m is 400 cm; 400 divided by 100 equals 4 cm.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-and-dimension-checks-p3",
+      "prompt": "Why compare the diagonals of a rectangular layout?",
+      "expected_answer": "Equal diagonals provide a check that the layout is square when the side dimensions are also correct.",
+      "explanation": "A diagonal check can reveal errors in the corner positions.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-building-construction-setting-out-and-dimension-checks-a1",
+      "prompt": "What is the purpose of a datum?",
+      "expected_answer": "It provides a fixed reference from which measurements are taken.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-and-dimension-checks-a2",
+      "prompt": "On a 1:100 drawing, what length represents 4 m?",
+      "expected_answer": "4 cm.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 10. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "06e4056c3c3c708c8a3a167ecca1629ea9ffc311f2446c5b32698d4c4da2f62a"
+}
