@@ -791,73 +791,88 @@
     {
       "lesson_id": "g10-essential-mathematics-budgeting-percentages-and-comparisons",
       "grade": "10",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "STEM"
+      "role": "CORE_SELECTION_OPTION",
+      "subject": "Essential Mathematics",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
     },
     {
       "lesson_id": "g11-core-mathematics-quadratic-patterns-and-models",
       "grade": "11",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "STEM"
+      "role": "CORE_SELECTION_OPTION",
+      "subject": "Core Mathematics",
+      "selection_group": "mathematics_core",
+      "selection_option": "CORE_MATHEMATICS"
     },
     {
       "lesson_id": "g12-essential-mathematics-loan-cost-and-repayment-comparisons",
       "grade": "12",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "STEM"
+      "role": "CORE_SELECTION_OPTION",
+      "subject": "Essential Mathematics",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
     },
     {
       "lesson_id": "g10-building-construction-setting-out-and-dimension-checks",
       "grade": "10",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Building Construction",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g10-metalwork-measuring-marking-and-layout-accuracy",
       "grade": "10",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Metalwork",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g10-media-technology-microphone-placement-and-signal-flow",
       "grade": "10",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Media Technology",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g11-electricity-diagnostic-circuit-tracing-low-voltage",
       "grade": "11",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Electricity",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g11-metalwork-joining-process-selection",
       "grade": "11",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Metalwork",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g11-wood-technology-moisture-movement-and-finish-selection",
       "grade": "11",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Wood Technology",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g12-power-mechanics-transmission-ratio-and-efficiency",
       "grade": "12",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Power Mechanics",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g12-aviation-weather-data-and-operational-risk-decisions",
       "grade": "12",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Aviation",
       "pathway": "STEM"
     },
     {
       "lesson_id": "g12-marine-fisheries-aquaculture-water-quality-management",
       "grade": "12",
       "role": "PATHWAY_ELECTIVE",
+      "subject": "Marine and Fisheries Technology",
       "pathway": "STEM"
     }
   ],
