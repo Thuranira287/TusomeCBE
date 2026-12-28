@@ -50,7 +50,7 @@
         ]
       }
     ],
-    "mathematics_selection_rule": "At learner enrolment, select exactly one option in MATHEMATICS_CORE_OPTION: Core Mathematics for STEM or Essential Mathematics for Social Sciences/Arts and Sports Science. Both options may exist in the school's catalogue and lesson library; never assign both to the same learner.",
+    "mathematics_selection_rule": "At learner enrolment, select exactly one option in MATHEMATICS_CORE_OPTION: Core Mathematics for STEM or Essential Mathematics for Social Sciences/Arts and Sports Science. Both options may exist in the school's catalogue and lesson library. Do not enrol learners in both.",
     "universal_programmes": [
       {
         "name": "Physical Education",
