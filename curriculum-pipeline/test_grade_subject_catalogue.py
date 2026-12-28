@@ -1,6 +1,12 @@
+import json
 import unittest
 
-from validate_grade_subject_mapping import load_catalogue, subjects_for_grade, validate_authored_staging
+from validate_grade_subject_mapping import (
+    load_catalogue,
+    subjects_for_grade,
+    validate_authored_staging,
+    SENIOR_CONTENT_MAP_PATH,
+)
 
 
 class GradeSubjectCatalogueTests(unittest.TestCase):
@@ -49,9 +55,41 @@ class GradeSubjectCatalogueTests(unittest.TestCase):
         self.assertEqual(3, senior["selection_rule"]["total_electives"])
 
     def test_mathematics_core_options_are_mutually_exclusive(self):
-        rule = self.catalogue["senior_school"]["mathematics_selection_rule"]
-        self.assertIn("exactly one", rule)
-        self.assertIn("do not enrol learners in both", rule.lower())
+        senior = self.catalogue["senior_school"]
+        groups = {item["group_id"]: item for item in senior["core_selection_groups"]}
+        group = groups["mathematics_core"]
+        self.assertEqual("EXACTLY_ONE", group["requirement"])
+        self.assertEqual(
+            {"Core Mathematics", "Essential Mathematics"},
+            {item["subject"] for item in group["options"]},
+        )
+        self.assertEqual(
+            {"CORE_MATHEMATICS", "ESSENTIAL_MATHEMATICS"},
+            {item["option_id"] for item in group["options"]},
+        )
+        self.assertEqual(
+            {"STEM", "SOCIAL_SCIENCES", "ARTS_AND_SPORTS_SCIENCE"},
+            {pathway for item in group["options"] for pathway in item["eligible_pathways"]},
+        )
+
+    def test_each_senior_grade_has_both_math_options_available(self):
+        registry = json.loads(SENIOR_CONTENT_MAP_PATH.read_text(encoding="utf-8"))
+        for grade in ("10", "11", "12"):
+            options = {
+                entry["selection_option"]
+                for entry in registry["entries"]
+                if entry["grade"] == grade and entry["role"] == "CORE_SELECTION_OPTION"
+            }
+            self.assertEqual({"CORE_MATHEMATICS", "ESSENTIAL_MATHEMATICS"}, options)
+
+    def test_sign_language_is_separate_and_may_be_taken_alongside_kiswahili(self):
+        senior = self.catalogue["senior_school"]
+        readiness = senior["sign_language_readiness"]
+        self.assertEqual("Sign Language", readiness["subject"])
+        self.assertEqual("Kiswahili", readiness["may_be_studied_alongside"])
+        self.assertFalse(readiness["is_kiswahili_replacement"])
+        self.assertEqual("METADATA_ONLY_PENDING_SPECIALIST_REVIEW", readiness["availability"])
+        self.assertIn("Sign Language", senior["pathway_electives"]["SOCIAL_SCIENCES"])
 
     def test_all_staged_senior_lessons_have_valid_core_or_pathway_roles(self):
         self.assertEqual([], validate_authored_staging(self.catalogue))

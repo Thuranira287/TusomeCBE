@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-media-technology-microphone-placement-and-signal-flow",
+  "grade": "10",
+  "learning_area": "Media Technology",
+  "topic": "Planning microphone placement and tracing a simple audio signal path",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Choose a microphone position for a stated recording task and trace the signal path from source to recorded output."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "signal path",
+      "meaning": "The route an audio signal follows through connected equipment or software."
+    },
+    {
+      "term": "input level",
+      "meaning": "The strength of the signal entering a recording device."
+    },
+    {
+      "term": "clipping",
+      "meaning": "Distortion caused when a signal exceeds the system's available level."
+    },
+    {
+      "term": "room tone",
+      "meaning": "The background sound of a recording space when no intended speech or performance is taking place."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A learner is preparing a short interview in a classroom. The recording must be clear, respectful and understandable. Learners consider room noise, microphone distance, consent and how the sound reaches the recording device."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Microphone placement affects clarity and the balance between the intended voice and background noise. A simple signal path may be microphone, preamplifier or interface, recording software and stored audio file. Input gain should be high enough for a clear signal but low enough to avoid clipping. Always obtain permission before recording people and avoid capturing private conversations."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A speaker is recorded in a quiet room using a microphone connected to an audio interface and laptop. A test recording shows peaks reaching the clipping indicator. The operator reduces input gain, repeats the test at a consistent speaking distance and listens back using headphones at a safe volume."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Draw a signal-flow diagram for a one-microphone interview. Label each stage and identify where input level is checked. Compare two sample recordings supplied by the teacher and note differences in clarity and background noise."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Plan a short interview recording. Provide a room layout, microphone position, signal-flow diagram, consent checklist, test-recording steps and a backup plan if the recording level is distorted."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why a technically clear recording can still be inappropriate if consent or privacy is ignored. Identify one way to improve audio quality without increasing the recording level excessively."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-media-technology-microphone-placement-and-signal-flow-p1",
+      "prompt": "What is clipping in an audio recording?",
+      "expected_answer": "Distortion that occurs when the signal exceeds the system's available level.",
+      "explanation": "Clipping can remove detail and make speech difficult to understand.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-media-technology-microphone-placement-and-signal-flow-p2",
+      "prompt": "Name two stages in a simple audio signal path.",
+      "expected_answer": "Microphone and audio interface; recording software and file storage are also valid stages.",
+      "explanation": "A signal path describes how audio moves from capture to recording.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-media-technology-microphone-placement-and-signal-flow-p3",
+      "prompt": "Why should a test recording be played back before the interview begins?",
+      "expected_answer": "It helps detect noise, poor placement, low level or clipping before the main recording.",
+      "explanation": "A short test allows corrections before important material is recorded.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-media-technology-microphone-placement-and-signal-flow-a1",
+      "prompt": "What is clipping in an audio recording?",
+      "expected_answer": "Distortion that occurs when the signal exceeds the system's available level.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-media-technology-microphone-placement-and-signal-flow-a2",
+      "prompt": "Name two stages in a simple audio signal path.",
+      "expected_answer": "Microphone and audio interface; recording software and file storage are also valid stages.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 10. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "6a53ba2c70a3c91010a39e3258b82e685fefe53b8a0070d415fce34c7908cf3b"
+}

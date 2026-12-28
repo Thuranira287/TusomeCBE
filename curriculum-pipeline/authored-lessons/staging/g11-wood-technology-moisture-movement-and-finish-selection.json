@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-wood-technology-moisture-movement-and-finish-selection",
+  "grade": "11",
+  "learning_area": "Wood Technology",
+  "topic": "Explaining moisture movement and selecting a suitable wood finish",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Explain how moisture changes can affect timber and compare finishes for a stated indoor or outdoor use."
+  ],
+  "success_criteria": [
+    "Use relevant vocabulary, data or calculations to explain the main idea.",
+    "Apply the method to a new example and justify the conclusion with evidence.",
+    "Identify one limitation and a safe or responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "moisture content",
+      "meaning": "The amount of water present in timber relative to its oven-dry mass."
+    },
+    {
+      "term": "seasoning",
+      "meaning": "The controlled reduction of moisture in timber before use."
+    },
+    {
+      "term": "movement",
+      "meaning": "Dimensional change in timber as moisture content changes."
+    },
+    {
+      "term": "finish",
+      "meaning": "A surface treatment used to protect or alter the appearance of timber."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Start with a practical question",
+      "body": "A school furniture team notices that a timber panel has changed shape after storage. Learners consider moisture conditions, storage, construction allowance and the purpose of a surface finish."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key ideas and principles",
+      "body": "Timber exchanges moisture with surrounding air. As moisture content changes, timber can shrink or swell, with movement differing along the grain directions. Seasoning and acclimatisation reduce unexpected movement but do not make timber immune to later changes. Finishes can slow moisture exchange and protect the surface, but they do not eliminate movement. Product choice should consider exposure, ventilation, maintenance and manufacturer instructions."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A panel stored in a damp room is moved into a dry, warm room. The panel may lose moisture and shrink, potentially opening joints or causing cracks if its design did not allow movement. A suitable response is to inspect the panel, check storage conditions and consult a competent instructor before altering it."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Compare two teacher-provided timber case studies: indoor shelving and an outdoor bench. Record exposure, likely moisture changes, maintenance needs and finish properties. Do not apply chemicals during the classroom comparison."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a timber-care plan for a fictional school bench. Include storage, acclimatisation, inspection, finish-selection criteria, maintenance intervals and safe handling of any finishing products by trained adults."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and improve",
+      "body": "Explain why a finish cannot prevent all timber movement. Identify one way that poor storage can affect product quality and service life."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-wood-technology-moisture-movement-and-finish-selection-p1",
+      "prompt": "What can happen to timber when its moisture content changes?",
+      "expected_answer": "It can shrink or swell and may distort or affect joints.",
+      "explanation": "Timber exchanges moisture with the surrounding air.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-wood-technology-moisture-movement-and-finish-selection-p2",
+      "prompt": "Does a surface finish completely prevent timber movement?",
+      "expected_answer": "No. It may slow moisture exchange but cannot eliminate movement.",
+      "explanation": "The timber still responds to changes in its environment.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-wood-technology-moisture-movement-and-finish-selection-p3",
+      "prompt": "Why should outdoor timber products be inspected and maintained?",
+      "expected_answer": "Weather exposure can degrade the finish and affect timber condition.",
+      "explanation": "Inspection helps identify damage before it becomes more serious.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-wood-technology-moisture-movement-and-finish-selection-a1",
+      "prompt": "What can happen to timber when its moisture content changes?",
+      "expected_answer": "It can shrink or swell and may distort or affect joints.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-wood-technology-moisture-movement-and-finish-selection-a2",
+      "prompt": "Does a surface finish completely prevent timber movement?",
+      "expected_answer": "No. It may slow moisture exchange but cannot eliminate movement.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "The subject is listed in the Senior School grade-specific catalogue for Grade 11. This lesson does not claim a verified KICD strand, sub-strand or learning-outcome mapping.",
+    "No protected KICD source document was downloaded, parsed, cached, indexed or used to draft this lesson. Review technical accuracy, grade suitability, accessibility and assessment quality before administrator approval.",
+    "Practical work involving tools, electricity, machinery, chemicals or aviation operations must use diagrams or simulation unless a qualified instructor independently approves and supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T04:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "5c766749ab89aaf125a62a312ab2b937a97f64861b58840b9e6bb547807f664e"
+}
