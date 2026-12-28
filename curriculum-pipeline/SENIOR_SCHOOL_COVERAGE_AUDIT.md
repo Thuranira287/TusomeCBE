@@ -160,3 +160,21 @@ This addendum supersedes the counts and depth-gap snapshot above. It was generat
 4. Balance Grade 10–11 Power Mechanics and Grade 10–11 Marine and Fisheries Technology while avoiding duplication of Grade 12 transmission, aquaculture and resource-monitoring lessons.
 
 The counts measure mapped lesson presence only. They do not establish full curriculum coverage, KICD alignment, school offering or learner eligibility. All future additions remain original supplementary content and `PENDING_REVIEW`; the existing rights gates for Sign Language, Kenya Sign Language, Information Communication Technology, Grade 8 IRE and Grades 8–9 Pre-Technical Studies remain unchanged.
+
+
+## Technical coverage update — six additional lessons
+
+**Update date:** 28 December 2026
+
+The six new mapped lessons in this change take the Senior School authored-lesson map from 134 to **140**. If PR #44 merges, the updated counts will be:
+
+| Subject | Grade 10 | Grade 11 | Grade 12 |
+|---|---:|---:|---:|
+| Aviation | 2 | 2 | 2 |
+| Building Construction | 2 | 2 | 2 |
+| Electricity | 2 | 2 | 2 |
+| Media Technology | 2 | 2 | 1 |
+| Metalwork | 2 | 2 | 2 |
+| Wood Technology | 2 | 3 | 1 |
+
+The additions address Grade 10 Aviation weather-observation interpretation, Grade 11 Building Construction load-path diagrams, Grade 12 Electricity diagnostic evidence from a de-energised training model, Grade 12 Metalwork production planning and defect prevention, Grade 11 Media Technology accessibility design, and Grade 10 Wood Technology cutting-layout planning. They are supplementary examples, not verified KICD sequence or learning-outcome mappings. All six remain `PENDING_REVIEW`; this audit update does not approve or publish them. Existing rights and safety restrictions remain in force.

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-electricity-diagnostic-evidence-deenergised-training-model",
+  "grade": "12",
+  "learning_area": "Electricity",
+  "topic": "Analysing diagnostic evidence from a de-energised training model",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Analyse interpreting supplied diagnostic records using supplied fictional examples and clearly stated assumptions.",
+    "Communicate a reasoned conclusion while recognising the limits of classroom evidence."
+  ],
+  "success_criteria": [
+    "Use the relevant terms and supplied data accurately when explaining interpreting supplied diagnostic records.",
+    "Apply the reasoning to a new fictional case and justify the conclusion with evidence.",
+    "Identify missing information and state a safe, responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "continuity",
+      "meaning": "A key concept used when reasoning about interpreting supplied diagnostic records."
+    },
+    {
+      "term": "open circuit",
+      "meaning": "A recorded direction or feature that helps interpret interpreting supplied diagnostic records."
+    },
+    {
+      "term": "diagnostic evidence",
+      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+    },
+    {
+      "term": "isolation",
+      "meaning": "A check that helps prevent unsupported conclusions about interpreting supplied diagnostic records."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question about interpreting supplied diagnostic records",
+      "body": "This lesson explores interpreting supplied diagnostic records through a fictional classroom case. Learners begin by identifying the task, the information supplied and the decisions that are outside the scope of the exercise. The aim is to reason carefully from evidence rather than make assumptions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and evidence",
+      "body": "Analysing diagnostic evidence from a de-energised training model requires attention to the stated requirements, units, context and limitations of the information. Learners use supplied records only; they do not connect meters, energise circuits or open real equipment. A continuity result does not prove safe isolation. Actual electrical work requires competent persons and approved procedures. Separate direct observations and supplied measurements from interpretations. If a value, condition or specification is missing, record the gap instead of inventing it."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional de-energised low-voltage training-board record reports an open path at a named connector where the reference model expects continuity. This supports further investigation in the model but does not prove the cause or authorize repair."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a teacher-provided fictional data table, diagram or case related to interpreting supplied diagnostic records. Identify the variables, record evidence in a comparison table and explain whether each conclusion is supported, uncertain or not possible. Check units and assumptions before reaching a conclusion."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Prepare a short technical explanation of interpreting supplied diagnostic records using the supplied case. Include the evidence used, the method, at least one limitation and a justified recommendation within the safe scope of the exercise. Present the work as a labelled diagram, table or concise report."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review the limits and next steps",
+      "body": "Summarise the main principle and identify one unresolved question. Explain what further reliable information or qualified review would be needed before applying the idea in a real setting. Learners use supplied records only; they do not connect meters, energise circuits or open real equipment. A continuity result does not prove safe isolation. Actual electrical work requires competent persons and approved procedures."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-p1",
+      "prompt": "What is the main evidence needed to reason about interpreting supplied diagnostic records?",
+      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
+      "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-p2",
+      "prompt": "Why should missing information be recorded rather than guessed?",
+      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
+      "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-p3",
+      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
+      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
+      "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-a1",
+      "prompt": "Use the supplied fictional case to explain interpreting supplied diagnostic records, citing at least two pieces of evidence.",
+      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
+      "mark_allocation": 7
+    },
+    {
+      "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-a2",
+      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
+      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
+      "mark_allocation": 8
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary content. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning-outcome or sequence mapping. No protected KICD source document was downloaded, parsed, cached, indexed or used to draft it.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval. Practical activities must use simulations, supplied data or qualified supervision and an approved school risk assessment."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, fictional examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T16:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "eba399f158c768beca49b97b04dcd0ff748a6d09f5506122ece3a52b50a666c6"
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-wood-technology-cutting-layout-and-material-efficiency",
+  "grade": "10",
+  "learning_area": "Wood Technology",
+  "topic": "Planning timber cutting layouts for material efficiency",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Analyse cutting-list analysis and layout trade-offs using supplied fictional examples and clearly stated assumptions.",
+    "Communicate a reasoned conclusion while recognising the limits of classroom evidence."
+  ],
+  "success_criteria": [
+    "Use the relevant terms and supplied data accurately when explaining cutting-list analysis and layout trade-offs.",
+    "Apply the reasoning to a new fictional case and justify the conclusion with evidence.",
+    "Identify missing information and state a safe, responsible next step."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "cutting list",
+      "meaning": "A key concept used when reasoning about cutting-list analysis and layout trade-offs."
+    },
+    {
+      "term": "grain direction",
+      "meaning": "A recorded direction or feature that helps interpret cutting-list analysis and layout trade-offs."
+    },
+    {
+      "term": "kerf",
+      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+    },
+    {
+      "term": "material yield",
+      "meaning": "A check that helps prevent unsupported conclusions about cutting-list analysis and layout trade-offs."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A practical question about cutting-list analysis and layout trade-offs",
+      "body": "This lesson explores cutting-list analysis and layout trade-offs through a fictional classroom case. Learners begin by identifying the task, the information supplied and the decisions that are outside the scope of the exercise. The aim is to reason carefully from evidence rather than make assumptions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Principles and evidence",
+      "body": "Planning timber cutting layouts for material efficiency requires attention to the stated requirements, units, context and limitations of the information. A low-waste layout may still fail if it ignores grain, defects or product requirements. Use paper or digital diagrams only; actual cutting requires workshop risk assessment, guarding, dust control and qualified supervision. Separate direct observations and supplied measurements from interpretations. If a value, condition or specification is missing, record the gap instead of inventing it."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional 1,200 mm board must supply two 500 mm components and one 150 mm component. The theoretical remainder is 50 mm before kerf and end trimming; check grain direction and defect zones before accepting a layout."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a teacher-provided fictional data table, diagram or case related to cutting-list analysis and layout trade-offs. Identify the variables, record evidence in a comparison table and explain whether each conclusion is supported, uncertain or not possible. Check units and assumptions before reaching a conclusion."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply and communicate",
+      "body": "Prepare a short technical explanation of cutting-list analysis and layout trade-offs using the supplied case. Include the evidence used, the method, at least one limitation and a justified recommendation within the safe scope of the exercise. Present the work as a labelled diagram, table or concise report."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review the limits and next steps",
+      "body": "Summarise the main principle and identify one unresolved question. Explain what further reliable information or qualified review would be needed before applying the idea in a real setting. A low-waste layout may still fail if it ignores grain, defects or product requirements. Use paper or digital diagrams only; actual cutting requires workshop risk assessment, guarding, dust control and qualified supervision."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-wood-technology-cutting-layout-and-material-efficiency-p1",
+      "prompt": "What is the main evidence needed to reason about cutting-list analysis and layout trade-offs?",
+      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
+      "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-wood-technology-cutting-layout-and-material-efficiency-p2",
+      "prompt": "Why should missing information be recorded rather than guessed?",
+      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
+      "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-wood-technology-cutting-layout-and-material-efficiency-p3",
+      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
+      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
+      "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-wood-technology-cutting-layout-and-material-efficiency-a1",
+      "prompt": "Use the supplied fictional case to explain cutting-list analysis and layout trade-offs, citing at least two pieces of evidence.",
+      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
+      "mark_allocation": 7
+    },
+    {
+      "question_id": "g10-wood-technology-cutting-layout-and-material-efficiency-a2",
+      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
+      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
+      "mark_allocation": 8
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary content. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "This lesson does not claim a verified KICD strand, sub-strand, learning-outcome or sequence mapping. No protected KICD source document was downloaded, parsed, cached, indexed or used to draft it.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval. Practical activities must use simulations, supplied data or qualified supervision and an approved school risk assessment."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, fictional examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T16:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "4d6a3a3cf3c0a703d7555ccf071aa8ab800cb36ddd4b56b291eede4424986445"
+}
