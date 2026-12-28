@@ -874,6 +874,24 @@
       "role": "PATHWAY_ELECTIVE",
       "subject": "Marine and Fisheries Technology",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-english-writing-a-factual-incident-report",
+      "grade": "10",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-kiswahili-kuandika-barua-rasmi-ya-maombi",
+      "grade": "10",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g10-community-service-learning-conducting-an-ethical-community-inquiry",
+      "grade": "10",
+      "subject": "Community Service Learning",
+      "role": "COMPULSORY_CORE"
     }
   ],
   "core_selection_groups": [

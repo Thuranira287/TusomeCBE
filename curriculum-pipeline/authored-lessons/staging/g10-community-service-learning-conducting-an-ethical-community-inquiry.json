@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-community-service-learning-conducting-an-ethical-community-inquiry",
+  "grade": "10",
+  "learning_area": "Community Service Learning",
+  "topic": "Conducting an ethical community inquiry",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Design a small, supervised inquiry that gathers relevant community perspectives with consent and minimal data collection.",
+    "Use fair questions and careful recording while recognising limits in who participated and what the findings can show."
+  ],
+  "success_criteria": [
+    "Explain the inquiry purpose and participation choices in accessible language.",
+    "Use neutral, non-leading questions and seek permission before collecting responses.",
+    "Record only necessary non-identifying information and describe limitations honestly."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "informed consent",
+      "meaning": "A voluntary agreement made after a person understands the purpose and what participation involves."
+    },
+    {
+      "term": "leading question",
+      "meaning": "A question worded to push a person towards a particular answer."
+    },
+    {
+      "term": "anonymised record",
+      "meaning": "A record from which direct identifying details have been removed."
+    },
+    {
+      "term": "sampling limitation",
+      "meaning": "A factor that restricts how far findings can represent a wider group."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "From a concern to a respectful inquiry",
+      "body": "After a team has identified a possible community concern, it may need more information before proposing an activity. Asking people questions is a responsibility, not an entitlement. This lesson focuses on how to listen safely and fairly. Use a fictional or teacher-approved low-risk topic, such as access to a shared reading space. Learners must not investigate abuse, health status, family finances or other sensitive matters."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Consent, fairness and minimum data",
+      "body": "Explain who is conducting the inquiry, why information is being requested, how responses will be used and who will see the notes. Participation must be voluntary; a person may decline or stop without penalty. Ask permission before an interview, photograph or recording, and follow school and community approval procedures. Use open, neutral questions such as “What makes the reading space easy or difficult to use?” Avoid leading questions such as “You agree that the room is always too noisy, don't you?” Record themes or counts rather than names and contact details. Store notes only in the approved place and delete them according to the teacher's instructions."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Improve an inquiry question",
+      "body": "Leading question: “Why do you dislike the reading room?” This assumes the person dislikes it. A neutral alternative is: “How, if at all, does the reading room meet your needs?” A follow-up may ask, “What is one change that would make it more useful?” The participant can say that no change is needed or choose not to answer. The team should not claim that a few voluntary responses represent everyone."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Review a short inquiry plan",
+      "body": "Review this fictional plan: “Ask five willing users of the shared reading room what helps them use it. Explain the purpose, ask permission, record no names, and report only common themes.” Identify one strength and one limitation. For example, users who are not present may have different views. Suggest a way to make the invitation more accessible without pressuring anyone."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a supervised inquiry",
+      "body": "In a group, prepare three open questions for an approved, non-sensitive school or community topic. Write a short introduction explaining purpose, voluntary participation and how notes will be used. Ask the responsible adult to approve the plan before any contact. If approval or consent is not given, use a fictional practice dataset instead. Do not photograph or record participants."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Report findings without overstating them",
+      "body": "Summarise the themes you observed and state how many people chose to participate, without identifying them. Explain who may not have been represented and what the inquiry cannot establish. Do not turn opinions into verified facts or use the responses to label individuals or groups. Share the summary only with the authorised teacher or project supervisor."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-csl-ethical-inquiry-practice-1",
+      "prompt": "What information should be explained before asking someone to participate?",
+      "expected_answer": "The inquiry purpose, what participation involves, how responses will be used and that participation is voluntary.",
+      "explanation": "A person needs enough information to make a free and informed choice.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-csl-ethical-inquiry-practice-2",
+      "prompt": "Rewrite this leading question neutrally: “You think the school garden is badly maintained, don't you?”",
+      "expected_answer": "For example: “How would you describe the current condition of the school garden?”",
+      "explanation": "A neutral question allows a range of answers and does not assume the participant's opinion.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-csl-ethical-inquiry-practice-3",
+      "prompt": "Why should a small voluntary inquiry not be described as representing the whole community?",
+      "expected_answer": "People who participate may differ from those who do not, so the responses may not reflect everyone's views.",
+      "explanation": "A sampling limitation must be acknowledged before making a broad claim.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-csl-ethical-inquiry-assessment-1",
+      "prompt": "Describe four safeguards a learner team should use before and during a small community inquiry.",
+      "expected_answer": "Any four: adult/school approval, clear purpose, informed voluntary consent, right to decline/stop, neutral questions, minimal data, no unnecessary identifiers, secure approved storage, no photos/recordings without permission.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-csl-ethical-inquiry-assessment-2",
+      "prompt": "A team spoke with four willing users of a shared space and three suggested longer opening hours. Write a cautious finding and one limitation.",
+      "expected_answer": "Example: “Among the four people who chose to respond, three suggested longer opening hours.” Limitation: people not present or not willing to respond may have different views; the small group cannot represent all users.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "This activity requires teacher supervision and prior school/community approval. Use only non-sensitive topics and never ask learners to investigate safeguarding concerns themselves.",
+    "Do not collect names, phone numbers, photographs, recordings, health details or other sensitive personal data for this exercise.",
+    "If consent, accessibility or safety is uncertain, use a fictional scenario and do not conduct fieldwork."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome supplementary lesson authored independently for this project. Explanations, scenarios, activities and assessment prompts are newly written; no third-party textbook text, illustrations, exercises or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T08:16:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "2ab6bafd170fafc03926d7e66418e7d48db419b6a3110fd82644feaa5d2e2e51",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; structural validation does not constitute approval."
+  }
+}
