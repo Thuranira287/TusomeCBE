@@ -1,1 +1,125 @@
-{"schema_version":1,"lesson_id":"g10-kiswahili-hotuba-ya-ushawishi","grade":"10","learning_area":"Kiswahili","topic":"Kuandika hotuba ya kushawishi kwa hoja na ushahidi","sequence":2,"language":"en","estimated_minutes":50,"learning_intentions":["Kuandika hotuba fupi ya kushawishi inayowasilisha msimamo, hoja, ushahidi na hitimisho linalofaa hadhira."],"success_criteria":["Kuandika hotuba fupi ya kushawishi inayowasilisha msimamo, hoja, ushahidi na hitimisho linalofaa hadhira.","I can use subject-specific evidence or language accurately and explain my reasoning."],"key_vocabulary":[{"term":"hotuba","meaning":"Uwasilishaji wa mawazo kwa hadhira kwa mpangilio."},{"term":"hoja","meaning":"Sababu inayotolewa kuunga mkono msimamo."},{"term":"ushahidi","meaning":"Taarifa au mfano unaothibitisha hoja."},{"term":"hadhira","meaning":"Watu wanaosikiliza au kusoma ujumbe."},{"term":"hitimisho","meaning":"Sehemu ya mwisho inayofunga ujumbe."}],"sections":[{"section_type":"introduction","heading":"Purpose and prior knowledge","body":"Introduce kuandika hotuba ya kushawishi kwa hoja na ushahidi with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."},{"section_type":"explanation","heading":"Key concepts","body":"Hotuba ya kushawishi huwa na salamu na utangulizi unaotaja mada, msimamo ulio wazi, hoja zinazofuatana, mifano au ushahidi, lugha inayofaa hadhira na hitimisho. Tofautisha hoja na ushahidi; epuka takwimu zisizothibitishwa na lugha ya kudhalilisha."},{"section_type":"guided_practice","heading":"Collaborative subject task","body":"Katika vikundi, chunguza hotuba ya mfano iliyoandikwa na mwalimu kuhusu usafi wa mazingira ya shule. Panga hoja, weka alama kwa ushahidi na jadili kama lugha inafaa hadhira."},{"section_type":"independent_practice","heading":"Individual application","body":"Andika hotuba ya maneno 180–220 kuhusu kuboresha mazingira ya shule. Tumia angalau hoja tatu, ushahidi au mifano miwili, viunganishi vinavyofaa na hitimisho lenye mwito wa hatua."},{"section_type":"reflection","heading":"Review and self-check","body":"Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."}],"practice_questions":[{"question_id":"g10-kiswahili-hotuba-ya-ushawishi-p1","prompt":"Hoja ni nini?","expected_answer":"Sababu inayotolewa kuunga mkono msimamo.","explanation":"Toa mfano unaohusiana na mada ya hotuba.","difficulty":"FOUNDATION"},{"question_id":"g10-kiswahili-hotuba-ya-ushawishi-p2","prompt":"Kwa nini ushahidi ni muhimu katika hotuba ya kushawishi?","expected_answer":"Hufanya hoja iwe ya kuaminika na kusaidia hadhira kuelewa sababu.","explanation":"Taja mfano au taarifa inayoweza kuthibitishwa.","difficulty":"DEVELOPING"},{"question_id":"g10-kiswahili-hotuba-ya-ushawishi-p3","prompt":"Lugha ya hotuba huchaguliwaje?","expected_answer":"Huzingatia hadhira, madhumuni na mazingira ya uwasilishaji.","explanation":"Eleza tofauti kati ya lugha rasmi na ya mazungumzo.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g10-kiswahili-hotuba-ya-ushawishi-a1","prompt":"Changanua hotuba ya mfano: tambua msimamo, hoja, ushahidi na hitimisho.","expected_answer":"Msimamo (3), hoja (4), ushahidi (4), hitimisho na mpangilio (4).","mark_allocation":15},{"question_id":"g10-kiswahili-hotuba-ya-ushawishi-a2","prompt":"Andika hotuba ya kushawishi ya maneno 180–220.","expected_answer":"Msimamo (3), hoja (4), ushahidi (3), lugha na mtiririko (3), hitimisho (2).","mark_allocation":15}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-28T20:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorized administrator approval; not available for learner publication."},"content_hash":"03d40f83386f4696d27e14755084120bdaf2dfd5c3b48f49109b78f666bd5c4e"}
+{
+  "schema_version": 1,
+  "lesson_id": "g10-kiswahili-hotuba-ya-ushawishi",
+  "grade": "10",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika hotuba ya kushawishi kwa hoja na ushahidi",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Kuandika hotuba fupi ya kushawishi inayowasilisha msimamo, hoja, ushahidi na hitimisho linalofaa hadhira."
+  ],
+  "success_criteria": [
+    "Kuandika hotuba fupi ya kushawishi inayowasilisha msimamo, hoja, ushahidi na hitimisho linalofaa hadhira.",
+    "I can use subject-specific evidence or language accurately and explain my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hotuba",
+      "meaning": "Uwasilishaji wa mawazo kwa hadhira kwa mpangilio."
+    },
+    {
+      "term": "hoja",
+      "meaning": "Sababu inayotolewa kuunga mkono msimamo."
+    },
+    {
+      "term": "ushahidi",
+      "meaning": "Taarifa au mfano unaothibitisha hoja."
+    },
+    {
+      "term": "hadhira",
+      "meaning": "Watu wanaosikiliza au kusoma ujumbe."
+    },
+    {
+      "term": "hitimisho",
+      "meaning": "Sehemu ya mwisho inayofunga ujumbe."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and prior knowledge",
+      "body": "Introduce kuandika hotuba ya kushawishi kwa hoja na ushahidi with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts",
+      "body": "Hotuba ya kushawishi huwa na salamu na utangulizi unaotaja mada, msimamo ulio wazi, hoja zinazofuatana, mifano au ushahidi, lugha inayofaa hadhira na hitimisho. Tofautisha hoja na ushahidi; epuka takwimu zisizothibitishwa na lugha ya kudhalilisha."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Collaborative subject task",
+      "body": "Katika vikundi, chunguza hotuba ya mfano iliyoandikwa na mwalimu kuhusu usafi wa mazingira ya shule. Panga hoja, weka alama kwa ushahidi na jadili kama lugha inafaa hadhira."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Individual application",
+      "body": "Andika hotuba ya maneno 180–220 kuhusu kuboresha mazingira ya shule. Tumia angalau hoja tatu, ushahidi au mifano miwili, viunganishi vinavyofaa na hitimisho lenye mwito wa hatua."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and self-check",
+      "body": "Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-kiswahili-hotuba-ya-ushawishi-p1",
+      "prompt": "Hoja ni nini?",
+      "expected_answer": "Sababu inayotolewa kuunga mkono msimamo.",
+      "explanation": "Toa mfano unaohusiana na mada ya hotuba.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-kiswahili-hotuba-ya-ushawishi-p2",
+      "prompt": "Kwa nini ushahidi ni muhimu katika hotuba ya kushawishi?",
+      "expected_answer": "Hufanya hoja iwe ya kuaminika na kusaidia hadhira kuelewa sababu.",
+      "explanation": "Taja mfano au taarifa inayoweza kuthibitishwa.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-kiswahili-hotuba-ya-ushawishi-p3",
+      "prompt": "Lugha ya hotuba huchaguliwaje?",
+      "expected_answer": "Huzingatia hadhira, madhumuni na mazingira ya uwasilishaji.",
+      "explanation": "Eleza tofauti kati ya lugha rasmi na ya mazungumzo.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-kiswahili-hotuba-ya-ushawishi-a1",
+      "prompt": "Changanua hotuba ya mfano: tambua msimamo, hoja, ushahidi na hitimisho.",
+      "expected_answer": "Msimamo (3), hoja (4), ushahidi (4), hitimisho na mpangilio (4).",
+      "mark_allocation": 15
+    },
+    {
+      "question_id": "g10-kiswahili-hotuba-ya-ushawishi-a2",
+      "prompt": "Andika hotuba ya kushawishi ya maneno 180–220.",
+      "expected_answer": "Msimamo (3), hoja (4), ushahidi (3), lugha na mtiririko (3), hitimisho (2).",
+      "mark_allocation": 15
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T20:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
+  },
+  "content_hash": "58054c387551a5740ddc672d71ffd4978c9bb98ef2417958ba1e9d5cfd7cef10"
+}
