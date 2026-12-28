@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-english-writing-a-factual-incident-report",
+  "grade": "10",
+  "learning_area": "English",
+  "topic": "Writing a factual incident report from verified notes",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Organise verified observations into a clear incident report using neutral language, chronological order and relevant details.",
+    "Distinguish directly observed facts, attributed statements and information that still requires confirmation."
+  ],
+  "success_criteria": [
+    "Use an informative heading and a logical report structure.",
+    "Present events in a clear sequence without adding unsupported conclusions.",
+    "Protect privacy by using roles or approved identifiers where appropriate."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "incident report",
+      "meaning": "A structured record of an event prepared for an authorised reader."
+    },
+    {
+      "term": "chronology",
+      "meaning": "The order in which events happened."
+    },
+    {
+      "term": "attribution",
+      "meaning": "Showing who supplied a statement or piece of information."
+    },
+    {
+      "term": "verification",
+      "meaning": "Checking information against a reliable record or source."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Why accurate reports matter",
+      "body": "A school or community organisation may need a written account of an incident so that responsible people can decide what to do next. A useful report is not a rumour, accusation or dramatic story. It records relevant information clearly and fairly. In this lesson, work with a fictional, low-risk scenario and do not write about a real learner or disclose private information."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Structure and factual language",
+      "body": "A concise incident report usually identifies its purpose, date and place, the writer's role, the event being reported, the sequence of verified observations, actions already taken and any follow-up still required. Use past tense for completed events and precise time references when known. Separate what you personally observed from what another person reported: write “The caretaker stated that...” rather than presenting the statement as your own observation. If a detail is unknown, say it is not yet confirmed. Avoid blame, guesses, emotional labels and unnecessary names."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Turning notes into a neutral account",
+      "body": "Fictional notes: “Tuesday; library side entrance; water on floor noticed by a learner; librarian informed; area closed with a warning sign; maintenance team asked to inspect; cause not confirmed.” A suitable report sentence is: “On Tuesday, water was observed on the floor near the library side entrance. The librarian was informed, and access to the affected area was restricted while the maintenance team was asked to inspect it. The cause had not been confirmed when this report was prepared.” Notice that the account does not guess who caused the water or claim that repairs were completed."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Sort facts, statements and unknowns",
+      "body": "Read these fictional notes: “At approximately 10:20, a class representative reported a damaged window latch. The teacher checked the room and observed that the latch did not close. No one saw how the damage occurred.” Classify each item as a direct observation, an attributed statement or an unknown. Then arrange the verified details in a sensible order. Discuss why “a learner broke the latch” would be an unsupported conclusion."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Prepare a short report",
+      "body": "Use a teacher-provided fictional scenario or an approved, non-sensitive school scenario. Draft a report with a heading, date and place, writer's role, a chronological account, actions taken and follow-up required. Use only details supplied or verified. Do not include names, contact details, medical information or allegations unless an authorised reporting procedure specifically requires them; follow the school's safeguarding and privacy rules."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check accuracy before submission",
+      "body": "Read your report as if you were the person who must act on it. Underline statements that are direct observations, mark attributed information and circle any detail that still needs confirmation. Remove speculation and check whether each sentence is relevant, respectful and clear. Submit sensitive reports only through the approved school procedure."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-eng-incident-report-practice-1",
+      "prompt": "Why should a report distinguish an observation from a statement made by another person?",
+      "expected_answer": "So the reader can tell what the writer directly verified and what was reported by someone else.",
+      "explanation": "Attribution makes the source of information clear and prevents second-hand information from being presented as direct observation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-eng-incident-report-practice-2",
+      "prompt": "The cause of an incident has not been checked. How should the report handle it?",
+      "expected_answer": "State that the cause has not yet been confirmed; do not guess or assign blame.",
+      "explanation": "A report should record the limits of available evidence rather than turn assumptions into facts.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-eng-incident-report-practice-3",
+      "prompt": "Give two details that can help an authorised reader understand an incident report.",
+      "expected_answer": "The date and location, a clear sequence of events, actions taken or follow-up required.",
+      "explanation": "Relevant context and an ordered account help the reader assess what happened and what response is needed.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-eng-incident-report-assessment-1",
+      "prompt": "Rewrite this unsupported sentence neutrally: “A careless learner caused the spill.” The only verified information is that a spill was observed near the classroom door and its cause is unknown.",
+      "expected_answer": "“A spill was observed near the classroom door. Its cause had not been confirmed when the report was prepared.”",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-eng-incident-report-assessment-2",
+      "prompt": "List five useful parts of a short factual incident report and explain why one of them matters.",
+      "expected_answer": "Any five: heading/purpose, date and location, writer's role, chronological observations, attributed statements, actions taken, outstanding follow-up. Explanation should show how the selected part supports clarity, verification or responsible action.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Use fictional scenarios unless the school has formally authorised a real reporting exercise; never ask learners to investigate allegations or interview people about sensitive incidents.",
+    "Follow school safeguarding, privacy and records-management procedures. Learners should submit sensitive reports to the designated adult, not circulate them.",
+    "This is original supplementary writing practice, not a verified KICD strand or outcome mapping."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome supplementary lesson authored independently for this project. Explanations, scenarios, activities and assessment prompts are newly written; no third-party textbook text, illustrations, exercises or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T08:16:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "e838263edbf56a022e698230d36bbc210c09e4b75bd36307828d12a5c5a5ca3b",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; structural validation does not constitute approval."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-kiswahili-kuandika-barua-rasmi-ya-maombi",
+  "grade": "10",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika barua rasmi ya maombi",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 45,
+  "learning_intentions": [
+    "Kupanga na kuandika barua rasmi ya maombi kwa kufuata muundo, madhumuni na lugha inayofaa mpokeaji.",
+    "Kuchagua taarifa za kweli na zinazohusiana na ombi bila kutia chumvi au kubuni sifa."
+  ],
+  "success_criteria": [
+    "Kutumia anwani, tarehe, anwani ya mpokeaji, mada, salamu na hitimisho kwa mpangilio unaofaa.",
+    "Kueleza ombi kwa uwazi na kutoa sababu au ushahidi unaohusiana nalo.",
+    "Kutumia lugha ya heshima, sentensi sahihi na taarifa za kweli."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "barua rasmi",
+      "meaning": "Barua inayofuata muundo na lugha inayofaa mawasiliano rasmi."
+    },
+    {
+      "term": "mada",
+      "meaning": "Maneno mafupi yanayoonyesha kusudi kuu la barua."
+    },
+    {
+      "term": "mpokeaji",
+      "meaning": "Mtu au ofisi ambayo barua inaelekezwa kwake."
+    },
+    {
+      "term": "kiambatisho",
+      "meaning": "Hati inayowekwa pamoja na barua ili kusaidia ombi."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Madhumuni ya barua rasmi",
+      "body": "Barua rasmi hutumiwa kuwasilisha ombi kwa mtu au taasisi kwa njia iliyo wazi na yenye heshima. Mwandishi anapaswa kuelewa anachokiomba, kwa nini anakihitaji na ni taarifa zipi zinazohitajika ili mpokeaji alielewe ombi. Katika somo hili, tutatumia mfano wa kubuni wa mwanafunzi anayeomba nafasi ya kujitolea kusaidia kupanga vitabu katika maktaba ya shule."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Muundo na lugha",
+      "body": "Anza na anwani ya mwandishi na tarehe, kisha anwani ya mpokeaji. Tumia salamu inayofaa na mada fupi inayoeleza ombi. Aya ya kwanza itaje sababu ya kuandika. Aya inayofuata ieleze ombi na sifa au uzoefu unaohusiana nalo kwa ukweli. Hitimisha kwa shukrani na kauli ya heshima, kisha jina na sahihi kulingana na utaratibu unaotumika. Tumia lugha rasmi, epuka vifupisho vya mazungumzo na hakikisha kila aya ina wazo moja kuu. Usitaje vyeti, uzoefu au ahadi ambazo huna."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Kuboresha sentensi ya ombi",
+      "body": "Sentensi isiyo rasmi: “Nataka mnipatie hiyo kazi ya maktaba kwa sababu niko free.” Toleo rasmi zaidi: “Naomba kuzingatiwa kwa nafasi ya kujitolea kusaidia kupanga vitabu katika maktaba ya shule. Ninaweza kufuata maelekezo ya msimamizi na kutenga muda uliokubaliwa kwa shughuli hiyo.” Toleo hili linaeleza ombi na utayari kwa heshima bila kudai sifa ambazo hazijathibitishwa."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Panga vipengele vya barua",
+      "body": "Kwa jozi, panga vipengele hivi: anwani ya mwandishi, tarehe, anwani ya mpokeaji, salamu, mada, utangulizi wa ombi, maelezo yanayounga mkono, hitimisho na jina. Jadili kwa nini mada inapaswa kuwa fupi na kwa nini maelezo ya ombi yawekwe katika aya inayoeleweka."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Andika rasimu yako",
+      "body": "Andika barua ya kubuni kwa mkuu wa shule ukiomba ruhusa ya kuanzisha kipindi cha kujitolea cha kupanga vitabu katika maktaba. Taja muda unaopendekezwa, namna utakavyofuata usimamizi na sababu ya ombi. Tumia taarifa za kweli kuhusu uwezo wako; ikiwa mfano unahitaji taarifa ambazo hujapewa, ziache kama nafasi ya kujaza badala ya kuzibuni."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Hariri kabla ya kutuma",
+      "body": "Kagua mpangilio wa vipengele, tahajia, alama za uandishi na matumizi ya lugha ya heshima. Hakikisha ombi linaeleweka baada ya kusoma mada na aya ya kwanza. Ondoa taarifa zisizohitajika na thibitisha kuwa majina, tarehe na viambatisho ni sahihi kabla ya kuwasilisha barua."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-swa-barua-maombi-practice-1",
+      "prompt": "Mada ya barua rasmi inapaswa kufanya nini?",
+      "expected_answer": "Kuonyesha kwa ufupi kusudi kuu la barua au ombi.",
+      "explanation": "Mada humsaidia mpokeaji kuelewa lengo la barua kabla ya kusoma maelezo yote.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-swa-barua-maombi-practice-2",
+      "prompt": "Kwa nini mwandishi hapaswi kubuni sifa au uzoefu katika barua ya maombi?",
+      "expected_answer": "Kwa sababu barua inapaswa kutoa taarifa za kweli na za kuaminika.",
+      "explanation": "Taarifa za uongo zinaweza kupotosha uamuzi wa mpokeaji na kuharibu uaminifu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-swa-barua-maombi-practice-3",
+      "prompt": "Taja vipengele viwili vinavyoweza kufanya lugha ya barua iwe rasmi na yenye heshima.",
+      "expected_answer": "Kutumia salamu na hitimisho linalofaa, sentensi kamili, msamiati wa heshima na kuepuka vifupisho vya mazungumzo.",
+      "explanation": "Lugha rasmi huonyesha heshima na kufanya ombi lieleweke kwa urahisi.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-swa-barua-maombi-assessment-1",
+      "prompt": "Eleza mpangilio wa vipengele vitano vya barua rasmi ya maombi kuanzia mwanzo hadi mwisho.",
+      "expected_answer": "Mfano: anwani ya mwandishi na tarehe; anwani ya mpokeaji; salamu na mada; aya za ombi na sababu; hitimisho, jina na sahihi.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-swa-barua-maombi-assessment-2",
+      "prompt": "Andika aya fupi ya maombi kwa mkuu wa shule ukiomba ruhusa ya kuanzisha shughuli ya kujitolea. Jumuisha ombi, sababu moja na hatua ya uwajibikaji.",
+      "expected_answer": "Aya inapaswa kuwa na ombi lililo wazi, sababu inayohusiana na shughuli, lugha ya heshima na hatua kama kufuata ratiba au usimamizi uliokubaliwa.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Tumia mifano ya kubuni na epuka kutumia anwani au taarifa binafsi za wanafunzi katika kazi za darasani.",
+    "Wanafunzi wasidai vyeti, uzoefu, umri au uwezo ambao hawana; mwalimu atathmini ukweli na uwazi wa ombi.",
+    "Somo hili ni nyenzo saidizi iliyoandikwa upya; halidai ulinganifu na mada au matokeo mahususi ya KICD."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome supplementary lesson authored independently for this project. Explanations, scenarios, activities and assessment prompts are newly written; no third-party textbook text, illustrations, exercises or protected curriculum-design text are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T08:16:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "67649b13f3b37b3f05c6d03deb74ff6ef7e5fa2898920ffc89413e354353e0a6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent administrator review; structural validation does not constitute approval."
+  }
+}
