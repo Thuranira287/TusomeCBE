@@ -1,7 +1,7 @@
 # Senior School Coverage Audit — Grades 10–12
 
 **Audit date:** 29 December 2026  
-**Source of counts:** `curriculum-pipeline/senior_school_content_map.json` on branch `content/g10-religious-language-progression`.  
+**Source of counts:** `curriculum-pipeline/senior_school_content_map.json` on the current `main` branch after PR #46 was merged.  
 **Scope:** repository catalogue and authored-lesson mapping metadata only. This audit does not claim KICD strand, sub-strand, learning-outcome, sequence or assessment alignment.
 
 ## Executive summary
