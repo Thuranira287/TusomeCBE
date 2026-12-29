@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-practice-1",
+      "question_id": "11-power-mechanics-p1",
       "prompt": "A 100 mm driver pulley turns at 600 rpm and drives a 200 mm pulley. Find the ideal driven speed.",
       "expected_answer": "300 rpm.",
       "explanation": "For an ideal belt drive, speed is inversely proportional to pulley diameter: 600 × 100 ÷ 200 = 300 rpm.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-practice-2",
+      "question_id": "11-power-mechanics-p2",
       "prompt": "What is one reason a belt drive may not achieve its ideal calculated ratio?",
       "expected_answer": "The belt may slip or stretch, changing the actual transmitted speed.",
       "explanation": "The simple formula assumes no slip and suitable operating conditions.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-practice-3",
+      "question_id": "11-power-mechanics-p3",
       "prompt": "A chain drive uses a 20-tooth driver and 40-tooth driven sprocket. What is the ideal driven speed relative to the driver?",
       "expected_answer": "Half the driver speed.",
       "explanation": "The driven sprocket has twice as many teeth, so it rotates at half the speed under ideal conditions.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-assessment-1",
+      "question_id": "11-powermec-a1",
       "prompt": "Calculate driven speed for a 120 mm driver pulley at 500 rpm driving a 240 mm pulley. State the assumption. (6 marks)",
       "expected_answer": "250 rpm, assuming an ideal belt drive with no slip.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-assessment-2",
+      "question_id": "11-powermec-a2",
       "prompt": "Compare belt and chain drives using two technical criteria and one maintenance consideration. (8 marks)",
       "expected_answer": "Belt: quiet, can slip/stretch; chain: positive tooth engagement, requires alignment/tension/lubrication; suitable comparison tied to use.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-assessment-3",
+      "question_id": "11-powermec-a3",
       "prompt": "Identify two safety controls before inspection or adjustment of a powered drive. (6 marks)",
       "expected_answer": "Stop and isolate the power source, prevent restart, and have a trained competent person follow manufacturer procedures.",
       "mark_allocation": 6
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "54f9ab5bb4717b208539a54b7224b219e16cd7c34ca5d0552a74a64ab408ac45",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
