@@ -92,8 +92,8 @@
     {
       "question_id": "g12-french-comparative-reading-listening-and-oral-briefing-a1",
       "prompt": "Complete the comparative reading grid, listening verification notes, 3–4 minute briefing and 180–220 word written synthesis using the original source pack.",
-      "expected_answer": "Comparative reading 6; listening verification 5; oral briefing and interaction 6; written synthesis, register and accuracy 7.",
-      "mark_allocation": 25
+      "expected_answer": "Comparative reading and source interpretation 5; listening verification 4; oral briefing and interaction 5; written synthesis, register and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g12-french-comparative-reading-listening-and-oral-briefing-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "1d5a42ba97ae0ccca89a55ab5dffa35032570d7cc0bb3b6bbb1de388abe86294"
+  "content_hash": "05b9980c6687de91bf67f25e5f4cd5d541fd889e8f810fe2cf284659d5e04546"
 }
