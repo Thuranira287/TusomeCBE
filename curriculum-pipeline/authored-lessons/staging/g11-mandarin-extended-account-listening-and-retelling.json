@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-mandarin-extended-account-listening-and-retelling",
+  "grade": "11",
+  "learning_area": "Mandarin Chinese",
+  "topic": "Reading an extended Mandarin account, listening and giving an oral retelling",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 70,
+  "learning_intentions": [
+    "Interpret extended written and spoken information in Mandarin Chinese and identify viewpoint, sequence and evidence.",
+    "Present a coherent oral account and produce an organised written response for a defined audience."
+  ],
+  "success_criteria": [
+    "I can identify main ideas, supporting details and uncertainty in an extended text and listening task.",
+    "I can speak clearly, respond to a question and write a coherent account using attributed information."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "首先 (shǒuxiān)",
+      "meaning": "First; a sequencing expression used to introduce the opening point."
+    },
+    {
+      "term": "然后 (ránhòu)",
+      "meaning": "Then; a connector that marks the next event or idea."
+    },
+    {
+      "term": "根据 (gēnjù)",
+      "meaning": "According to; an expression used to attribute information to a source."
+    },
+    {
+      "term": "另一方面 (lìng yì fāngmiàn)",
+      "meaning": "On the other hand; a phrase used to introduce a contrasting perspective."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "This lesson develops four connected language skills through a fictional learner account of preparing a community event. It is a new, fictional source pack written for this activity. The reading, listening, speaking and writing tasks are assessed separately and then considered together. No published passage or recording is required."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Four skills and evidence",
+      "body": "Reading: Read an original 160–200 character Mandarin passage with pinyin support available after an initial character-reading attempt. Identify people, place, sequence, reason and outcome; use context before consulting the glossary. Listening: Listen twice to an original 3–4 minute Mandarin interview read aloud. Record the main sequence, speaker intention and two details; compare the transcript after the second attempt. Speaking: Retell the account in Mandarin for 2–3 minutes using sequence expressions such as 首先、然后、最后. Answer one detail question and ask one clarification question. Writing: Write a connected Mandarin message of approximately 100–130 Chinese characters with a short pinyin support line for teacher review where needed. Keep a clear distinction between a source statement, a directly observed detail and your own inference. Use the language support appropriate to the task, but do not let translation replace active reading or listening."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Suppose a speaker says that an activity was successful, while the written note records that only some participants completed it. A careful learner does not simply choose one version. The learner attributes each statement, checks the time period and explains what further evidence would resolve the difference. In an oral response, summarise both positions before giving a qualified conclusion."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided reading and listening rehearsal",
+      "body": "With the teacher, annotate the original source pack. Use one colour or symbol for main ideas, another for supporting details and a question mark for uncertainty. Listen once for the overall message and again for details. Compare notes with a partner and correct any statement that was attributed to the wrong speaker."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Integrated communication task",
+      "body": "Complete a character-aware reading record, listening notes, 2–3 minute Mandarin retelling and connected written message based on the original source pack. Prepare independently before the oral task. The teacher should use an original read-aloud script or recording and provide an accessible transcript after the listening attempt."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Review feedback for each skill separately. Identify one reading strategy, one listening habit, one speaking feature and one writing feature to improve. Check that your final written account does not turn an inference into a fact and that your oral response answers the actual question."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-mandarin-extended-account-listening-and-retelling-p1",
+      "prompt": "Why should pinyin support character learning rather than replace character recognition?",
+      "expected_answer": "Pinyin can support pronunciation, but learners also need to recognise written forms and connect them with meaning in context.",
+      "explanation": "A strong response identifies the source and explains how the evidence supports the interpretation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-mandarin-extended-account-listening-and-retelling-p2",
+      "prompt": "What do 首先、然后、最后 contribute to a retelling?",
+      "expected_answer": "They make the order of events clear and help organise connected speech.",
+      "explanation": "Use precise language and distinguish information from interpretation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-mandarin-extended-account-listening-and-retelling-p3",
+      "prompt": "What should a learner do if two characters sound similar in the recording?",
+      "expected_answer": "Use context, check the written form after listening and ask for clarification rather than guessing.",
+      "explanation": "Review the source and context before making a confident conclusion.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-mandarin-extended-account-listening-and-retelling-a1",
+      "prompt": "Complete a character-aware reading record, listening notes, 2–3 minute Mandarin retelling and connected written message based on the original source pack.",
+      "expected_answer": "Reading comprehension and character recognition 5; listening accuracy 5; oral clarity, tones and sequence 7; written coherence and character accuracy 7.",
+      "mark_allocation": 25
+    },
+    {
+      "question_id": "g11-mandarin-extended-account-listening-and-retelling-a2",
+      "prompt": "Revise your oral and written responses after feedback. Identify one interpretation you qualified and explain why.",
+      "expected_answer": "The learner identifies a specific overstatement, replaces it with a source-attributed and evidence-matched statement, and explains the revision.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified Mandarin Chinese subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
+    "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, fictional source-task specifications and assessment prompts. No third-party textbook text, illustrations, exercises or audio are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "a67a3232767aad9261a88a31dd8c1a5a654424522151e05c0a808dd738c1de38"
+}
