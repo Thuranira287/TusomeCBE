@@ -80,7 +80,7 @@
     },
     {
       "question_id": "g11-kiswahili-kusikiliza-mahojiano-na-kuwasilisha-uchambuzi-a2",
-      "prompt": "Rekebisha majibu yako ya mdomo na maandishi baada ya mrejesho. Taja tafsiri moja uliyoipa tahadhari na ueleze sababu.",
+      "prompt": "Mwanafunzi awasilishe jedwali lililorekebishwa la hoja na ushahidi, ataje sehemu moja ya mahojiano aliyotafsiri upya, na kueleza jinsi swali la ufafanuzi lilivyoboresha uchambuzi wake.",
       "expected_answer": "Mwanafunzi anatambua kauli iliyozidisha ushahidi, anaibadilisha kwa kauli inayotaja chanzo na inayolingana na ushahidi, kisha anaeleza marekebisho.",
       "mark_allocation": 5
     }
@@ -88,7 +88,7 @@
   "teacher_notes": [
     "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
     "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
-    "Qualified Kiswahili subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Qualified Kiswahili subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. Review all target-language examples and any pronunciation, script, grammar or register guidance before approval.",
     "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
     "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
   ],
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "43c3ce6a643ad2395fe65857c558b072d7075bba33a54476e8f3d8c093966092"
+  "content_hash": "3e5ab6ba4bfaea603c3fe7775d380d1acf8a431a49caeababc0b6255896aa4d2"
 }
