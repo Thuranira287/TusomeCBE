@@ -20,7 +20,11 @@ dependencies {
     // Reuses :shared's DTOs (TutorTurnRequest, ChallengeExam, etc.) directly — the
     // backend and every client app compile against the exact same classes, so the
     // contract can't silently drift the way hand-duplicated DTOs on each side could.
-    implementation(project(":shared"))
+    implementation(project(":shared")) {
+        // The shared UI uses Coil's Ktor 3 network adapter. The backend runs Ktor
+        // 2.3.12, so keep that client-only adapter out of the server runtime.
+        exclude(group = "io.coil-kt.coil3", module = "coil-network-ktor3")
+    }
 
     implementation("io.ktor:ktor-server-core:2.3.12")
     implementation("io.ktor:ktor-server-netty:2.3.12")
