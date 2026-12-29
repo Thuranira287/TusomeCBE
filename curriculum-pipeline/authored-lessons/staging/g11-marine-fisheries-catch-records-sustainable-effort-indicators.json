@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-practice-1",
+      "question_id": "11-marine-and-fisheries-technology-p1",
       "prompt": "A record shows 90 kg from 15 trips. Calculate catch per trip.",
       "expected_answer": "6 kg per trip.",
       "explanation": "Divide catch by the number of trips: 90 ÷ 15 = 6.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-practice-2",
+      "question_id": "11-marine-and-fisheries-technology-p2",
       "prompt": "Why must effort units be consistent when comparing CPUE?",
       "expected_answer": "Different effort definitions make the values incomparable or misleading.",
       "explanation": "A trip, an hour and a gear-day are not interchangeable measures.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-practice-3",
+      "question_id": "11-marine-and-fisheries-technology-p3",
       "prompt": "Does a lower CPUE prove that a fish population has declined?",
       "expected_answer": "No. Gear, location, season, species mix, weather and reporting may affect CPUE; more evidence is needed.",
       "explanation": "CPUE is an indicator, not a direct population census.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-assessment-1",
+      "question_id": "11-marinean-a1",
       "prompt": "Calculate CPUE for 120 kg over 20 trips and 150 kg over 30 trips. Interpret the difference. (8 marks)",
       "expected_answer": "6 kg/trip and 5 kg/trip respectively; total catch rose while catch per trip fell, requiring cautious interpretation.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-assessment-2",
+      "question_id": "11-marinean-a2",
       "prompt": "Explain three factors other than stock abundance that can affect CPUE. (6 marks)",
       "expected_answer": "Examples include gear, location, season, weather, species composition, fisher skill, reporting and changes in effort definitions.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-assessment-3",
+      "question_id": "11-marinean-a3",
       "prompt": "Recommend two additional data fields or evidence sources before drawing a sustainability conclusion. (6 marks)",
       "expected_answer": "Consistent gear and location records, species composition, season/weather, length/size observations, multi-season series and local expert assessment.",
       "mark_allocation": 6
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "50a615c9c4ad7d8a21c23a56879adc876e5bcc8178a86af4ac27b893f6051bfb",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
