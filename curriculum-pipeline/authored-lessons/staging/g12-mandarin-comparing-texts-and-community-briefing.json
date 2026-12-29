@@ -92,8 +92,8 @@
     {
       "question_id": "g12-mandarin-comparing-texts-and-community-briefing-a1",
       "prompt": "Submit the comparative reading grid, listening verification record, 3–4 minute oral briefing and 140–180 character Mandarin synthesis using the original source pack.",
-      "expected_answer": "Comparative reading and character recognition 6; listening verification 5; oral briefing, tones and interaction 6; written synthesis and character accuracy 7.",
-      "mark_allocation": 25
+      "expected_answer": "Comparative reading and character recognition 5; listening verification 4; oral briefing, tones and interaction 5; written synthesis and character accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g12-mandarin-comparing-texts-and-community-briefing-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "89b496b9322a52a1f008f1edb57a1394c59e76a55ebf65275c07e0268a5f7dd3"
+  "content_hash": "00d03b5c9e5ba73ec633427ddcc85a3a48033ec7eaa072b7c5f85311b9116692"
 }
