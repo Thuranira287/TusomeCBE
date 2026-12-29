@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-biology-cellular-respiration-energy-transfer",
+  "grade": "11",
+  "learning_area": "Biology",
+  "topic": "Cellular respiration and energy transfer",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Explain how cellular respiration transfers energy from nutrients to usable cellular processes and interpret evidence from a controlled investigation."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "cellular respiration",
+      "meaning": "A set of enzyme-controlled reactions in cells that releases usable energy from organic molecules."
+    },
+    {
+      "term": "aerobic respiration",
+      "meaning": "Respiration that uses oxygen to release energy from glucose, producing carbon dioxide and water."
+    },
+    {
+      "term": "ATP",
+      "meaning": "A molecule that transfers usable energy for cellular work."
+    },
+    {
+      "term": "control variable",
+      "meaning": "A factor kept constant so that the effect of the tested variable can be interpreted."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "A question to investigate",
+      "body": "A school greenhouse records that germinating seeds warm slightly compared with an equal mass of dry inert beads. The observation suggests energy-releasing reactions, but temperature alone is not proof: room temperature, insulation and water content could also differ. Frame the question as: what evidence would support respiration in living, germinating tissue? Use supplied readings or a teacher-supervised sealed model; do not seal living material in a way that creates pressure or biological hazards."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific model and key relationships",
+      "body": "Cells transfer chemical energy from nutrients through enzyme-controlled pathways. In aerobic respiration, glucose is oxidised using oxygen; the overall summary equation is C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, with energy transferred to ATP and some released as heat. ATP supplies energy for processes such as active transport, biosynthesis and movement. The equation is a summary, not a single-step reaction. Respiration occurs in living cells; plants respire as well as photosynthesise. Photosynthesis stores energy in organic molecules, whereas respiration releases transferable energy from them. Rate depends on factors including temperature, oxygen availability and substrate supply, but enzyme activity and organism condition constrain the response."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example with reasoning",
+      "body": "A respirometer model records oxygen-volume decrease for equal masses of germinating seeds and dry beads over 20 minutes. Seed readings (mL): 0.0, 0.8, 1.5, 2.1 at 0, 10, 20, 30 min; bead readings remain 0.0. Mean seed oxygen-use rate over 30 min = 2.1 mL ÷ 30 min = 0.070 mL min⁻¹ for this apparatus and sample. The beads act as a non-living comparison. This supports oxygen uptake associated with the living sample, but temperature change, unequal mass, leakage and seed viability must be considered. It does not directly measure ATP production."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided analysis",
+      "body": "Use the supplied time series to plot oxygen-volume change against time. Calculate the mean rate for each 10-minute interval and compare them. Identify whether the rate is constant. Explain why equal sample mass, the same temperature, airtight connections and a non-living comparison improve the inference. State what the instrument measures directly and what remains inferred."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A second sample uses 15 g germinating seeds and records a 1.8 mL oxygen decrease in 24 minutes. Calculate the mean oxygen-use rate in mL min⁻¹ and per gram per minute. Compare it with the first sample only after normalising for mass. Give two limitations and propose one additional measurement that would strengthen the conclusion."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Explain why respiration is not the same as breathing and why plants respire. Distinguish oxygen uptake as measured evidence from ATP production as a cellular interpretation. Identify one condition under which aerobic respiration may be limited."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-biology-cellular-respiration-energy-transfer-p1",
+      "prompt": "Why is ATP important to cells?",
+      "expected_answer": "ATP transfers usable energy to cellular processes such as active transport and biosynthesis.",
+      "explanation": "Energy transfer, rather than energy creation, links respiration to cell work.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-biology-cellular-respiration-energy-transfer-p2",
+      "prompt": "Calculate the mean oxygen-use rate when 1.5 mL is used in 20 minutes.",
+      "expected_answer": "1.5 ÷ 20 = 0.075 mL min⁻¹.",
+      "explanation": "Rate is the measured change divided by elapsed time; include units.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-biology-cellular-respiration-energy-transfer-p3",
+      "prompt": "Why include dry beads in the respirometer comparison?",
+      "expected_answer": "They provide a non-living comparison for changes not caused by respiration in living seeds.",
+      "explanation": "A comparison helps identify apparatus or environmental changes that could affect both readings.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-biology-cellular-respiration-energy-transfer-a1",
+      "prompt": "A sample consumes 2.4 mL oxygen in 30 min. Calculate the mean rate and explain what the reading supports. (5 marks)",
+      "expected_answer": "Rate = 2.4/30 = 0.080 mL min⁻¹ (2). It supports oxygen uptake by the living sample under the test conditions (1); it is not a direct ATP measurement (1); a suitable control/limitation is stated (1).",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-biology-cellular-respiration-energy-transfer-a2",
+      "prompt": "Describe two controls and two limitations in comparing respiration rates of germinating seeds. (5 marks)",
+      "expected_answer": "Controls may include equal viable seed mass, temperature, apparatus volume and timing. Limitations may include seed viability differences, leakage, temperature drift, or oxygen uptake by microorganisms. Award evidence-linked explanations.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, third-party illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities. Review subject accuracy, accessibility and assessment validity before approval.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent academic reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "bcab3d521268da9188e31f7bcc2e48d9b2972325f6b705c91fc4403781626106"
+}
