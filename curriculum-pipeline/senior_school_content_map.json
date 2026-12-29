@@ -397,6 +397,20 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g11-arabic-extended-interview-reading-and-oral-retelling",
+      "grade": "11",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-arabic-interpreting-public-announcements",
+      "grade": "11",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g11-arabic-routine",
       "grade": "11",
       "subject": "Arabic",
@@ -501,7 +515,19 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g11-english-critical-listening-and-panel-response",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g11-english-evaluating-evidence-and-counterclaims-in-an-argument",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-english-interpreting-tone-assumptions-and-reliability",
       "grade": "11",
       "subject": "English",
       "role": "COMPULSORY_CORE"
@@ -535,6 +561,20 @@
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
     },
     {
+      "lesson_id": "g11-french-evaluating-viewpoints-and-register",
+      "grade": "11",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-french-interview-listening-and-spoken-account",
+      "grade": "11",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g11-french-routine",
       "grade": "11",
       "subject": "French",
@@ -552,6 +592,20 @@
       "lesson_id": "g11-geography-settlement-patterns-land-use",
       "grade": "11",
       "subject": "Geography",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-german-interpreting-complaints-and-responses",
+      "grade": "11",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-german-interview-comprehension-and-narrative-report",
+      "grade": "11",
+      "subject": "German",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
     },
@@ -604,6 +658,18 @@
       "role": "COMPULSORY_CORE"
     },
     {
+      "lesson_id": "g11-kiswahili-kuchambua-dhamira-mtazamo-na-mbinu-za-lugha",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-kiswahili-kusikiliza-mahojiano-na-kuwasilisha-uchambuzi",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g11-kiswahili-kutathmini-hoja-na-ushahidi-katika-mjadala",
       "grade": "11",
       "subject": "Kiswahili",
@@ -618,6 +684,20 @@
     },
     {
       "lesson_id": "g11-mandarin-chinese-routine",
+      "grade": "11",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-mandarin-extended-account-listening-and-retelling",
+      "grade": "11",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-mandarin-interpreting-public-information",
       "grade": "11",
       "subject": "Mandarin Chinese",
       "role": "PATHWAY_ELECTIVE",
@@ -722,7 +802,21 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing",
+      "grade": "12",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-arabic-directions",
+      "grade": "12",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-arabic-formal-request-and-follow-up",
       "grade": "12",
       "subject": "Arabic",
       "role": "PATHWAY_ELECTIVE",
@@ -826,7 +920,19 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-english-analytical-brief-with-evidence-and-limitations",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g12-english-delivering-a-structured-persuasive-speech",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-english-forum-interpretation-and-response-dossier",
       "grade": "12",
       "subject": "English",
       "role": "COMPULSORY_CORE"
@@ -860,6 +966,20 @@
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
     },
     {
+      "lesson_id": "g12-french-community-issue-report",
+      "grade": "12",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-french-comparative-reading-listening-and-oral-briefing",
+      "grade": "12",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-french-directions",
       "grade": "12",
       "subject": "French",
@@ -881,7 +1001,21 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g12-german-comparing-accounts-and-formal-oral-briefing",
+      "grade": "12",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-german-directions",
+      "grade": "12",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-german-formal-enquiry-and-recommendation",
       "grade": "12",
       "subject": "German",
       "role": "PATHWAY_ELECTIVE",
@@ -923,6 +1057,18 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g12-kiswahili-kuandika-waraka-wa-mapendekezo-kwa-ushahidi",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g12-kiswahili-kuwasilisha-hotuba-ya-kushawishi",
       "grade": "12",
       "subject": "Kiswahili",
@@ -943,6 +1089,20 @@
     },
     {
       "lesson_id": "g12-mandarin-chinese-directions",
+      "grade": "12",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-mandarin-comparing-texts-and-community-briefing",
+      "grade": "12",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-mandarin-connected-account-and-formal-message",
       "grade": "12",
       "subject": "Mandarin Chinese",
       "role": "PATHWAY_ELECTIVE",
@@ -1038,86 +1198,6 @@
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
-    },
-    {
-      "lesson_id": "g11-arabic-interpreting-public-announcements",
-      "grade": "11",
-      "subject": "Arabic",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g12-arabic-formal-request-and-follow-up",
-      "grade": "12",
-      "subject": "Arabic",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g11-french-evaluating-viewpoints-and-register",
-      "grade": "11",
-      "subject": "French",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g12-french-community-issue-report",
-      "grade": "12",
-      "subject": "French",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g11-german-interpreting-complaints-and-responses",
-      "grade": "11",
-      "subject": "German",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g12-german-formal-enquiry-and-recommendation",
-      "grade": "12",
-      "subject": "German",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g11-mandarin-interpreting-public-information",
-      "grade": "11",
-      "subject": "Mandarin Chinese",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g12-mandarin-connected-account-and-formal-message",
-      "grade": "12",
-      "subject": "Mandarin Chinese",
-      "role": "PATHWAY_ELECTIVE",
-      "pathway": "SOCIAL_SCIENCES"
-    },
-    {
-      "lesson_id": "g11-english-interpreting-tone-assumptions-and-reliability",
-      "grade": "11",
-      "subject": "English",
-      "role": "COMPULSORY_CORE"
-    },
-    {
-      "lesson_id": "g12-english-analytical-brief-with-evidence-and-limitations",
-      "grade": "12",
-      "subject": "English",
-      "role": "COMPULSORY_CORE"
-    },
-    {
-      "lesson_id": "g11-kiswahili-kuchambua-dhamira-mtazamo-na-mbinu-za-lugha",
-      "grade": "11",
-      "subject": "Kiswahili",
-      "role": "COMPULSORY_CORE"
-    },
-    {
-      "lesson_id": "g12-kiswahili-kuandika-waraka-wa-mapendekezo-kwa-ushahidi",
-      "grade": "12",
-      "subject": "Kiswahili",
-      "role": "COMPULSORY_CORE"
     }
   ],
   "core_selection_groups": [
