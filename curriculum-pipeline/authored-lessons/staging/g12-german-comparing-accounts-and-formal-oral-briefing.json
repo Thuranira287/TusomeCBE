@@ -97,7 +97,7 @@
     },
     {
       "question_id": "g12-german-comparing-accounts-and-formal-oral-briefing-a2",
-      "prompt": "Revise your oral and written responses after feedback. Identify one interpretation you qualified and explain why.",
+      "prompt": "The learner revises one claim in the German synthesis after checking the listening record, explains the source attribution, and identifies one formal-register or sentence-structure choice used in the briefing.",
       "expected_answer": "The learner identifies a specific overstatement, replaces it with a source-attributed and evidence-matched statement, and explains the revision.",
       "mark_allocation": 5
     }
@@ -105,7 +105,7 @@
   "teacher_notes": [
     "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
     "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
-    "Qualified German subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Qualified German subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. Review all target-language examples and any pronunciation, script, grammar or register guidance before approval.",
     "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
     "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
   ],
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "50a9bdf176a2516f94087bc48b9222e7e9f16e792b26d4bfec36c20a684bede1"
+  "content_hash": "72a6fc8d05e975936ca6427309d84d3f608148fe09078bdf4aaf260d07565fa8"
 }
