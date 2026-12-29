@@ -1,1 +1,128 @@
-{"schema_version":1,"lesson_id":"g12-mandarin-connected-account-and-formal-message","grade":"12","learning_area":"Mandarin Chinese","topic":"Writing a connected account and a formal Mandarin message","sequence":2,"language":"en","estimated_minutes":55,"learning_intentions":["Organise a short connected Mandarin account of a completed school or community activity.","Compose a polite message reporting a relevant outcome and requesting a specific follow-up."],"success_criteria":["Organise a short connected Mandarin account of a completed school or community activity.","Compose a polite message reporting a relevant outcome and requesting a specific follow-up."],"key_vocabulary":[{"term":"首先 (shǒuxiān)","meaning":"First; a sequencing expression used to introduce the initial step."},{"term":"后来 (hòulái)","meaning":"Later; a time expression used to describe a subsequent event."},{"term":"最后 (zuìhòu)","meaning":"Finally; a sequencing expression used to introduce the last step."},{"term":"希望 (xīwàng)","meaning":"To hope or wish; often used to express a desired outcome politely."}],"sections":[{"section_type":"introduction","heading":"Purpose and context","body":"Review a fictional timeline of a community language event: preparation, activity and follow-up. Decide how to present the events in a way that a reader who was absent can understand."},{"section_type":"explanation","heading":"Interpretation and communication features","body":"A connected account uses clear time order and relevant details rather than a disconnected list. Sequencing expressions such as 首先, 后来 and 最后 guide the reader. A formal message states its purpose, gives concise context and makes a polite, specific request. Check measure words, word order and tone with a qualified reviewer."},{"section_type":"worked_example","heading":"Worked example","body":"首先 (shǒuxiān)，我们准备了活动材料。后来 (hòulái)，学生分组介绍不同的语言。最后 (zuìhòu)，我们整理了反馈并提出下一次活动的建议。 Pinyin: Shǒuxiān, wǒmen zhǔnbèi le huódòng cáiliào. Hòulái, xuéshēng fēnzǔ jièshào bùtóng de yǔyán. Zuìhòu, wǒmen zhěnglǐ le fǎnkuì bìng tíchū xià yī cì huódòng de jiànyì. This original model uses a simple sequence. Learners identify each stage and explain how the connectors organise the account."},{"section_type":"guided_practice","heading":"Guided analysis and rehearsal","body":"Reorder mixed-up sentences from a second fictional event. Add suitable time expressions and remove repeated information. Then convert the account into a short message to a club coordinator, including one outcome and one follow-up request."},{"section_type":"independent_practice","heading":"Independent communication task","body":"Write a connected Mandarin account of 80–100 Chinese characters about a fictional activity, followed by a short polite message requesting a follow-up meeting. Add pinyin for new or uncertain vocabulary and prepare an oral reading."},{"section_type":"reflection","heading":"Reflection and self-check","body":"Identify one sequencing choice that improved clarity. Explain what you checked in the characters, word order and tones before sharing your work."}],"practice_questions":[{"question_id":"g12-mandarin-connected-account-and-formal-message-p1","prompt":"What is the role of sequencing expressions?","expected_answer":"They show the order in which events happened and help readers follow the account.","explanation":"A connected account needs clear relationships between events.","difficulty":"FOUNDATION"},{"question_id":"g12-mandarin-connected-account-and-formal-message-p2","prompt":"How does a formal message differ from a personal account?","expected_answer":"It addresses a recipient, states a purpose and makes a specific request using a suitable polite register.","explanation":"Audience and purpose determine structure and wording.","difficulty":"DEVELOPING"},{"question_id":"g12-mandarin-connected-account-and-formal-message-p3","prompt":"Why should an account avoid adding details absent from the timeline?","expected_answer":"Unsupported details make the account unreliable and may misrepresent what happened.","explanation":"Writing should distinguish supplied facts from assumptions.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g12-mandarin-connected-account-and-formal-message-a1","prompt":"Write a connected Mandarin account using a supplied fictional timeline.","expected_answer":"Sequence (3), accurate details (4), cohesion (3), character/word accuracy (4).","mark_allocation":14},{"question_id":"g12-mandarin-connected-account-and-formal-message-a2","prompt":"Compose and read a polite follow-up message.","expected_answer":"Purpose/request (3), register (2), character accuracy (3), pronunciation and tones (2).","mark_allocation":10}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Qualified Mandarin review is required for character accuracy, pinyin, tones, word order, register and natural usage.","Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-29T06:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorised administrator approval; not available for learner publication."},"content_hash":"349936e19a7ef4274f9622195613badef0ecd165a82f15f1f1fd3de5ed248703"}
+{
+  "schema_version": 1,
+  "lesson_id": "g12-mandarin-connected-account-and-formal-message",
+  "grade": "12",
+  "learning_area": "Mandarin Chinese",
+  "topic": "Writing a connected account and a formal Mandarin message",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Organise a short connected Mandarin account of a completed school or community activity.",
+    "Compose a polite message reporting a relevant outcome and requesting a specific follow-up."
+  ],
+  "success_criteria": [
+    "Organise a short connected Mandarin account of a completed school or community activity.",
+    "Compose a polite message reporting a relevant outcome and requesting a specific follow-up."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "首先 (shǒuxiān)",
+      "meaning": "First; a sequencing expression used to introduce the initial step."
+    },
+    {
+      "term": "后来 (hòulái)",
+      "meaning": "Later; a time expression used to describe a subsequent event."
+    },
+    {
+      "term": "最后 (zuìhòu)",
+      "meaning": "Finally; a sequencing expression used to introduce the last step."
+    },
+    {
+      "term": "希望 (xīwàng)",
+      "meaning": "To hope or wish; often used to express a desired outcome politely."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "Review a fictional timeline of a community language event: preparation, activity and follow-up. Decide how to present the events in a way that a reader who was absent can understand."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Interpretation and communication features",
+      "body": "A connected account uses clear time order and relevant details rather than a disconnected list. Sequencing expressions such as 首先, 后来 and 最后 guide the reader. A formal message states its purpose, gives concise context and makes a polite, specific request. Check measure words, word order and tone with a qualified reviewer."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "首先 (shǒuxiān)，我们准备了活动材料。后来 (hòulái)，学生分组介绍不同的语言。最后 (zuìhòu)，我们整理了反馈并提出下一次活动的建议。 Pinyin: Shǒuxiān, wǒmen zhǔnbèi le huódòng cáiliào. Hòulái, xuéshēng fēnzǔ jièshào bùtóng de yǔyán. Zuìhòu, wǒmen zhěnglǐ le fǎnkuì bìng tíchū xià yī cì huódòng de jiànyì. This original model uses a simple sequence. Learners identify each stage and explain how the connectors organise the account.\n\n原创阅读材料（简体中文）：\n上个月，学生语言社举办了一次校园文化交流活动。首先，筹备小组确定主题并邀请参加者。接着，各小组介绍自己选择的语言和一个相关的文化故事。活动结束后，组织者收集了意见。多数参加者认为小组讨论很有帮助，也建议下次增加问答时间。语言社计划根据这些意见安排下一次活动。\n拼音辅助：Shàng ge yuè, xuéshēng yǔyán shè jǔbàn le yí cì xiàoyuán wénhuà jiāoliú huódòng. Shǒuxiān, chóubèi xiǎozǔ quèdìng zhǔtí bìng yāoqǐng cānjiā zhě. Jiēzhe, gè xiǎozǔ jièshào zìjǐ xuǎnzé de yǔyán hé yí ge xiāngguān de wénhuà gùshi. Huódòng jiéshù hòu, zǔzhě shōují le yìjiàn. Duōshù cānjiā zhě rènwéi xiǎozǔ tǎolùn hěn yǒu bāngzhù, yě jiànyì xià cì zēngjiā wèndá shíjiān. Yǔyán shè jìhuà gēnjù zhèxiē yìjiàn ānpái xià yí cì huódòng.\n教师朗读的听力文本（不是录音）：学生语言社上个月举行文化交流活动。各组介绍语言和文化故事。活动后，组织者收集意见；参加者希望下次有更多问答时间。\n理解任务：按时间顺序概括活动；区分活动事实和参与者建议；解释连接词如何组织叙述；写给社团协调员的正式短讯，概述结果并提出一项后续安排。\n拼音是辅助工具，不替代汉字阅读。"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided analysis and rehearsal",
+      "body": "Reorder mixed-up sentences from a second fictional event. Add suitable time expressions and remove repeated information. Then convert the account into a short message to a club coordinator, including one outcome and one follow-up request.\n\n综合表现任务与附加评分量规（25分；独立于本课现有24分评估题）：\n1）阅读与比较（5分）：准确概括事件、观点和证据。\n2）听力（5分）：记录核心事实和反馈，避免添加未提及的信息。\n3）口语简报（5分）：按时间顺序清晰汇报并说明一项建议。\n4）写作（5分）：向协调员写正式、连贯且有明确请求的消息。\n5）反思修订（5分）：检查连接词、信息准确性和语域，说明两项修改。\n每项5分：准确完整；4分：组织清楚且基本准确；3–2分：意思可理解但有遗漏；1–0分：表现有限或无文本依据。听力文本由教师现场朗读，不是现成录音。\n专家审核门槛：合格普通话/中文专家须审查汉字准确性、拼音与声调、词序、连接表达、正式语域、自然度、年级水平、可及性及评分效度。必须经独立专家审核和授权管理员批准后才能改变状态；当前保持 PENDING_REVIEW。"
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent communication task",
+      "body": "Write a connected Mandarin account of 80–100 Chinese characters about a fictional activity, followed by a short polite message requesting a follow-up meeting. Add pinyin for new or uncertain vocabulary and prepare an oral reading."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Identify one sequencing choice that improved clarity. Explain what you checked in the characters, word order and tones before sharing your work."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-mandarin-connected-account-and-formal-message-p1",
+      "prompt": "What is the role of sequencing expressions?",
+      "expected_answer": "They show the order in which events happened and help readers follow the account.",
+      "explanation": "A connected account needs clear relationships between events.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-mandarin-connected-account-and-formal-message-p2",
+      "prompt": "How does a formal message differ from a personal account?",
+      "expected_answer": "It addresses a recipient, states a purpose and makes a specific request using a suitable polite register.",
+      "explanation": "Audience and purpose determine structure and wording.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-mandarin-connected-account-and-formal-message-p3",
+      "prompt": "Why should an account avoid adding details absent from the timeline?",
+      "expected_answer": "Unsupported details make the account unreliable and may misrepresent what happened.",
+      "explanation": "Writing should distinguish supplied facts from assumptions.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-mandarin-connected-account-and-formal-message-a1",
+      "prompt": "Write a connected Mandarin account using a supplied fictional timeline.",
+      "expected_answer": "Sequence (3), accurate details (4), cohesion (3), character/word accuracy (4).",
+      "mark_allocation": 14
+    },
+    {
+      "question_id": "g12-mandarin-connected-account-and-formal-message-a2",
+      "prompt": "Compose and read a polite follow-up message.",
+      "expected_answer": "Purpose/request (3), register (2), character accuracy (3), pronunciation and tones (2).",
+      "mark_allocation": 10
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified Mandarin review is required for character accuracy, pinyin, tones, word order, register and natural usage.",
+    "Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "c70dc94bce1d04197c4ccec93fa0b10b2b453d3a9a6d23e2eb29da4d568ace6e"
+}
