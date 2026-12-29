@@ -1038,6 +1038,86 @@
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-arabic-interpreting-public-announcements",
+      "grade": "11",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-arabic-formal-request-and-follow-up",
+      "grade": "12",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-french-evaluating-viewpoints-and-register",
+      "grade": "11",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-french-community-issue-report",
+      "grade": "12",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-german-interpreting-complaints-and-responses",
+      "grade": "11",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-german-formal-enquiry-and-recommendation",
+      "grade": "12",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-mandarin-interpreting-public-information",
+      "grade": "11",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-mandarin-connected-account-and-formal-message",
+      "grade": "12",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-english-interpreting-tone-assumptions-and-reliability",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-english-analytical-brief-with-evidence-and-limitations",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-kiswahili-kuchambua-dhamira-mtazamo-na-mbinu-za-lugha",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-kiswahili-kuandika-waraka-wa-mapendekezo-kwa-ushahidi",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
     }
   ],
   "core_selection_groups": [
