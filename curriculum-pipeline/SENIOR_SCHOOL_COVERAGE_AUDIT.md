@@ -1,60 +1,76 @@
 # Senior School Coverage Audit — Grades 10–12
 
-**Audit date:** 28 December 2026  
-**Source of counts:** `curriculum-pipeline/senior_school_content_map.json` at commit `53cd41f25546f6c1980753a52638d998e8d92c1a`.  
+**Audit date:** 29 December 2026  
+**Source of counts:** `curriculum-pipeline/senior_school_content_map.json` on branch `content/g10-religious-language-progression`.  
 **Scope:** repository catalogue and authored-lesson mapping metadata only. This audit does not claim KICD strand, sub-strand, learning-outcome, sequence or assessment alignment.
 
 ## Executive summary
 
-- Authored-lesson map: **140 mapped lessons** across 37 distinct subject names.
-- Grade 10: **46** mapped lessons; Grade 11: **47**; Grade 12: **47**.
-- Every mapped subject currently has at least one lesson in each grade. Presence is not evidence of sufficient breadth, progression, mastery or full curriculum coverage.
-- Twenty-five subjects have exactly one mapped lesson in each grade. These remain the broadest measurable depth gaps.
-- English, Kiswahili and Community Service Learning each have two mapped lessons per grade.
-- Mathematics is represented by both mutually exclusive selection options in every grade: Core Mathematics and Essential Mathematics.
-- Six technical lessons merged in PR #44, bringing Aviation, Building Construction, Electricity and Metalwork to two mapped lessons per grade. Media Technology remains thinner in Grade 12; Wood Technology remains thinner in Grades 10 and 12.
+- Current authored-lesson map: **183 mapped lessons** across **37 distinct subject names**.
+- Grade 10: **59** mapped lessons; Grade 11: **62**; Grade 12: **62**.
+- 17 subjects have exactly one mapped lesson in every grade. These remain the clearest repository depth gaps by lesson count alone.
+- 21 subjects have fewer than two mapped lessons in at least one grade. Counts indicate repository presence only, not sufficiency or quality.
+- Mathematics remains a mutually exclusive selection: Core Mathematics or Essential Mathematics, never both as compulsory core subjects.
 
 ## Current subject-by-grade lesson counts
 
 | Subject | Grade 10 | Grade 11 | Grade 12 | Audit signal |
 |---|---:|---:|---:|---|
 | Agriculture | 1 | 1 | 1 | Depth gap |
-| Arabic | 1 | 1 | 1 | Depth gap |
-| Aviation | 2 | 2 | 2 | Balanced presence; depth still requires review |
+| Arabic | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
+| Aviation | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Biology | 1 | 1 | 1 | Depth gap |
-| Building Construction | 2 | 2 | 2 | Balanced presence; depth still requires review |
+| Building Construction | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Business Studies | 1 | 1 | 1 | Depth gap |
 | Chemistry | 1 | 1 | 1 | Depth gap |
-| Christian Religious Education | 1 | 1 | 1 | Depth gap |
-| Community Service Learning | 2 | 2 | 2 | Balanced core presence |
-| Computer Studies | 1 | 1 | 1 | Depth gap |
-| Core Mathematics | 1 | 1 | 1 | Selection option; depth gap |
-| Electricity | 2 | 2 | 2 | Balanced presence; depth still requires review |
-| English | 2 | 2 | 2 | Balanced core presence |
-| Essential Mathematics | 1 | 1 | 1 | Selection option; depth gap |
+| Christian Religious Education | 2 | 1 | 1 | Depth gap |
+| Community Service Learning | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
+| Computer Studies | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
+| Core Mathematics | 1 | 1 | 1 | Mutually exclusive core option; depth gap |
+| Electricity | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
+| English | 3 | 4 | 4 | At least two mapped lessons per grade; depth still requires review |
+| Essential Mathematics | 1 | 1 | 1 | Mutually exclusive core option; depth gap |
 | Fasihi ya Kiswahili | 1 | 1 | 1 | Depth gap |
 | Fine Arts | 1 | 1 | 1 | Depth gap |
-| French | 1 | 1 | 1 | Depth gap |
+| French | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
 | General Science | 1 | 1 | 1 | Depth gap |
 | Geography | 1 | 1 | 1 | Depth gap |
-| German | 1 | 1 | 1 | Depth gap |
-| Hindu Religious Education | 1 | 1 | 1 | Depth gap |
+| German | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
+| Hindu Religious Education | 2 | 1 | 1 | Depth gap |
 | History and Citizenship | 1 | 1 | 1 | Depth gap |
 | Home Science | 1 | 1 | 1 | Depth gap |
-| Indigenous Languages | 1 | 1 | 1 | Depth gap |
-| Islamic Religious Education | 1 | 1 | 1 | Depth gap |
-| Kiswahili | 2 | 2 | 2 | Balanced core presence |
+| Indigenous Languages | 2 | 1 | 1 | Depth gap |
+| Islamic Religious Education | 2 | 1 | 1 | Depth gap |
+| Kiswahili | 3 | 4 | 4 | At least two mapped lessons per grade; depth still requires review |
 | Literature in English | 1 | 1 | 1 | Depth gap |
-| Mandarin Chinese | 1 | 1 | 1 | Depth gap |
-| Marine and Fisheries Technology | 1 | 1 | 2 | Grades 10–11 thinner |
-| Media Technology | 2 | 2 | 1 | Grade 12 thinner |
-| Metalwork | 2 | 2 | 2 | Balanced presence; depth still requires review |
+| Mandarin Chinese | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
+| Marine and Fisheries Technology | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
+| Media Technology | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
+| Metalwork | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Music and Dance | 1 | 1 | 1 | Depth gap |
 | Physics | 1 | 1 | 1 | Depth gap |
-| Power Mechanics | 1 | 1 | 3 | Grades 10–11 thinner |
+| Power Mechanics | 2 | 2 | 3 | At least two mapped lessons per grade; depth still requires review |
 | Sports and Recreation | 1 | 1 | 1 | Depth gap |
 | Theatre and Film | 1 | 1 | 1 | Depth gap |
-| Wood Technology | 2 | 3 | 1 | Grade 12 thinner |
+| Wood Technology | 2 | 3 | 2 | At least two mapped lessons per grade; depth still requires review |
+
+## Technical-subject depth wave — 29 December 2026
+
+Nine original supplementary lessons have been added to address low-count technical-subject areas identified in the preceding audit:
+
+| Grade | Subject | New lesson focus |
+|---|---|---|
+| 10 | Computer Studies | Spreadsheet modelling with formulas and references |
+| 11 | Computer Studies | Relational database design and normalised records |
+| 12 | Computer Studies | Data validation, verification and relational integrity |
+| 12 | Media Technology | Audio-visual production workflow and technical quality assurance |
+| 12 | Wood Technology | Product service life, maintenance planning and material stewardship |
+| 10 | Marine and Fisheries Technology | Aquatic food webs, trophic levels and ecosystem balance |
+| 11 | Marine and Fisheries Technology | Fisheries catch records and sustainable effort indicators |
+| 10 | Power Mechanics | Friction, lubrication and mechanical wear |
+| 11 | Power Mechanics | Belt and chain drives: speed ratio and selection |
+
+These additions increase the map from 174 to 183 lessons. They are deliberately distinct from the existing lesson topics inspected in each affected grade. The new lessons use fictional data, diagrams and case studies. They do not authorize unsupervised workshop, machinery, chemical or field activities.
 
 ## Catalogue entries not mapped as authored lessons
 
@@ -76,11 +92,10 @@
 
 ## Next coverage priorities
 
-1. **Languages:** Arabic, French, German and Mandarin Chinese each have one mapped lesson per grade. Add genuinely different communication purposes, language functions and integrated listening, speaking, reading and writing tasks. Do not simply repeat greetings, routine or directions.
-2. **Religious education:** Christian Religious Education, Hindu Religious Education and Islamic Religious Education each have one mapped lesson per grade. Add distinct age-appropriate inquiry, interpretation and ethical application, with respectful treatment of traditions and no assumption that one tradition represents another.
-3. **STEM depth:** Biology, Chemistry, Physics, Agriculture and Computer Studies each have one mapped lesson per grade. Build differentiated grade-level investigations and applications without claiming an unverified KICD sequence.
-4. **Social Sciences and arts:** Business Studies, Geography, History and Citizenship, Literature in English, Fine Arts, Music and Dance, Sports and Recreation and Theatre and Film each have one mapped lesson per grade. Expand analysis, production, reflection and evidence-based communication.
-5. **Technical balancing:** strengthen Grade 12 Media Technology and Wood Technology, Grades 10–11 Marine and Fisheries Technology and Grades 10–11 Power Mechanics. Compare full lesson bodies before authoring to avoid overlap.
+1. **One-lesson-per-grade subjects:** Agriculture, Biology, Business Studies, Chemistry, Core Mathematics, Essential Mathematics, Fasihi ya Kiswahili, Fine Arts, General Science, Geography, History and Citizenship, Home Science, Literature in English, Music and Dance, Physics, Sports and Recreation, Theatre and Film. Compare full lesson bodies before authoring; prioritize genuinely distinct learning intentions, contexts and assessment evidence rather than adding superficial variants.
+2. **Remaining technical depth:** Computer Studies, Media Technology, Wood Technology, Marine and Fisheries Technology, and Power Mechanics now have at least two mapped lessons in the grades addressed by this wave. Their lesson bodies still require specialist review; additional depth should be based on verified learning outcomes and gaps, not lesson-count targets alone.
+3. **Other uneven technical subjects:** review Aviation, Building Construction, Electricity and Metalwork at full-body level before expanding. Existing counts alone do not establish that their coverage is complete.
+4. **Specialist language and religious education:** maintain independent qualified review gates. CRE, HRE and IRE remain distinct subjects. Arabic, French, German and Mandarin require qualified language review before approval/publication.
 
 These are repository coverage priorities, not a verified ordering of KICD requirements. New lessons must be original Tusome supplementary material, subject to independent academic review and administrator approval.
 
@@ -89,7 +104,7 @@ These are repository coverage priorities, not a verified ordering of KICD requir
 - Compare proposed learning intentions, task types, worked examples and assessment evidence against existing lesson titles and full lesson bodies for the same subject and grade before authoring.
 - A new lesson must introduce a distinct concept, skill, application or level of reasoning; a renamed version of an existing topic is not a coverage improvement.
 - Do not reproduce KICD curriculum-design text, textbook passages, exercises, illustrations or other protected source material.
-- Do not claim exact KICD curriculum alignment without an authorized, grade-specific design and verified evidence. The repository's source references do not grant permission to download, parse, cache, index, store or redistribute protected source documents.
+- Do not claim exact KICD curriculum alignment without an authorized, grade-specific design and verified evidence. Repository source references do not grant permission to download, parse, cache, index, store or redistribute protected source documents.
 - Grade 8 IRE and Grades 8–9 Pre-Technical Studies remain metadata-only pending written rights-holder authorization.
 - All newly authored lessons must remain `PENDING_REVIEW`. Only an authorized administrator may approve the exact content hash. CI validation is not administrator approval, and publication must exclude unapproved material.
 - Practical activities must remain age-appropriate and supervised. Electricity lessons must use low-voltage training models or supplied data, never unsupervised mains work. Metalwork and other workshop topics must not give unsafe machine-operation or hot-work instructions.

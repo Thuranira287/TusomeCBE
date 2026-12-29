@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-mandarin-comparing-texts-and-community-briefing",
+  "grade": "12",
+  "learning_area": "Mandarin Chinese",
+  "topic": "Comparing extended Mandarin texts and delivering a community briefing",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 70,
+  "learning_intentions": [
+    "Interpret extended written and spoken information in Mandarin Chinese and identify viewpoint, sequence and evidence.",
+    "Present a coherent oral account and produce an organised written response for a defined audience."
+  ],
+  "success_criteria": [
+    "I can identify main ideas, supporting details and uncertainty in an extended text and listening task.",
+    "I can speak clearly, respond to a question and write a coherent account using attributed information."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "首先 (shǒuxiān)",
+      "meaning": "First; a sequencing expression used to introduce the opening point."
+    },
+    {
+      "term": "然后 (ránhòu)",
+      "meaning": "Then; a connector that marks the next event or idea."
+    },
+    {
+      "term": "根据 (gēnjù)",
+      "meaning": "According to; an expression used to attribute information to a source."
+    },
+    {
+      "term": "另一方面 (lìng yì fāngmiàn)",
+      "meaning": "On the other hand; a phrase used to introduce a contrasting perspective."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "This lesson develops four connected language skills through two original Mandarin accounts of a fictional community learning project. It is a new, fictional source pack written for this activity. The reading, listening, speaking and writing tasks are assessed separately and then considered together. No published passage or recording is required."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Four skills and evidence",
+      "body": "Reading: Read two original Mandarin texts of approximately 180–220 Chinese characters each, with pinyin support available as a scaffold. Compare purpose, shared details, different emphasis and omitted information. Listening: Listen to an original 4–5 minute Mandarin follow-up interview. Identify information that confirms or qualifies the texts and record one unresolved detail. Check characters and pinyin against the transcript after listening. Speaking: Deliver a 3–4 minute Mandarin briefing using clear sequencing and attribution. Explain one difference between the accounts and respond to one clarification question. Writing: Write a connected Mandarin synthesis of approximately 140–180 Chinese characters, with a separate pinyin support line for specialist review if required. Keep a clear distinction between a source statement, a directly observed detail and your own inference. Use the language support appropriate to the task, but do not let translation replace active reading or listening."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Suppose a speaker says that an activity was successful, while the written note records that only some participants completed it. A careful learner does not simply choose one version. The learner attributes each statement, checks the time period and explains what further evidence would resolve the difference. In an oral response, summarise both positions before giving a qualified conclusion.\n\n阅读材料A（原创虚构报告）\n社区中心开设了数字技能课程。五十人报名，三十人参加了第一次活动。组织者说，一些参加者希望增加课程次数。但是，中心还没有公布学习成果，也没有说明没有参加的人遇到了什么困难。\n\n阅读材料B（原创虚构观点）\n一位教师认为，报名人数不能代表学习效果。她建议在课程前后安排实际操作任务，并询问没有电脑或网络的学习者。她还提出，课程时间应该考虑学生的家庭和工作安排。\n\n听力稿（教师朗读两遍）\n记者：两份材料有什么不同？\n教师：第一份报告参加人数，第二份分析这些数字，并提出评估方法。\n记者：还缺少什么证据？\n教师：我们需要学习成果、学习者的意见，以及没有参加课程的原因。\n记者：你有什么建议？\n教师：先公布评估结果，再决定是否扩大课程。\n\n拼音辅助：Bàomíng rénshù bù néng dàibiǎo xuéxí xiàoguǒ.（报名人数不能代表学习效果。）\nTíqián hé kèchéng hòu dōu yīnggāi ānpái shíjì cāozuò rènwù.（提前和课程后都应该安排实际操作任务。）"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided reading and listening rehearsal",
+      "body": "With the teacher, annotate the original source pack. Use one colour or symbol for main ideas, another for supporting details and a question mark for uncertainty. Listen once for the overall message and again for details. Compare notes with a partner and correct any statement that was attributed to the wrong speaker.\n\nSCORING RUBRIC — 25 MARKS\nReading and comparison (5): identify each text's purpose (2), two accurate comparative details (2), identify one evidence gap (1). Listening (5): identify speaker's position (2), record two accurate points (2), note one limitation (1). Speaking/briefing (5): logical organisation (2), accurate comparison and attribution (2), response to follow-up (1). Writing (5): formal structure (2), evidence-based synthesis (2), language accuracy and cohesion (1). Reflection (5): identify a comprehension or language gap (2), correct it with source evidence (2), set a specific next step (1). Pinyin is a pronunciation aid, not a substitute for reading the Chinese characters; assess both according to the lesson's stated learning goals."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Integrated communication task",
+      "body": "Submit the comparative reading grid, listening verification record, 3–4 minute oral briefing and 140–180 character Mandarin synthesis using the original source pack. Prepare independently before the oral task. The teacher should use an original read-aloud script or recording and provide an accessible transcript after the listening attempt."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Review feedback for each skill separately. Identify one reading strategy, one listening habit, one speaking feature and one writing feature to improve. Check that your final written account does not turn an inference into a fact and that your oral response answers the actual question."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-mandarin-comparing-texts-and-community-briefing-p1",
+      "prompt": "Why should a reader compare the purpose of two Mandarin texts before combining their information?",
+      "expected_answer": "Purpose affects what each writer includes and emphasises, so comparison helps prevent a misleading synthesis.",
+      "explanation": "A strong response identifies the source and explains how the evidence supports the interpretation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-mandarin-comparing-texts-and-community-briefing-p2",
+      "prompt": "How can a listener verify a detail after hearing the recording?",
+      "expected_answer": "Check the transcript and character form, replay the relevant section and confirm the meaning in context.",
+      "explanation": "Use precise language and distinguish information from interpretation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-mandarin-comparing-texts-and-community-briefing-p3",
+      "prompt": "What should a briefing do when one source leaves an important question unanswered?",
+      "expected_answer": "State the gap clearly and identify a reasonable follow-up question without inventing an answer.",
+      "explanation": "Review the source and context before making a confident conclusion.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-mandarin-comparing-texts-and-community-briefing-a1",
+      "prompt": "Submit the comparative reading grid, listening verification record, 3–4 minute oral briefing and 140–180 character Mandarin synthesis using the original source pack.",
+      "expected_answer": "Comparative reading and character recognition 5; listening verification 4; oral briefing, tones and interaction 5; written synthesis and character accuracy 6.",
+      "mark_allocation": 20
+    },
+    {
+      "question_id": "g12-mandarin-comparing-texts-and-community-briefing-a2",
+      "prompt": "The learner revises one statement in the Mandarin synthesis, identifies the character-level or listening evidence supporting the change, and explains one tone, sequence or formal-expression adjustment in the briefing.",
+      "expected_answer": "The learner identifies a specific overstatement, replaces it with a source-attributed and evidence-matched statement, and explains the revision.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified Mandarin Chinese subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. Review all target-language examples and any pronunciation, script, grammar or register guidance before approval.",
+    "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
+    "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, fictional source-task specifications and assessment prompts. No third-party textbook text, illustrations, exercises or audio are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "619d7a44d776db6423490e7242175fc33d8014e2513ecd2f44b4780af974dfeb"
+}

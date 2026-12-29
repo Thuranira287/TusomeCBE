@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-computer-studies-relational-database-design-and-normalised-records",
+  "grade": "11",
+  "learning_area": "Computer Studies",
+  "topic": "Relational database design and normalised records",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Design a small relational data model using primary keys, foreign keys and clear table relationships."
+  ],
+  "success_criteria": [
+    "I can identify duplicated facts and explain why separating related entities improves consistency.",
+    "I can propose primary and foreign keys for a simple two- or three-table model."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "entity",
+      "meaning": "A person, place, object or event about which data is stored."
+    },
+    {
+      "term": "attribute",
+      "meaning": "A property recorded about an entity."
+    },
+    {
+      "term": "primary key",
+      "meaning": "A field or combination of fields that uniquely identifies a record."
+    },
+    {
+      "term": "foreign key",
+      "meaning": "A field that refers to a key in another table."
+    },
+    {
+      "term": "normalisation",
+      "meaning": "Organising tables to reduce avoidable duplication and update anomalies."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A school club records members, activities and attendance. Keeping every fact in one large table can repeat names and activity details many times. When a member changes a phone contact or an activity name is corrected, repeated copies may disagree. This lesson uses fictional data to explore how related tables can reduce inconsistency."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "A relational database stores data in tables. Each table represents an entity and each row is a record. A primary key uniquely identifies a row. A foreign key refers to a key in another table and creates a relationship. Separating Members(MemberID, FullName) from Activities(ActivityID, ActivityName) and Attendance(MemberID, ActivityID, SessionDate) reduces repeated descriptive facts. A composite key may be appropriate when a combination uniquely identifies an attendance record. Normalisation is a design process that reduces insertion, update and deletion anomalies; it does not remove the need for suitable validation, access control, backups or careful data governance."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Suppose Members has MemberID as its primary key and Activities has ActivityID as its primary key. Attendance stores MemberID and ActivityID as foreign keys, together with SessionDate and Present. A record in Attendance should refer to existing member and activity records. If a member attends the same activity on different dates, the design must allow separate attendance events. A candidate key such as (MemberID, ActivityID, SessionDate) may identify one attendance event if the business rule guarantees only one record per member, activity and date."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Given a fictional flat table containing MemberName, MemberGrade, ActivityName, ActivityDate and Present, mark which facts describe a member, an activity or an attendance event. Propose tables and keys. Discuss whether two events on the same date can occur and how that affects the key. Do not use real learner records."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Design a three-table model for a fictional community library: Members, Books and Loans. List attributes, primary keys and foreign keys. State one business rule that prevents an impossible loan record and one question that must be answered before choosing a composite key. Explain how your design reduces repeated member or book descriptions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Describe one update anomaly that can occur when the same fact is repeated in many rows. Explain how a relational design can reduce it and why normalisation alone does not guarantee accurate or secure data. Include one privacy or access-control consideration."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "11-computer-studies-p1",
+      "prompt": "What is the purpose of a primary key?",
+      "expected_answer": "It uniquely identifies each record in a table.",
+      "explanation": "A primary key prevents two rows from sharing the same record identity.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "11-computer-studies-p2",
+      "prompt": "Which fields in Attendance could be foreign keys?",
+      "expected_answer": "MemberID and ActivityID, referencing Members and Activities respectively.",
+      "explanation": "Foreign keys represent relationships and can enforce valid references.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "11-computer-studies-p3",
+      "prompt": "Why might MemberName be stored in Members rather than repeated in every Attendance row?",
+      "expected_answer": "To reduce repeated facts and avoid inconsistent updates to the member's name.",
+      "explanation": "Separating entities reduces duplication and update anomalies.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "11-computer-a1",
+      "prompt": "Design Members, Activities and Attendance tables. Identify primary keys and foreign keys and explain the relationships. (8 marks)",
+      "expected_answer": "Members.MemberID and Activities.ActivityID are primary keys; Attendance references both as foreign keys; relationships are one-to-many from each parent table to Attendance.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "11-computer-a2",
+      "prompt": "Explain one update anomaly in a single flat table and how a relational design reduces it. (6 marks)",
+      "expected_answer": "Repeated member or activity descriptions can disagree after partial updates; storing each fact once in its own entity table reduces duplication.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "11-computer-a3",
+      "prompt": "State two business rules that should be clarified before finalising the database keys and constraints. (6 marks)",
+      "expected_answer": "Examples: whether one member can attend multiple sessions on one date, whether duplicate attendance is allowed, whether a loan may be renewed, or whether deleted members/books must be retained for historical records.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "13d716a85167825d341023b0431927913a6f4836e6751f4b108e28a57a601563",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

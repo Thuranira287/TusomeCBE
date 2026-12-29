@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-power-mechanics-friction-lubrication-mechanical-wear",
+  "grade": "10",
+  "learning_area": "Power Mechanics",
+  "topic": "Friction, lubrication and mechanical wear",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Explain how friction affects moving mechanical parts and compare safe lubrication and maintenance choices using supplied information."
+  ],
+  "success_criteria": [
+    "I can identify useful and unwanted friction in a mechanical system.",
+    "I can explain how lubrication can reduce wear and why the correct product and maintenance procedure matter."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "friction",
+      "meaning": "A force that resists relative motion between surfaces in contact."
+    },
+    {
+      "term": "wear",
+      "meaning": "Gradual material loss or damage caused by contact, loading or environmental effects."
+    },
+    {
+      "term": "lubricant",
+      "meaning": "A substance used between moving surfaces to reduce friction and wear."
+    },
+    {
+      "term": "viscosity",
+      "meaning": "A measure of a fluid's resistance to flow."
+    },
+    {
+      "term": "maintenance interval",
+      "meaning": "A planned period or operating condition between inspections or maintenance tasks."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A bicycle chain or small mechanical drive may become noisy or inefficient when parts are dirty, poorly aligned or inadequately lubricated. Friction is not always harmful: it can help brakes and tyres grip. This lesson compares the roles of friction and lubrication using diagrams and supplied product information only. Learners must not dismantle or service powered machinery."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "Friction acts between surfaces and opposes relative motion. It can provide useful grip in braking and traction, but unwanted friction in bearings, chains and sliding parts can generate heat and accelerate wear. Lubricants form a film that separates surfaces and reduces direct contact. Selection depends on the component, operating conditions and manufacturer instructions; a lubricant suitable for one part may damage another. Contamination, over-lubrication, under-lubrication and poor alignment can create problems. Inspection and servicing of powered equipment must be performed by trained persons using approved procedures."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional maintenance card describes a chain drive that is noisy after exposure to dust. The safe response is to stop using the equipment, report the symptom and follow the manufacturer's approved cleaning and lubrication instructions through a trained adult. Applying an unknown oil without checking compatibility may attract dirt or damage components. A brake surface is different: adding lubricant where friction is needed could reduce braking performance and create danger."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Compare three fictional component cards: a bearing, a chain drive and a brake surface. Identify where reduced friction may be desirable and where friction must be preserved. Use supplied manufacturer notes to choose a suitable maintenance response. Do not handle lubricants or operate machinery."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a safe inspection decision chart for a fictional small mechanical system. Include symptoms, possible causes, the action to stop and report, the information to check in the manufacturer's instructions and the point at which a trained technician is required. Explain why a single lubricant cannot be assumed suitable for every component."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain the difference between useful and unwanted friction. Identify one hazard caused by incorrect lubrication and one reason maintenance records and manufacturer guidance matter."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "10-power-mechanics-p1",
+      "prompt": "Give one example where friction is useful in a vehicle or machine.",
+      "expected_answer": "Friction between brake surfaces helps slow or stop motion; tyre-road grip is another example.",
+      "explanation": "Friction is not always something to eliminate.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "10-power-mechanics-p2",
+      "prompt": "Why can the wrong lubricant cause damage?",
+      "expected_answer": "It may be incompatible with the material or operating conditions, or may contaminate a component where friction is required.",
+      "explanation": "Lubricant selection depends on manufacturer specifications and component purpose.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "10-power-mechanics-p3",
+      "prompt": "Why should a learner not lubricate an unfamiliar powered machine independently?",
+      "expected_answer": "The equipment may need isolation, specialist products and trained procedures; incorrect action can create hazards.",
+      "explanation": "Maintenance of powered equipment requires competent supervision and manufacturer-approved procedures.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "10-powermec-a1",
+      "prompt": "Explain one useful and two unwanted effects of friction in mechanical systems. (6 marks)",
+      "expected_answer": "Useful grip/braking; unwanted heat, energy loss or wear in moving components.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "10-powermec-a2",
+      "prompt": "Use a fictional component card to recommend a safe lubrication decision and explain two checks before action. (8 marks)",
+      "expected_answer": "Stop/report, consult manufacturer specification, confirm compatibility and trained-person requirement; do not guess product or apply to friction surfaces.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "10-powermec-a3",
+      "prompt": "Identify two symptoms that should trigger stopping use and referral to a trained technician. (6 marks)",
+      "expected_answer": "Unusual noise, overheating, visible damage, loss of control, leaks or abnormal vibration; justify the safety referral.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "3ba456b0bc7ada8394a6e238b376abd291ceef14326be5eb8f1f1ceeb7cf1781",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

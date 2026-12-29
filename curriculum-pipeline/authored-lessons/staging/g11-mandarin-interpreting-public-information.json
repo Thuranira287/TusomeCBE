@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-mandarin-interpreting-public-information",
+  "grade": "11",
+  "learning_area": "Mandarin Chinese",
+  "topic": "Interpreting a short public information message in Mandarin Chinese",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Interpret the purpose, audience, time and action in an original short Mandarin public information message.",
+    "Explain how context and key time expressions support an accurate interpretation."
+  ],
+  "success_criteria": [
+    "Interpret the purpose, audience, time and action in an original short Mandarin public information message.",
+    "Explain how context and key time expressions support an accurate interpretation."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "通知 (tōngzhī)",
+      "meaning": "A notice or notification communicating information."
+    },
+    {
+      "term": "请 (qǐng)",
+      "meaning": "A polite marker used when making a request or instruction."
+    },
+    {
+      "term": "时间 (shíjiān)",
+      "meaning": "Time or a scheduled time."
+    },
+    {
+      "term": "地点 (dìdiǎn)",
+      "meaning": "The place or location where an event occurs."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "Read an original fictional Mandarin notice about a school language-club meeting. Identify the intended reader and the information needed to attend. Do not infer details that are not stated."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Interpretation and communication features",
+      "body": "Locate the event, date, time, place and requested action. Notice the function of 请 as a polite request marker. Use character recognition and sentence context together. Pinyin can support pronunciation but should not replace reading the Chinese characters."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "通知 (tōngzhī)：语言社将于星期五下午三点在图书馆举行活动。请 (qǐng) 准时参加。 Pinyin: Yǔyán shè jiāng yú xīngqīwǔ xiàwǔ sān diǎn zài túshūguǎn jǔxíng huódòng. Qǐng zhǔnshí cānjiā. This original classroom notice gives the event, day, time, venue and a polite request to attend punctually. Learners identify each detail and paraphrase the message.\n\n原创阅读材料（简体中文）：\n校园环保小组通知：本周六上午九点，环保小组将在学校花园集合。参加者请带水瓶和笔记本。活动先介绍节水方法，然后分组记录花园里的用水情况。不能参加的同学，请在星期四以前告诉小组负责人。\n拼音辅助：Xiàoyuán huánbǎo xiǎozǔ tōngzhī: Běn zhōu liù shàngwǔ jiǔ diǎn, huánbǎo xiǎozǔ jiāng zài xuéxiào huāyuán jíhé. Cānjiā zhě qǐng dài shuǐpíng hé bǐjìběn. Huódòng xiān jièshào jiéshuǐ fāngfǎ, ránhòu fēnzǔ jìlù huāyuán lǐ de yòngshuǐ qíngkuàng. Bù néng cānjiā de tóngxué, qǐng zài xīngqīsì yǐqián gàosu xiǎozǔ fùzérén.\n教师朗读的听力文本（不是录音）：星期六上午九点，环保小组在学校花园见面。请带水瓶和笔记本。活动包括节水介绍和小组观察。如果不能参加，请星期四以前联系负责人。\n理解任务：找出日期、时间、地点和需要携带的物品；按顺序概括活动；说明缺席者应采取什么行动；比较阅读和听力文本的相同点与不同点，并引用汉字词语作证。\n拼音用于发音支持，不代替汉字阅读。"
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided analysis and rehearsal",
+      "body": "Annotate a second original notice. Match each key phrase to its function: event, time, place or action. Read the message aloud with pinyin support, then repeat using characters as the visual prompt.\n\n综合表现任务与附加评分量规（25分；独立于本课现有20分评估题）：\n1）阅读理解（5分）：准确识别目的、对象、细节并引用汉字证据。\n2）听力理解（5分）：准确记录信息、顺序和行动要求。\n3）口语表达（5分）：清楚复述通知并提出恰当的澄清问题。\n4）写作（5分）：写一则结构清楚、信息完整的简短通知。\n5）反思修订（5分）：指出两处可改进之处并说明修改理由。\n每项5分：准确完整；4分：基本准确且有组织；3–2分：主要意思可理解但有遗漏；1–0分：内容有限或缺乏依据。听力材料由教师现场朗读，不表示已有音频文件。\n专家审核门槛：合格中文/普通话语言专家须核查汉字、拼音对应、声调、词序、自然表达、语域、年级适切性、可及性及评分效度。专家审核和授权管理员批准完成前，必须保持 PENDING_REVIEW，不得发布给学习者。"
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent communication task",
+      "body": "Write a short Mandarin question asking for one missing detail about a fictional notice. Then give a brief oral summary of the message. Include characters and pinyin for the new vocabulary you use."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Which character or phrase helped you identify the requested action? Explain how context supported your interpretation and mark any tone or usage that requires specialist review."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-mandarin-interpreting-public-information-p1",
+      "prompt": "Which information should be extracted from a public notice?",
+      "expected_answer": "The event, date or day, time, venue, audience and requested action where stated.",
+      "explanation": "These details allow a reader to understand and respond to the notice.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-mandarin-interpreting-public-information-p2",
+      "prompt": "What is the function of 请 in the example?",
+      "expected_answer": "It introduces a polite request or instruction.",
+      "explanation": "The marker affects how the following action is interpreted.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-mandarin-interpreting-public-information-p3",
+      "prompt": "Why should pinyin not replace character reading?",
+      "expected_answer": "Pinyin supports pronunciation, while character reading is needed to interpret the written message directly.",
+      "explanation": "Both pronunciation and character literacy matter in reading Mandarin.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-mandarin-interpreting-public-information-a1",
+      "prompt": "Annotate and summarise the notice in Mandarin or supported bilingual form.",
+      "expected_answer": "Purpose/audience (2), accurate details (5), action interpretation (3), character evidence (2).",
+      "mark_allocation": 12
+    },
+    {
+      "question_id": "g11-mandarin-interpreting-public-information-a2",
+      "prompt": "Ask a relevant clarification question and read it aloud.",
+      "expected_answer": "Question relevance (2), character accuracy (3), pronunciation/tones (3).",
+      "mark_allocation": 8
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified Mandarin review is required for character accuracy, pinyin, tones, word order, register and natural usage.",
+    "Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "fdb3922441198fb6295f89f29b704cbe9b835198a86b991c17fe3a68c4d971bd"
+}

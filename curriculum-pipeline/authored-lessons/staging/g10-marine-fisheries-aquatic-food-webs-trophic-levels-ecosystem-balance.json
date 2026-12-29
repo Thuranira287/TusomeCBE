@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-marine-fisheries-aquatic-food-webs-trophic-levels-ecosystem-balance",
+  "grade": "10",
+  "learning_area": "Marine and Fisheries Technology",
+  "topic": "Aquatic food webs, trophic levels and ecosystem balance",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret a simplified aquatic food web and explain how changes to one population may affect other organisms."
+  ],
+  "success_criteria": [
+    "I can identify producers, consumers and decomposers in a simplified aquatic food web.",
+    "I can trace a possible indirect effect while distinguishing evidence from an unsupported prediction."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "producer",
+      "meaning": "An organism that makes organic food using light or chemical energy."
+    },
+    {
+      "term": "consumer",
+      "meaning": "An organism that obtains energy by feeding on other organisms."
+    },
+    {
+      "term": "food web",
+      "meaning": "A network of linked feeding relationships in an ecosystem."
+    },
+    {
+      "term": "trophic level",
+      "meaning": "A feeding position in a food chain or food web."
+    },
+    {
+      "term": "biodiversity",
+      "meaning": "The variety of living organisms in an area or ecosystem."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A coastal lagoon contains aquatic plants and algae, small invertebrates, juvenile fish and larger fish. A change in one population may affect several others because organisms are connected through feeding relationships. This lesson uses a simplified fictional food web; it is not a field survey or a prediction about a real Kenyan water body."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "Producers such as algae capture energy and form the base of many aquatic food webs. Primary consumers feed on producers; secondary and higher consumers feed on other consumers. Decomposers break down dead organic matter and recycle nutrients. A food chain shows one pathway, while a food web shows multiple connected pathways. Removing or reducing one population can affect predators, prey and competition, but the direction and size of change depend on several factors. A diagram shows possible relationships, not proof that a population change has occurred. Real ecosystem decisions require reliable observations, local expertise and context."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "In a fictional lagoon, algae are eaten by small grazers; small grazers are eaten by juvenile fish; juvenile fish are eaten by larger fish. If the small-grazer population declines, algae may experience less grazing, while juvenile fish may have less food. These are plausible pathways, not guaranteed outcomes. Other food sources, disease, habitat conditions and seasonal change could alter the result."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a teacher-provided food-web diagram containing at least five organisms. Trace two feeding pathways from producers to consumers. Then consider a fictional decline in one organism and list one possible effect on a predator and one on a food source. Label each statement as a diagram-supported relationship or a hypothesis requiring evidence."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Create a labelled food web for a fictional freshwater or marine habitat using at least six organisms. Identify trophic roles, show feeding links and explain two possible consequences of a change in one population. State what observations or data would be needed before making a real management recommendation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain why a food web is more informative than a single food chain and why it cannot, by itself, establish the cause of a population change. Identify one human activity that may affect aquatic habitats and one evidence source that could help assess its effects."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "10-marine-and-fisheries-technology-p1",
+      "prompt": "What role do algae commonly play in an aquatic food web?",
+      "expected_answer": "They are producers.",
+      "explanation": "Producers form the energy-capturing base of many aquatic food webs.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "10-marine-and-fisheries-technology-p2",
+      "prompt": "Why can a food web show more relationships than a food chain?",
+      "expected_answer": "It represents several connected feeding pathways and organisms may have more than one food source or predator.",
+      "explanation": "Food webs show interconnected pathways rather than a single sequence.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "10-marine-and-fisheries-technology-p3",
+      "prompt": "If a prey population declines, why is it not certain that its predator population will decline immediately?",
+      "expected_answer": "The predator may use other prey, and other ecological factors may affect the response.",
+      "explanation": "A diagram suggests possible relationships; measured evidence is needed to establish actual change.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "10-marinean-a1",
+      "prompt": "Draw and label a simplified aquatic food web with at least six organisms and identify trophic roles. (8 marks)",
+      "expected_answer": "Correctly linked producers, consumers and decomposers with arrows showing energy transfer in the direction of feeding; trophic roles are appropriately identified.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "10-marinean-a2",
+      "prompt": "Explain two possible effects of a decline in one organism and identify one alternative factor that could influence the outcome. (8 marks)",
+      "expected_answer": "Reasoned effects on predator/prey pathways and recognition of other food sources, habitat conditions, season or disease as possible influences.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "10-marinean-a3",
+      "prompt": "State two kinds of evidence needed before recommending a real habitat-management action. (4 marks)",
+      "expected_answer": "Repeated population observations, water/habitat measurements, reliable local records or qualified ecological assessment.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "b5e5a71d09efc02a9c4d1051ca3c3b59f4749e23fcc655f0d2a749eec164e4a6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

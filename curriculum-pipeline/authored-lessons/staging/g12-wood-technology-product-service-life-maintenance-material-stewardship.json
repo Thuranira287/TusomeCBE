@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship",
+  "grade": "12",
+  "learning_area": "Wood Technology",
+  "topic": "Product service life, maintenance planning and material stewardship",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Evaluate factors affecting the service life of a wooden product and prepare a safe, evidence-based maintenance plan."
+  ],
+  "success_criteria": [
+    "I can connect product design, environment and maintenance to likely deterioration mechanisms.",
+    "I can propose an inspection and maintenance schedule that considers safety, sustainability and material limits."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "service life",
+      "meaning": "The period during which a product remains fit for its intended use under stated conditions."
+    },
+    {
+      "term": "deterioration",
+      "meaning": "A decline in material or product condition over time."
+    },
+    {
+      "term": "maintenance schedule",
+      "meaning": "A planned set of inspections and actions at defined intervals or trigger conditions."
+    },
+    {
+      "term": "material stewardship",
+      "meaning": "Responsible selection, use, care and end-of-life management of materials."
+    },
+    {
+      "term": "repairability",
+      "meaning": "How easily a product can be inspected, repaired or have components replaced."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A school has several wooden benches with different exposure to rain, sunlight and frequent use. Some remain serviceable while others show loose joints, surface wear or moisture damage. The cheapest initial product is not always the least costly over its service life. Learners will use a fictional condition record to plan inspection and care without performing workshop repairs."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "A wooden product's service life depends on design, timber properties, moisture exposure, joint design, workmanship, loading, storage and maintenance. Inspection should identify changes such as movement, cracks, corrosion of connectors, loose joints, sharp edges and surface deterioration. A maintenance plan states what to inspect, how often or under what trigger, who is qualified to act, and when a product must be withdrawn from use. Surface coatings may slow moisture exchange but do not eliminate movement or make a product waterproof. Use manufacturer or supplier guidance for any treatment product; chemical application and structural repair must be handled by trained adults in suitable conditions. Material stewardship considers repair, reuse and responsible disposal."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional outdoor bench inspection records a loose joint, worn finish and one splintered edge. The bench is isolated from use until a competent adult assesses structural safety and repairs the hazard. The maintenance plan then schedules routine visual inspections, checks fasteners and joint movement, records weather exposure and uses a suitable finish only after the timber and product instructions are checked. The plan does not assume that applying another coat of finish can make a weak joint safe."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Review three fictional condition cards: an indoor shelf with stable joints, an outdoor bench with coating wear, and a stool with a cracked load-bearing component. Classify each as continue monitoring, refer for qualified maintenance or withdraw from use. Explain the evidence behind each decision and avoid attempting repairs during the classroom exercise."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a maintenance plan for a fictional wooden school item. Include intended use, environment, likely deterioration, inspection points, frequency or trigger, record fields, responsibility, withdrawal criteria and end-of-life options. Identify which actions require a trained adult and cite no invented product-specific chemical instructions."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain why maintenance cannot compensate for a fundamentally unsuitable design or unsafe structural defect. Identify one way repairability can reduce material waste and one reason records are important for safe decisions."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "12-wood-technology-p1",
+      "prompt": "Name two environmental factors that can affect a wooden product's service life.",
+      "expected_answer": "Moisture and sunlight/temperature variation; other valid examples include rain exposure and ventilation.",
+      "explanation": "Environmental conditions influence moisture movement and surface deterioration.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "12-wood-technology-p2",
+      "prompt": "A load-bearing component is cracked. Should a learner continue using the item while monitoring it?",
+      "expected_answer": "No. Withdraw it from use and refer it to a competent adult for assessment.",
+      "explanation": "A structural defect may create immediate risk; monitoring is not a substitute for making the item safe.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "12-wood-technology-p3",
+      "prompt": "Why does a surface finish not guarantee that timber will never move?",
+      "expected_answer": "Timber continues to exchange moisture with its environment; a finish may slow but does not eliminate moisture movement.",
+      "explanation": "Finishes are protective measures with limits, not a guarantee against dimensional change.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "12-woodtech-a1",
+      "prompt": "Prepare an inspection schedule for a fictional outdoor wooden bench, including at least five checks and suitable action triggers. (8 marks)",
+      "expected_answer": "Checks include joint stability, fasteners, cracks/splinters, moisture or decay indicators, finish condition and stability; actions include record, isolate/withdraw and qualified maintenance based on risk.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "12-woodtech-a2",
+      "prompt": "Explain how design, environment and maintenance interact to affect service life. (8 marks)",
+      "expected_answer": "Appropriate material and joint design, exposure conditions and timely inspection/maintenance jointly affect deterioration and continued fitness for use.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "12-woodtech-a3",
+      "prompt": "Recommend two material-stewardship actions and identify one limitation. (4 marks)",
+      "expected_answer": "Repair or replace components where safe, reuse suitable material and dispose responsibly; limitation: not all damaged or treated material can safely be reused.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "41c991f17fcb1195c2e94e433f4ffdc8aeb13acb2fd326aed91d8b30947819c8",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}

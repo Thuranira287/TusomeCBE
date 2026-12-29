@@ -18,6 +18,13 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g10-arabic-reading-public-notices",
+      "grade": "10",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-aviation-aircraft-materials",
       "grade": "10",
       "subject": "Aviation",
@@ -74,6 +81,13 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g10-cre-parable-interpretation-evidence",
+      "grade": "10",
+      "subject": "Christian Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-community-service-learning-conducting-an-ethical-community-inquiry",
       "grade": "10",
       "subject": "Community Service Learning",
@@ -87,6 +101,13 @@
     },
     {
       "lesson_id": "g10-computer-studies-algorithms-using-sequence-and-selection",
+      "grade": "10",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-computer-studies-spreadsheet-modelling-formulas-references",
       "grade": "10",
       "subject": "Computer Studies",
       "role": "PATHWAY_ELECTIVE",
@@ -121,6 +142,12 @@
       "role": "COMPULSORY_CORE"
     },
     {
+      "lesson_id": "g10-english-evaluating-counterarguments-editorial",
+      "grade": "10",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g10-english-writing-a-factual-incident-report",
       "grade": "10",
       "subject": "English",
@@ -147,6 +174,13 @@
       "subject": "Fine Arts",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
+    },
+    {
+      "lesson_id": "g10-french-event-planning",
+      "grade": "10",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
     },
     {
       "lesson_id": "g10-french-greetings",
@@ -177,7 +211,21 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g10-german-product-comparison",
+      "grade": "10",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-hindu-religious-education-dharma-responsible-action",
+      "grade": "10",
+      "subject": "Hindu Religious Education",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-hre-purusharthas-life-choices",
       "grade": "10",
       "subject": "Hindu Religious Education",
       "role": "PATHWAY_ELECTIVE",
@@ -198,9 +246,23 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g10-indigenous-languages-community-validated-oral-narrative",
+      "grade": "10",
+      "subject": "Indigenous Languages",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g10-indigenous-languages-mapping-language-resources",
       "grade": "10",
       "subject": "Indigenous Languages",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-ire-shura-consultation-decisions",
+      "grade": "10",
+      "subject": "Islamic Religious Education",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
     },
@@ -210,6 +272,12 @@
       "subject": "Islamic Religious Education",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-kiswahili-hotuba-ya-ushawishi",
+      "grade": "10",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
     },
     {
       "lesson_id": "g10-kiswahili-kuandika-barua-rasmi-ya-maombi",
@@ -236,6 +304,20 @@
       "subject": "Mandarin Chinese",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-mandarin-timetable-appointments",
+      "grade": "10",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-marine-fisheries-aquatic-food-webs-trophic-levels-ecosystem-balance",
+      "grade": "10",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     },
     {
       "lesson_id": "g10-marine-fisheries-aquatic-habitat-observation",
@@ -287,6 +369,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g10-power-mechanics-friction-lubrication-mechanical-wear",
+      "grade": "10",
+      "subject": "Power Mechanics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g10-power-mechanics-levers-moments",
       "grade": "10",
       "subject": "Power Mechanics",
@@ -327,6 +416,20 @@
       "subject": "Agriculture",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-arabic-extended-interview-reading-and-oral-retelling",
+      "grade": "11",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-arabic-interpreting-public-announcements",
+      "grade": "11",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
     },
     {
       "lesson_id": "g11-arabic-routine",
@@ -404,6 +507,13 @@
       "role": "COMPULSORY_CORE"
     },
     {
+      "lesson_id": "g11-computer-studies-relational-database-design-and-normalised-records",
+      "grade": "11",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g11-computer-studies-representing-data-with-binary-numbers",
       "grade": "11",
       "subject": "Computer Studies",
@@ -433,7 +543,19 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g11-english-critical-listening-and-panel-response",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g11-english-evaluating-evidence-and-counterclaims-in-an-argument",
+      "grade": "11",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-english-interpreting-tone-assumptions-and-reliability",
       "grade": "11",
       "subject": "English",
       "role": "COMPULSORY_CORE"
@@ -467,6 +589,20 @@
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
     },
     {
+      "lesson_id": "g11-french-evaluating-viewpoints-and-register",
+      "grade": "11",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-french-interview-listening-and-spoken-account",
+      "grade": "11",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g11-french-routine",
       "grade": "11",
       "subject": "French",
@@ -484,6 +620,20 @@
       "lesson_id": "g11-geography-settlement-patterns-land-use",
       "grade": "11",
       "subject": "Geography",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-german-interpreting-complaints-and-responses",
+      "grade": "11",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-german-interview-comprehension-and-narrative-report",
+      "grade": "11",
+      "subject": "German",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
     },
@@ -536,6 +686,18 @@
       "role": "COMPULSORY_CORE"
     },
     {
+      "lesson_id": "g11-kiswahili-kuchambua-dhamira-mtazamo-na-mbinu-za-lugha",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-kiswahili-kusikiliza-mahojiano-na-kuwasilisha-uchambuzi",
+      "grade": "11",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g11-kiswahili-kutathmini-hoja-na-ushahidi-katika-mjadala",
       "grade": "11",
       "subject": "Kiswahili",
@@ -554,6 +716,27 @@
       "subject": "Mandarin Chinese",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-mandarin-extended-account-listening-and-retelling",
+      "grade": "11",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-mandarin-interpreting-public-information",
+      "grade": "11",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators",
+      "grade": "11",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     },
     {
       "lesson_id": "g11-marine-fisheries-estuary-salinity-zonation",
@@ -601,6 +784,13 @@
       "lesson_id": "g11-physics-energy-transfer-efficiency",
       "grade": "11",
       "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection",
+      "grade": "11",
+      "subject": "Power Mechanics",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
@@ -654,7 +844,21 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing",
+      "grade": "12",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-arabic-directions",
+      "grade": "12",
+      "subject": "Arabic",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-arabic-formal-request-and-follow-up",
       "grade": "12",
       "subject": "Arabic",
       "role": "PATHWAY_ELECTIVE",
@@ -736,6 +940,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-computer-studies-data-validation-and-relational-integrity",
+      "grade": "12",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g12-core-mathematics-using-probability-to-assess-risk",
       "grade": "12",
       "subject": "Core Mathematics",
@@ -758,7 +969,19 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-english-analytical-brief-with-evidence-and-limitations",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g12-english-delivering-a-structured-persuasive-speech",
+      "grade": "12",
+      "subject": "English",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-english-forum-interpretation-and-response-dossier",
       "grade": "12",
       "subject": "English",
       "role": "COMPULSORY_CORE"
@@ -792,6 +1015,20 @@
       "pathway": "ARTS_AND_SPORTS_SCIENCE"
     },
     {
+      "lesson_id": "g12-french-community-issue-report",
+      "grade": "12",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-french-comparative-reading-listening-and-oral-briefing",
+      "grade": "12",
+      "subject": "French",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-french-directions",
       "grade": "12",
       "subject": "French",
@@ -813,7 +1050,21 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g12-german-comparing-accounts-and-formal-oral-briefing",
+      "grade": "12",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-german-directions",
+      "grade": "12",
+      "subject": "German",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-german-formal-enquiry-and-recommendation",
       "grade": "12",
       "subject": "German",
       "role": "PATHWAY_ELECTIVE",
@@ -855,6 +1106,18 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g12-kiswahili-kuandika-waraka-wa-mapendekezo-kwa-ushahidi",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi",
+      "grade": "12",
+      "subject": "Kiswahili",
+      "role": "COMPULSORY_CORE"
+    },
+    {
       "lesson_id": "g12-kiswahili-kuwasilisha-hotuba-ya-kushawishi",
       "grade": "12",
       "subject": "Kiswahili",
@@ -881,6 +1144,20 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g12-mandarin-comparing-texts-and-community-briefing",
+      "grade": "12",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-mandarin-connected-account-and-formal-message",
+      "grade": "12",
+      "subject": "Mandarin Chinese",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "SOCIAL_SCIENCES"
+    },
+    {
       "lesson_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring",
       "grade": "12",
       "subject": "Marine and Fisheries Technology",
@@ -892,6 +1169,13 @@
       "grade": "12",
       "role": "PATHWAY_ELECTIVE",
       "subject": "Marine and Fisheries Technology",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance",
+      "grade": "12",
+      "subject": "Media Technology",
+      "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
     {
@@ -966,6 +1250,13 @@
     },
     {
       "lesson_id": "g12-wood-production-quality",
+      "grade": "12",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship",
       "grade": "12",
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
