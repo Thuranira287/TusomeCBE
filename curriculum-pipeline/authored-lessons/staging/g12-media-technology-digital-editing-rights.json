@@ -3,108 +3,123 @@
   "lesson_id": "g12-media-technology-digital-editing-rights",
   "grade": "12",
   "learning_area": "Media Technology",
-  "topic": "Editing digital media responsibly",
+  "topic": "Digital editing workflow, consent, attribution and licence checks",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 50,
   "learning_intentions": [
-    "Apply an editing workflow while checking consent, attribution, accessibility and usage rights."
+    "Apply a reversible editing workflow and verify that each media asset is suitable for its intended publication.",
+    "Evaluate consent, attribution, accessibility and licence evidence before exporting a finished media product."
   ],
   "success_criteria": [
-    "Apply an editing workflow while checking consent, attribution, accessibility and usage rights.",
-    "Use evidence, vocabulary or calculations to support an explanation.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can preserve original files and maintain traceable working versions.",
+    "I can distinguish permission to view an asset from permission to reuse or adapt it.",
+    "I can document consent, attribution and licence conditions and identify unresolved rights.",
+    "I can check captions, audio clarity, export format and playback using a quality checklist."
   ],
   "key_vocabulary": [
     {
-      "term": "licence",
-      "meaning": "A key term for explaining editing digital media responsibly accurately."
+      "term": "non-destructive editing",
+      "meaning": "Editing that preserves original media and stores changes separately."
     },
     {
-      "term": "consent",
-      "meaning": "A key term for explaining editing digital media responsibly accurately."
+      "term": "licence",
+      "meaning": "Terms specifying how a creator permits a work to be used, shared or adapted."
     },
     {
       "term": "attribution",
-      "meaning": "A key term for explaining editing digital media responsibly accurately."
+      "meaning": "Credit identifying a creator and source in the form required by permission or licence."
+    },
+    {
+      "term": "informed consent",
+      "meaning": "Agreement made after a person understands the intended recording, audience and distribution."
+    },
+    {
+      "term": "asset log",
+      "meaning": "A record of each asset's creator, source, licence, permission evidence and intended use."
     },
     {
       "term": "accessibility",
-      "meaning": "A key term for explaining editing digital media responsibly accurately."
+      "meaning": "Designing media so people with different sensory and access needs can use its information."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "Start with a practical question",
-      "body": "Consider this situation: Review a fictional asset log. Identify assets with clear permission, those needing consent or attribution and those to replace before publication. What do you know, what evidence is needed and what should not be assumed?"
+      "heading": "A publication decision, not just an editing task",
+      "body": "A school team is preparing a short public-information video containing an interview, an online photograph, music and an original animation. The team can view all four assets but has not confirmed that each may be republished. Use fictional asset records to decide which are ready, which need evidence and which should be replaced. Do not collect personal data or publish learner images during this exercise."
     },
     {
       "section_type": "explanation",
-      "heading": "Key ideas and principles",
-      "body": "A media workflow includes planning, sourcing assets, organising files, editing, exporting and quality checking. Permission to access a file does not automatically grant publication rights. Obtain consent for identifiable people where required, check licences for music and images, attribute material as required and provide captions or transcripts. Record sources and keep originals."
+      "heading": "Plan a reversible and traceable workflow",
+      "body": "Organise project folders for originals, working copies, graphics, audio, exports and documentation. Preserve originals and use descriptive filenames and version numbers. Plan the audience, platform, aspect ratio, resolution, frame rate and file-size constraints before editing. Arrange and trim clips, balance dialogue and background audio, add titles and captions, then export a review copy. Non-destructive editing allows revision without overwriting source media. A playable file can still be inaccurate, inaccessible or unlawful to publish."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Check rights, consent and attribution separately",
+      "body": "Public visibility does not establish reuse permission. Check whether the exact licence permits copying, adaptation and the intended distribution. Some licences require creator credit, a source link and disclosure of changes; others restrict derivatives or require share-alike terms. For identifiable people, confirm that consent covers the intended purpose, audience and distribution. If rights are unclear, pause publication and replace the asset with original or clearly permitted material."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A learner finds a photograph on a public website. It can be viewed, but reuse terms are unclear. Check the licence or obtain permission, or use an original image with informed consent."
+      "heading": "Assess a fictional asset log",
+      "body": "Asset A is an original animation with creator and date recorded. Asset B is a fictional CC BY photograph whose log records creator, source, licence and cropping. Asset C is a learner interview approved for classroom screening only. Asset D is a music track with no reuse permission. A and B may proceed after final checks. C must not be used online without appropriate new consent; D must be replaced or cleared. The decision follows recorded evidence, not popularity or ease of access."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Examine another example of editing digital media responsibly. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "heading": "Build an asset decision record",
+      "body": "For each fictional asset, record creator, source, licence or permission, permitted actions, attribution wording, intended audience and decision. Mark READY, HOLD FOR EVIDENCE or REPLACE. Explain why a source URL alone is not proof of permission."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply your understanding",
-      "body": "Review a fictional asset log. Identify assets with clear permission, those needing consent or attribution and those to replace before publication. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
+      "heading": "Prepare an export checklist",
+      "body": "For a fictional 90-second school video, check factual accuracy, consent, licences, attribution, caption accuracy, dialogue clarity, balanced audio, aspect ratio, resolution, playback, filename and version record. Identify two reasons to stop publication even if the video plays correctly."
     },
     {
       "section_type": "real_world_application",
-      "heading": "Application in context",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+      "heading": "Apply the process to a new scenario",
+      "body": "A community clip contains a recognisable child and background music. Identify the permissions and licence evidence needed before release. Recommend a safer alternative if evidence cannot be obtained. Do not upload or share real people's images or voices as part of the task."
     },
     {
       "section_type": "reflection",
       "heading": "Review and improve",
-      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+      "body": "Explain the difference between technical readiness and publication permission. Identify one assumption that could create a rights or privacy problem and state what evidence would resolve it."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-media-technology-digital-editing-rights-p1",
-      "prompt": "Explain one key principle in editing digital media responsibly.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A photograph is visible on a public website but has no reuse licence. Is it ready for a school video?",
+      "expected_answer": "No. Public visibility is not reuse permission; obtain permission or replace it with original or clearly licensed material.",
+      "explanation": "The decision must be supported by a licence or permission record.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-media-technology-digital-editing-rights-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "A CC BY photograph is cropped. Name three items to record for attribution.",
+      "expected_answer": "Creator, source, licence and a note that the image was cropped; follow the exact licence conditions.",
+      "explanation": "Record enough information for another person to verify origin and permitted use.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-media-technology-digital-editing-rights-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "An interviewee agreed to classroom screening but not online distribution. What should the editor do?",
+      "expected_answer": "Do not publish the identifiable contribution online; obtain appropriate consent for the new use or remove it.",
+      "explanation": "Consent is specific to purpose, audience and distribution.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-media-technology-digital-editing-rights-a1",
-      "prompt": "Describe the main ideas in editing digital media responsibly and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "A draft uses an original animation, a CC BY photo with incomplete attribution, an interview approved only for classroom use and unlicensed music. Classify each and justify the next action. (6 marks)",
+      "expected_answer": "Animation may proceed after review (1); photo is held until attribution is complete (2); interview is held or removed because the audience exceeds consent (1); music is replaced or permission is obtained (2).",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-media-technology-digital-editing-rights-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Describe a reversible editing and quality-assurance workflow for an accessible short video. Include four checks and explain why technical quality does not establish publication rights. (6 marks)",
+      "expected_answer": "Preserve originals, version the project, edit working copies, check accuracy, audio, captions, aspect ratio/export and playback, and separately document licences and consent.",
+      "mark_allocation": 6
     }
   ],
   "teacher_notes": [
@@ -127,7 +142,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "dab15776ed8b4e94180aeef26955a0de6a5acd8ab1559d9f624befed2782cabb"
+  "content_hash": "055bfbbaf1ad28cf1ad91078ab0178899203c33e559a218906bd28979d2ecac5"
 }
