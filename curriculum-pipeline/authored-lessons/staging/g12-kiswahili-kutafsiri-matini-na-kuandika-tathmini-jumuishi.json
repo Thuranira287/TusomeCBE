@@ -52,7 +52,7 @@
     {
       "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-p1",
       "prompt": "Kwa nini msomaji anapaswa kuchunguza tofauti za muda kati ya vyanzo viwili?",
-      "expected_answer": "Taarifa zinaweza kuelezea vipindi tofauti; kutambua muda huzuia hitimisho lisilo sahihi kuhusu mabadiliko au ulinganifu.",
+      "expected_answer": "Vyanzo vinaweza kuelezea vipindi tofauti; kutambua muda huzuia hitimisho lisilo sahihi kuhusu mabadiliko au ulinganifu.",
       "explanation": "Jibu bora hutaja chanzo na kueleza jinsi ushahidi unavyounga mkono tafsiri.",
       "difficulty": "FOUNDATION"
     },
@@ -65,7 +65,7 @@
     },
     {
       "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-p3",
-      "prompt": "Ni kwa namna gani mapungufu ya taarifa yawekwe katika waraka?",
+      "prompt": "Ni kwa namna gani mapungufu ya taarifa yanafaa kuonyeshwa katika waraka?",
       "expected_answer": "Yaelezwe wazi, yahusishwe na ushahidi uliopo na yaonyeshe hitaji la taarifa zaidi kabla ya kutoa hitimisho thabiti.",
       "explanation": "Pitia chanzo na muktadha kabla ya kutoa hitimisho la uhakika.",
       "difficulty": "PROFICIENT"
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "c136fd0ca58f5c8dc1c965c2adf4c0189d5a21441d22460f0ca7293158da6747"
+  "content_hash": "d0484d96dada2535b0dd3a1b4d112e0cd7a2c45ab601047232a29598a14f6e86"
 }
