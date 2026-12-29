@@ -97,7 +97,7 @@
     },
     {
       "question_id": "g11-arabic-extended-interview-reading-and-oral-retelling-a2",
-      "prompt": "Revise your oral and written responses after feedback. Identify one interpretation you qualified and explain why.",
+      "prompt": "The learner submits a corrected Arabic retelling, identifies one detail whose meaning or sequence changed after replaying the interview, and explains the vocabulary or grammatical clue used to resolve it.",
       "expected_answer": "The learner identifies a specific overstatement, replaces it with a source-attributed and evidence-matched statement, and explains the revision.",
       "mark_allocation": 5
     }
@@ -105,7 +105,7 @@
   "teacher_notes": [
     "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
     "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
-    "Qualified Arabic subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Qualified Arabic subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. Review all target-language examples and any pronunciation, script, grammar or register guidance before approval.",
     "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
     "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
   ],
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "8b4c3fcea6bd80e575503d9564595d5b65c51fb7d2deda3827c1127978f8160c"
+  "content_hash": "4bf38773d29d5028c87b4ca7fa127b6299524f2fcf27d077fc5b2965c6054fe1"
 }
