@@ -92,8 +92,8 @@
     {
       "question_id": "g11-german-interview-comprehension-and-narrative-report-a1",
       "prompt": "Read the original account, complete the interview listening record, deliver a 2–3 minute German retelling and write a 130–160 word report.",
-      "expected_answer": "Reading comprehension 5; listening and sequence 5; spoken clarity, grammar and interaction 7; written organisation and accuracy 7.",
-      "mark_allocation": 25
+      "expected_answer": "Reading comprehension 4; listening accuracy and evidence 5; oral clarity and interaction 5; written coherence and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g11-german-interview-comprehension-and-narrative-report-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "dfc4fda8dc74b0ae47becbee10b33b7f610273fb1ebadff0d2edae3e196ca976"
+  "content_hash": "25ea05d0b7a038c0e685934bb2da160d23a45aec0b0c247b36cb5d95482bcee5"
 }
