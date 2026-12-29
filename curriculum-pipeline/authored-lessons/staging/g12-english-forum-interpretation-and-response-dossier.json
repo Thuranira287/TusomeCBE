@@ -75,8 +75,8 @@
     {
       "question_id": "g12-english-forum-interpretation-and-response-dossier-a1",
       "prompt": "Use only the original fictional source pack and teacher-read or original recorded forum. Submit a source comparison, listening map, assessed group synthesis and a 500–600 word individual dossier.",
-      "expected_answer": "Extended reading and source comparison 6; listening interpretation 6; spoken synthesis and responsive interaction 6; written dossier, limitations and clarity 8.",
-      "mark_allocation": 25
+      "expected_answer": "Comparative reading and source interpretation 5; listening verification 4; oral briefing and interaction 5; written synthesis, register and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g12-english-forum-interpretation-and-response-dossier-a2",
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "6a0ddddd4403a7324e8c6cb784cbe6a3cdbf541e6230a76184100d1aba9cae45"
+  "content_hash": "893bd8de7a37258e691b9cef6becb0c4443f14e674338351d971d22b684e1b15"
 }
