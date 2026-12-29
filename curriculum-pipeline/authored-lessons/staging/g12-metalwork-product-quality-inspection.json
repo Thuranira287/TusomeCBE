@@ -3,107 +3,126 @@
   "lesson_id": "g12-metalwork-product-quality-inspection",
   "grade": "12",
   "learning_area": "Metalwork",
-  "topic": "Dimensional inspection and product quality",
+  "topic": "Metalwork dimensional inspection, tolerances and measurement evidence",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 50,
   "learning_intentions": [
-    "Use a product specification and measurements to assess whether a component meets stated tolerances."
+    "Assess fictional component measurements against a stated dimensional specification and tolerance.",
+    "Explain measurement uncertainty and prepare a traceable response to a non-conforming component."
   ],
   "success_criteria": [
-    "Use a product specification and measurements to assess whether a component meets stated tolerances.",
-    "Use evidence, vocabulary or calculations to support an explanation.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can calculate the acceptable range from a nominal dimension and tolerance.",
+    "I can classify supplied readings without changing or rounding away a failure.",
+    "I can identify factors affecting measurement reliability.",
+    "I can record and escalate a non-conformance without undertaking machining or hot work."
   ],
   "key_vocabulary": [
     {
-      "term": "specification",
-      "meaning": "A key term for explaining dimensional inspection and product quality accurately."
+      "term": "nominal dimension",
+      "meaning": "The target dimension stated on a drawing or specification."
     },
     {
       "term": "tolerance",
-      "meaning": "A key term for explaining dimensional inspection and product quality accurately."
+      "meaning": "The permitted variation from a nominal dimension."
     },
     {
-      "term": "caliper",
-      "meaning": "A key term for explaining dimensional inspection and product quality accurately."
+      "term": "measurement uncertainty",
+      "meaning": "A range or quantified doubt associated with a measured value."
+    },
+    {
+      "term": "calibration",
+      "meaning": "A documented comparison of an instrument with a reference standard."
+    },
+    {
+      "term": "sampling",
+      "meaning": "Selecting a defined subset of items for inspection under a stated plan."
     },
     {
       "term": "non-conformance",
-      "meaning": "A key term for explaining dimensional inspection and product quality accurately."
+      "meaning": "A result or condition that does not satisfy a stated requirement."
+    },
+    {
+      "term": "traceability",
+      "meaning": "The ability to connect a measurement and decision to the item, instrument, method and record."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "Start with a practical question",
-      "body": "Consider this situation: Use a fictional inspection sheet for three components. Classify each against the stated tolerance and explain what should happen to a non-conforming item. What do you know, what evidence is needed and what should not be assumed?"
+      "heading": "A measurement must be compared with a requirement",
+      "body": "A fictional batch of metal identification plates has a drawing, a tolerance and an inspection sheet. Some readings are close to the limit. Learners classify the data and recommend a record-based response. No learner operates cutting, grinding, drilling or hot-work equipment."
     },
     {
       "section_type": "explanation",
-      "heading": "Key ideas and principles",
-      "body": "Quality inspection compares a component with its specification. Dimensions, surface condition, alignment and finish can be checked using suitable tools and a documented method. Measurement uncertainty, tool condition and operator technique affect results. Use supplied measurements or safe demonstrations; powered cutting, grinding and hot work require qualified supervision."
+      "heading": "Interpret nominal dimensions and tolerance",
+      "body": "A drawing dimension of 100 mm ± 0.5 mm gives an acceptable interval from 99.5 mm to 100.5 mm inclusive. A result outside this interval is non-conforming under the stated requirement. Do not change the nominal value or round a failing result to make it pass. Confirm the drawing revision, unit and measurement location before comparison."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Understand measurement reliability",
+      "body": "Measurement depends on instrument resolution and condition, calibration status, measuring technique, temperature, surface condition and operator consistency. A reading close to a limit may need a defined repeat or confirmation method by a competent inspector. Record the instrument ID, date, method and actual value. A displayed number with many decimal places does not guarantee accuracy."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Use inspection plans and control defects",
+      "body": "An inspection plan states the characteristic, acceptance criterion, sample size or frequency, method, responsible role and record. Sampling can identify process trends but does not prove every uninspected item conforms. Non-conforming items should be identified and controlled so they are not accidentally used. Disposition—rework, repair, accept by concession or reject—requires authorised decision under the applicable quality process."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A drawing specifies 100 mm ±1 mm. A measured 100.6 mm is within 99–101 mm, assuming a suitable instrument and method."
+      "heading": "Worked example: classify a batch",
+      "body": "A fictional drawing specifies 100 mm ± 0.5 mm. Four supplied readings are 99.7, 100.2, 100.6 and 100.5 mm. The first, second and fourth are within the inclusive range; 100.6 mm is outside by 0.1 mm. Record the actual result and item ID, check instrument and method, and refer the item for authorised disposition. Do not instruct a learner to re-machine it."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Examine another example of dimensional inspection and product quality. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "heading": "Review a measurement record",
+      "body": "A record lists values but omits the drawing revision and instrument ID. Identify which conclusions can be made and what evidence is missing. Explain why a passing reading from an unverified instrument may not be sufficient for a formal release."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply your understanding",
-      "body": "Use a fictional inspection sheet for three components. Classify each against the stated tolerance and explain what should happen to a non-conforming item. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
-    },
-    {
-      "section_type": "real_world_application",
-      "heading": "Application in context",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+      "heading": "Prepare an inspection summary",
+      "body": "Use a fictional table of component IDs and measurements to classify each against its tolerance. State the sample size, identify any non-conforming items and prepare a short traceable summary with method, instrument and escalation."
     },
     {
       "section_type": "reflection",
       "heading": "Review and improve",
-      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+      "body": "Explain why inspection is a comparison with a specified requirement, not simply a judgement that an item 'looks right'. Identify one limitation of sampling and one reason to preserve the original reading."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-metalwork-product-quality-inspection-p1",
-      "prompt": "Explain one key principle in dimensional inspection and product quality.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A dimension is 50 mm ± 0.2 mm. State the acceptable range.",
+      "expected_answer": "49.8 mm to 50.2 mm inclusive.",
+      "explanation": "Apply the tolerance above and below the nominal value.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-metalwork-product-quality-inspection-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "A 100 mm ± 0.5 mm specification has a recorded value of 100.6 mm. How far outside the upper limit is it?",
+      "expected_answer": "0.1 mm above the upper limit of 100.5 mm.",
+      "explanation": "Calculate the limit before comparing the reading.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-metalwork-product-quality-inspection-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Why should an inspection record include instrument ID and drawing revision?",
+      "expected_answer": "They allow the result to be traced to the measurement method and the correct acceptance requirement.",
+      "explanation": "Without traceability, a measurement may be impossible to verify.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-metalwork-product-quality-inspection-a1",
-      "prompt": "Describe the main ideas in dimensional inspection and product quality and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "prompt": "A drawing specifies 75 mm ± 0.3 mm. Classify readings 74.8, 75.2 and 75.4 mm. (5 marks)",
+      "expected_answer": "Acceptable range 74.7–75.3 mm. First two conform; 75.4 mm is 0.1 mm above the upper limit and is non-conforming.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-metalwork-product-quality-inspection-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "prompt": "List four details needed for a traceable dimensional inspection record and explain one limitation of sampling. (5 marks)",
+      "expected_answer": "Item ID, drawing revision, dimension/tolerance, actual reading, units, instrument ID, method, date and inspector are suitable. Sampling does not prove every uninspected item conforms.",
       "mark_allocation": 5
     }
   ],
@@ -127,7 +146,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "33ad18582dfb569705f859db40f35ac21f932b2df24fd5af5ce4dc831b0d1398"
+  "content_hash": "0ee66f190edcbcdea7e56800766a01edfaca39eba6ba79a674ae3d5fdf4662dd"
 }
