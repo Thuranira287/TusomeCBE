@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship-practice-1",
+      "question_id": "12-wood-technology-p1",
       "prompt": "Name two environmental factors that can affect a wooden product's service life.",
       "expected_answer": "Moisture and sunlight/temperature variation; other valid examples include rain exposure and ventilation.",
       "explanation": "Environmental conditions influence moisture movement and surface deterioration.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship-practice-2",
+      "question_id": "12-wood-technology-p2",
       "prompt": "A load-bearing component is cracked. Should a learner continue using the item while monitoring it?",
       "expected_answer": "No. Withdraw it from use and refer it to a competent adult for assessment.",
       "explanation": "A structural defect may create immediate risk; monitoring is not a substitute for making the item safe.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship-practice-3",
+      "question_id": "12-wood-technology-p3",
       "prompt": "Why does a surface finish not guarantee that timber will never move?",
       "expected_answer": "Timber continues to exchange moisture with its environment; a finish may slow but does not eliminate moisture movement.",
       "explanation": "Finishes are protective measures with limits, not a guarantee against dimensional change.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship-assessment-1",
+      "question_id": "12-woodtech-a1",
       "prompt": "Prepare an inspection schedule for a fictional outdoor wooden bench, including at least five checks and suitable action triggers. (8 marks)",
       "expected_answer": "Checks include joint stability, fasteners, cracks/splinters, moisture or decay indicators, finish condition and stability; actions include record, isolate/withdraw and qualified maintenance based on risk.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship-assessment-2",
+      "question_id": "12-woodtech-a2",
       "prompt": "Explain how design, environment and maintenance interact to affect service life. (8 marks)",
       "expected_answer": "Appropriate material and joint design, exposure conditions and timely inspection/maintenance jointly affect deterioration and continued fitness for use.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship-assessment-3",
+      "question_id": "12-woodtech-a3",
       "prompt": "Recommend two material-stewardship actions and identify one limitation. (4 marks)",
       "expected_answer": "Repair or replace components where safe, reuse suitable material and dispose responsibly; limitation: not all damaged or treated material can safely be reused.",
       "mark_allocation": 4
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "8d212a055261d9e27308696752604a7d3e497ba6259aff4d23347d8ea87c19a9",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
