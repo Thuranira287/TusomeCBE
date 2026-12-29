@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-physics-momentum-impulse-collisions",
+  "grade": "11",
+  "learning_area": "Physics",
+  "topic": "Momentum, impulse and collision evidence",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Calculate signed momentum and impulse in one-dimensional events and evaluate a collision model using conservation of momentum."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "model",
+      "meaning": "A simplified representation used to explain or predict a system."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Observations or measurements used to support or challenge an explanation."
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "A limitation or range of doubt associated with a measurement or inference."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Question and context",
+      "body": "Trolley A (0.50 kg) moves at +1.2 m s⁻¹ and collides with stationary trolley B (0.50 kg). If they stick, total initial momentum is +0.60 kg m s⁻¹ and their shared speed is +0.60 m s⁻¹. Initial kinetic energy is 0.36 J; final kinetic energy is 0.18 J. Treat the scenario as fictional supplied data and do not generalise beyond the stated conditions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific principles",
+      "body": "Momentum p = mv is a vector, so choose a positive direction and retain signs. Impulse J equals change in momentum, Δp = mv − mu, and equals average resultant force multiplied by contact time. In an isolated system with negligible external impulse, total momentum is conserved. Kinetic energy is conserved only in ideal elastic collisions; in inelastic collisions some becomes other forms. For a fixed momentum change, increasing stopping time reduces average force. This does not make every collision safe."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A 0.20 kg ball moves at +8.0 m s⁻¹ and rebounds at −5.0 m s⁻¹. Δp = 0.20(−5−8) = −2.6 N s. If contact lasts 0.010 s, average force = −2.6/0.010 = −260 N. The negative sign indicates force opposite the chosen positive direction; this is not the peak force."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Calculate signed momentum before and after a two-cart collision, then compare totals. For a 0.4 kg cart changing velocity from +2.0 to +0.5 m s⁻¹, find impulse and discuss friction and timing uncertainty."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A 0.30 kg trolley at +2.0 m s⁻¹ sticks to a stationary 0.20 kg trolley. Find their common velocity and state the assumption. Then calculate impulse for a 0.15 kg ball changing from +10 to −6 m s⁻¹ in 0.020 s."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Explain how a padded barrier changes average force for a given momentum change and why momentum conservation requires negligible external impulse."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-physics-momentum-impulse-collisions-p1",
+      "prompt": "State the central principle used in this lesson and define one key term.",
+      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
+      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-physics-momentum-impulse-collisions-p2",
+      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
+      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
+      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-physics-momentum-impulse-collisions-p3",
+      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
+      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
+      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-physics-momentum-impulse-collisions-a1",
+      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
+      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g11-physics-momentum-impulse-collisions-a2",
+      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
+      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent subject-specialist reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "5b738ac7505ab25bc72bf51efa860f0f94fb94774cc3073a551c4c312395e7ff"
+}
