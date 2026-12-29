@@ -47,12 +47,12 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "Suppose a speaker says that an activity was successful, while the written note records that only some participants completed it. A careful learner does not simply choose one version. The learner attributes each statement, checks the time period and explains what further evidence would resolve the difference. In an oral response, summarise both positions before giving a qualified conclusion."
+      "body": "Suppose a speaker says that an activity was successful, while the written note records that only some participants completed it. A careful learner does not simply choose one version. The learner attributes each statement, checks the time period and explains what further evidence would resolve the difference. In an oral response, summarise both positions before giving a qualified conclusion.\n\nTEXTE A — COMPTE RENDU FICTIF\nUn centre communautaire a lancé un programme de compétences numériques. Cinquante personnes se sont inscrites et trente ont participé à la première séance. Les organisateurs indiquent que plusieurs participants ont demandé des séances supplémentaires. Aucun bilan des compétences acquises n'a encore été publié.\n\nTEXTE B — COMMENTAIRE FICTIF\nUne formatrice estime que le programme est utile, mais elle rappelle que le nombre d'inscriptions ne mesure pas les apprentissages. Elle propose une activité diagnostique avant la formation et une tâche pratique après la formation. Elle demande aussi de tenir compte des personnes qui n'ont pas d'appareil ou de connexion fiable.\n\nSCRIPT D'ÉCOUTE — À LIRE DEUX FOIS\nJournaliste : Quelle différence voyez-vous entre les deux textes ?\nFormatrice : Le premier présente des chiffres de participation. Le second interprète ces chiffres et propose une méthode d'évaluation.\nJournaliste : Quelles informations manquent ?\nFormatrice : Nous avons besoin de résultats d'apprentissage, d'informations sur l'accès aux appareils et de commentaires des personnes qui n'ont pas participé.\nJournaliste : Quelle recommandation faites-vous ?\nFormatrice : Publier une évaluation transparente avant d'élargir le programme."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided reading and listening rehearsal",
-      "body": "With the teacher, annotate the original source pack. Use one colour or symbol for main ideas, another for supporting details and a question mark for uncertainty. Listen once for the overall message and again for details. Compare notes with a partner and correct any statement that was attributed to the wrong speaker."
+      "body": "With the teacher, annotate the original source pack. Use one colour or symbol for main ideas, another for supporting details and a question mark for uncertainty. Listen once for the overall message and again for details. Compare notes with a partner and correct any statement that was attributed to the wrong speaker.\n\nSCORING RUBRIC — 25 MARKS\nReading and comparison (5): identify each text's purpose (2), two accurate comparative details (2), identify a gap or bias (1). Listening (5): identify the speaker's position (2), capture two accurate points (2), note one limitation (1). Speaking/briefing (5): logical sequence (2), clear comparison and attribution (2), respond to one follow-up (1). Writing (5): suitable formal structure (2), synthesis supported by evidence (2), language accuracy/cohesion (1). Reflection (5): identify a weakness in own interpretation (2), correct it using source evidence (2), set a specific next step (1)."
     },
     {
       "section_type": "independent_practice",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "5b47a179eecf8864a2496987b2042271c84d0439e222b2d76df91820cfcea495"
+  "content_hash": "866377a637a4cdd583730dfa0414eb24b2f920cb7fc199411e2efb0a83535b71"
 }
