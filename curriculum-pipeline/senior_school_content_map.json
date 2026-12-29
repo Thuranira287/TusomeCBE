@@ -39,6 +39,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g10-biology-cell-membrane-transport-osmosis",
+      "grade": "10",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g10-biology-observing-variation-and-fair-sampling",
       "grade": "10",
       "subject": "Biology",
@@ -65,6 +72,13 @@
       "subject": "Business Studies",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-chemistry-conservation-mass-balanced-equations",
+      "grade": "10",
+      "subject": "Chemistry",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     },
     {
       "lesson_id": "g10-chemistry-separating-mixtures",
@@ -188,6 +202,13 @@
       "subject": "French",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g10-general-science-material-life-cycle-waste-hierarchy",
+      "grade": "10",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     },
     {
       "lesson_id": "g10-general-science-water-quality-indicators",
@@ -363,6 +384,13 @@
     },
     {
       "lesson_id": "g10-physics-measuring-motion",
+      "grade": "10",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-physics-resultant-force-newtons-laws",
       "grade": "10",
       "subject": "Physics",
       "role": "PATHWAY_ELECTIVE",
