@@ -3,104 +3,123 @@
   "lesson_id": "g12-electricity-diagnostic-evidence-deenergised-training-model",
   "grade": "12",
   "learning_area": "Electricity",
-  "topic": "Analysing diagnostic evidence from a de-energised training model",
+  "topic": "Interpreting diagnostic records from a de-energised low-voltage training model",
   "sequence": 3,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Analyse interpreting supplied diagnostic records using supplied fictional examples and clearly stated assumptions.",
-    "Communicate a reasoned conclusion while recognising the limits of classroom evidence."
+    "Distinguish a recorded observation, a test result, an inference and a confirmed fault in a fictional training-model case.",
+    "Evaluate the limits of supplied diagnostic evidence without connecting instruments or energising equipment."
   ],
   "success_criteria": [
-    "Use the relevant terms and supplied data accurately when explaining interpreting supplied diagnostic records.",
-    "Apply the reasoning to a new fictional case and justify the conclusion with evidence.",
-    "Identify missing information and state a safe, responsible next step."
+    "I can identify the test conditions and reference expectation in a supplied record.",
+    "I can classify conclusions as supported, uncertain or not established.",
+    "I can explain why one continuity result does not prove safe isolation or identify a root cause.",
+    "I can state the safe boundary between classroom analysis and work by a competent person."
   ],
   "key_vocabulary": [
     {
+      "term": "observation",
+      "meaning": "A directly recorded feature or event, such as a visible condition or instrument reading."
+    },
+    {
+      "term": "reference condition",
+      "meaning": "The expected value or state supplied for comparison in a defined test setup."
+    },
+    {
       "term": "continuity",
-      "meaning": "A key concept used when reasoning about interpreting supplied diagnostic records."
+      "meaning": "An electrical path that allows current to pass under the conditions of a suitable test."
     },
     {
-      "term": "open circuit",
-      "meaning": "A recorded direction or feature that helps interpret interpreting supplied diagnostic records."
-    },
-    {
-      "term": "diagnostic evidence",
-      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+      "term": "inference",
+      "meaning": "A conclusion drawn from evidence that may still require confirmation."
     },
     {
       "term": "isolation",
-      "meaning": "A check that helps prevent unsupported conclusions about interpreting supplied diagnostic records."
+      "meaning": "A controlled process that separates equipment from energy sources under approved procedures."
+    },
+    {
+      "term": "verification",
+      "meaning": "A documented check that a required condition has been achieved using an approved method."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "A practical question about interpreting supplied diagnostic records",
-      "body": "This lesson explores interpreting supplied diagnostic records through a fictional classroom case. Learners begin by identifying the task, the information supplied and the decisions that are outside the scope of the exercise. The aim is to reason carefully from evidence rather than make assumptions."
+      "heading": "What can a diagnostic record actually prove?",
+      "body": "A fictional low-voltage training-board record includes a labelled diagram, a reference condition and a result from a de-energised classroom model. Learners decide which statements are supported and which go beyond the evidence. They use supplied records only: no learner connects a meter, energises a circuit, opens equipment or performs electrical work."
     },
     {
       "section_type": "explanation",
-      "heading": "Principles and evidence",
-      "body": "Analysing diagnostic evidence from a de-energised training model requires attention to the stated requirements, units, context and limitations of the information. Learners use supplied records only; they do not connect meters, energise circuits or open real equipment. A continuity result does not prove safe isolation. Actual electrical work requires competent persons and approved procedures. Separate direct observations and supplied measurements from interpretations. If a value, condition or specification is missing, record the gap instead of inventing it."
+      "heading": "Read the test context before interpreting a result",
+      "body": "A diagnostic record is meaningful only when the circuit or model, test points, expected condition, instrument mode, units and test state are identified. A reading cannot be interpreted safely without knowing what was measured and under which approved conditions. Compare the result with the stated reference rather than relying on a remembered value from a different circuit."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Separate observation, inference and diagnosis",
+      "body": "An observation is the recorded result. An inference is a possible explanation supported by that result. A confirmed fault requires suitable investigation by a competent person. For example, an open-path indication at a named connector may support further investigation of that model section, but it does not prove the connector itself is defective; another part of the path or the test setup may explain the result."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Safety boundaries and isolation",
+      "body": "A de-energised classroom record is not proof that real equipment is safe. Continuity testing must only occur under approved conditions by competent persons after the required isolation and verification process. Learners must not access mains equipment, connect test instruments, remove covers or attempt repairs. A classroom result cannot certify safe isolation, establish compliance or authorise return to service."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A fictional de-energised low-voltage training-board record reports an open path at a named connector where the reference model expects continuity. This supports further investigation in the model but does not prove the cause or authorize repair."
+      "heading": "Worked example: classify the evidence",
+      "body": "The fictional reference diagram expects continuity between labelled points A and B on a de-energised training model. The supplied record shows an open-path indication. Supported: the recorded test did not show the expected path under the stated model conditions. Possible but unconfirmed: a break in the model path or a test-setup issue. Not established: a specific component failure or that any real circuit is safe. The next classroom step is to request a repeat record with setup details, not to perform a test."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Use a teacher-provided fictional data table, diagram or case related to interpreting supplied diagnostic records. Identify the variables, record evidence in a comparison table and explain whether each conclusion is supported, uncertain or not possible. Check units and assumptions before reaching a conclusion."
+      "heading": "Sort statements by evidence strength",
+      "body": "Classify five teacher-provided statements as observation, inference or unsupported diagnosis. For each, identify which field in the record would help evaluate it: test points, model state, instrument mode, reference value or repeat result."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply and communicate",
-      "body": "Prepare a short technical explanation of interpreting supplied diagnostic records using the supplied case. Include the evidence used, the method, at least one limitation and a justified recommendation within the safe scope of the exercise. Present the work as a labelled diagram, table or concise report."
+      "heading": "Write a diagnostic evidence note",
+      "body": "Using a fictional record, write a short note with model ID, test state, reference expectation, recorded result, supported interpretation, uncertainty and safe next step. Do not recommend a repair or real equipment action."
     },
     {
       "section_type": "reflection",
       "heading": "Review the limits and next steps",
-      "body": "Summarise the main principle and identify one unresolved question. Explain what further reliable information or qualified review would be needed before applying the idea in a real setting. Learners use supplied records only; they do not connect meters, energise circuits or open real equipment. A continuity result does not prove safe isolation. Actual electrical work requires competent persons and approved procedures."
+      "body": "Explain why a continuity result does not prove safe isolation. Identify the additional information a competent person would need before diagnosing or working on real equipment."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-p1",
-      "prompt": "What is the main evidence needed to reason about interpreting supplied diagnostic records?",
-      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
-      "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
+      "prompt": "A record shows an open-path indication between two labelled points. What is the observation?",
+      "expected_answer": "The supplied test record reports an open path between the named points under the stated model conditions.",
+      "explanation": "Do not add a cause to the observation.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-p2",
-      "prompt": "Why should missing information be recorded rather than guessed?",
-      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
-      "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
+      "prompt": "Give one possible explanation and one reason it is not yet a confirmed diagnosis.",
+      "expected_answer": "A break in the model path may be possible, but setup, contact or another section may explain the result; more competent investigation is needed.",
+      "explanation": "An inference is not the same as a confirmed fault.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-p3",
-      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
-      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
-      "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
+      "prompt": "Why does a continuity result not prove that real equipment is safely isolated?",
+      "expected_answer": "Continuity is a limited test result and does not replace approved isolation and verification procedures by competent persons.",
+      "explanation": "Learners must not perform electrical tests or work on real equipment.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-a1",
-      "prompt": "Use the supplied fictional case to explain interpreting supplied diagnostic records, citing at least two pieces of evidence.",
-      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
-      "mark_allocation": 7
+      "prompt": "A fictional de-energised training model is expected to show continuity between A and B. The supplied record reports an open path. State one supported conclusion, one possible explanation and one conclusion that cannot be made. (6 marks)",
+      "expected_answer": "Supported: the recorded result did not show the expected path (2). Possible explanation: an open section or test setup issue (2). Cannot conclude a particular component is defective or that real equipment is safe (2).",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-electricity-diagnostic-evidence-deenergised-training-model-a2",
-      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
-      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
-      "mark_allocation": 8
+      "prompt": "List five fields needed to interpret a supplied diagnostic record and explain one safety boundary. (4 marks)",
+      "expected_answer": "Model ID, test points, test state, instrument mode, reference value, units, date and result are suitable. Learners use supplied records only and do not connect meters or energise equipment.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -122,7 +141,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "eba399f158c768beca49b97b04dcd0ff748a6d09f5506122ece3a52b50a666c6"
+  "content_hash": "ad0388c471f61f8c54dd3f92bf8814e09803e5f63cf6d516bc70e88d8b567c53"
 }
