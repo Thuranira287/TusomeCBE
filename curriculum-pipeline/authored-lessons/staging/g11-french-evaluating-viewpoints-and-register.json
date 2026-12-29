@@ -1,1 +1,128 @@
-{"schema_version":1,"lesson_id":"g11-french-evaluating-viewpoints-and-register","grade":"11","learning_area":"French","topic":"Interpreting viewpoints and register in a short French exchange","sequence":2,"language":"en","estimated_minutes":55,"learning_intentions":["Identify the viewpoints, reasons and tone in an original French exchange about a shared community decision.","Respond orally with a supported opinion and an appropriate level of formality."],"success_criteria":["Identify the viewpoints, reasons and tone in an original French exchange about a shared community decision.","Respond orally with a supported opinion and an appropriate level of formality."],"key_vocabulary":[{"term":"à mon avis","meaning":"A phrase used to introduce a personal viewpoint."},{"term":"cependant","meaning":"A connector that introduces contrast or qualification."},{"term":"il faudrait","meaning":"A conditional expression often used to make a suggestion."},{"term":"en revanche","meaning":"A connector used to present an opposing or contrasting point."}],"sections":[{"section_type":"introduction","heading":"Purpose and context","body":"Read an original fictional exchange about whether a school club should meet during lunch or after classes. Identify who is speaking, what each person prefers and the practical concern behind each view."},{"section_type":"explanation","heading":"Interpretation and communication features","body":"Separate a speaker's position from the reason supporting it. Notice connectors such as cependant and en revanche, which signal contrast. Expressions such as il faudrait can soften a suggestion. Tone is inferred from wording and context, not from a single vocabulary item alone."},{"section_type":"worked_example","heading":"Worked example","body":"« À mon avis, le club devrait se réunir après les cours, car plusieurs élèves doivent utiliser la bibliothèque à midi. Cependant, je comprends que certains prennent le transport tôt. » Learners identify the position, reason, concession and tone in this original model."},{"section_type":"guided_practice","heading":"Guided analysis and rehearsal","body":"In groups, annotate a second short exchange. Build a two-column evidence chart showing each viewpoint and its supporting reason. Discuss whether a speaker acknowledges the other side and identify the connector that signals this."},{"section_type":"independent_practice","heading":"Independent communication task","body":"Deliver a 90-second French response stating a position, giving two reasons and acknowledging one alternative. Use at least two suitable connectors. A partner records evidence of clarity, register and response to the opposing view."},{"section_type":"reflection","heading":"Reflection and self-check","body":"Which phrase made the speaker sound less absolute? Explain how it changes the tone. Identify a phrase whose grammar or idiomatic use needs review."}],"practice_questions":[{"question_id":"g11-french-evaluating-viewpoints-and-register-p1","prompt":"What is the difference between a viewpoint and a supporting reason?","expected_answer":"A viewpoint states a position; a reason explains why the speaker holds it.","explanation":"The listener should identify both before evaluating the strength of an argument.","difficulty":"FOUNDATION"},{"question_id":"g11-french-evaluating-viewpoints-and-register-p2","prompt":"What relationship does cependant usually signal?","expected_answer":"It introduces contrast or qualification.","explanation":"Connectors show how ideas relate and help readers interpret argument structure.","difficulty":"DEVELOPING"},{"question_id":"g11-french-evaluating-viewpoints-and-register-p3","prompt":"How can a speaker disagree without sounding dismissive?","expected_answer":"Acknowledge the other view, use measured language and explain a reasoned alternative.","explanation":"Register and concession can make disagreement more constructive.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g11-french-evaluating-viewpoints-and-register-a1","prompt":"Annotate two viewpoints in a French exchange and explain their tone.","expected_answer":"Accurate viewpoints (4), reasons (4), connector interpretation (3), tone with evidence (3).","mark_allocation":14},{"question_id":"g11-french-evaluating-viewpoints-and-register-a2","prompt":"Deliver a supported French response acknowledging an alternative.","expected_answer":"Position (2), reasons (3), concession (2), connectors (2), fluency and register (3).","mark_allocation":12}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Qualified French review is required for grammar, idiom, register, pronunciation and natural usage before approval.","Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-29T06:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorised administrator approval; not available for learner publication."},"content_hash":"4b3f1fab99a2344c00ff9789322c74f6b07dca4558b2a17016291449d569e03e"}
+{
+  "schema_version": 1,
+  "lesson_id": "g11-french-evaluating-viewpoints-and-register",
+  "grade": "11",
+  "learning_area": "French",
+  "topic": "Interpreting viewpoints and register in a short French exchange",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Identify the viewpoints, reasons and tone in an original French exchange about a shared community decision.",
+    "Respond orally with a supported opinion and an appropriate level of formality."
+  ],
+  "success_criteria": [
+    "Identify the viewpoints, reasons and tone in an original French exchange about a shared community decision.",
+    "Respond orally with a supported opinion and an appropriate level of formality."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "à mon avis",
+      "meaning": "A phrase used to introduce a personal viewpoint."
+    },
+    {
+      "term": "cependant",
+      "meaning": "A connector that introduces contrast or qualification."
+    },
+    {
+      "term": "il faudrait",
+      "meaning": "A conditional expression often used to make a suggestion."
+    },
+    {
+      "term": "en revanche",
+      "meaning": "A connector used to present an opposing or contrasting point."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "Read an original fictional exchange about whether a school club should meet during lunch or after classes. Identify who is speaking, what each person prefers and the practical concern behind each view."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Interpretation and communication features",
+      "body": "Separate a speaker's position from the reason supporting it. Notice connectors such as cependant and en revanche, which signal contrast. Expressions such as il faudrait can soften a suggestion. Tone is inferred from wording and context, not from a single vocabulary item alone."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "« À mon avis, le club devrait se réunir après les cours, car plusieurs élèves doivent utiliser la bibliothèque à midi. Cependant, je comprends que certains prennent le transport tôt. » Learners identify the position, reason, concession and tone in this original model.\n\nTEXTE A — MESSAGE FICTIF\n« Notre projet est évidemment la meilleure solution. Tout le monde sera satisfait et aucun problème ne se présentera. »\n\nTEXTE B — NOTE FICTIVE DU COMITÉ\n« Le comité propose un essai de quatre semaines. Les participants pourront donner leur avis à la fin de chaque semaine. La décision définitive dépendra des résultats et des ressources disponibles. »\n\nSCRIPT D'ÉCOUTE — À LIRE DEUX FOIS\nÉlève 1 : Le premier message utilise un ton catégorique. Il promet un résultat sans présenter de preuve.\nÉlève 2 : Le deuxième emploie un registre plus prudent. Il annonce un essai et des critères de révision.\nÉlève 1 : Cela ne prouve pas encore que le projet réussira.\nÉlève 2 : Exactement. Il faut examiner les avis, les coûts et les difficultés rencontrées."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided analysis and rehearsal",
+      "body": "In groups, annotate a second short exchange. Build a two-column evidence chart showing each viewpoint and its supporting reason. Discuss whether a speaker acknowledges the other side and identify the connector that signals this.\n\nASSESSMENT RUBRIC — 25 MARKS\nReading (5): purpose and audience (2), two accurate details (2), one implication or limitation (1). Listening (5): speaker intention/position (2), two accurate details (2), fact/inference distinction (1). Speaking (5): coherent account (2), appropriate register and vocabulary (2), response to clarification (1). Writing (5): correct genre and format (2), relevant evidence and organisation (2), grammar/spelling (1). Reflection (5): identify a language/comprehension gap (2), justify a correction from the source (2), state one measurable next step (1). Teacher reads the script twice; no recording is implied. Qualified language reviewer must validate grammar, idiom, register and pronunciation before approval."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent communication task",
+      "body": "Deliver a 90-second French response stating a position, giving two reasons and acknowledging one alternative. Use at least two suitable connectors. A partner records evidence of clarity, register and response to the opposing view."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Which phrase made the speaker sound less absolute? Explain how it changes the tone. Identify a phrase whose grammar or idiomatic use needs review."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-french-evaluating-viewpoints-and-register-p1",
+      "prompt": "What is the difference between a viewpoint and a supporting reason?",
+      "expected_answer": "A viewpoint states a position; a reason explains why the speaker holds it.",
+      "explanation": "The listener should identify both before evaluating the strength of an argument.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-french-evaluating-viewpoints-and-register-p2",
+      "prompt": "What relationship does cependant usually signal?",
+      "expected_answer": "It introduces contrast or qualification.",
+      "explanation": "Connectors show how ideas relate and help readers interpret argument structure.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-french-evaluating-viewpoints-and-register-p3",
+      "prompt": "How can a speaker disagree without sounding dismissive?",
+      "expected_answer": "Acknowledge the other view, use measured language and explain a reasoned alternative.",
+      "explanation": "Register and concession can make disagreement more constructive.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-french-evaluating-viewpoints-and-register-a1",
+      "prompt": "Annotate two viewpoints in a French exchange and explain their tone.",
+      "expected_answer": "Accurate viewpoints (4), reasons (4), connector interpretation (3), tone with evidence (3).",
+      "mark_allocation": 14
+    },
+    {
+      "question_id": "g11-french-evaluating-viewpoints-and-register-a2",
+      "prompt": "Deliver a supported French response acknowledging an alternative.",
+      "expected_answer": "Position (2), reasons (3), concession (2), connectors (2), fluency and register (3).",
+      "mark_allocation": 12
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified French review is required for grammar, idiom, register, pronunciation and natural usage before approval.",
+    "Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "86aa6c52f29446a7c33cef1a9464fb89871fe32465b0c4533827a0dd3a2a0e06"
+}
