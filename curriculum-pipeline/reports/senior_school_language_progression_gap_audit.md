@@ -31,3 +31,16 @@ Status: planning and review metadata only. This document does not add learner-fa
 This audit does not alter CRE, HRE or IRE subject identities or their separate content. Religious education lessons continue to require independent subject-specific review for doctrinal accuracy, cultural sensitivity and assessment validity.
 
 Sign Language and Kenya Sign Language remain separate from Kiswahili and from each other. No lesson authoring or publication is authorised until the relevant language variety, learner eligibility, qualified specialist, accessibility and assessment requirements are confirmed. Indigenous Languages remain community- and variety-specific, consent-led and fluent-speaker validated.
+
+## Completed authoring wave — 29 December 2026
+
+Twelve original supplementary lessons have now been added to staging and mapped for Grades 11–12:
+
+- Arabic: public-announcement interpretation (Grade 11); formal request and follow-up (Grade 12).
+- French: viewpoint and register interpretation (Grade 11); community-issue report (Grade 12).
+- German: complaint and response interpretation (Grade 11); formal enquiry and recommendation (Grade 12).
+- Mandarin Chinese: public-information interpretation (Grade 11); connected account and formal message (Grade 12), with pinyin support in key vocabulary and worked examples.
+- English: tone, assumptions and reliability (Grade 11); analytical brief with evidence and limitations (Grade 12).
+- Kiswahili: uchambuzi wa dhamira, mtazamo na mbinu za lugha (Grade 11); waraka wa mapendekezo unaotegemea ushahidi (Grade 12).
+
+All twelve lessons are original Tusome supplementary drafts in staging, carry canonical content hashes and remain PENDING_REVIEW with reviewer fields null. No lesson has been approved or published. Subject specialist and authorised administrator review remain required. The religious education distinctions and the Sign Language, Kenya Sign Language and Indigenous Languages gates are unchanged.
