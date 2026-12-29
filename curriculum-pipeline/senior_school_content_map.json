@@ -107,6 +107,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g10-computer-studies-spreadsheet-modelling-formulas-references",
+      "grade": "10",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g10-core-mathematics-modelling-linear-relationships",
       "grade": "10",
       "subject": "Core Mathematics",
@@ -306,6 +313,13 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g10-marine-fisheries-aquatic-food-webs-trophic-levels-ecosystem-balance",
+      "grade": "10",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g10-marine-fisheries-aquatic-habitat-observation",
       "grade": "10",
       "subject": "Marine and Fisheries Technology",
@@ -351,6 +365,13 @@
       "lesson_id": "g10-physics-measuring-motion",
       "grade": "10",
       "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-power-mechanics-friction-lubrication-mechanical-wear",
+      "grade": "10",
+      "subject": "Power Mechanics",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
@@ -484,6 +505,13 @@
       "grade": "11",
       "subject": "Community Service Learning",
       "role": "COMPULSORY_CORE"
+    },
+    {
+      "lesson_id": "g11-computer-studies-relational-database-design-and-normalised-records",
+      "grade": "11",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     },
     {
       "lesson_id": "g11-computer-studies-representing-data-with-binary-numbers",
@@ -704,6 +732,13 @@
       "pathway": "SOCIAL_SCIENCES"
     },
     {
+      "lesson_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators",
+      "grade": "11",
+      "subject": "Marine and Fisheries Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g11-marine-fisheries-estuary-salinity-zonation",
       "grade": "11",
       "subject": "Marine and Fisheries Technology",
@@ -749,6 +784,13 @@
       "lesson_id": "g11-physics-energy-transfer-efficiency",
       "grade": "11",
       "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection",
+      "grade": "11",
+      "subject": "Power Mechanics",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
     },
@@ -892,6 +934,13 @@
     },
     {
       "lesson_id": "g12-computer-studies-cybersecurity-authentication-and-safe-account-practices",
+      "grade": "12",
+      "subject": "Computer Studies",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-computer-studies-data-validation-and-relational-integrity",
       "grade": "12",
       "subject": "Computer Studies",
       "role": "PATHWAY_ELECTIVE",
@@ -1123,6 +1172,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance",
+      "grade": "12",
+      "subject": "Media Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g12-media-technology-digital-editing-rights",
       "grade": "12",
       "subject": "Media Technology",
@@ -1194,6 +1250,13 @@
     },
     {
       "lesson_id": "g12-wood-production-quality",
+      "grade": "12",
+      "subject": "Wood Technology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-wood-technology-product-service-life-maintenance-material-stewardship",
       "grade": "12",
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
