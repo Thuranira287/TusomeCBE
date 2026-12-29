@@ -92,8 +92,8 @@
     {
       "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-a1",
       "prompt": "Complete a comparative reading grid, listening verification notes, a 3–4 minute oral briefing and a 180–220 word Arabic synthesis using only the original supplied source pack.",
-      "expected_answer": "Comparative reading 6; listening verification 5; oral briefing and interaction 6; written synthesis, register and accuracy 7.",
-      "mark_allocation": 25
+      "expected_answer": "Comparative reading and source interpretation 5; listening verification 4; oral briefing and interaction 5; written synthesis, register and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "a0582908a7bc9e84a2581256cd073dda045af859cf3adac99de9e83a98e83ec5"
+  "content_hash": "764004c63ff639b49da56dfba0946f6703441106e7781cd6b3e5049c36f03cdc"
 }
