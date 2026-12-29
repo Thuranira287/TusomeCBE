@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-practice-1",
+      "question_id": "12-computer-studies-p1",
       "prompt": "A form accepts only dates in YYYY-MM-DD format. Is this validation or verification?",
       "expected_answer": "Validation, because the system checks the format rather than whether the date matches its source.",
       "explanation": "A format rule checks structure; comparing the date with a source is verification.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-practice-2",
+      "question_id": "12-computer-studies-p2",
       "prompt": "In Attendance(MemberID, SessionDate, Present), MemberID refers to Members(MemberID). Identify its role.",
       "expected_answer": "MemberID is a foreign key in Attendance referencing the primary key in Members.",
       "explanation": "The foreign key connects related records and supports referential integrity.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-practice-3",
+      "question_id": "12-computer-studies-p3",
       "prompt": "A grade field accepts only Grade 10, Grade 11 or Grade 12, but the source record says Grade 11 and the form contains Grade 12. Which control is still needed?",
       "expected_answer": "Verification against the authorised source record.",
       "explanation": "The entered value is an allowed option but is inaccurate; validation alone cannot establish truth.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-assessment-1",
+      "question_id": "12-computer-a1",
       "prompt": "For Members and Attendance tables, identify primary keys and the foreign-key relationship. Explain one benefit of referential integrity. (8 marks)",
       "expected_answer": "MemberID is the primary key in Members; AttendanceID is the primary key in Attendance; Attendance.MemberID references Members.MemberID and prevents orphan attendance records.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-assessment-2",
+      "question_id": "12-computer-a2",
       "prompt": "Propose two validation rules and two verification checks for a club register. Explain one limitation of validation. (8 marks)",
       "expected_answer": "Suitable rules include required names, approved grade values, valid dates and Yes/No attendance. Verification compares entries with authorised source records. Validation may accept plausible but incorrect information.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-assessment-3",
+      "question_id": "12-computer-a3",
       "prompt": "An attendance record contains a MemberID not present in Members. State the appropriate response and justify it. (4 marks)",
       "expected_answer": "Reject or hold the record for correction; verify the ID against an authorised register rather than guessing or silently creating a member.",
       "mark_allocation": 4
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "bd6104bbf25aef91f4fd4eba03c4fd821ce37305ae6a5e5f5f8369a594ba396c",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
