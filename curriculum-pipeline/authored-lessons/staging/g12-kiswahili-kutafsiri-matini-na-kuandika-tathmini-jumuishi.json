@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi",
+  "grade": "12",
+  "learning_area": "Kiswahili",
+  "topic": "Kutafsiri matini changamano, kusikiliza mjadala na kuandika tathmini jumuishi",
+  "sequence": 4,
+  "language": "sw",
+  "estimated_minutes": 70,
+  "learning_intentions": [
+    "Kusoma na kusikiliza taarifa ndefu, kubaini mtazamo, mfuatano na ushahidi.",
+    "Kuwasilisha maelezo ya mdomo yaliyo na mtiririko na kuandika jibu lililopangwa kwa hadhira maalumu."
+  ],
+  "success_criteria": [
+    "Ninaweza kubaini mawazo makuu, maelezo yanayoyaunga mkono na taarifa zisizo na uhakika katika matini na kazi ya kusikiliza.",
+    "Ninaweza kuzungumza kwa uwazi, kujibu swali na kuandika maelezo yenye mtiririko kwa kutaja vyanzo vya taarifa."
+  ],
+  "key_vocabulary": [],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Madhumuni na muktadha",
+      "body": "Somo hili linaendeleza stadi nne za lugha kupitia mjadala wa kubuni kuhusu matumizi ya rasilimali za kituo cha jamii. Kifurushi cha matini ni cha kubuni na kimeandikwa kwa ajili ya zoezi hili. Kazi za kusoma, kusikiliza, kuzungumza na kuandika hutathminiwa kila moja kisha kuunganishwa. Hakuna haja ya kutumia matini au rekodi iliyochapishwa."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Stadi nne na ushahidi",
+      "body": "Kusoma: Linganisha taarifa ya awali, simulizi fupi la mshiriki na dondoo la takwimu za kubuni. Chunguza tofauti za madhumuni, hadhira, muda na ushahidi. Kusikiliza: Sikiliza mjadala wa dakika 5–6 wenye mwenyekiti na wachangiaji watatu. Rekodi hoja kuu, majibu kwa hoja za wengine, mifano, lugha ya tahadhari na masuala yaliyobaki wazi. Kuzungumza: Ongoza uwasilishaji wa dakika 4 unaounganisha hoja mbili, kueleza tofauti moja na kuuliza swali la ufafanuzi kwa lugha ya staha. Usibadilishe maoni ya msemaji unapoyafupisha. Kuandika: Andika waraka wa maneno 450–550 wenye muhtasari, ulinganisho wa vyanzo, ushahidi wa mjadala, mipaka ya taarifa na mapendekezo yanayolingana na ushahidi. Tofautisha kauli ya chanzo, jambo lililotajwa moja kwa moja na hitimisho lako. Tumia msaada wa lugha unaofaa bila kuruhusu tafsiri kuchukua nafasi ya kusoma au kusikiliza kwa makini."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofafanuliwa",
+      "body": "Tuseme mzungumzaji anasema shughuli ilifanikiwa, lakini taarifa ya maandishi inaonyesha kuwa baadhi tu ya washiriki waliikamilisha. Mwanafunzi makini hachagui kauli moja bila uchunguzi. Anataja chanzo cha kila kauli, huchunguza kipindi husika na kueleza ushahidi wa ziada unaohitajika. Katika jibu la mdomo, hufupisha mitazamo yote miwili kabla ya kutoa hitimisho lenye tahadhari."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja ya kusoma na kusikiliza",
+      "body": "Kwa mwongozo wa mwalimu, weka alama kwenye kifurushi asilia cha matini. Tumia alama tofauti kwa mawazo makuu, ushahidi na taarifa zisizo na uhakika. Sikiliza mara ya kwanza kupata ujumbe wa jumla na mara ya pili kubaini maelezo. Linganisha kumbukumbu na mwenzako na sahihisha kauli iliyohusishwa na msemaji asiye sahihi."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Kazi jumuishi ya mawasiliano",
+      "body": "Tumia kifurushi asilia cha matini na mjadala wa kubuni. Wasilisha uchambuzi wa vyanzo, kumbukumbu za usikilizaji, uwasilishaji wa mdomo na waraka binafsi wa maneno 450–550. Jiandae binafsi kabla ya kazi ya mdomo. Mwalimu atumie maandishi asilia ya kusomwa au rekodi na atoe nakala inayofikika baada ya jaribio la kusikiliza."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na ukaguzi",
+      "body": "Pitia mrejesho wa kila stadi kivyake. Tambua mbinu moja ya kusoma, tabia moja ya kusikiliza, kipengele kimoja cha kuzungumza na kipengele kimoja cha kuandika cha kuboresha. Hakikisha maandishi yako hayabadilishi hitimisho kuwa ukweli na jibu la mdomo linajibu swali lililoulizwa."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-p1",
+      "prompt": "Kwa nini msomaji anapaswa kuchunguza tofauti za muda kati ya vyanzo viwili?",
+      "expected_answer": "Taarifa zinaweza kuelezea vipindi tofauti; kutambua muda huzuia hitimisho lisilo sahihi kuhusu mabadiliko au ulinganifu.",
+      "explanation": "Jibu bora hutaja chanzo na kueleza jinsi ushahidi unavyounga mkono tafsiri.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-p2",
+      "prompt": "Mwenyekiti anawezaje kuonyesha kuwa amemsikiliza mchangiaji kwa makini?",
+      "expected_answer": "Anaweza kufupisha hoja kwa usahihi, kuthibitisha maana na kuuliza swali linalohusiana bila kupotosha kauli.",
+      "explanation": "Tumia lugha sahihi na tofautisha taarifa na tafsiri.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-p3",
+      "prompt": "Ni kwa namna gani mapungufu ya taarifa yawekwe katika waraka?",
+      "expected_answer": "Yaelezwe wazi, yahusishwe na ushahidi uliopo na yaonyeshe hitaji la taarifa zaidi kabla ya kutoa hitimisho thabiti.",
+      "explanation": "Pitia chanzo na muktadha kabla ya kutoa hitimisho la uhakika.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-a1",
+      "prompt": "Tumia kifurushi asilia cha matini na mjadala wa kubuni. Wasilisha uchambuzi wa vyanzo, kumbukumbu za usikilizaji, uwasilishaji wa mdomo na waraka binafsi wa maneno 450–550.",
+      "expected_answer": "Usomaji na ulinganisho 6; usikilizaji na tafsiri 6; uwasilishaji na mwingiliano 6; waraka, ushahidi na lugha 8.",
+      "mark_allocation": 25
+    },
+    {
+      "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-a2",
+      "prompt": "Rekebisha majibu yako ya mdomo na maandishi baada ya mrejesho. Taja tafsiri moja uliyoipa tahadhari na ueleze sababu.",
+      "expected_answer": "Mwanafunzi anatambua kauli iliyozidisha ushahidi, anaibadilisha kwa kauli inayotaja chanzo na inayolingana na ushahidi, kisha anaeleza marekebisho.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified Kiswahili subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
+    "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, fictional source-task specifications and assessment prompts. No third-party textbook text, illustrations, exercises or audio are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "c136fd0ca58f5c8dc1c965c2adf4c0189d5a21441d22460f0ca7293158da6747"
+}
