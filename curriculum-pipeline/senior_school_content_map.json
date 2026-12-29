@@ -481,6 +481,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g11-biology-cellular-respiration-energy-transfer",
+      "grade": "11",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g11-biology-ecosystem-sampling-population-data",
       "grade": "11",
       "subject": "Biology",
