@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-german-interview-comprehension-and-narrative-report",
+  "grade": "11",
+  "learning_area": "German",
+  "topic": "Interpreting an extended German interview and producing a connected report",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 70,
+  "learning_intentions": [
+    "Interpret extended written and spoken information in German and identify viewpoint, sequence and evidence.",
+    "Present a coherent oral account and produce an organised written response for a defined audience."
+  ],
+  "success_criteria": [
+    "I can identify main ideas, supporting details and uncertainty in an extended text and listening task.",
+    "I can speak clearly, respond to a question and write a coherent account using attributed information."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "zunächst",
+      "meaning": "Initially or first; a sequencing expression used to introduce an opening point."
+    },
+    {
+      "term": "anschließend",
+      "meaning": "Subsequently; a connector that marks the next event or stage."
+    },
+    {
+      "term": "laut",
+      "meaning": "According to; an expression used to attribute information to a source."
+    },
+    {
+      "term": "hingegen",
+      "meaning": "By contrast; a phrase used to introduce a different perspective."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "This lesson develops four connected language skills through a fictional interview about a learner's practical project. It is a new, fictional source pack written for this activity. The reading, listening, speaking and writing tasks are assessed separately and then considered together. No published passage or recording is required."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Four skills and evidence",
+      "body": "Reading: Read an original 180–220 word German account of a fictional practical project. Identify the purpose, stages, participants, outcomes and expressions of uncertainty. Listening: Listen twice to an original 3–4 minute German interview. Note the sequence of actions, reasons for decisions, one difficulty and how the speaker responded. Speaking: Retell the project in German for 2–3 minutes using sequencing expressions and suitable past-time forms. Answer one question about a decision and explain the evidence for your answer. Writing: Write a 130–160 word German report that distinguishes what happened, why a decision was made and what remains uncertain. Keep a clear distinction between a source statement, a directly observed detail and your own inference. Use the language support appropriate to the task, but do not let translation replace active reading or listening."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Suppose a speaker says that an activity was successful, while the written note records that only some participants completed it. A careful learner does not simply choose one version. The learner attributes each statement, checks the time period and explains what further evidence would resolve the difference. In an oral response, summarise both positions before giving a qualified conclusion."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided reading and listening rehearsal",
+      "body": "With the teacher, annotate the original source pack. Use one colour or symbol for main ideas, another for supporting details and a question mark for uncertainty. Listen once for the overall message and again for details. Compare notes with a partner and correct any statement that was attributed to the wrong speaker."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Integrated communication task",
+      "body": "Read the original account, complete the interview listening record, deliver a 2–3 minute German retelling and write a 130–160 word report. Prepare independently before the oral task. The teacher should use an original read-aloud script or recording and provide an accessible transcript after the listening attempt."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Review feedback for each skill separately. Identify one reading strategy, one listening habit, one speaking feature and one writing feature to improve. Check that your final written account does not turn an inference into a fact and that your oral response answers the actual question."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-german-interview-comprehension-and-narrative-report-p1",
+      "prompt": "Why is the sequence of events important in a project report?",
+      "expected_answer": "It helps the reader understand what happened first, what followed and how decisions affected the outcome.",
+      "explanation": "A strong response identifies the source and explains how the evidence supports the interpretation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-german-interview-comprehension-and-narrative-report-p2",
+      "prompt": "How can a learner show that a statement is an explanation rather than a confirmed fact?",
+      "expected_answer": "Use attribution or qualifying language and identify whether the statement is supported by the interview.",
+      "explanation": "Use precise language and distinguish information from interpretation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-german-interview-comprehension-and-narrative-report-p3",
+      "prompt": "What should be checked when using past-time forms in a German retelling?",
+      "expected_answer": "Verb form, word order, agreement where relevant and whether the chosen form matches the intended meaning.",
+      "explanation": "Review the source and context before making a confident conclusion.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-german-interview-comprehension-and-narrative-report-a1",
+      "prompt": "Read the original account, complete the interview listening record, deliver a 2–3 minute German retelling and write a 130–160 word report.",
+      "expected_answer": "Reading comprehension 5; listening and sequence 5; spoken clarity, grammar and interaction 7; written organisation and accuracy 7.",
+      "mark_allocation": 25
+    },
+    {
+      "question_id": "g11-german-interview-comprehension-and-narrative-report-a2",
+      "prompt": "Revise your oral and written responses after feedback. Identify one interpretation you qualified and explain why.",
+      "expected_answer": "The learner identifies a specific overstatement, replaces it with a source-attributed and evidence-matched statement, and explains the revision.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified German subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
+    "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, fictional source-task specifications and assessment prompts. No third-party textbook text, illustrations, exercises or audio are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "dfc4fda8dc74b0ae47becbee10b33b7f610273fb1ebadff0d2edae3e196ca976"
+}
