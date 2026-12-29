@@ -1,6 +1,6 @@
 # Senior School Coverage Audit — Grades 10–12
 
-**Audit date:** 29 December 2026  
+**Audit date:** 30 December 2026  
 **Source of counts:** `curriculum-pipeline/senior_school_content_map.json` on the current `main` branch after PR #46 was merged.  
 **Scope:** repository catalogue and authored-lesson mapping metadata only. This audit does not claim KICD strand, sub-strand, learning-outcome, sequence or assessment alignment.
 
@@ -89,6 +89,30 @@ The map now contains **187 lessons**: Grade 10 = **63**, Grade 11 = **62**, Grad
 
 Eight original supplementary lessons have been added, one per subject in each of Grades 11 and 12. Grade 11 focuses on cellular respiration, reaction rates, momentum/impulse and catchment water balance. Grade 12 focuses on inheritance probability, dynamic equilibrium, wave interference and energy-audit analysis. Each lesson includes worked examples, guided and independent practice, assessment prompts with marking guidance, and explicit limitations. The map now contains **195 lessons**: Grade 10 = **63**, Grade 11 = **66**, Grade 12 = **66**. All eight remain `PENDING_REVIEW`; no KICD strand or learning-outcome alignment is claimed.
 
+## Technical lesson-body quality review — 30 December 2026
+
+A full-body spot audit of Grade 12 technical lessons found that mapped lesson counts alone concealed a second class of gaps: generic vocabulary definitions, broad assessment prompts and activities that did not require subject-specific reasoning. This is a quality finding, not a claim about KICD alignment.
+
+Three Grade 12 lessons have been substantively strengthened in the technical-quality remediation branch:
+
+| Subject | Revised lesson | Added depth |
+|---|---|---|
+| Media Technology | Digital editing workflow, consent, attribution and licence checks | Reversible project workflow; asset-log decisions; licence/consent distinctions; accessibility/export checks; scenario-based marking guidance |
+| Wood Technology | Production planning, cutting-list yield and dimensional quality control | Cutting-list logic; material-area and cost calculations; tolerance classification; non-conformance records; safe inspection planning |
+| Power Mechanics | Condition monitoring and preventive-maintenance planning | Symptom-versus-cause reasoning; service-interval calculations; risk-based escalation; competence and isolation boundaries |
+
+All three retain `PENDING_REVIEW`; their canonical hashes were recalculated using the repository validator's canonical JSON rules. The content remains original supplementary material and does not claim verified KICD outcome alignment.
+
+The same spot audit identified further Grade 12 lesson-body weaknesses that should be addressed before adding more lesson counts:
+
+- **Aviation — Human factors:** generic vocabulary definitions and broad practice prompts need replacement with specific workload, fatigue, communication and checklist scenarios.
+- **Building Construction — Site quality checks:** generic vocabulary and broad assessment need dimension/specification evidence, inspection records and non-conformance decisions.
+- **Electricity — Energy audit:** generic vocabulary and generic guided work need explicit kWh, demand, tariff and evidence-based efficiency calculations, with no electrical repair activity.
+- **Electricity — Diagnostic evidence:** generic vocabulary and weakly differentiated assessment need clear distinctions among observation, test record, inference and confirmed fault, using de-energised training-model data only.
+- **Metalwork — Product quality inspection and production planning:** generic terminology and broad prompts need tolerance/measurement uncertainty, inspection sampling, traceable non-conformance and process-control scenarios. No machine settings or unsupervised hot-work instructions should be added.
+
+These are concrete content-quality remediation targets based on repository lesson bodies. They do not establish that these subjects are more important than other subjects in the official curriculum. The next technical pass should remediate these identified lessons and inspect the remaining Grade 10–12 technical lesson bodies for the same generic-template pattern before authoring additional lessons.
+
 ## Catalogue entries not mapped as authored lessons
 
 | Catalogue entry | Current treatment | Required gate |
@@ -110,8 +134,8 @@ Eight original supplementary lessons have been added, one per subject in each of
 ## Next coverage priorities
 
 1. **One-lesson-per-grade subjects:** Agriculture, Business Studies, Core Mathematics, Essential Mathematics, Fasihi ya Kiswahili, Fine Arts, Geography, History and Citizenship, Home Science, Literature in English, Music and Dance, Sports and Recreation, Theatre and Film. Biology, Chemistry, General Science and Physics now have two mapped lessons in each of Grades 10–12; lesson counts do not establish depth or quality. Compare full lesson bodies before authoring; prioritize genuinely distinct learning intentions, contexts and assessment evidence rather than adding superficial variants.
-2. **Remaining technical depth:** Computer Studies, Media Technology, Wood Technology, Marine and Fisheries Technology, and Power Mechanics now have at least two mapped lessons in the grades addressed by this wave. Their lesson bodies still require specialist review; additional depth should be based on verified learning outcomes and gaps, not lesson-count targets alone.
-3. **Other uneven technical subjects:** review Aviation, Building Construction, Electricity and Metalwork at full-body level before expanding. Existing counts alone do not establish that their coverage is complete.
+2. **Remaining technical depth:** Computer Studies, Media Technology, Wood Technology, Marine and Fisheries Technology, and Power Mechanics have at least two mapped lessons per grade. The Grade 12 Media Technology, Wood Technology and Power Mechanics quality gaps above have been remediated in the current branch; independent specialist review is still required. Continue with the explicitly listed Aviation, Building Construction, Electricity and Metalwork lesson-body weaknesses.
+3. **Other technical subjects:** inspect all remaining Grade 10–12 lesson bodies for generic-template content and compare learning intentions, examples and assessment evidence before adding more lessons. Existing counts alone do not establish completeness.
 4. **Specialist language and religious education:** maintain independent qualified review gates. CRE, HRE and IRE remain distinct subjects. Arabic, French, German and Mandarin require qualified language review before approval/publication.
 
 These are repository coverage priorities, not a verified ordering of KICD requirements. New lessons must be original Tusome supplementary material, subject to independent academic review and administrator approval.
