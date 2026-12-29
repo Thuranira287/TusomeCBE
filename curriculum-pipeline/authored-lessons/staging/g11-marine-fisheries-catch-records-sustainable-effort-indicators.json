@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators",
+  "grade": "11",
+  "learning_area": "Marine and Fisheries Technology",
+  "topic": "Interpreting fisheries catch records and sustainable effort indicators",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Interpret a fictional fisheries catch dataset using effort and catch-per-unit-effort indicators while recognising limitations."
+  ],
+  "success_criteria": [
+    "I can calculate a simple catch-per-unit-effort value using consistent units.",
+    "I can explain why a change in catch per unit effort alone does not prove stock size or sustainability."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "fishing effort",
+      "meaning": "A measure of activity used to obtain a catch, such as hours or trips."
+    },
+    {
+      "term": "catch per unit effort",
+      "meaning": "Catch divided by a defined measure of fishing effort."
+    },
+    {
+      "term": "dataset",
+      "meaning": "A structured collection of observations or measurements."
+    },
+    {
+      "term": "trend",
+      "meaning": "A general pattern of change across observations over time."
+    },
+    {
+      "term": "sampling bias",
+      "meaning": "A systematic distortion caused by how observations are selected or collected."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A community fisheries group compares fictional landing records from two periods. The total catch is higher in one period, but the number of trips and hours spent fishing also changed. To interpret the figures responsibly, learners must consider effort, units, recording quality and factors that may influence catch."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "Catch-per-unit-effort (CPUE) is calculated by dividing recorded catch by a defined effort measure, such as kilograms per trip or kilograms per fishing hour. Comparisons require consistent units, definitions, methods and reasonably comparable conditions. CPUE can be a useful indicator, but it is not a direct census of fish abundance. Gear changes, fishing location, season, weather, species mix, reporting practices and changes in fisher participation can influence the result. A small or biased dataset cannot establish a long-term stock trend. Responsible decisions combine multiple evidence sources and local expert knowledge."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Fictional Record A reports 120 kg from 20 trips: 120 ÷ 20 = 6 kg per trip. Record B reports 150 kg from 30 trips: 150 ÷ 30 = 5 kg per trip. Total catch increased, but catch per trip decreased. This difference invites questions about effort, gear, location, season and species composition; it does not alone prove that a fish stock declined."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Calculate CPUE for two fictional records with the same effort unit. Check that catch and effort units are consistent. Identify at least two conditions that would need to remain comparable before interpreting the difference as a possible trend. Mark any missing or uncertain fields in the data table."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a short analysis of a teacher-provided fictional catch dataset. Calculate CPUE for each period, describe the pattern, identify at least three limitations and recommend additional information to collect. Do not use real fisher identities, locations or commercially sensitive records."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain why total catch and catch per unit effort can tell different stories. Identify one source of sampling bias and one reason a multi-season dataset may be more useful than a single observation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-practice-1",
+      "prompt": "A record shows 90 kg from 15 trips. Calculate catch per trip.",
+      "expected_answer": "6 kg per trip.",
+      "explanation": "Divide catch by the number of trips: 90 ÷ 15 = 6.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-practice-2",
+      "prompt": "Why must effort units be consistent when comparing CPUE?",
+      "expected_answer": "Different effort definitions make the values incomparable or misleading.",
+      "explanation": "A trip, an hour and a gear-day are not interchangeable measures.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-practice-3",
+      "prompt": "Does a lower CPUE prove that a fish population has declined?",
+      "expected_answer": "No. Gear, location, season, species mix, weather and reporting may affect CPUE; more evidence is needed.",
+      "explanation": "CPUE is an indicator, not a direct population census.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-assessment-1",
+      "prompt": "Calculate CPUE for 120 kg over 20 trips and 150 kg over 30 trips. Interpret the difference. (8 marks)",
+      "expected_answer": "6 kg/trip and 5 kg/trip respectively; total catch rose while catch per trip fell, requiring cautious interpretation.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-assessment-2",
+      "prompt": "Explain three factors other than stock abundance that can affect CPUE. (6 marks)",
+      "expected_answer": "Examples include gear, location, season, weather, species composition, fisher skill, reporting and changes in effort definitions.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g11-marine-fisheries-catch-records-sustainable-effort-indicators-assessment-3",
+      "prompt": "Recommend two additional data fields or evidence sources before drawing a sustainability conclusion. (6 marks)",
+      "expected_answer": "Consistent gear and location records, species composition, season/weather, length/size observations, multi-season series and local expert assessment.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "50a615c9c4ad7d8a21c23a56879adc876e5bcc8178a86af4ac27b893f6051bfb",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
