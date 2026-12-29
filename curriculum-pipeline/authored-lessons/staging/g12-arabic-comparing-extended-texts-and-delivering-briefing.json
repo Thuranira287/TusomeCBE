@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing",
+  "grade": "12",
+  "learning_area": "Arabic",
+  "topic": "Comparing extended Arabic texts and delivering a structured oral briefing",
+  "sequence": 3,
+  "language": "en",
+  "estimated_minutes": 70,
+  "learning_intentions": [
+    "Interpret extended written and spoken information in Arabic and identify viewpoint, sequence and evidence.",
+    "Present a coherent oral account and produce an organised written response for a defined audience."
+  ],
+  "success_criteria": [
+    "I can identify main ideas, supporting details and uncertainty in an extended text and listening task.",
+    "I can speak clearly, respond to a question and write a coherent account using attributed information."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "أولًا",
+      "meaning": "First; a sequencing expression used to introduce the opening point."
+    },
+    {
+      "term": "ثمّ",
+      "meaning": "Then; a connector that marks the next event or idea."
+    },
+    {
+      "term": "بحسب",
+      "meaning": "According to; an expression used to attribute information to a source."
+    },
+    {
+      "term": "من جهة أخرى",
+      "meaning": "On the other hand; a phrase used to introduce a contrasting perspective."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "This lesson develops four connected language skills through two original Arabic accounts of a fictional community initiative. It is a new, fictional source pack written for this activity. The reading, listening, speaking and writing tasks are assessed separately and then considered together. No published passage or recording is required."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Four skills and evidence",
+      "body": "Reading: Read two original Arabic texts of approximately 180–230 words each about the same fictional initiative from different roles. Compare purpose, audience, factual overlap, emphasis and omissions. Listening: Listen to a 4–5 minute Arabic clarification interview. Identify which details confirm, qualify or complicate the written accounts. Record at least two exact information points for later checking. Speaking: Deliver a 3–4 minute Arabic briefing that compares the accounts, explains one difference without assuming bad faith and answers a question from the audience. Writing: Write a 180–220 word Arabic synthesis for a school or community committee. Attribute information, use suitable formal register and state one evidence limitation. Keep a clear distinction between a source statement, a directly observed detail and your own inference. Use the language support appropriate to the task, but do not let translation replace active reading or listening."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Suppose a speaker says that an activity was successful, while the written note records that only some participants completed it. A careful learner does not simply choose one version. The learner attributes each statement, checks the time period and explains what further evidence would resolve the difference. In an oral response, summarise both positions before giving a qualified conclusion."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided reading and listening rehearsal",
+      "body": "With the teacher, annotate the original source pack. Use one colour or symbol for main ideas, another for supporting details and a question mark for uncertainty. Listen once for the overall message and again for details. Compare notes with a partner and correct any statement that was attributed to the wrong speaker."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Integrated communication task",
+      "body": "Complete a comparative reading grid, listening verification notes, a 3–4 minute oral briefing and a 180–220 word Arabic synthesis using only the original supplied source pack. Prepare independently before the oral task. The teacher should use an original read-aloud script or recording and provide an accessible transcript after the listening attempt."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Review feedback for each skill separately. Identify one reading strategy, one listening habit, one speaking feature and one writing feature to improve. Check that your final written account does not turn an inference into a fact and that your oral response answers the actual question."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-p1",
+      "prompt": "How can a reader compare two accounts without assuming that every difference is a contradiction?",
+      "expected_answer": "Check whether they describe different times, roles, purposes or levels of detail before deciding that the claims conflict.",
+      "explanation": "A strong response identifies the source and explains how the evidence supports the interpretation.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-p2",
+      "prompt": "What is the value of listening to a clarification interview after reading two accounts?",
+      "expected_answer": "It may explain context, confirm details or reveal that an apparent disagreement arose from missing information.",
+      "explanation": "Use precise language and distinguish information from interpretation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-p3",
+      "prompt": "Why should a formal synthesis attribute information to its source?",
+      "expected_answer": "Attribution lets readers distinguish the writer's conclusion from the statements made by each source.",
+      "explanation": "Review the source and context before making a confident conclusion.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-a1",
+      "prompt": "Complete a comparative reading grid, listening verification notes, a 3–4 minute oral briefing and a 180–220 word Arabic synthesis using only the original supplied source pack.",
+      "expected_answer": "Comparative reading 6; listening verification 5; oral briefing and interaction 6; written synthesis, register and accuracy 7.",
+      "mark_allocation": 25
+    },
+    {
+      "question_id": "g12-arabic-comparing-extended-texts-and-delivering-briefing-a2",
+      "prompt": "Revise your oral and written responses after feedback. Identify one interpretation you qualified and explain why.",
+      "expected_answer": "The learner identifies a specific overstatement, replaces it with a source-attributed and evidence-matched statement, and explains the revision.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations, third-party exercises or copyrighted audio are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Qualified Arabic subject review is required for language accuracy, natural usage, pronunciation, level, accessibility and assessment validity. For Mandarin, verify characters, tones and pinyin; for Arabic, verify script, morphology and register.",
+    "Use only the original fictional source pack created for this lesson or a separately rights-cleared teacher-created recording. Provide an accessible transcript after the listening attempt.",
+    "Keep pending until an independent subject specialist reviews the lesson and an authorised administrator approves the exact content hash. It is not available for learner publication."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, fictional source-task specifications and assessment prompts. No third-party textbook text, illustrations, exercises or audio are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T07:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "a0582908a7bc9e84a2581256cd073dda045af859cf3adac99de9e83a98e83ec5"
+}
