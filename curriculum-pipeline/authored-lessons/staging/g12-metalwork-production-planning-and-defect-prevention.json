@@ -3,104 +3,127 @@
   "lesson_id": "g12-metalwork-production-planning-and-defect-prevention",
   "grade": "12",
   "learning_area": "Metalwork",
-  "topic": "Planning production stages and preventing quality defects",
+  "topic": "Metalwork production planning, process control and defect prevention",
   "sequence": 3,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Analyse high-level process planning and preventive quality checks using supplied fictional examples and clearly stated assumptions.",
-    "Communicate a reasoned conclusion while recognising the limits of classroom evidence."
+    "Interpret a fictional production route and identify inspection points that can prevent defects from spreading through a batch.",
+    "Use supplied defect data to distinguish an isolated result from a possible process trend and recommend an authorised response."
   ],
   "success_criteria": [
-    "Use the relevant terms and supplied data accurately when explaining high-level process planning and preventive quality checks.",
-    "Apply the reasoning to a new fictional case and justify the conclusion with evidence.",
-    "Identify missing information and state a safe, responsible next step."
+    "I can sequence planning, material verification, first-off inspection and in-process checks.",
+    "I can identify a process risk from a supplied defect pattern without guessing at a cause.",
+    "I can explain containment, corrective-action review and verification.",
+    "I can describe safe limits for classroom analysis of metalwork production."
   ],
   "key_vocabulary": [
     {
-      "term": "process plan",
-      "meaning": "A key concept used when reasoning about high-level process planning and preventive quality checks."
+      "term": "process route",
+      "meaning": "A documented sequence of stages used to produce an item."
+    },
+    {
+      "term": "first-off inspection",
+      "meaning": "A check of the first item or sample after setup before wider production proceeds."
+    },
+    {
+      "term": "process control",
+      "meaning": "Methods used to keep a process within defined requirements."
     },
     {
       "term": "defect",
-      "meaning": "A recorded direction or feature that helps interpret high-level process planning and preventive quality checks."
+      "meaning": "A condition that prevents a product from meeting a stated requirement."
     },
     {
-      "term": "traceability",
-      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+      "term": "containment",
+      "meaning": "Immediate action to prevent suspected non-conforming items from being used or passed onward."
     },
     {
-      "term": "preventive check",
-      "meaning": "A check that helps prevent unsupported conclusions about high-level process planning and preventive quality checks."
+      "term": "corrective action",
+      "meaning": "Action intended to remove the cause of a detected non-conformance and prevent recurrence."
+    },
+    {
+      "term": "verification",
+      "meaning": "Evidence that a specified action or requirement has been completed successfully."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "A practical question about high-level process planning and preventive quality checks",
-      "body": "This lesson explores high-level process planning and preventive quality checks through a fictional classroom case. Learners begin by identifying the task, the information supplied and the decisions that are outside the scope of the exercise. The aim is to reason carefully from evidence rather than make assumptions."
+      "heading": "Prevent defects before they spread",
+      "body": "A fictional batch of 30 non-load-bearing metal labels is produced from an approved drawing. Inspection finds that the first several items have a hole position outside tolerance. Learners analyse the supplied records and propose process-control steps. They do not receive machine settings or perform drilling, cutting, grinding or hot work."
     },
     {
       "section_type": "explanation",
-      "heading": "Principles and evidence",
-      "body": "Planning production stages and preventing quality defects requires attention to the stated requirements, units, context and limitations of the information. Quality planning begins with a clear specification, material verification and staged checks. Non-conforming items must be identified, recorded and controlled; learners do not receive machine settings or hot-work instructions. Separate direct observations and supplied measurements from interpretations. If a value, condition or specification is missing, record the gap instead of inventing it."
+      "heading": "Plan a controlled process route",
+      "body": "A production plan links the drawing revision, material specification, quantity, process stages, inspection points, responsible roles and records. Typical planning stages include confirming requirements, verifying material identity, preparing a process route, checking the first item, monitoring the batch and recording final inspection. The actual operations and parameters must be determined by qualified personnel using approved equipment and procedures."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Use first-off and in-process checks",
+      "body": "A first-off inspection checks an initial item against the drawing before production continues. In-process checks monitor important characteristics at defined intervals or after a change. The inspection plan should state what is measured, the acceptance criterion, method, sample frequency and action if a result fails. Sampling provides evidence about a process but cannot guarantee every item is conforming."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Contain, investigate and verify",
+      "body": "When a defect is found, identify and hold affected items, record the lot and time window, and notify the responsible supervisor. Do not assume the cause from the appearance alone. An authorised team may investigate material, drawing revision, tool condition, setup, measurement method and operator information. Corrective action should address a supported cause, and its effectiveness must be verified before normal production resumes."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A fictional batch of 20 non-load-bearing metal identification plates is planned from a supplied drawing and material record. An approved early inspection finds an incorrect hole position; pause the batch, record the issue and review the process before continuation."
+      "heading": "Worked example: hole-position defect pattern",
+      "body": "A fictional inspection log shows the first three items within tolerance, followed by four consecutive items with the same hole-position deviation after a recorded setup change. The pattern suggests a process change may be relevant, but it does not prove the cause. Hold the affected interval, preserve measurements and setup records, notify the supervisor and request a competent review. Do not instruct learners to adjust equipment."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Use a teacher-provided fictional data table, diagram or case related to high-level process planning and preventive quality checks. Identify the variables, record evidence in a comparison table and explain whether each conclusion is supported, uncertain or not possible. Check units and assumptions before reaching a conclusion."
+      "heading": "Interpret a defect table",
+      "body": "A supplied table lists defects by item number and inspection stage. Identify whether defects are isolated or clustered, state what the pattern suggests and name two additional records needed before concluding a cause. Separate evidence from hypothesis."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply and communicate",
-      "body": "Prepare a short technical explanation of high-level process planning and preventive quality checks using the supplied case. Include the evidence used, the method, at least one limitation and a justified recommendation within the safe scope of the exercise. Present the work as a labelled diagram, table or concise report."
+      "heading": "Prepare a process-control summary",
+      "body": "For a fictional 20-item batch, create a process route with three inspection points, one first-off check, a sample plan and a non-conformance escalation path. State who authorises disposition and what evidence is retained."
     },
     {
       "section_type": "reflection",
-      "heading": "Review the limits and next steps",
-      "body": "Summarise the main principle and identify one unresolved question. Explain what further reliable information or qualified review would be needed before applying the idea in a real setting. Quality planning begins with a clear specification, material verification and staged checks. Non-conforming items must be identified, recorded and controlled; learners do not receive machine settings or hot-work instructions."
+      "heading": "Review and improve",
+      "body": "Explain why containment should occur before an unverified cause is assigned. Identify one way to verify that corrective action has prevented recurrence."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-metalwork-production-planning-and-defect-prevention-p1",
-      "prompt": "What is the main evidence needed to reason about high-level process planning and preventive quality checks?",
-      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
-      "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
+      "prompt": "What is the purpose of a first-off inspection?",
+      "expected_answer": "To check an initial item against the specification before wider production continues.",
+      "explanation": "Early checks can prevent a repeated defect affecting a whole batch.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-metalwork-production-planning-and-defect-prevention-p2",
-      "prompt": "Why should missing information be recorded rather than guessed?",
-      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
-      "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
+      "prompt": "Four consecutive items fail the same dimension after a recorded setup change. What does this pattern support, and what does it not prove?",
+      "expected_answer": "It supports investigating a process change as a possible factor, but does not prove the root cause.",
+      "explanation": "A pattern guides investigation; it is not a confirmed diagnosis.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-metalwork-production-planning-and-defect-prevention-p3",
-      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
-      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
-      "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
+      "prompt": "State three immediate containment and record actions after a non-conforming item is identified.",
+      "expected_answer": "Identify and hold affected items, record item/lot and actual result, and notify the responsible supervisor.",
+      "explanation": "Containment prevents accidental use while evidence is reviewed.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-metalwork-production-planning-and-defect-prevention-a1",
-      "prompt": "Use the supplied fictional case to explain high-level process planning and preventive quality checks, citing at least two pieces of evidence.",
-      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
-      "mark_allocation": 7
+      "prompt": "A batch log shows four consecutive failures after a setup change. Explain two immediate actions and two records needed before a cause is confirmed. (5 marks)",
+      "expected_answer": "Hold affected items and notify supervisor; retain item IDs, measurements, drawing revision, setup/change log, time and inspection method. Do not infer root cause from timing alone.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-metalwork-production-planning-and-defect-prevention-a2",
-      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
-      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
-      "mark_allocation": 8
+      "prompt": "Describe a process route that includes material verification, first-off inspection, in-process checks and final record review. Explain who should authorise disposition of a non-conforming item. (5 marks)",
+      "expected_answer": "A sequenced plan includes requirements/material check, approved process stages, first-off check, scheduled in-process inspection and final review; authorised quality/supervisory personnel approve disposition.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,7 +145,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "c2b2a632252768dae834659ba38d4fd1cf2bc36fdcd44ad0ee9f0dd9073f3293"
+  "content_hash": "7842040545f8d3f8740c5c23beec305f10d48e819fd719c1e2fbb8aedae0ae70"
 }
