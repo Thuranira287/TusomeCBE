@@ -1,1 +1,128 @@
-{"schema_version":1,"lesson_id":"g11-english-interpreting-tone-assumptions-and-reliability","grade":"11","learning_area":"English","topic":"Interpreting tone, assumptions and reliability across short texts","sequence":2,"language":"en","estimated_minutes":55,"learning_intentions":["Compare how two original short texts frame the same community issue for different audiences.","Identify tone, assumptions, omissions and evidence that affect reliability."],"success_criteria":["Compare how two original short texts frame the same community issue for different audiences.","Identify tone, assumptions, omissions and evidence that affect reliability."],"key_vocabulary":[{"term":"tone","meaning":"The attitude conveyed through a writer's word choice and presentation."},{"term":"assumption","meaning":"An idea treated as true without being fully demonstrated."},{"term":"omission","meaning":"Relevant information that a text leaves out."},{"term":"corroboration","meaning":"Independent support that helps confirm a claim."}],"sections":[{"section_type":"introduction","heading":"Purpose and context","body":"Read two original fictional notices about a proposed change to a shared school space. One is a promotional message and one is a short neutral update. Identify audience and purpose before judging either text."},{"section_type":"explanation","heading":"Interpretation and communication features","body":"Tone is created through word choice, emphasis and what is foregrounded. An assumption may be implied rather than stated. Reliability depends on evidence, source, date, context and corroboration; confident wording is not proof. Compare what each text includes and omits."},{"section_type":"worked_example","heading":"Worked example","body":"Text A says, 'The new space will transform every learner's experience.' Text B says, 'The committee is reviewing a proposal; no decision has been made.' The first uses an expansive promise without evidence; the second limits its claim to the current status. Neither should be treated as proof of the eventual outcome."},{"section_type":"guided_practice","heading":"Guided analysis and rehearsal","body":"Create a comparison grid for the two texts: purpose, audience, tone, explicit claim, assumption, omitted detail and evidence. Discuss what additional information would be needed before making a decision."},{"section_type":"independent_practice","heading":"Independent communication task","body":"Write a 250–300 word analytical response comparing the texts. Quote brief phrases, explain their effects and evaluate what can and cannot reasonably be concluded. End with two questions a careful reader should ask."},{"section_type":"reflection","heading":"Reflection and self-check","body":"Identify one assumption you initially accepted. Explain which textual clue or missing evidence changed your interpretation."}],"practice_questions":[{"question_id":"g11-english-interpreting-tone-assumptions-and-reliability-p1","prompt":"How can a reader distinguish a claim from evidence?","expected_answer":"A claim is an assertion; evidence is information offered to support or test it.","explanation":"A claim should not be treated as established simply because it is strongly worded.","difficulty":"FOUNDATION"},{"question_id":"g11-english-interpreting-tone-assumptions-and-reliability-p2","prompt":"What does an omission reveal?","expected_answer":"It may show that relevant context or an alternative perspective is missing, though omission alone does not prove deception.","explanation":"Readers should identify what is absent and assess whether it matters.","difficulty":"DEVELOPING"},{"question_id":"g11-english-interpreting-tone-assumptions-and-reliability-p3","prompt":"Why is corroboration useful?","expected_answer":"Independent support can strengthen confidence in a claim and expose inconsistencies.","explanation":"Reliability improves when information can be checked against other credible evidence.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g11-english-interpreting-tone-assumptions-and-reliability-a1","prompt":"Compare the two texts for tone, assumptions, omissions and reliability.","expected_answer":"Purpose/audience (3), tone with evidence (4), assumptions/omissions (4), reliability judgement (4).","mark_allocation":15},{"question_id":"g11-english-interpreting-tone-assumptions-and-reliability-a2","prompt":"Write two precise verification questions and justify them.","expected_answer":"Question quality (3), relevance to missing evidence (2).","mark_allocation":5}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Use original classroom texts only. This lesson extends rather than repeats Grade 11 synthesis/counterclaim work and Grade 12 persuasive speech/application writing.","Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-29T06:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorised administrator approval; not available for learner publication."},"content_hash":"39fff9d45ad6cb5415a5b9445f817cd2dc74b3e137e7dc4c11a05d0bb62647df"}
+{
+  "schema_version": 1,
+  "lesson_id": "g11-english-interpreting-tone-assumptions-and-reliability",
+  "grade": "11",
+  "learning_area": "English",
+  "topic": "Interpreting tone, assumptions and reliability across short texts",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Compare how two original short texts frame the same community issue for different audiences.",
+    "Identify tone, assumptions, omissions and evidence that affect reliability."
+  ],
+  "success_criteria": [
+    "Compare how two original short texts frame the same community issue for different audiences.",
+    "Identify tone, assumptions, omissions and evidence that affect reliability."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "tone",
+      "meaning": "The attitude conveyed through a writer's word choice and presentation."
+    },
+    {
+      "term": "assumption",
+      "meaning": "An idea treated as true without being fully demonstrated."
+    },
+    {
+      "term": "omission",
+      "meaning": "Relevant information that a text leaves out."
+    },
+    {
+      "term": "corroboration",
+      "meaning": "Independent support that helps confirm a claim."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and context",
+      "body": "Read two original fictional notices about a proposed change to a shared school space. One is a promotional message and one is a short neutral update. Identify audience and purpose before judging either text."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Interpretation and communication features",
+      "body": "Tone is created through word choice, emphasis and what is foregrounded. An assumption may be implied rather than stated. Reliability depends on evidence, source, date, context and corroboration; confident wording is not proof. Compare what each text includes and omits."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Text A says, 'The new space will transform every learner's experience.' Text B says, 'The committee is reviewing a proposal; no decision has been made.' The first uses an expansive promise without evidence; the second limits its claim to the current status. Neither should be treated as proof of the eventual outcome.\n\nORIGINAL READING PACK — TWO FICTIONAL NOTICES\nNotice A: “Our brilliant new study corner will solve every learner's study problem. Everyone will benefit immediately.”\nNotice B: “The student committee is considering a supervised study corner for two afternoons each week. A four-week trial will be reviewed using attendance records and learner feedback.”\nThe notices concern the same proposal but differ in certainty, tone and evidence. Neither notice establishes that every learner will benefit.\n\nTEACHER-READ LISTENING SCRIPT\nStudent 1: The first notice sounds confident. It promises that every problem will be solved.\nStudent 2: That is a broad claim. It gives no evidence or conditions.\nStudent 1: The second notice is more cautious. It describes a trial and says how it will be reviewed.\nStudent 2: It still does not tell us whether the study corner will be affordable or accessible to all learners.\nStudent 1: So we should separate the proposal from what has actually been tested."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided analysis and rehearsal",
+      "body": "Create a comparison grid for the two texts: purpose, audience, tone, explicit claim, assumption, omitted detail and evidence. Discuss what additional information would be needed before making a decision.\n\nASSESSMENT RUBRIC — 25 MARKS\nReading (5): identify purpose and audience (2), select two accurate details (2), explain one implication or limitation (1). Listening (5): identify speaker's intent or position (2), record two accurate details (2), distinguish fact from inference (1). Speaking (5): coherent sequence (2), suitable register and precise vocabulary (2), respond to a clarification question (1). Writing (5): appropriate format (2), relevant evidence and clear organisation (2), language accuracy (1). Reflection (5): identify a specific weakness (2), explain a correction using source evidence (2), set one measurable improvement action (1). Teacher reads the listening script twice at a natural pace; do not claim an audio recording exists. Apply approved accessibility accommodations consistently."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent communication task",
+      "body": "Write a 250–300 word analytical response comparing the texts. Quote brief phrases, explain their effects and evaluate what can and cannot reasonably be concluded. End with two questions a careful reader should ask."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Reflection and self-check",
+      "body": "Identify one assumption you initially accepted. Explain which textual clue or missing evidence changed your interpretation."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-english-interpreting-tone-assumptions-and-reliability-p1",
+      "prompt": "How can a reader distinguish a claim from evidence?",
+      "expected_answer": "A claim is an assertion; evidence is information offered to support or test it.",
+      "explanation": "A claim should not be treated as established simply because it is strongly worded.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-english-interpreting-tone-assumptions-and-reliability-p2",
+      "prompt": "What does an omission reveal?",
+      "expected_answer": "It may show that relevant context or an alternative perspective is missing, though omission alone does not prove deception.",
+      "explanation": "Readers should identify what is absent and assess whether it matters.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-english-interpreting-tone-assumptions-and-reliability-p3",
+      "prompt": "Why is corroboration useful?",
+      "expected_answer": "Independent support can strengthen confidence in a claim and expose inconsistencies.",
+      "explanation": "Reliability improves when information can be checked against other credible evidence.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-english-interpreting-tone-assumptions-and-reliability-a1",
+      "prompt": "Compare the two texts for tone, assumptions, omissions and reliability.",
+      "expected_answer": "Purpose/audience (3), tone with evidence (4), assumptions/omissions (4), reliability judgement (4).",
+      "mark_allocation": 15
+    },
+    {
+      "question_id": "g11-english-interpreting-tone-assumptions-and-reliability-a2",
+      "prompt": "Write two precise verification questions and justify them.",
+      "expected_answer": "Question quality (3), relevance to missing evidence (2).",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored lesson does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Use original classroom texts only. This lesson extends rather than repeats Grade 11 synthesis/counterclaim work and Grade 12 persuasive speech/application writing.",
+    "Keep pending until an independent subject specialist reviews language accuracy, level, accessibility and assessment validity, followed by authorised administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T06:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
+  },
+  "content_hash": "3b143eb1e38550c846be5d284da5c395fa308d0410baf7229b12d90b3f90fbcb"
+}
