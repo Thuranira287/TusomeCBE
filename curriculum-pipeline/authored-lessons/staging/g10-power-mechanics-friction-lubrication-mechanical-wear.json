@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g10-power-mechanics-friction-lubrication-mechanical-wear-practice-1",
+      "question_id": "10-power-mechanics-p1",
       "prompt": "Give one example where friction is useful in a vehicle or machine.",
       "expected_answer": "Friction between brake surfaces helps slow or stop motion; tyre-road grip is another example.",
       "explanation": "Friction is not always something to eliminate.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g10-power-mechanics-friction-lubrication-mechanical-wear-practice-2",
+      "question_id": "10-power-mechanics-p2",
       "prompt": "Why can the wrong lubricant cause damage?",
       "expected_answer": "It may be incompatible with the material or operating conditions, or may contaminate a component where friction is required.",
       "explanation": "Lubricant selection depends on manufacturer specifications and component purpose.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g10-power-mechanics-friction-lubrication-mechanical-wear-practice-3",
+      "question_id": "10-power-mechanics-p3",
       "prompt": "Why should a learner not lubricate an unfamiliar powered machine independently?",
       "expected_answer": "The equipment may need isolation, specialist products and trained procedures; incorrect action can create hazards.",
       "explanation": "Maintenance of powered equipment requires competent supervision and manufacturer-approved procedures.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g10-power-mechanics-friction-lubrication-mechanical-wear-assessment-1",
+      "question_id": "10-powermec-a1",
       "prompt": "Explain one useful and two unwanted effects of friction in mechanical systems. (6 marks)",
       "expected_answer": "Useful grip/braking; unwanted heat, energy loss or wear in moving components.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g10-power-mechanics-friction-lubrication-mechanical-wear-assessment-2",
+      "question_id": "10-powermec-a2",
       "prompt": "Use a fictional component card to recommend a safe lubrication decision and explain two checks before action. (8 marks)",
       "expected_answer": "Stop/report, consult manufacturer specification, confirm compatibility and trained-person requirement; do not guess product or apply to friction surfaces.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g10-power-mechanics-friction-lubrication-mechanical-wear-assessment-3",
+      "question_id": "10-powermec-a3",
       "prompt": "Identify two symptoms that should trigger stopping use and referral to a trained technician. (6 marks)",
       "expected_answer": "Unusual noise, overheating, visible damage, loss of control, leaks or abnormal vibration; justify the safety referral.",
       "mark_allocation": 6
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "4eb9c3b748cbdc6b9ec6749dab53c7d663e09ffbbe731da2679c13b75ed27587",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
