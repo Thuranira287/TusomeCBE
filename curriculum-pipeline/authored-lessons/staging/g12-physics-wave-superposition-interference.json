@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-physics-wave-superposition-interference",
+  "grade": "12",
+  "learning_area": "Physics",
+  "topic": "Wave superposition and interference",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Apply superposition to predict constructive and destructive interference and interpret path-difference evidence in a coherent-wave model."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "model",
+      "meaning": "A simplified representation used to explain or predict a system."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Observations or measurements used to support or challenge an explanation."
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "A limitation or range of doubt associated with a measurement or inference."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Question and context",
+      "body": "Two coherent sources emit waves of wavelength 0.40 m. At P, path difference 0.80 m = 2λ, so constructive interference is predicted. At Q, path difference 0.60 m = 1.5λ, so destructive interference is predicted. Exact cancellation requires equal amplitudes and the ideal phase relation. Treat the scenario as fictional supplied data and do not generalise beyond the stated conditions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific principles",
+      "body": "When waves overlap, resultant displacement is the algebraic sum of individual displacements. For coherent sources of equal frequency, constructive interference occurs when path difference is nλ; destructive interference occurs when it is (n+½)λ. Destructive interference redistributes energy in the pattern; energy is not destroyed. A measured minimum may not be zero if amplitudes differ, sources are not coherent, reflections occur or background noise is present."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For wavelength 0.25 m and path difference 0.875 m, the ratio is 3.5λ, predicting destructive interference. For path difference 1.00 m, the ratio is 4λ, predicting constructive interference. Show the ratio before classifying the point."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Classify path differences 0.20, 0.40, 0.60 and 1.00 m for wavelength 0.40 m. Sketch in-phase and out-of-phase arrival and identify assumptions behind the model."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A coherent pair has wavelength 0.30 m. Classify path differences 0.60 m and 0.75 m, then explain two reasons a measured destructive minimum may not be zero."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Explain why destructive interference does not destroy energy and state what must remain stable for a clear pattern."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-physics-wave-superposition-interference-p1",
+      "prompt": "State the central principle used in this lesson and define one key term.",
+      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
+      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-physics-wave-superposition-interference-p2",
+      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
+      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
+      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-physics-wave-superposition-interference-p3",
+      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
+      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
+      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-physics-wave-superposition-interference-a1",
+      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
+      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g12-physics-wave-superposition-interference-a2",
+      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
+      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent subject-specialist reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "36f51c91a7c1d53fdf876ecbd96763371a77c38bd40d81fc4707ea2e4f5cc3a9"
+}
