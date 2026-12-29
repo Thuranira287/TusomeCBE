@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-general-science-energy-audit-demand-efficiency",
+  "grade": "12",
+  "learning_area": "General Science",
+  "topic": "Energy audits, demand profiles and efficiency decisions",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Analyse a supplied energy-use profile, calculate energy and cost, and evaluate efficiency recommendations using transparent assumptions."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "model",
+      "meaning": "A simplified representation used to explain or predict a system."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Observations or measurements used to support or challenge an explanation."
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "A limitation or range of doubt associated with a measurement or inference."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Question and context",
+      "body": "Ten 20 W lamps operate 6 h daily for 22 days. Total power = 200 W = 0.20 kW; energy = 0.20×6×22 = 26.4 kWh. At an assumed KES 25/kWh, estimated energy charge is KES 660, excluding fixed charges and tariff variation. Treat the scenario as fictional supplied data and do not generalise beyond the stated conditions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific principles",
+      "body": "Power is the rate of energy transfer, measured in watts. For approximately constant power, energy E = P×t; use kW and hours to obtain kWh. Cost is energy multiplied by the applicable tariff, while actual bills may include fixed charges and tariff bands. Efficiency is useful output divided by input, but total energy also depends on operating time and service demand. A demand profile shows how power varies over time; simultaneous high-power loads can create peaks. An audit should state assumptions, avoid double counting and distinguish nameplate ratings from measured use. Learners must not open or modify mains equipment."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A lab has 18 computers rated 65 W, each used 4 h daily for 20 days. Total power = 18×65 = 1170 W = 1.17 kW. Energy = 1.17×4×20 = 93.6 kWh. If managed sleep reduces active-equivalent use to 2.5 h daily, energy = 58.5 kWh and modelled saving = 35.1 kWh. This assumes the stated rating and hours represent actual average use."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Calculate daily kWh from appliance quantity, rated power and hours. Rank devices by estimated energy use, then create a morning/afternoon demand profile. Explain how shifting non-essential use could reduce simultaneous demand without compromising safety or learning."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "Eight fans rated 75 W operate 5 h daily for 20 days. Calculate kWh and cost at an assumed KES 24/kWh. State two assumptions and one non-energy factor to consider in a recommendation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Explain why a monthly bill cannot identify which appliance caused a peak. Distinguish kWh, kW and cost; state why fixed mains work belongs to qualified personnel."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-general-science-energy-audit-demand-efficiency-p1",
+      "prompt": "State the central principle used in this lesson and define one key term.",
+      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
+      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-general-science-energy-audit-demand-efficiency-p2",
+      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
+      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
+      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-general-science-energy-audit-demand-efficiency-p3",
+      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
+      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
+      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-general-science-energy-audit-demand-efficiency-a1",
+      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
+      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g12-general-science-energy-audit-demand-efficiency-a2",
+      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
+      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent subject-specialist reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "be701a3dcdcb709ec3e195facc848e7e733ad6d20c6d65e54bf47a54b6191afc"
+}
