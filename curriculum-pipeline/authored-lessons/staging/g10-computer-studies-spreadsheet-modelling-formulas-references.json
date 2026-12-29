@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-practice-1",
+      "question_id": "10-computer-studies-p1",
       "prompt": "What does =B2*C2 calculate?",
       "expected_answer": "It multiplies the value in B2 by the value in C2.",
       "explanation": "The cell references identify the two values used in the multiplication.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-practice-2",
+      "question_id": "10-computer-studies-p2",
       "prompt": "When copied down, why might $F$1 be useful?",
       "expected_answer": "It keeps the reference to F1 fixed.",
       "explanation": "Dollar signs make the row and column absolute so the reference does not shift during copying.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-practice-3",
+      "question_id": "10-computer-studies-p3",
       "prompt": "A total formula returns 600, but the quantity was entered as 30 instead of 3. What does this show?",
       "expected_answer": "The formula may be correct while the input is inaccurate; verify the input against its source.",
       "explanation": "Calculation checks and source verification address different error types.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-assessment-1",
+      "question_id": "10-computer-a1",
       "prompt": "Create a small model with quantity, unit cost and line total. Give one formula, label units and describe two checks. (8 marks)",
       "expected_answer": "A correct multiplication formula, clear units, a sensible independent arithmetic check and a check that the inputs match the supplied fictional source data.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-assessment-2",
+      "question_id": "10-computer-a2",
       "prompt": "Explain relative and absolute references and give a situation in which each is useful. (6 marks)",
       "expected_answer": "Relative references adjust when copied; absolute references remain fixed. A copied row calculation may use relative references, while a fixed tax rate or conversion factor may use an absolute reference.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-assessment-3",
+      "question_id": "10-computer-a3",
       "prompt": "Identify one limitation of spreadsheet validation and propose a complementary control. (6 marks)",
       "expected_answer": "Validation cannot prove that an allowed value is true; compare entries with an authorised source or independently verify the result.",
       "mark_allocation": 6
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "246abd086dccdaa4659f59433a678a4faeb9f8f5f77a4e658f65a46e4d3389b6",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
