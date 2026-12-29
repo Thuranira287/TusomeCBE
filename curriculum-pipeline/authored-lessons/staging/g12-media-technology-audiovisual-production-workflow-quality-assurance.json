@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance",
+  "grade": "12",
+  "learning_area": "Media Technology",
+  "topic": "Audio-visual production workflow and technical quality assurance",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Plan an audio-visual production workflow and evaluate a draft product against technical, audience and accessibility criteria."
+  ],
+  "success_criteria": [
+    "I can sequence pre-production, production and post-production tasks with clear deliverables.",
+    "I can use a quality-assurance checklist to identify technical defects and explain a proportionate correction."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "pre-production",
+      "meaning": "Planning work completed before recording or filming, including purpose, script, storyboard and logistics."
+    },
+    {
+      "term": "continuity",
+      "meaning": "Consistency of visual and audio details across connected shots or scenes."
+    },
+    {
+      "term": "rendering",
+      "meaning": "Processing an edited project into a playable output file."
+    },
+    {
+      "term": "quality assurance",
+      "meaning": "A planned process for checking whether a product meets stated requirements."
+    },
+    {
+      "term": "codec",
+      "meaning": "A method used to encode and decode digital audio or video."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A school team has edited a short public-information video. The story is understandable, but the audio level varies, captions contain errors and the exported file plays poorly on some devices. Production quality requires more than attractive editing. Learners will plan checks before release using a fictional case and supplied technical information."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "A production workflow normally includes pre-production, production and post-production. Pre-production defines purpose, audience, script, storyboard, roles, permissions and delivery requirements. Production captures material while monitoring focus, framing, sound and continuity. Post-production organises media, edits, mixes sound, adds captions, checks colour and exports a suitable file. A quality-assurance checklist should include factual accuracy, intelligible audio, readable captions, consistent aspect ratio, playback tests and correct file naming. Choose export settings for the intended platform and device; higher bit rates can increase file size without guaranteeing better perceived quality. Retain a project copy and an approved master, and do not publish until permissions and review are complete."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional clip is intended for classroom playback on ordinary phones and laptops. The draft has clear images but speech is quiet under background music, two captions miss words and the file is larger than the delivery limit. The team first corrects the audio balance, checks captions against the approved script, exports a test version using a supported format and tests playback on two representative devices. They document changes and keep the original project file. They do not remove music rights or contributor consent checks merely because the technical tests pass."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a teacher-provided fictional quality report. Sort each issue into content, audio, visual, accessibility, rights or delivery. Prioritise defects that prevent understanding or create harm. Propose a test and acceptance criterion for each issue, such as caption accuracy against the script or intelligible speech at a safe playback level."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a production and quality-assurance plan for a 60-second fictional community-information clip. Include stages, roles, deliverables, at least six acceptance checks, a device test plan, file-management steps and a release gate for permissions and factual review. No real people, copyrighted assets or public upload are required."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain why a technically playable file is not automatically ready for release. Identify one trade-off between file size and quality, one accessibility check and one non-technical approval that must be completed before distribution."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-practice-1",
+      "prompt": "Name the three broad stages of an audio-visual workflow.",
+      "expected_answer": "Pre-production, production and post-production.",
+      "explanation": "Planning, capture and editing/export are distinct stages with different checks.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-practice-2",
+      "prompt": "A caption differs from the approved script. What is the appropriate quality check?",
+      "expected_answer": "Compare the caption with the approved script and correct the mismatch, then review timing and readability.",
+      "explanation": "Caption accuracy and synchronisation support accessibility and meaning.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-practice-3",
+      "prompt": "Why should a test export be played on representative devices?",
+      "expected_answer": "To identify compatibility, playback, audio and display issues that may not appear in the editing workspace.",
+      "explanation": "A successful export does not guarantee that the target audience's devices can play it correctly.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-assessment-1",
+      "prompt": "Create a production workflow for a short information clip, showing stages, deliverables and responsibilities. (8 marks)",
+      "expected_answer": "A coherent pre-production, production and post-production sequence with script/storyboard/permissions, capture checks, editing and export deliverables, and assigned responsibilities.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-assessment-2",
+      "prompt": "Propose four technical or accessibility acceptance checks and explain how each would be tested. (8 marks)",
+      "expected_answer": "Examples: audio intelligibility by listening at safe level; caption accuracy against script; readable text on target screen; correct aspect ratio and playback test; visual continuity and factual accuracy.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-assessment-3",
+      "prompt": "Explain two release gates that remain necessary after technical quality checks pass. (4 marks)",
+      "expected_answer": "Rights and informed consent, factual/specialist review, privacy, safeguarding or authorised publication approval.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "44c841a9f82fa924faf5ceea158aed59d5fc2cb536b8c20fa7a6c755dcd7733d",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
