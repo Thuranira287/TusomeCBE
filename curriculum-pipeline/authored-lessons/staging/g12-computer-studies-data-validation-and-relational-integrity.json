@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-computer-studies-data-validation-and-relational-integrity",
+  "grade": "12",
+  "learning_area": "Computer Studies",
+  "topic": "Data validation, verification and relational integrity",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Distinguish validation from verification and design controls that protect the accuracy and consistency of related records."
+  ],
+  "success_criteria": [
+    "I can distinguish a validation rule from a verification check.",
+    "I can identify primary and foreign keys and explain how referential integrity protects related records."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "validation",
+      "meaning": "Checking whether entered data follows defined rules such as an allowed range, format or required value."
+    },
+    {
+      "term": "verification",
+      "meaning": "Checking whether data accurately represents the original information or source."
+    },
+    {
+      "term": "primary key",
+      "meaning": "A field or combination of fields that uniquely identifies each record in a table."
+    },
+    {
+      "term": "foreign key",
+      "meaning": "A field that refers to a key in another table to represent a relationship between records."
+    },
+    {
+      "term": "referential integrity",
+      "meaning": "Rules that keep references between related records valid and consistent."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A club register may contain duplicate members, mistyped dates or attendance records that refer to people who are not registered. Such errors make reports unreliable. Information systems use data-quality controls, but different controls address different risks. Consider which errors can be prevented before saving and which require checking against an authorised source."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "Validation checks whether data meets a rule: a required name is not blank, a date follows an accepted format or a score lies within a permitted range. Verification checks whether a value matches its source, such as comparing a typed name with an authorised registration form. A Members table may use MemberID as its primary key; an Attendance table may store MemberID as a foreign key. Referential integrity prevents an attendance row from referring to a member record that does not exist. Validation does not prove that information is true: a plausible but incorrect date can pass a format check."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Members(MemberID, FullName, Grade) uses MemberID as a unique primary key. Attendance(AttendanceID, MemberID, SessionDate, Present) uses AttendanceID as its primary key and MemberID as a foreign key referencing Members.MemberID. Possible validation rules include required FullName, Grade restricted to approved values, SessionDate must be a valid date and Present must be Yes or No. Before saving an attendance record, the system checks that MemberID exists. A misspelled name can still pass a required-field rule, so compare it with the authorised register."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "A proposed system accepts any text as a grade and allows an attendance record to contain any MemberID. Identify two risks. Suggest a permitted-value rule for Grade and a relationship rule for MemberID. Explain why an allowed grade value does not prove that the selected grade belongs to the learner."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Design two related tables for a fictional community library. Give each table a primary key and identify a foreign key for the borrowing record. Propose four validation rules and two verification checks. For each, state the error it is intended to prevent and one limitation. Use fictional data only."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain why a value can pass validation and still be inaccurate. Identify one situation in which a foreign-key rule protects consistency and one situation in which human verification remains necessary. Consider accessibility and fairness: avoid rejecting legitimate information through unnecessarily narrow formats."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-practice-1",
+      "prompt": "A form accepts only dates in YYYY-MM-DD format. Is this validation or verification?",
+      "expected_answer": "Validation, because the system checks the format rather than whether the date matches its source.",
+      "explanation": "A format rule checks structure; comparing the date with a source is verification.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-practice-2",
+      "prompt": "In Attendance(MemberID, SessionDate, Present), MemberID refers to Members(MemberID). Identify its role.",
+      "expected_answer": "MemberID is a foreign key in Attendance referencing the primary key in Members.",
+      "explanation": "The foreign key connects related records and supports referential integrity.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-practice-3",
+      "prompt": "A grade field accepts only Grade 10, Grade 11 or Grade 12, but the source record says Grade 11 and the form contains Grade 12. Which control is still needed?",
+      "expected_answer": "Verification against the authorised source record.",
+      "explanation": "The entered value is an allowed option but is inaccurate; validation alone cannot establish truth.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-assessment-1",
+      "prompt": "For Members and Attendance tables, identify primary keys and the foreign-key relationship. Explain one benefit of referential integrity. (8 marks)",
+      "expected_answer": "MemberID is the primary key in Members; AttendanceID is the primary key in Attendance; Attendance.MemberID references Members.MemberID and prevents orphan attendance records.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-assessment-2",
+      "prompt": "Propose two validation rules and two verification checks for a club register. Explain one limitation of validation. (8 marks)",
+      "expected_answer": "Suitable rules include required names, approved grade values, valid dates and Yes/No attendance. Verification compares entries with authorised source records. Validation may accept plausible but incorrect information.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g12-computer-studies-data-validation-and-relational-integrity-assessment-3",
+      "prompt": "An attendance record contains a MemberID not present in Members. State the appropriate response and justify it. (4 marks)",
+      "expected_answer": "Reject or hold the record for correction; verify the ID against an authorised register rather than guessing or silently creating a member.",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "bd6104bbf25aef91f4fd4eba03c4fd821ce37305ae6a5e5f5f8369a594ba396c",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
