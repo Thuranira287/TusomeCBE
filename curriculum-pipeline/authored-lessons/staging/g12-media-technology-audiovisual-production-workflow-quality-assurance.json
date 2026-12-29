@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-practice-1",
+      "question_id": "12-media-technology-p1",
       "prompt": "Name the three broad stages of an audio-visual workflow.",
       "expected_answer": "Pre-production, production and post-production.",
       "explanation": "Planning, capture and editing/export are distinct stages with different checks.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-practice-2",
+      "question_id": "12-media-technology-p2",
       "prompt": "A caption differs from the approved script. What is the appropriate quality check?",
       "expected_answer": "Compare the caption with the approved script and correct the mismatch, then review timing and readability.",
       "explanation": "Caption accuracy and synchronisation support accessibility and meaning.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-practice-3",
+      "question_id": "12-media-technology-p3",
       "prompt": "Why should a test export be played on representative devices?",
       "expected_answer": "To identify compatibility, playback, audio and display issues that may not appear in the editing workspace.",
       "explanation": "A successful export does not guarantee that the target audience's devices can play it correctly.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-assessment-1",
+      "question_id": "12-mediatec-a1",
       "prompt": "Create a production workflow for a short information clip, showing stages, deliverables and responsibilities. (8 marks)",
       "expected_answer": "A coherent pre-production, production and post-production sequence with script/storyboard/permissions, capture checks, editing and export deliverables, and assigned responsibilities.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-assessment-2",
+      "question_id": "12-mediatec-a2",
       "prompt": "Propose four technical or accessibility acceptance checks and explain how each would be tested. (8 marks)",
       "expected_answer": "Examples: audio intelligibility by listening at safe level; caption accuracy against script; readable text on target screen; correct aspect ratio and playback test; visual continuity and factual accuracy.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g12-media-technology-audiovisual-production-workflow-quality-assurance-assessment-3",
+      "question_id": "12-mediatec-a3",
       "prompt": "Explain two release gates that remain necessary after technical quality checks pass. (4 marks)",
       "expected_answer": "Rights and informed consent, factual/specialist review, privacy, safeguarding or authorised publication approval.",
       "mark_allocation": 4
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "44c841a9f82fa924faf5ceea158aed59d5fc2cb536b8c20fa7a6c755dcd7733d",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
