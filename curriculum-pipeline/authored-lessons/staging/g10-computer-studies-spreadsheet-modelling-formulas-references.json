@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-computer-studies-spreadsheet-modelling-formulas-references",
+  "grade": "10",
+  "learning_area": "Computer Studies",
+  "topic": "Spreadsheet modelling with formulas and references",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Construct and check a small spreadsheet model using formulas, cell references and appropriate data types."
+  ],
+  "success_criteria": [
+    "I can distinguish a formula from a typed result and explain how a cell reference is used.",
+    "I can test a spreadsheet model with sample values and identify an error or limitation."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "formula",
+      "meaning": "An expression entered into a spreadsheet to calculate a result."
+    },
+    {
+      "term": "cell reference",
+      "meaning": "An address identifying a cell, such as B3."
+    },
+    {
+      "term": "relative reference",
+      "meaning": "A reference that adjusts when a formula is copied to another cell."
+    },
+    {
+      "term": "absolute reference",
+      "meaning": "A reference that remains fixed when a formula is copied."
+    },
+    {
+      "term": "validation",
+      "meaning": "A rule that limits the values accepted in a cell."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A student group wants to estimate the cost of materials for a class activity. A spreadsheet can calculate totals quickly, but a correct-looking result may still be wrong if a formula refers to the wrong cells or a value is entered in the wrong unit. Use fictional prices and quantities only. First identify the inputs, the calculation and the result that a user needs."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "A spreadsheet stores values in cells arranged by rows and columns. A formula begins with an equals sign and can use arithmetic operators and cell references. For example, =B2*C2 multiplies the quantity in B2 by the unit cost in C2. A relative reference changes when copied; an absolute reference such as $F$1 stays fixed. Labels and units help readers interpret values. Validation can restrict entries, but it cannot guarantee that a plausible entry is true. Check formulas with an independent calculation and test boundary or unusual values."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional table has Quantity in B2 (3) and Unit cost in C2 (KES 40). In D2, =B2*C2 returns KES 120. If a fixed tax rate is stored in F1, a formula such as =D2*$F$1 keeps the tax-rate reference fixed when copied down. Verify the result independently: 3 × 40 = 120. If the quantity is accidentally typed as 30, the formula still calculates correctly from incorrect input; source checking is still required."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use a teacher-provided fictional table with three items. Label each column and its unit. Write a formula for each line total and a formula for the grand total. Copy one formula to another row and observe which references change. Compare the grand total with a hand calculation. Identify one rule that could reject a negative quantity and explain why that rule does not verify the actual quantity ordered."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Design a small spreadsheet plan for a fictional class resource budget. Include at least four input fields, two calculated fields, clear units, one suitable validation rule and a short test plan. Show one example formula and explain how you would check its result. Do not enter real learner or household financial information."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain how a spreadsheet can produce an incorrect answer even when its formula is syntactically valid. Identify one advantage and one limitation of validation. State how labels, units and independent checking improve the reliability and accessibility of a spreadsheet model."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-practice-1",
+      "prompt": "What does =B2*C2 calculate?",
+      "expected_answer": "It multiplies the value in B2 by the value in C2.",
+      "explanation": "The cell references identify the two values used in the multiplication.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-practice-2",
+      "prompt": "When copied down, why might $F$1 be useful?",
+      "expected_answer": "It keeps the reference to F1 fixed.",
+      "explanation": "Dollar signs make the row and column absolute so the reference does not shift during copying.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-practice-3",
+      "prompt": "A total formula returns 600, but the quantity was entered as 30 instead of 3. What does this show?",
+      "expected_answer": "The formula may be correct while the input is inaccurate; verify the input against its source.",
+      "explanation": "Calculation checks and source verification address different error types.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-assessment-1",
+      "prompt": "Create a small model with quantity, unit cost and line total. Give one formula, label units and describe two checks. (8 marks)",
+      "expected_answer": "A correct multiplication formula, clear units, a sensible independent arithmetic check and a check that the inputs match the supplied fictional source data.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-assessment-2",
+      "prompt": "Explain relative and absolute references and give a situation in which each is useful. (6 marks)",
+      "expected_answer": "Relative references adjust when copied; absolute references remain fixed. A copied row calculation may use relative references, while a fixed tax rate or conversion factor may use an absolute reference.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g10-computer-studies-spreadsheet-modelling-formulas-references-assessment-3",
+      "prompt": "Identify one limitation of spreadsheet validation and propose a complementary control. (6 marks)",
+      "expected_answer": "Validation cannot prove that an allowed value is true; compare entries with an authorised source or independently verify the result.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "246abd086dccdaa4659f59433a678a4faeb9f8f5f77a4e658f65a46e4d3389b6",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
