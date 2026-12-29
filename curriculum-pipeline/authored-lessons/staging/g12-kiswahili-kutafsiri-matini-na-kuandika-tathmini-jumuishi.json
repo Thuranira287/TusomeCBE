@@ -75,8 +75,8 @@
     {
       "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-a1",
       "prompt": "Tumia kifurushi asilia cha matini na mjadala wa kubuni. Wasilisha uchambuzi wa vyanzo, kumbukumbu za usikilizaji, uwasilishaji wa mdomo na waraka binafsi wa maneno 450–550.",
-      "expected_answer": "Usomaji na ulinganisho 6; usikilizaji na tafsiri 6; uwasilishaji na mwingiliano 6; waraka, ushahidi na lugha 8.",
-      "mark_allocation": 25
+      "expected_answer": "Comparative reading and source interpretation 5; listening verification 4; oral briefing and interaction 5; written synthesis, register and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-a2",
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "d0484d96dada2535b0dd3a1b4d112e0cd7a2c45ab601047232a29598a14f6e86"
+  "content_hash": "217981a947f1bb20263ee23907d1e1201ec205e7109014b2f66664166dcf71e3"
 }
