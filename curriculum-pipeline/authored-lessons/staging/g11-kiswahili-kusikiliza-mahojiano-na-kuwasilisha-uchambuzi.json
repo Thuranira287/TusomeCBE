@@ -51,15 +51,15 @@
   "practice_questions": [
     {
       "question_id": "g11-kiswahili-kusikiliza-mahojiano-na-kuwasilisha-uchambuzi-p1",
-      "prompt": "Kwa nini ni muhimu kutaja msemaji unaporekodi dai kutoka kwenye mahojiano?",
+      "prompt": "Kwa nini ni muhimu kumtaja msemaji unaporekodi dai kutoka kwenye mahojiano?",
       "expected_answer": "Kutaja msemaji huhifadhi chanzo cha dai na kuzuia maoni ya mtu mmoja kuwasilishwa kama ukweli wa wote.",
       "explanation": "Jibu bora hutaja chanzo na kueleza jinsi ushahidi unavyounga mkono tafsiri.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-kiswahili-kusikiliza-mahojiano-na-kuwasilisha-uchambuzi-p2",
-      "prompt": "Tofauti kati ya hoja na ushahidi ni ipi?",
-      "expected_answer": "Hoja ni msimamo au dai; ushahidi ni taarifa au mfano unaotumika kuunga mkono au kupinga dai.",
+      "prompt": "Kuna tofauti gani kati ya hoja na ushahidi?",
+      "expected_answer": "Hoja ni msimamo au dai; ushahidi ni taarifa, mfano au kumbukumbu inayotumika kuunga mkono au kupinga dai.",
       "explanation": "Tumia lugha sahihi na tofautisha taarifa na tafsiri.",
       "difficulty": "DEVELOPING"
     },
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "d4fe462abd9510360363e828c40a4c9b7538a4c0f4284da0973cc5c753050d2f"
+  "content_hash": "1b87253e6e040a592464a5c4691e40239ab35bc32e21da224ba3f98e73e5f9f6"
 }
