@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-chemistry-reaction-rates-collision-theory",
+  "grade": "11",
+  "learning_area": "Chemistry",
+  "topic": "Reaction rates and collision theory",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Explain reaction rate using collision theory and interpret interval-rate data without confusing rate with final yield."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "model",
+      "meaning": "A simplified representation used to explain or predict a system."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Observations or measurements used to support or challenge an explanation."
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "A limitation or range of doubt associated with a measurement or inference."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Question and context",
+      "body": "A fictional gas-volume trial records 0, 24, 40 and 48 cm³ at 0, 20, 40 and 60 s. Mean interval rates are 1.2, 0.8 and 0.4 cm³ s⁻¹. The falling gradient suggests reactant depletion; it does not establish a smaller final yield. Treat the scenario as fictional supplied data and do not generalise beyond the stated conditions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific principles",
+      "body": "Successful reaction collisions require sufficient energy and suitable orientation. Higher temperature increases average kinetic energy and the fraction of collisions exceeding activation energy. Higher concentration generally increases collision frequency; greater solid surface area exposes more reacting particles. A catalyst provides an alternative pathway with lower activation energy and is not used up overall. Rate is change in amount or concentration per unit time; a steeper volume-time graph means faster rate. A catalyst changes how quickly a reaction proceeds, not theoretical yield from fixed starting quantities."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For 30 cm³ gas formed in 15 s, mean rate = 30/15 = 2.0 cm³ s⁻¹. If a further 15 cm³ forms in the next 15 s, the second interval rate is 1.0 cm³ s⁻¹. Explain the declining rate using fewer available reactant particles and fewer successful collisions per unit time. This is an average, not the instantaneous rate."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Plot 0, 18, 31 and 39 cm³ at 0, 15, 30 and 45 s. Calculate the first two interval rates and compare gradients. Predict how increasing concentration could affect the initial rate while holding temperature and reactant identity constant."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A trial yields 30 cm³ in 15 s and 45 cm³ in 30 s. Calculate both interval rates, explain the trend and state two controls needed for a fair comparison, such as temperature, reactant mass, particle size, mixing or apparatus."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Explain why a catalyst can increase rate without increasing theoretical product amount. Identify a measurement uncertainty that could alter a calculated rate."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-chemistry-reaction-rates-collision-theory-p1",
+      "prompt": "State the central principle used in this lesson and define one key term.",
+      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
+      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-chemistry-reaction-rates-collision-theory-p2",
+      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
+      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
+      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-chemistry-reaction-rates-collision-theory-p3",
+      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
+      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
+      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-chemistry-reaction-rates-collision-theory-a1",
+      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
+      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g11-chemistry-reaction-rates-collision-theory-a2",
+      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
+      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent subject-specialist reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "e7e8da82c1b0343aa62f0bc400cd704d2e39ede37d86dc2a5b720cf50ead91e7"
+}

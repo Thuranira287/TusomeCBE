@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-biology-inheritance-pedigree-probability",
+  "grade": "12",
+  "learning_area": "Biology",
+  "topic": "Inheritance patterns and probability in pedigrees",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Interpret simplified pedigree evidence using allele models and probability while distinguishing model-based prediction from certainty."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "model",
+      "meaning": "A simplified representation used to explain or predict a system."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Observations or measurements used to support or challenge an explanation."
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "A limitation or range of doubt associated with a measurement or inference."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Question and context",
+      "body": "For Aa × Aa, each parent contributes A or a with probability 1/2. The equally likely offspring genotypes are AA, Aa, aA and aa. Thus 25% are predicted aa, 50% Aa carriers and 25% AA under the simplified model. A 25% chance does not guarantee exactly one affected child in four. Treat the scenario as fictional supplied data and do not generalise beyond the stated conditions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific principles",
+      "body": "An allele is an alternative form of a gene; genotype is the allele combination and phenotype is an observable characteristic influenced by genotype and environment. In a simplified autosomal recessive model, AA is unaffected non-carrier, Aa is an unaffected carrier and aa expresses the modelled trait. Each child outcome is an independent probability event. Real traits may involve multiple genes, variable expression, environmental effects or incomplete penetrance. A pedigree is a reasoning tool, not a clinical diagnosis."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For Aa × aa, the first parent contributes A or a and the second contributes only a. Offspring possibilities are Aa and aa, each with probability 1/2. Compare this 50% recessive-trait probability with the 25% from Aa × Aa and explain the different parental genotypes."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Use a Punnett square for Aa × Aa, then Aa × aa. Label genotype and phenotype probabilities separately. Explain why a small family may not show the expected ratio."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A fictional pedigree shows two unaffected parents with one affected child. Under complete-penetrance autosomal recessive assumptions, infer likely parental genotypes and calculate the probability another child is affected. State two limits to the inference."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Explain why a probability is not certainty for an individual. Identify how incomplete records or non-single-gene inheritance could limit the model."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-biology-inheritance-pedigree-probability-p1",
+      "prompt": "State the central principle used in this lesson and define one key term.",
+      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
+      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-biology-inheritance-pedigree-probability-p2",
+      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
+      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
+      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-biology-inheritance-pedigree-probability-p3",
+      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
+      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
+      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-biology-inheritance-pedigree-probability-a1",
+      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
+      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g12-biology-inheritance-pedigree-probability-a2",
+      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
+      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent subject-specialist reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "28e8d071d87b8b9998f65bf5c241df1d4155cf14f99f3a44bddb7a374be1d337"
+}

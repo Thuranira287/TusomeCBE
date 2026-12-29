@@ -481,6 +481,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g11-biology-cellular-respiration-energy-transfer",
+      "grade": "11",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g11-biology-ecosystem-sampling-population-data",
       "grade": "11",
       "subject": "Biology",
@@ -510,6 +517,13 @@
     },
     {
       "lesson_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change",
+      "grade": "11",
+      "subject": "Chemistry",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-chemistry-reaction-rates-collision-theory",
       "grade": "11",
       "subject": "Chemistry",
       "role": "PATHWAY_ELECTIVE",
@@ -639,6 +653,13 @@
     },
     {
       "lesson_id": "g11-general-science-heat-transfer-insulation",
+      "grade": "11",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g11-general-science-water-balance-catchment-runoff",
       "grade": "11",
       "subject": "General Science",
       "role": "PATHWAY_ELECTIVE",
@@ -816,6 +837,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g11-physics-momentum-impulse-collisions",
+      "grade": "11",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection",
       "grade": "11",
       "subject": "Power Mechanics",
@@ -914,6 +942,13 @@
       "pathway": "STEM"
     },
     {
+      "lesson_id": "g12-biology-inheritance-pedigree-probability",
+      "grade": "12",
+      "subject": "Biology",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
       "lesson_id": "g12-building-construction-materials-and-quantity-estimation",
       "grade": "12",
       "subject": "Building Construction",
@@ -936,6 +971,13 @@
     },
     {
       "lesson_id": "g12-chemistry-acids-bases-neutralisation",
+      "grade": "12",
+      "subject": "Chemistry",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-chemistry-equilibrium-le-chatelier",
       "grade": "12",
       "subject": "Chemistry",
       "role": "PATHWAY_ELECTIVE",
@@ -1062,6 +1104,13 @@
       "subject": "French",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "SOCIAL_SCIENCES"
+    },
+    {
+      "lesson_id": "g12-general-science-energy-audit-demand-efficiency",
+      "grade": "12",
+      "subject": "General Science",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     },
     {
       "lesson_id": "g12-general-science-environmental-investigation-evidence",
@@ -1236,6 +1285,13 @@
     },
     {
       "lesson_id": "g12-physics-electrical-power-and-energy-in-household-circuits",
+      "grade": "12",
+      "subject": "Physics",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-physics-wave-superposition-interference",
       "grade": "12",
       "subject": "Physics",
       "role": "PATHWAY_ELECTIVE",

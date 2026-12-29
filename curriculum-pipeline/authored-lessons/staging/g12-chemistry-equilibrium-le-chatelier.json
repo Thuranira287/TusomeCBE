@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-chemistry-equilibrium-le-chatelier",
+  "grade": "12",
+  "learning_area": "Chemistry",
+  "topic": "Dynamic equilibrium and reversible reactions",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Explain dynamic equilibrium and predict qualitative shifts when concentration, pressure or temperature changes in a stated model."
+  ],
+  "success_criteria": [
+    "I can explain the concept with accurate scientific vocabulary and an appropriate model.",
+    "I can calculate or interpret supplied evidence, showing steps and units where relevant.",
+    "I can distinguish measured evidence from inference and state a limitation or assumption."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "model",
+      "meaning": "A simplified representation used to explain or predict a system."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Observations or measurements used to support or challenge an explanation."
+    },
+    {
+      "term": "uncertainty",
+      "meaning": "A limitation or range of doubt associated with a measurement or inference."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Question and context",
+      "body": "For N₂(g)+3H₂(g) ⇌ 2NH₃(g)+heat, four gas molecules are represented on the left and two on the right. Increasing pressure by decreasing volume favours the side with fewer gas molecules (right). Increasing temperature favours the endothermic reverse direction (left). Treat the scenario as fictional supplied data and do not generalise beyond the stated conditions."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Scientific principles",
+      "body": "In a reversible reaction, forward and reverse reactions occur together. In a closed system at dynamic equilibrium their rates are equal, so concentrations remain constant though reactions continue. Concentrations need not be equal. Pressure changes can affect gaseous equilibria according to the number of gas molecules on each side. Temperature affects equilibrium because heat is a product of an exothermic direction and a reactant of an endothermic direction. A catalyst speeds both directions and does not change the equilibrium constant at a fixed temperature."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For A(g)+B(g) ⇌ C(g), there are two gas molecules on the left and one on the right. Increasing pressure favours C. Adding A initially increases the forward reaction rate, so the system responds by using some added A and forming more C. Distinguish direction of shift from speed of reaching equilibrium."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "For a reversible gas reaction, count gaseous molecules on each side before predicting a pressure change. Then consider adding a reactant and raising temperature for an endothermic forward direction. Explain each prediction in terms of the system response."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "For an exothermic forward reaction, predict the effect of raising temperature and explain why adding a catalyst does not change equilibrium composition. State why an open vessel may invalidate the model."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Evaluate the evidence",
+      "body": "Correct the claim that reactant and product concentrations are equal at equilibrium. Explain how constant concentration coexists with continuing microscopic reactions."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-chemistry-equilibrium-le-chatelier-p1",
+      "prompt": "State the central principle used in this lesson and define one key term.",
+      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
+      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-chemistry-equilibrium-le-chatelier-p2",
+      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
+      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
+      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-chemistry-equilibrium-le-chatelier-p3",
+      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
+      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
+      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-chemistry-equilibrium-le-chatelier-a1",
+      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
+      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g12-chemistry-equilibrium-le-chatelier-a2",
+      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
+      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "mark_allocation": 4
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; no third-party textbook text, illustrations or exercises are reproduced.",
+    "This lesson does not claim alignment to a verified KICD strand, sub-strand or specific learning outcome. Confirm grade and pathway eligibility against authorized current records before approval.",
+    "Use supplied data, diagrams or teacher-supervised low-risk demonstrations only. Do not conduct unsupervised laboratory, field or mains-electricity activities.",
+    "Material remains PENDING_REVIEW and must not be published to learners until an independent subject-specialist reviewer and authorized administrator complete the required approval process."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, worked examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T19:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "549fba0a2eb2d3da2259b9781b4b1d4d8362b0332c4567fc5d4c4a825a99c1d8"
+}
