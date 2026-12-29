@@ -6,8 +6,8 @@
 
 ## Executive summary
 
-- Current authored-lesson map: **187 mapped lessons** across **37 distinct subject names**.
-- Grade 10: **63** mapped lessons; Grade 11: **62**; Grade 12: **62**.
+- Current authored-lesson map: **195 mapped lessons** across **37 distinct subject names**.
+- Grade 10: **63** mapped lessons; Grade 11: **66**; Grade 12: **66**.
 - 13 subjects have exactly one mapped lesson in every grade. These remain the clearest repository depth gaps by lesson count alone.
 - 21 subjects have fewer than two mapped lessons in at least one grade. Counts indicate repository presence only, not sufficiency or quality.
 - Mathematics remains a mutually exclusive selection: Core Mathematics or Essential Mathematics, never both as compulsory core subjects.
@@ -19,10 +19,10 @@
 | Agriculture | 1 | 1 | 1 | Depth gap |
 | Arabic | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
 | Aviation | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
-| Biology | 2 | 1 | 1 | Depth gap (Grades 11–12) |
+| Biology | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Building Construction | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Business Studies | 1 | 1 | 1 | Depth gap |
-| Chemistry | 2 | 1 | 1 | Depth gap (Grades 11–12) |
+| Chemistry | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Christian Religious Education | 2 | 1 | 1 | Depth gap |
 | Community Service Learning | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Computer Studies | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
@@ -33,7 +33,7 @@
 | Fasihi ya Kiswahili | 1 | 1 | 1 | Depth gap |
 | Fine Arts | 1 | 1 | 1 | Depth gap |
 | French | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
-| General Science | 2 | 1 | 1 | Depth gap (Grades 11–12) |
+| General Science | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Geography | 1 | 1 | 1 | Depth gap |
 | German | 2 | 3 | 3 | At least two mapped lessons per grade; depth still requires review |
 | Hindu Religious Education | 2 | 1 | 1 | Depth gap |
@@ -48,7 +48,7 @@
 | Media Technology | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Metalwork | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Music and Dance | 1 | 1 | 1 | Depth gap |
-| Physics | 2 | 1 | 1 | Depth gap (Grades 11–12) |
+| Physics | 2 | 2 | 2 | At least two mapped lessons per grade; depth still requires review |
 | Power Mechanics | 2 | 2 | 3 | At least two mapped lessons per grade; depth still requires review |
 | Sports and Recreation | 1 | 1 | 1 | Depth gap |
 | Theatre and Film | 1 | 1 | 1 | Depth gap |
@@ -85,6 +85,10 @@ Four additional original supplementary lessons have been added to Grade 10, each
 
 The map now contains **187 lessons**: Grade 10 = **63**, Grade 11 = **62**, Grade 12 = **62**. The four new lessons are original Tusome supplements with fictional or supplied data and explicit limitations. They remain `PENDING_REVIEW` and do not claim verified KICD strand, sub-strand or learning-outcome alignment.
 
+## Grades 11–12 science depth wave — 29 December 2026
+
+Eight original supplementary lessons have been added, one per subject in each of Grades 11 and 12. Grade 11 focuses on cellular respiration, reaction rates, momentum/impulse and catchment water balance. Grade 12 focuses on inheritance probability, dynamic equilibrium, wave interference and energy-audit analysis. Each lesson includes worked examples, guided and independent practice, assessment prompts with marking guidance, and explicit limitations. The map now contains **195 lessons**: Grade 10 = **63**, Grade 11 = **66**, Grade 12 = **66**. All eight remain `PENDING_REVIEW`; no KICD strand or learning-outcome alignment is claimed.
+
 ## Catalogue entries not mapped as authored lessons
 
 | Catalogue entry | Current treatment | Required gate |
@@ -105,7 +109,7 @@ The map now contains **187 lessons**: Grade 10 = **63**, Grade 11 = **62**, Grad
 
 ## Next coverage priorities
 
-1. **One-lesson-per-grade subjects:** Agriculture, Business Studies, Core Mathematics, Essential Mathematics, Fasihi ya Kiswahili, Fine Arts, Geography, History and Citizenship, Home Science, Literature in English, Music and Dance, Sports and Recreation, Theatre and Film. Biology, Chemistry, General Science and Physics now have two mapped Grade 10 lessons each but remain one-lesson subjects in Grades 11 and 12. Compare full lesson bodies before authoring; prioritize genuinely distinct learning intentions, contexts and assessment evidence rather than adding superficial variants.
+1. **One-lesson-per-grade subjects:** Agriculture, Business Studies, Core Mathematics, Essential Mathematics, Fasihi ya Kiswahili, Fine Arts, Geography, History and Citizenship, Home Science, Literature in English, Music and Dance, Sports and Recreation, Theatre and Film. Biology, Chemistry, General Science and Physics now have two mapped lessons in each of Grades 10–12; lesson counts do not establish depth or quality. Compare full lesson bodies before authoring; prioritize genuinely distinct learning intentions, contexts and assessment evidence rather than adding superficial variants.
 2. **Remaining technical depth:** Computer Studies, Media Technology, Wood Technology, Marine and Fisheries Technology, and Power Mechanics now have at least two mapped lessons in the grades addressed by this wave. Their lesson bodies still require specialist review; additional depth should be based on verified learning outcomes and gaps, not lesson-count targets alone.
 3. **Other uneven technical subjects:** review Aviation, Building Construction, Electricity and Metalwork at full-body level before expanding. Existing counts alone do not establish that their coverage is complete.
 4. **Specialist language and religious education:** maintain independent qualified review gates. CRE, HRE and IRE remain distinct subjects. Arabic, French, German and Mandarin require qualified language review before approval/publication.
