@@ -3,108 +3,123 @@
   "lesson_id": "g12-aviation-human-factors",
   "grade": "12",
   "learning_area": "Aviation",
-  "topic": "Human factors and aviation safety management",
+  "topic": "Aviation human factors: workload, fatigue and safety communication",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Explain how communication, workload, fatigue and checklists contribute to aviation safety."
+    "Analyse how workload, fatigue, interruptions and communication can influence human performance in a fictional aviation scenario.",
+    "Recommend procedural and organisational controls while distinguishing classroom analysis from operational aviation decisions."
   ],
   "success_criteria": [
-    "Explain how communication, workload, fatigue and checklists contribute to aviation safety.",
-    "Apply the principles to a new example and justify a decision using evidence.",
-    "Identify limitations and relevant safety or sustainability controls."
+    "I can identify human-factor hazards and observable evidence in a scenario.",
+    "I can explain how workload, fatigue and interruptions can affect attention and decision making.",
+    "I can evaluate briefings, read-backs, checklists and reporting as complementary controls.",
+    "I can identify when a concern must be escalated to qualified personnel."
   ],
   "key_vocabulary": [
     {
-      "term": "human factors",
-      "meaning": "A key concept used when studying aviation."
+      "term": "workload",
+      "meaning": "The mental and physical demand placed on a person while performing tasks."
+    },
+    {
+      "term": "situational awareness",
+      "meaning": "Perceiving relevant information, understanding its meaning and anticipating how a situation may develop."
+    },
+    {
+      "term": "fatigue",
+      "meaning": "Reduced alertness or performance associated with insufficient rest or sustained activity."
+    },
+    {
+      "term": "read-back",
+      "meaning": "Repeating a critical instruction or value so the sender can verify that it was understood."
     },
     {
       "term": "checklist",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "A structured aid that supports completion and verification of required steps."
     },
     {
-      "term": "workload",
-      "meaning": "A word that helps communicate observations and evidence precisely."
-    },
-    {
-      "term": "safety culture",
-      "meaning": "A concept supporting safe and responsible application."
+      "term": "just culture",
+      "meaning": "A safety approach that encourages reporting and learning while maintaining accountability for reckless conduct."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "A practical question",
-      "body": "Consider this situation: Analyse a fictional safety scenario and identify how communication, workload management and reporting could reduce risk. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "heading": "A communication breakdown in a fictional training scenario",
+      "body": "A simulated ground team receives two conflicting updates about a training aircraft inspection. A learner notices that one instruction was not repeated back and a checklist item was marked complete without confirmation. The task is to identify human-factor risks and recommend a safe reporting response, not to direct an aircraft or crew."
     },
     {
       "section_type": "explanation",
-      "heading": "Principles and key ideas",
-      "body": "Human factors influence how people perceive, decide and act. Fatigue, stress, interruptions, unclear communication and excessive workload can increase error risk. Standard procedures, checklists, briefings, reporting and a just safety culture help manage risk. These controls support, but do not replace, training, competence and regulation."
+      "heading": "Workload, attention and interruptions",
+      "body": "People have limited attention and working memory. When several tasks compete, interruptions or time pressure can cause omissions, mistaken assumptions or loss of situational awareness. A workload that is too high can overwhelm available capacity; an extremely low workload can also reduce vigilance. Teams can manage these risks through clear task allocation, prioritisation, brief pauses to re-establish shared understanding and escalation when workload exceeds competence or capacity."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Fatigue and performance",
+      "body": "Fatigue can slow reaction, reduce attention and make judgement less reliable. A person may underestimate their own impairment. Rest policies, fit-for-duty procedures, workload planning and reporting channels are organisational controls; a checklist cannot make a fatigued person fit for duty. Learners should avoid diagnosing a real person's fitness and should refer concerns through the appropriate responsible authority."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Communication, checklists and reporting",
+      "body": "Use concise, standardised language for critical information. A read-back allows the sender to confirm that an instruction or value was received correctly. Briefings create a shared plan; checklists support required steps; cross-checks provide an independent opportunity to detect discrepancies. These controls are complementary and must follow approved procedures. Reporting near misses and unclear instructions helps organisations identify system weaknesses."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A fictional crew notices an inconsistent instrument indication. A clear call-out, cross-check and approved procedure help the team respond without assuming the first explanation is correct."
+      "heading": "Analyse a fictional handover",
+      "body": "During a simulated handover, a maintenance status is described as 'nearly complete'. The receiving learner records it as complete, although the checklist has one unchecked item. The evidence is a mismatch between the spoken summary and the checklist. The safe response is to pause the handover, clarify the exact status using the approved process and record the discrepancy. Do not infer that the aircraft is serviceable or make an operational release decision."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to human factors and aviation safety management. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "heading": "Map hazard, evidence and control",
+      "body": "For a fictional scenario involving fatigue, interruptions and an ambiguous instruction, create a table with hazard, observable evidence, possible consequence, existing control and further escalation. Separate facts from assumptions and identify which decision belongs to qualified personnel."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply and communicate",
-      "body": "Analyse a fictional safety scenario and identify how communication, workload management and reporting could reduce risk. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
-    },
-    {
-      "section_type": "real_world_application",
-      "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Aviation."
+      "heading": "Evaluate a safety briefing",
+      "body": "Review a teacher-created briefing that assigns two simultaneous tasks to one person and omits a confirmation step. Identify at least two human-factor risks and propose controls involving task allocation, read-back, checklist use or escalation. Explain one limitation of each control."
     },
     {
       "section_type": "reflection",
-      "heading": "Review your reasoning",
-      "body": "Summarise the principle, cite the evidence used in your example and identify one unresolved question. Explain how a reliable source, trained practitioner or further measurement could help resolve it."
+      "heading": "Review and improve",
+      "body": "Explain why a checklist supports but does not replace competence, communication and fit-for-duty controls. Identify one piece of information that would be needed before a real operational decision."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-aviation-human-factors-p1",
-      "prompt": "State two important principles involved in human factors and aviation safety management.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "prompt": "Why is a read-back useful when a critical instruction is passed between team members?",
+      "expected_answer": "It allows the sender to check that the receiver heard and understood the instruction correctly.",
+      "explanation": "Read-back is a communication cross-check, not a replacement for approved procedure.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-aviation-human-factors-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "prompt": "A team member reports poor sleep and is assigned several time-critical tasks. Identify two risks and two organisational controls.",
+      "expected_answer": "Risks include reduced attention and omission under workload. Controls may include fit-for-duty escalation, task redistribution, rest procedures and supervision.",
+      "explanation": "Do not ask learners to diagnose fitness; focus on reporting and organisational controls.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-aviation-human-factors-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "prompt": "A checklist is fully ticked but a required action was not confirmed. Explain why the ticks alone are insufficient.",
+      "expected_answer": "A checklist is only useful when entries reflect verified actions; a false or assumed completion creates a record-control failure.",
+      "explanation": "Documentation must match evidence and approved procedure.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-aviation-human-factors-a1",
-      "prompt": "Explain the key principles of human factors and aviation safety management and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
-      "mark_allocation": 5
+      "prompt": "In a fictional handover, a critical value is heard incorrectly, an interruption occurs and a checklist item is marked complete without confirmation. Identify three human-factor risks and one control for each. (6 marks)",
+      "expected_answer": "Miscommunication—read-back; interruption/task switching—pause and re-establish task state; checklist omission/false completion—verify against approved evidence and record accurately.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-aviation-human-factors-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
-      "mark_allocation": 5
+      "prompt": "Explain why fatigue management, briefings, checklists and reporting must be used together rather than relying on one control. (4 marks)",
+      "expected_answer": "Fatigue affects performance; briefings establish shared understanding; checklists support task completeness; reporting reveals hazards and system weaknesses. No single control removes all risk.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -127,7 +142,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a7e3e89302a2d6a34b63f128430ae305137ea3b3a59dce6e13633699770297d7"
+  "content_hash": "4d8eb353abeaa80a7bcad1ef289ef13477774d6b73dcb0cd73620ff58af7f42f"
 }
