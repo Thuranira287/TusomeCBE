@@ -70,21 +70,21 @@
   ],
   "practice_questions": [
     {
-      "question_id": "g11-computer-studies-relational-database-design-and-normalised-records-practice-1",
+      "question_id": "11-computer-studies-p1",
       "prompt": "What is the purpose of a primary key?",
       "expected_answer": "It uniquely identifies each record in a table.",
       "explanation": "A primary key prevents two rows from sharing the same record identity.",
       "difficulty": "FOUNDATION"
     },
     {
-      "question_id": "g11-computer-studies-relational-database-design-and-normalised-records-practice-2",
+      "question_id": "11-computer-studies-p2",
       "prompt": "Which fields in Attendance could be foreign keys?",
       "expected_answer": "MemberID and ActivityID, referencing Members and Activities respectively.",
       "explanation": "Foreign keys represent relationships and can enforce valid references.",
       "difficulty": "DEVELOPING"
     },
     {
-      "question_id": "g11-computer-studies-relational-database-design-and-normalised-records-practice-3",
+      "question_id": "11-computer-studies-p3",
       "prompt": "Why might MemberName be stored in Members rather than repeated in every Attendance row?",
       "expected_answer": "To reduce repeated facts and avoid inconsistent updates to the member's name.",
       "explanation": "Separating entities reduces duplication and update anomalies.",
@@ -93,19 +93,19 @@
   ],
   "assessment_questions": [
     {
-      "question_id": "g11-computer-studies-relational-database-design-and-normalised-records-assessment-1",
+      "question_id": "11-computer-a1",
       "prompt": "Design Members, Activities and Attendance tables. Identify primary keys and foreign keys and explain the relationships. (8 marks)",
       "expected_answer": "Members.MemberID and Activities.ActivityID are primary keys; Attendance references both as foreign keys; relationships are one-to-many from each parent table to Attendance.",
       "mark_allocation": 8
     },
     {
-      "question_id": "g11-computer-studies-relational-database-design-and-normalised-records-assessment-2",
+      "question_id": "11-computer-a2",
       "prompt": "Explain one update anomaly in a single flat table and how a relational design reduces it. (6 marks)",
       "expected_answer": "Repeated member or activity descriptions can disagree after partial updates; storing each fact once in its own entity table reduces duplication.",
       "mark_allocation": 6
     },
     {
-      "question_id": "g11-computer-studies-relational-database-design-and-normalised-records-assessment-3",
+      "question_id": "11-computer-a3",
       "prompt": "State two business rules that should be clarified before finalising the database keys and constraints. (6 marks)",
       "expected_answer": "Examples: whether one member can attend multiple sessions on one date, whether duplicate attendance is allowed, whether a loan may be renewed, or whether deleted members/books must be retained for historical records.",
       "mark_allocation": 6
@@ -127,7 +127,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "091f84afc36f658341d986e9273cdd42105e355f44f6d2c1fe8cd7407f6231f4",
+  "content_hash": "851b7505388fae834eb17b10446fd6a0d02c31354785a6d0d827f40d27c3a3ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
