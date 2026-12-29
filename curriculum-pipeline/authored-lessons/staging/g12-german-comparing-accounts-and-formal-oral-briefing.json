@@ -92,8 +92,8 @@
     {
       "question_id": "g12-german-comparing-accounts-and-formal-oral-briefing-a1",
       "prompt": "Submit a comparative reading grid, listening verification notes, a 3–4 minute oral briefing and a 180–220 word German synthesis.",
-      "expected_answer": "Comparative reading 6; listening verification 5; oral briefing and interaction 6; written synthesis, register and accuracy 7.",
-      "mark_allocation": 25
+      "expected_answer": "Comparative reading and source interpretation 5; listening verification 4; oral briefing and interaction 5; written synthesis, register and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g12-german-comparing-accounts-and-formal-oral-briefing-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "d2abc6a865f587f52eeba7429e1cee24923f548f00d34b941f4ab2edacc701bd"
+  "content_hash": "c73ff4be83ced78ffe08173aab5dcab812d7ea08e1436a2efb8ced22088751f0"
 }
