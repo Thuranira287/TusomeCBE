@@ -129,3 +129,5 @@ These are repository coverage priorities, not a verified ordering of KICD requir
 ## Audit limitations
 
 Counts are derived from the current `senior_school_content_map.json`; they measure mapped lesson presence only. They do not establish complete curriculum coverage, KICD alignment, learner mastery, school offering, pathway eligibility or administrator approval. All additions remain supplementary until independently reviewed. Existing rights and specialist gates for Sign Language, Kenya Sign Language, Information Communication Technology, Grade 8 IRE and Grades 8–9 Pre-Technical Studies remain unchanged.
+
+The Grade 11 Biology cellular-respiration lesson is explicitly classified as a STEM pathway elective in the Senior School content map. The staging validator requires a matching classification entry for every Grade 10–12 staged lesson.
