@@ -75,8 +75,8 @@
     {
       "question_id": "g11-english-critical-listening-and-panel-response-a1",
       "prompt": "Use the supplied original panel transcript or teacher-read script and fictional briefing note. Submit annotated reading notes, a listening evidence grid, a recorded or live oral response and a 350–450 word memorandum.",
-      "expected_answer": "Reading interpretation 5; listening accuracy and evidence selection 6; balanced oral response and interaction 6; written organisation, accuracy and recommendations 8.",
-      "mark_allocation": 25
+      "expected_answer": "Reading comprehension 4; listening accuracy and evidence 5; oral clarity and interaction 5; written coherence and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g11-english-critical-listening-and-panel-response-a2",
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "4a6027a0f27b7c84282abfc426186a7ede1994d1e16d191dc8ad68ad08f95d78"
+  "content_hash": "09e223d86e878c05ac1c2b4bc7e8ea102ed7d81bac55eb8cf666cd9d1765abb3"
 }
