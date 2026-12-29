@@ -92,8 +92,8 @@
     {
       "question_id": "g11-french-interview-listening-and-spoken-account-a1",
       "prompt": "Read the original profile, complete the listening map, present a 2–3 minute French account and write a 130–160 word newsletter account.",
-      "expected_answer": "Reading comprehension 5; listening accuracy 5; spoken organisation, interaction and pronunciation 7; written coherence, grammar and register 7.",
-      "mark_allocation": 25
+      "expected_answer": "Reading comprehension 4; listening accuracy and evidence 5; oral clarity and interaction 5; written coherence and accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g11-french-interview-listening-and-spoken-account-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "de5d0278970b7aa1cefa8719901400e8ac2f0c56dce97247b001addc3b642c18"
+  "content_hash": "bb7d03627bde4871729378e8e73e335cddc34bdedb09b4c42e2db0f58a591a9e"
 }
