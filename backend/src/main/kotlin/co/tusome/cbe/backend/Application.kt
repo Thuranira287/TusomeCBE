@@ -43,7 +43,13 @@ fun main() {
 fun Application.module(corpusDir: File, port: Int) {
     DatabaseFactory.init()
     install(ContentNegotiation) { json(Json { ignoreUnknownKeys = true; isLenient = true }) }
-    install(CallLogging)
+    install(CallLogging) {
+        // Log only the method, path (never query parameters), and response status.
+        // Avoid request bodies, headers, credentials, and client IPs in access logs.
+        format { call ->
+            "${call.request.httpMethod.value} ${call.request.path()} - ${call.response.status()}"
+        }
+    }
     install(CORS) {
         // Browser access is opt-in. Native Android/iOS clients do not rely on CORS.
         // Configure exact origins (including scheme and port) in CORS_ALLOWED_ORIGINS.
