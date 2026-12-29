@@ -92,8 +92,8 @@
     {
       "question_id": "g11-mandarin-extended-account-listening-and-retelling-a1",
       "prompt": "Complete a character-aware reading record, listening notes, 2–3 minute Mandarin retelling and connected written message based on the original source pack.",
-      "expected_answer": "Reading comprehension and character recognition 5; listening accuracy 5; oral clarity, tones and sequence 7; written coherence and character accuracy 7.",
-      "mark_allocation": 25
+      "expected_answer": "Reading comprehension and character recognition 4; listening accuracy 5; oral clarity, tones and sequence 5; written coherence and character accuracy 6.",
+      "mark_allocation": 20
     },
     {
       "question_id": "g11-mandarin-extended-account-listening-and-retelling-a2",
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "a67a3232767aad9261a88a31dd8c1a5a654424522151e05c0a808dd738c1de38"
+  "content_hash": "0174d43e59086a5491597851fea43a26c738f9d8f6592c1bcade26039b44ac31"
 }
