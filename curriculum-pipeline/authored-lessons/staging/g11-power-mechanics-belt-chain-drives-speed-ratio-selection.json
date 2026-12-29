@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection",
+  "grade": "11",
+  "learning_area": "Power Mechanics",
+  "topic": "Belt and chain drives: speed ratio and selection",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 55,
+  "learning_intentions": [
+    "Compare belt and chain drive arrangements and calculate a simple speed ratio from supplied pulley or sprocket sizes."
+  ],
+  "success_criteria": [
+    "I can describe the main differences between belt and chain drives.",
+    "I can calculate an ideal speed ratio from supplied diameters or tooth counts and identify practical limitations."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "driver",
+      "meaning": "The rotating component that supplies motion to a transmission system."
+    },
+    {
+      "term": "driven component",
+      "meaning": "The component receiving motion from the driver."
+    },
+    {
+      "term": "pulley",
+      "meaning": "A wheel used with a belt to transmit rotational motion."
+    },
+    {
+      "term": "sprocket",
+      "meaning": "A toothed wheel that engages with a chain."
+    },
+    {
+      "term": "slip",
+      "meaning": "Relative movement between a belt and pulley that changes the transmitted motion."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Explore the problem",
+      "body": "A workshop drawing shows two shafts connected by a belt and another drawing shows two sprockets connected by a chain. Both systems transmit rotational motion, but they behave differently under load and maintenance conditions. Learners will calculate ideal ratios from supplied diagrams without assembling or operating machinery."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts and principles",
+      "body": "A belt drive transmits motion through contact between a belt and pulleys. It can be quiet and may tolerate some misalignment, but slip and belt stretch can affect the actual ratio. A chain drive engages sprocket teeth and generally avoids the slip associated with friction belts, but requires correct alignment, tension and lubrication. For an ideal belt drive without slip, driver speed × driver diameter is approximately equal to driven speed × driven diameter. For a chain drive, speed ratio is determined by sprocket tooth counts. Actual performance depends on losses, wear, loading and condition. All inspection and adjustment of powered drives must be done by trained persons after safe isolation."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "A fictional belt system has a 100 mm driver pulley rotating at 600 rpm and a 200 mm driven pulley. Ideal driven speed = 600 × 100 ÷ 200 = 300 rpm. The larger driven pulley turns more slowly. If a belt slips, actual speed may differ. For a chain drive with a 15-tooth driver and 45-tooth driven sprocket, the ideal driven speed is one-third of driver speed, assuming correct engagement and no tooth skipping."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided investigation",
+      "body": "Use supplied diagrams of one belt drive and one chain drive. Calculate the ideal output speed for each using given driver speed and pulley diameters or sprocket tooth counts. Identify the assumptions behind each calculation and list two inspection items that only a trained person should check."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Apply your understanding",
+      "body": "Prepare a comparison table for a fictional low-speed drive application. Recommend a belt or chain arrangement using stated requirements for noise, load, maintenance and environment. Include a ratio calculation, two limitations and a safe inspection/maintenance boundary. Do not construct or operate a drive."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review evidence and limitations",
+      "body": "Explain why an ideal ratio calculation may differ from measured output speed. Identify one advantage and one maintenance requirement of each drive type. State why safe isolation and competent supervision are necessary before adjustment."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-practice-1",
+      "prompt": "A 100 mm driver pulley turns at 600 rpm and drives a 200 mm pulley. Find the ideal driven speed.",
+      "expected_answer": "300 rpm.",
+      "explanation": "For an ideal belt drive, speed is inversely proportional to pulley diameter: 600 × 100 ÷ 200 = 300 rpm.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-practice-2",
+      "prompt": "What is one reason a belt drive may not achieve its ideal calculated ratio?",
+      "expected_answer": "The belt may slip or stretch, changing the actual transmitted speed.",
+      "explanation": "The simple formula assumes no slip and suitable operating conditions.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-practice-3",
+      "prompt": "A chain drive uses a 20-tooth driver and 40-tooth driven sprocket. What is the ideal driven speed relative to the driver?",
+      "expected_answer": "Half the driver speed.",
+      "explanation": "The driven sprocket has twice as many teeth, so it rotates at half the speed under ideal conditions.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-assessment-1",
+      "prompt": "Calculate driven speed for a 120 mm driver pulley at 500 rpm driving a 240 mm pulley. State the assumption. (6 marks)",
+      "expected_answer": "250 rpm, assuming an ideal belt drive with no slip.",
+      "mark_allocation": 6
+    },
+    {
+      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-assessment-2",
+      "prompt": "Compare belt and chain drives using two technical criteria and one maintenance consideration. (8 marks)",
+      "expected_answer": "Belt: quiet, can slip/stretch; chain: positive tooth engagement, requires alignment/tension/lubrication; suitable comparison tied to use.",
+      "mark_allocation": 8
+    },
+    {
+      "question_id": "g11-power-mechanics-belt-chain-drives-speed-ratio-selection-assessment-3",
+      "prompt": "Identify two safety controls before inspection or adjustment of a powered drive. (6 marks)",
+      "expected_answer": "Stop and isolate the power source, prevent restart, and have a trained competent person follow manufacturer procedures.",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "This is original Tusome supplementary material, not a verbatim KICD curriculum design, textbook extract or claim of official KICD endorsement.",
+    "Use fictional cases and supplied data only. Do not collect real learner, community, customer or commercially sensitive personal information during practice.",
+    "Any workshop, machinery, electrical, chemical or aquatic field activity requires a qualified teacher, appropriate risk assessment and approved supervision. These lessons use diagrams or fictional data and do not authorise unsupervised practical work.",
+    "A qualified subject specialist must review terminology, technical accuracy, grade suitability, accessibility, safety and assessment validity before an authorized administrator may approve publication.",
+    "Keep this lesson PENDING_REVIEW. CI validation is not specialist review or administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-29T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "54f9ab5bb4717b208539a54b7224b219e16cd7c34ca5d0552a74a64ab408ac45",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting qualified subject-specialist review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
