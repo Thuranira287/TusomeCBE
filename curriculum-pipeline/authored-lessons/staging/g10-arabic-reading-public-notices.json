@@ -92,7 +92,7 @@
     {
       "question_id": "g10-arabic-reading-public-notices-a2",
       "prompt": "اكتب سؤال متابعة مهذبًا باللغة العربية تسأل فيه هل يجب إحضار كتاب من المنزل. أضف النقل الصوتي والمعنى بالإنجليزية. (5 درجات)",
-      "expected_answer": "درجتان لسؤال عربي مفهوم ومهذب مثل «هَلْ يَجِبُ أَنْ أُحْضِرَ كِتَابًا مِنَ المَنْزِلِ؟»؛ درجة للنقل الصوتي المناسب؛ درجة للمعنى الإنجليزي الصحيح؛ درجة لعلامة الاستفهام وصياغة واضحة.",
+      "expected_answer": "سؤال مقترح: «هَلْ يَجِبُ أَنْ أُحْضِرَ كِتَابًا مِنَ المَنْزِلِ؟» النقل الصوتي: Hal yajibu an uḥḍira kitāban mina al-manzil? المعنى: “Must I bring a book from home?” درجتان لسؤال عربي مفهوم ومهذب؛ درجة للنقل الصوتي المناسب؛ درجة للمعنى الإنجليزي الصحيح؛ درجة لعلامة الاستفهام والصياغة الواضحة.",
       "mark_allocation": 5
     }
   ],
@@ -117,5 +117,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
   },
-  "content_hash": "101a2c5f020c0699ec4600fbe907ae2dbbd50c6e2922bccac66bc5236c92b981"
+  "content_hash": "b1511d829ec9662ea2c2292a391a839d653e07a5c4cfbcce09de68fd09365b36"
 }
