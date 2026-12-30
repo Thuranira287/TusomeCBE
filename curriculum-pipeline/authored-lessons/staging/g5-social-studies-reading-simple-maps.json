@@ -3,15 +3,18 @@
   "lesson_id": "g5-social-studies-reading-simple-maps",
   "grade": "5",
   "learning_area": "Social Studies",
-  "topic": "Using map titles, directions and privacy-safe location information",
+  "topic": "Protecting privacy when sharing simple maps",
   "sequence": 1,
   "language": "en",
   "estimated_minutes": 35,
   "learning_intentions": [
-    "Use a map title and direction indicator to interpret a simple area map and protect private location information."
+    "Use familiar map information to describe a general location without exposing private personal details.",
+    "Choose safe alternatives when a map is shared with a class or wider audience."
   ],
   "success_criteria": [
-    "Use a map title, key and direction indicator to interpret information about places."
+    "I can distinguish a public landmark or general area from a private home address.",
+    "I can identify personal details that should not appear on a shared classroom map.",
+    "I can replace a private location with a safe general area, approved public landmark or fictional example."
   ],
   "key_vocabulary": [
     {
@@ -21,66 +24,94 @@
     {
       "term": "key",
       "meaning": "A guide explaining the symbols used on a map."
+    },
+    {
+      "term": "landmark",
+      "meaning": "A recognisable feature that helps people describe a place."
+    },
+    {
+      "term": "private information",
+      "meaning": "Personal details that should not be shared with people who do not need them."
+    },
+    {
+      "term": "public place",
+      "meaning": "A place intended for people to use or visit, such as a library or market."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "Familiar places",
-      "body": "Name places around a school or community. A map can show where places are and how they relate to one another."
+      "heading": "Maps can share useful information",
+      "body": "Maps help people understand where places are. A classroom map might show a school, market, health centre or road. Before sharing a map, think about whether it reveals private information about a learner or family."
     },
     {
       "section_type": "explanation",
-      "heading": "Parts of a map",
-      "body": "A title identifies the area or subject. A key explains symbols. A direction indicator helps identify north and other directions. Check the key before interpreting a symbol."
+      "heading": "Choose what is safe to show",
+      "body": "A map shared with a class can use general neighbourhood names and approved public landmarks. It should not show a learner's exact home address, phone number, daily travel routine or other personal details. A map should include only information needed for its purpose. Follow the teacher's instructions and school rules when deciding what may be shared."
     },
     {
       "section_type": "worked_example",
-      "heading": "Use the key",
-      "body": "A school map uses a square for a classroom and a blue line for a stream. If the key defines these symbols, a reader can identify the features. A north arrow helps describe their relative directions."
+      "heading": "Make a classroom map safer",
+      "body": "A class wants to show the areas from which learners travel to school. One draft labels each learner's house and route. The class removes those labels and instead uses broad neighbourhood names and a public landmark approved by the teacher. The revised map still shows general areas without identifying a learner's home."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Review map labels together",
+      "body": "The teacher provides fictional map labels: a public library, a market, a general neighbourhood name, a learner's house number and a learner's daily travel time. In pairs, sort them into information that may be suitable for a general classroom map and information that should be left out or checked with the teacher. Explain your decisions. Do not use real learner addresses or routines."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Create a privacy-safe map plan",
+      "body": "Plan a simple map showing three public places near a fictional school. Add a title, a small key and general direction information if provided. Do not include real home addresses, names linked to homes, phone numbers or personal routines. Write one sentence explaining how your map protects privacy."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Check before sharing",
+      "body": "Review your map plan. Identify one detail you included because it helps the reader and one private detail you left out. Explain how a public landmark or general area can communicate useful location information without revealing someone's home."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g5-social-studies-reading-simple-maps-p1",
-      "prompt": "What does a map key explain?",
-      "expected_answer": "The meaning of symbols used on the map.",
-      "explanation": "The key helps readers interpret symbols consistently.",
+      "prompt": "Why should a shared classroom map use a general neighbourhood name instead of a learner's exact home address?",
+      "expected_answer": "A general area gives useful location information while protecting the learner's privacy and safety.",
+      "explanation": "A shared map should not expose personal home details.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g5-social-studies-reading-simple-maps-p2",
-      "prompt": "What information does a map title provide?",
-      "expected_answer": "The area or subject represented by the map.",
-      "explanation": "The title gives context for the map.",
+      "prompt": "Give one example of a public landmark that could be used on a classroom map.",
+      "expected_answer": "Examples include a public library, market, health centre or school, where appropriate.",
+      "explanation": "A public landmark can help describe an area without identifying a learner's home.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g5-social-studies-reading-simple-maps-p3",
-      "prompt": "Why avoid putting private home addresses on a classroom map?",
-      "expected_answer": "To protect personal privacy and safety.",
-      "explanation": "Shared maps should not expose sensitive personal information.",
+      "prompt": "A map draft includes a learner's house number and daily travel time. What should be changed before sharing it?",
+      "expected_answer": "Remove the house number and travel routine; use a general area or approved public landmark instead.",
+      "explanation": "Exact addresses and routines can create privacy and personal-safety risks.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g5-social-studies-reading-simple-maps-a1",
-      "prompt": "A simple map has the title “School Compound Map” and a north arrow pointing to the top of the page. Explain what the title tells the reader and how the north arrow helps the reader describe direction. (3 marks)",
-      "expected_answer": "1 mark for explaining that the title identifies the area or purpose shown; 1 mark for explaining that the north arrow shows north; 1 mark for using it to describe directions consistently.",
+      "prompt": "A class is preparing a map to show the general areas from which learners come to school. Explain one private detail that should be left out and one safer alternative that could be used. (3 marks)",
+      "expected_answer": "1 mark for identifying a private detail such as an exact home address, house number or daily routine; 1 mark for proposing a safer alternative such as a general neighbourhood; 1 mark for explaining that the alternative protects privacy while still showing a broad location.",
       "mark_allocation": 3
     },
     {
       "question_id": "g5-social-studies-reading-simple-maps-a2",
-      "prompt": "Why should a classroom map avoid showing learners' private home addresses? Give one safer alternative for showing where learners come from. (2 marks)",
-      "expected_answer": "1 mark for identifying privacy or personal-safety risk; 1 mark for a safer alternative such as using general neighbourhood names, approved public landmarks or fictional sample locations.",
+      "prompt": "A learner wants to add a public health centre and another learner's home to a map shared with the class. Which location is more suitable to include, and why? (2 marks)",
+      "expected_answer": "1 mark for selecting the public health centre, subject to the map's purpose and teacher guidance; 1 mark for explaining that another learner's home is private and should not be identified on a shared map.",
       "mark_allocation": 2
     }
   ],
   "teacher_notes": [
+    "Use fictional examples only. Do not ask learners to disclose, map or compare their real home addresses or daily travel routines.",
+    "Use general neighbourhood labels and appropriate public landmarks only when suitable for the lesson purpose; follow school safeguarding and privacy procedures.",
     "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
-    "The catalogue confirms this learning-area label for Grade 5, but this lesson is not mapped to a verified grade-specific strand or learning outcome.",
-    "Review factual accuracy, language, age appropriateness and assessment suitability before administrator approval."
+    "The catalogue confirms this learning-area label for Grade 5, but this lesson is not mapped to a verified grade-specific strand or learning outcome."
   ],
   "provenance": {
     "content_origin": "original_tusome",
@@ -91,12 +122,12 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "98ce1378d21d9e69474d0ff45a5a56de13c8d3f4f95ddcf01baa1482bed6da4d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
-  }
+  },
+  "content_hash": "e760b62590084257605a479b0a87ae18eaab719d3b58612f0bd53559caa1928f"
 }
