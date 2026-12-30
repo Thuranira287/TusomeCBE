@@ -39,7 +39,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "Read two teacher-provided short texts about conserving water. Record one idea both texts share, one detail found only in the first and one detail found only in the second. Consider whether each text aims to inform, persuade or instruct."
+      "body": "Compare these two original school texts. Text A — NOTICE: “Please report leaking taps to the school office. Repairing leaks helps prevent treated water from being wasted.” Text B — SCHOOL NEWS: “The environmental club has placed a rainwater tank beside the garden. Learners use the stored water for approved garden activities.” Both texts concern careful water use. Text A instructs readers to report leaks; Text B informs readers about collecting rainwater. The texts share a conservation purpose but describe different actions."
     },
     {
       "section_type": "guided_practice",
@@ -62,35 +62,35 @@
       "question_id": "g6-english-comparing-information-across-two-texts-p1",
       "prompt": "What is one useful way to compare two texts?",
       "expected_answer": "Identify a shared idea and a difference, supporting each with details from the texts.",
-      "explanation": "Use the lesson explanation and example to support your answer.",
+      "explanation": "A useful comparison names both the shared idea and a difference, then points to a detail in each text rather than relying on memory or guesswork.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g6-english-comparing-information-across-two-texts-p2",
       "prompt": "Why should comparisons use evidence from both texts?",
       "expected_answer": "To make the comparison accurate and avoid unsupported claims.",
-      "explanation": "Explain how the main concept supports your answer.",
+      "explanation": "Evidence from both texts shows whether the comparison is fair; using only one text may cause the writer to claim that both say something that only one actually says.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g6-english-comparing-information-across-two-texts-p3",
       "prompt": "Compare two teacher-provided texts on the same topic using a simple table.",
-      "expected_answer": "The response identifies a valid similarity and difference and supports them with details from both texts.",
-      "explanation": "Organise your response and include relevant reasoning or an example.",
+      "expected_answer": "Example: Both texts encourage careful water use. Text A asks learners to report leaking taps, while Text B describes collecting rainwater for garden use. Accept other accurate comparisons supported by details from both supplied texts.",
+      "explanation": "A comparison table should keep each detail under the correct text, then use the details to explain a similarity and a difference.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g6-english-comparing-information-across-two-texts-a1",
-      "prompt": "Compare two short teacher-provided texts on one topic and write a paragraph explaining one similarity and two differences.",
-      "expected_answer": "The comparison accurately uses evidence from each text and distinguishes shared ideas from unique details.",
+      "prompt": "Use Text A and Text B in the worked example. Write a short paragraph explaining one similarity and two differences between the texts. Support your comparison with details from each text. (5 marks)",
+      "expected_answer": "1 mark for the shared water-conservation purpose; 1 mark for explaining that Text A asks readers to report leaks; 1 mark for explaining that Text B describes rainwater collection; 1 mark for a second valid difference such as notice/instruction versus news/information; 1 mark for a coherent comparison that attributes details to the correct text.",
       "mark_allocation": 5
     },
     {
       "question_id": "g6-english-comparing-information-across-two-texts-a2",
-      "prompt": "Using two teacher-provided texts on the same topic, identify one shared idea and one difference in how each text presents it. Support your comparison with one detail from each text.",
-      "expected_answer": "A successful response identifies a genuinely shared idea, explains one difference in detail, and attributes supporting evidence to the correct text. Accept accurate quotations or paraphrases from both texts; do not award full credit for unsupported general statements.",
+      "prompt": "Using Text A and Text B, identify one shared idea and explain one difference in how each text presents it. Give one supporting detail from each text. (3 marks)",
+      "expected_answer": "1 mark for a valid shared idea; 1 mark for a clear difference; 1 mark for correctly attributed evidence from both texts.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "4b3cc8db2d6a818326979aeaa97aa94f4b0321ea2742241f7d3dc695da026132",
+  "content_hash": "767ecbfb712486e9b26e95719ebeab4526084345af0bee170b8ec2024f47434a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
