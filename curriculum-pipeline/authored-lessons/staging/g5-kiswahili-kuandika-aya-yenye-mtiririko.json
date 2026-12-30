@@ -82,7 +82,7 @@
     {
       "question_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko-a1",
       "prompt": "Andika aya ya sentensi nne kuhusu shughuli unayoifahamu.",
-      "expected_answer": "Aya iwe na wazo kuu, sentensi zinazohusiana na mpangilio unaoeleweka.",
+      "expected_answer": "Alama 1 kwa sentensi ya mwanzo inayoeleza wazo kuu; alama 3 kwa sentensi tatu zinazohusiana na kutoa maelezo kwa mpangilio; alama 1 kwa matumizi sahihi ya kiunganishi au sentensi ya kumalizia.",
       "mark_allocation": 5
     }
   ],
@@ -100,7 +100,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "644a5f92fc841fb36a905051b30d74b3f0a95ea65b221931c850ff6cd739005e",
+  "content_hash": "0cacf6134cba1d9d56a4bf9b9783f10f4e8dae9693b4b9d4bc8706e3cc084aa0",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
