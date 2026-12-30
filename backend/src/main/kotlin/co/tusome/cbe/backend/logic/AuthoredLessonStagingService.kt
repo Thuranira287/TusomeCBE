@@ -6,6 +6,7 @@ import co.tusome.cbe.backend.db.UsersTable
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.contentOrNull
 import org.jetbrains.exposed.sql.*
 import org.jetbrains.exposed.sql.transactions.transaction
 import java.util.UUID
@@ -116,7 +117,7 @@ class AuthoredLessonStagingService {
                         (AuthoredCurriculumLessonsTable.contentHash neq contentHash) and
                         (AuthoredCurriculumLessonsTable.isPublished eq true)
                 }) {
-                    it[isPublished] = false
+                    it[AuthoredCurriculumLessonsTable.isPublished] = false
                 }
 
                 AuthoredCurriculumLessonsTable.update({
@@ -124,12 +125,12 @@ class AuthoredLessonStagingService {
                         (AuthoredCurriculumLessonsTable.contentHash eq contentHash) and
                         (AuthoredCurriculumLessonsTable.status eq "PENDING_REVIEW")
                 }) {
-                    it[status] = "APPROVED"
-                    it[contentJson] = approvedJson
-                    it[isPublished] = true
-                    it[reviewedBy] = adminId
-                    it[reviewedAt] = now
-                    it[reviewNotes] = notes.trim()
+                    it[AuthoredCurriculumLessonsTable.status] = "APPROVED"
+                    it[AuthoredCurriculumLessonsTable.contentJson] = approvedJson
+                    it[AuthoredCurriculumLessonsTable.isPublished] = true
+                    it[AuthoredCurriculumLessonsTable.reviewedBy] = adminId
+                    it[AuthoredCurriculumLessonsTable.reviewedAt] = now
+                    it[AuthoredCurriculumLessonsTable.reviewNotes] = notes.trim()
                 }.also { require(it == 1) { "Lesson review state changed concurrently" } }
                 insertAudit(adminId, "AUTHORED_LESSON_APPROVED", lessonId, now)
                 AuthoredLessonStageResult(lessonId, contentHash, "APPROVED")
@@ -186,12 +187,12 @@ class AuthoredLessonStagingService {
 
     private fun insertAudit(actorId: UUID, action: String, target: String, timestamp: Long) {
         AuditLogsTable.insert {
-            it[id] = UUID.randomUUID()
-            it[actorUserId] = actorId
-            it[actorRole] = "ADMIN"
+            it[AuditLogsTable.id] = UUID.randomUUID()
+            it[AuditLogsTable.actorUserId] = actorId
+            it[AuditLogsTable.actorRole] = "ADMIN"
             it[AuditLogsTable.action] = action
-            it[targetId] = target
-            it[createdAt] = timestamp
+            it[AuditLogsTable.targetId] = target
+            it[AuditLogsTable.createdAt] = timestamp
         }
     }
 }
