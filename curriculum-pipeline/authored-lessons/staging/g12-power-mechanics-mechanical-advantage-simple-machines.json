@@ -87,14 +87,14 @@
     {
       "question_id": "g12-power-mechanics-mechanical-advantage-simple-machines-a1",
       "prompt": "A simple machine uses an input force of 50 N to raise a load with an output force of 150 N. Calculate mechanical advantage and explain what the result means. (5 marks)",
-      "expected_answer": "Mechanical advantage = 150 ÷ 50 = 3. The output force is three times the input force in the stated model; this does not mean energy is created.",
-      "mark_allocation": 4
+      "expected_answer": "1 mark for the formula MA = output force ÷ input force; 1 mark for substituting 150 ÷ 50; 1 mark for the correct answer MA = 3; 1 mark for explaining that output force is three times input force in the stated model; 1 mark for noting that force multiplication does not create energy.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-power-mechanics-mechanical-advantage-simple-machines-a2",
       "prompt": "A machine receives 400 J of work and delivers 300 J of useful work. Calculate efficiency and state one reason a real machine is not 100% efficient. (5 marks)",
-      "expected_answer": "Efficiency = 300/400 × 100 = 75%. Friction, deformation or other losses transfer some energy to non-useful forms.",
-      "mark_allocation": 6
+      "expected_answer": "1 mark for the formula efficiency = useful output work ÷ input work × 100%; 1 mark for substituting 300 ÷ 400 × 100; 1 mark for the correct answer 75%; 1 mark for identifying a loss such as friction or deformation; 1 mark for explaining that some input energy is transferred to non-useful forms.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "96b0bd9f0d22011654f87b7a8941f18241cfc18650ec64cce3a6d77ea69fdb97"
+  "content_hash": "17fa006f00b98d64a4c83491b0665d141f87c489b90f84aea9d0c7f954fe5435"
 }
