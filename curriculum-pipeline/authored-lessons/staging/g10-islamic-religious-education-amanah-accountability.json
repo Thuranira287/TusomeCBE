@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-p1",
-      "prompt": "What is one key idea in amanah, trust and accountability?",
-      "expected_answer": "Explain how amanah can guide trustworthy conduct in shared responsibilities.",
+      "prompt": "A learner borrows a class tablet and notices a crack when returning it. Explain an accountable response guided by amanah.",
+      "expected_answer": "Report the damage honestly to the responsible teacher, explain what was observed without hiding or guessing, and follow the agreed procedure for recording and caring for shared property.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "A class treasurer is asked to use activity funds for a personal purchase and replace the money later. Explain why this conflicts with amanah.",
+      "expected_answer": "The funds are entrusted for a stated purpose. Using them personally without permission breaches trust, even if repayment is promised; the learner should refuse and report the request appropriately.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Name two records that can help show that shared resources have been handled responsibly.",
+      "expected_answer": "A dated borrowing/return log and a receipt or expenditure record are suitable examples; records should be accurate and protected from unnecessary disclosure.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-a1",
-      "prompt": "What is one key idea in amanah, trust and accountability?",
-      "expected_answer": "Explain how amanah can guide trustworthy conduct in shared responsibilities.",
+      "prompt": "A learner responsible for sports equipment discovers that two items are missing after practice. Describe the steps the learner should take to demonstrate amanah and accountability without accusing anyone without evidence. (4 marks)",
+      "expected_answer": "Check the authorised inventory/return record, report the missing items promptly to the teacher, state verified facts separately from assumptions and support a fair follow-up.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A class committee has KES 2,000 for an approved activity. A member proposes spending KES 500 on an unrelated personal item and replacing it later. Evaluate the proposal using amanah and accountability, then give two safeguards for the committee. (6 marks)",
+      "expected_answer": "The proposal is not acceptable without authorised approval because funds are entrusted for a defined purpose. Safeguards include an approved budget, two-person authorisation, receipts, a transaction log and transparent reporting.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a1a34acd156a1042ec6d03e9e5176e2946eba5a62e98a1dfca257a64cf31b7b1"
+  "content_hash": "3b350e46474c05201078b8f677261b9eed43528c71758b943cd6bcd56ae36337"
 }
