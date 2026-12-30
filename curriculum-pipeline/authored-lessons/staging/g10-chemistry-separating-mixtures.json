@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided practice",
-      "body": "Compare sand-water, salt solution and iron filings mixed with sand. Identify the property that makes each method suitable."
+      "body": "Fikiria mchanganyiko wa filings za chuma, mchanga na chumvi. Panga utaratibu wa kutenganisha vipengele vyote: tumia sumaku kuondoa chuma; ongeza maji ili kuyeyusha chumvi; chuja ili kubakiza mchanga; kisha tumia distillation kukusanya maji na kubakiza chumvi. Eleza sifa inayotumika katika kila hatua."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g10-chemistry-separating-mixtures-p1",
-      "prompt": "What property allows filtration to separate sand from water?",
-      "expected_answer": "Sand is insoluble and its particles are retained while water passes through.",
-      "explanation": "Filtration depends on particle size and insolubility.",
+      "prompt": "Mchanganyiko una filings za chuma, mchanga na chumvi. Ni hatua gani ya kwanza inayoweza kuondoa chuma, na inategemea sifa gani?",
+      "expected_answer": "Tumia sumaku kuvuta filings za chuma. Hatua hii inategemea tabia ya chuma kuvutwa na sumaku.",
+      "explanation": "Taja kifaa na sifa inayowezesha utenganishaji.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-chemistry-separating-mixtures-p2",
-      "prompt": "Why add water to a sand-and-salt mixture?",
-      "expected_answer": "Salt dissolves in water but sand does not.",
-      "explanation": "Different solubility allows filtration.",
+      "prompt": "Baada ya kuondoa chuma, eleza jinsi ya kutenganisha mchanga na chumvi kwa kutumia maji na filtration.",
+      "expected_answer": "Ongeza maji ili chumvi iyeyuke lakini mchanga usiyeyuke. Chuja mchanganyiko; mchanga hubaki kwenye kichujio na myeyusho wa chumvi hupita.",
+      "explanation": "Jibu linapaswa kutaja tofauti ya umumunyifu na matokeo ya filtration.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-chemistry-separating-mixtures-p3",
-      "prompt": "When is distillation preferable to evaporation?",
-      "expected_answer": "When the solvent must also be collected.",
-      "explanation": "Distillation condenses vapour for collection.",
+      "prompt": "Ni wakati gani distillation inafaa zaidi kuliko evaporation katika kutenganisha myeyusho wa chumvi?",
+      "expected_answer": "Distillation inafaa ikiwa maji pia yanahitaji kukusanywa: maji huvukizwa na mvuke hupozwa ili kurudi kuwa kimiminika, huku chumvi ikibaki kwenye chombo.",
+      "explanation": "Evaporation inaweza kuacha chumvi lakini haikusanyi maji yaliyovukizwa.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-chemistry-separating-mixtures-a1",
-      "prompt": "What property allows filtration to separate sand from water?",
-      "expected_answer": "Sand is insoluble and its particles are retained while water passes through.",
-      "mark_allocation": 4
+      "prompt": "Eleza kwa mpangilio jinsi ya kutenganisha mchanganyiko wa filings za chuma, mchanga na chumvi na kupata chumvi pamoja na maji. Taja sifa inayotumika katika kila hatua. (6 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa kutumia sumaku kuondoa chuma kwa sababu ya sumaku; 1 alama kwa kuongeza maji ili kuyeyusha chumvi; 1 alama kwa kuchuja ili kubakiza mchanga usioyeyuka; 1 alama kwa kueleza kuwa filtrate ina chumvi iliyoyeyuka; 1 alama kwa distillation na condensation ili kukusanya maji; 1 alama kwa kutambua kuwa chumvi hubaki kwenye chombo cha distillation. Fanya kazi ya kupasha joto chini ya usimamizi wa mwalimu na kwa vifaa vilivyoidhinishwa.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-chemistry-separating-mixtures-a2",
-      "prompt": "When is distillation preferable to evaporation?",
-      "expected_answer": "When the solvent must also be collected.",
-      "mark_allocation": 6
+      "prompt": "Eleza tahadhari mbili za usalama na sababu moja ya kuchagua distillation badala ya evaporation katika utaratibu huo. (4 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kila moja kwa tahadhari mbili zinazofaa, kama kutumia miwani, kushughulikia vyombo vya moto kwa vifaa vinavyofaa na usimamizi, kutonusa/kuonja kemikali au kutomwelekezea mtu mvuke; 2 alama kwa kueleza kuwa distillation hukusanya maji yaliyovukizwa kwa condensation, ilhali evaporation kwa kawaida huacha maji yatoke kama mvuke.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a496b25b75a5714a021a91bee43b6f03f35eedb888254d54a406fa177561cfcc"
+  "content_hash": "e1baac2959e748b3fc1d242e00e5b8c103b387f6087b1cd04a0ec93aaa1f977a"
 }

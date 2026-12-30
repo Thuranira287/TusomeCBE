@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided practice",
-      "body": "Use a habitat grid, select sample squares randomly and compare counts between groups."
+      "body": "Data ya kubuni ya idadi ya maua katika quadrat za 1 m²: Eneo A lina hesabu 4, 6, 5, 5, 5; Eneo B lina 2, 3, 4, 1, 5. Hesabu wastani wa kila eneo. Ikiwa kila eneo lina ukubwa wa 20 m², kadiria idadi ya maua kwa kutumia wastani wa quadrat na taja dhana inayohitajika."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g11-biology-ecosystem-sampling-population-data-p1",
-      "prompt": "Why use several quadrats?",
-      "expected_answer": "They reduce reliance on one location and improve the estimate.",
-      "explanation": "Repeated sampling reveals variation.",
+      "prompt": "Kwa nini wanaikolojia hutumia quadrat kadhaa zilizowekwa kwa nasibu badala ya kutegemea quadrat moja?",
+      "expected_answer": "Quadrat kadhaa huonyesha tofauti kati ya sehemu na kupunguza utegemezi wa eneo moja lisilo la kawaida. Uchaguzi wa nasibu hupunguza upendeleo wa eneo.",
+      "explanation": "Eleza faida ya marudio na uchaguzi wa nasibu.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-biology-ecosystem-sampling-population-data-p2",
-      "prompt": "What is sampling bias?",
-      "expected_answer": "A systematic selection making a sample unrepresentative.",
-      "explanation": "Convenient locations can distort estimates.",
+      "prompt": "Eneo A lina hesabu za maua 4, 6, 5, 5 na 5 katika quadrat tano za 1 m². Hesabu wastani wa maua kwa m².",
+      "expected_answer": "Wastani = (4 + 6 + 5 + 5 + 5) ÷ 5 = 25 ÷ 5 = maua 5 kwa m².",
+      "explanation": "Jumlisha hesabu zote na ugawanye kwa idadi ya quadrat.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-biology-ecosystem-sampling-population-data-p3",
-      "prompt": "Give one limitation of a quadrat survey.",
-      "expected_answer": "It samples a limited area and may not represent other places or seasons.",
-      "explanation": "Conclusions must match the sample.",
+      "prompt": "Ikiwa wastani ni maua 5 kwa m² na eneo lote ni 20 m², kadiria idadi ya maua. Taja dhana moja inayoweza kufanya makadirio yasiwe sahihi.",
+      "expected_answer": "Makadirio = 5 × 20 = maua 100. Makadirio hudhani sampuli inawakilisha eneo lote na usambazaji si tofauti sana; msimu au sehemu zenye mkusanyiko zinaweza kubadilisha matokeo.",
+      "explanation": "Taja dhana ya uwakilishi na kizuizi kinachowezekana.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-biology-ecosystem-sampling-population-data-a1",
-      "prompt": "Why use several quadrats?",
-      "expected_answer": "They reduce reliance on one location and improve the estimate.",
-      "mark_allocation": 4
+      "prompt": "Tumia data ya kubuni: Eneo A lina hesabu 4, 6, 5, 5, 5 na Eneo B lina 2, 3, 4, 1, 5 katika quadrat tano za 1 m² kila moja. Hesabu wastani wa kila eneo na kadiria idadi ya maua katika eneo la 20 m² kwa kila eneo. (6 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa wastani wa A = 5 kwa m²; 1 alama kwa wastani wa B = 3 kwa m²; 1 alama kwa makadirio ya A = 5 × 20 = 100; 1 alama kwa makadirio ya B = 3 × 20 = 60; 1 alama kwa kulinganisha maeneo kwa usahihi; 1 alama kwa kutaja kuwa makadirio hutegemea sampuli wakilishi na ukubwa uliotolewa. Data ni ya kubuni.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-biology-ecosystem-sampling-population-data-a2",
-      "prompt": "Give one limitation of a quadrat survey.",
-      "expected_answer": "It samples a limited area and may not represent other places or seasons.",
-      "mark_allocation": 6
+      "prompt": "Eleza namna mbili za kuboresha uchunguzi wa quadrat na kizuizi kimoja cha hitimisho lake.",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa kuchagua nafasi kwa nasibu; 1 alama kwa kuongeza idadi ya quadrat au kurudia sampuli katika nyakati/maeneo tofauti; 1 alama kwa kizuizi kama msimu, patchiness, eneo dogo au kutohesabu viumbe wanaohama; 1 alama kwa kueleza jinsi kizuizi hicho kinavyoathiri uwakilishi.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "db926e4ea9f4ca63228c6069c66109be0c4d726c97a1408bb8df6faad30172a9"
+  "content_hash": "0ec91a325c608b82cc7b76d3346dbdbce65acae2bebafce9a038ad6fde1e28a2"
 }
