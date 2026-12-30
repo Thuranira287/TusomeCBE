@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-p1",
-      "prompt": "What is one key idea in seva and selfless service?",
-      "expected_answer": "Explain how seva can motivate service while respecting dignity and community needs.",
+      "prompt": "A school reading corner needs volunteers to organise books. Explain how a seva-inspired team should find out what users need before planning the activity.",
+      "expected_answer": "Ask learners and staff what would help, listen without assuming, agree a suitable task and respect users' choices and dignity.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Give two ways to share service tasks fairly among volunteers.",
+      "expected_answer": "Agree roles based on availability and ability, rotate routine tasks and make responsibilities clear without humiliating or excluding anyone.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Why should a service team evaluate an activity with the people who use it?",
+      "expected_answer": "Users can explain whether the activity met their needs and suggest changes; evaluation prevents the team from assuming its own view is correct.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-a1",
-      "prompt": "What is one key idea in seva and selfless service?",
-      "expected_answer": "Explain how seva can motivate service while respecting dignity and community needs.",
+      "prompt": "Prepare a short seva-inspired plan for improving a school reading corner. Include one consultation step, three practical tasks and how volunteers will share responsibility. (5 marks)",
+      "expected_answer": "Consult users first; tasks may include sorting books, labelling shelves and arranging a reading schedule; allocate roles fairly and explain how the plan respects dignity and community needs.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A team has organised a service activity without asking the intended users. Identify two risks and propose two changes before the activity continues. (5 marks)",
+      "expected_answer": "The activity may not meet actual needs or may undermine dignity/choice. Pause to consult users, obtain permission, adapt the activity and agree how feedback will be used.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8a577393826ff360756f3b17feb1a851105e515a5c6646a77cd88bb4ee11cce0"
+  "content_hash": "357c1ad02e748bddeeb2d75f2a74b42e846d8b3bfb8eb7e9f557a56f034e9218"
 }
