@@ -63,23 +63,23 @@
   "practice_questions": [
     {
       "question_id": "g12-fasihi-ya-kiswahili-uhakiki-fasihi-p1",
-      "prompt": "What is one key idea in kuandika uhakiki wa kazi ya fasihi?",
-      "expected_answer": "Kuandika uhakiki mfupi unaounganisha mada, mbinu za kisanaa na ushahidi kutoka kazi asilia.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "prompt": "Soma dondoo asilia: “Mzee alifunga mlango wa duka, akatazama barabara tupu, kisha akaweka ufunguo mkononi mwa binti yake.” Taja dhamira moja inayoweza kujitokeza na uunge mkono kwa ushahidi wa matendo mawili.",
+      "expected_answer": "Dhamira zinazokubalika ni urithi, mabadiliko, matumaini au kukabidhi wajibu. Ushahidi ni kufunga duka na kumkabidhi binti ufunguo; eleza uhusiano wake na dhamira.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-fasihi-ya-kiswahili-uhakiki-fasihi-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "prompt": "Chagua mbinu moja ya kisanaa inayoweza kutumika kuchambua dondoo (ishara, taswira, mazungumzo au muundo). Eleza athari yake na toa tafsiri mbadala.",
+      "expected_answer": "Jibu litaje mbinu, litoe ushahidi wa dondoo, lieleze athari na litambue tafsiri mbadala inayowezekana bila kudai kuwa kuna maana moja pekee.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-fasihi-ya-kiswahili-uhakiki-fasihi-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "prompt": "Kwa nini uhakiki unapaswa kutofautisha kati ya muhtasari wa tukio na tathmini ya kisanaa? Toa mfano kutoka dondoo.",
+      "expected_answer": "Muhtasari husimulia kilichotokea; uhakiki hueleza jinsi uchaguzi wa lugha, ishara au muundo unavyojenga maana na kutathmini athari yake kwa kutumia ushahidi.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7c8c1d1947cc81375622646d4d8e277907beb3f7df7f2029cbc7d1ad85219cb3"
+  "content_hash": "88bfc0cbd16a677a53c0d3a50735c066bebac7a9e4826bade1f9dc557df40d5e"
 }
