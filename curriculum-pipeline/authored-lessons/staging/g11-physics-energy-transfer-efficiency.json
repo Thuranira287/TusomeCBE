@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided practice",
-      "body": "Compare two fictional devices with equal input but different useful output. Calculate efficiencies and discuss their limits."
+      "body": "Tumia data ya kubuni ya kifaa A: nishati inayoingia 250 J na nishati muhimu inayotoka 175 J. Hesabu ufanisi na nishati isiyohamishwa kwa njia muhimu. Kisha linganisha na kifaa B chenye 400 J inayoingia na 280 J muhimu inayotoka."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g11-physics-energy-transfer-efficiency-p1",
-      "prompt": "How is efficiency calculated?",
-      "expected_answer": "Useful output energy divided by total input energy, times 100%.",
-      "explanation": "Use the same energy units.",
+      "prompt": "Kifaa kinapokea 250 J na kutoa 175 J kama nishati muhimu. Hesabu ufanisi wake kwa asilimia.",
+      "expected_answer": "Ufanisi = (175 ÷ 250) × 100% = 70%.",
+      "explanation": "Tumia nishati muhimu inayotoka juu na jumla ya nishati inayoingia chini; hakikisha vipimo vinafanana.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-physics-energy-transfer-efficiency-p2",
-      "prompt": "Why is efficiency below 100% in real devices?",
-      "expected_answer": "Some input energy transfers to unwanted forms or surroundings.",
-      "explanation": "Energy is conserved but not all transfer is useful.",
+      "prompt": "Ikiwa kifaa kinapokea 250 J na kutoa 175 J muhimu, ni kiasi gani cha nishati hakihesabiwi kama matokeo muhimu?",
+      "expected_answer": "250 − 175 = 75 J.",
+      "explanation": "Nishati huhifadhiwa lakini sehemu inaweza kuhamishwa kwa mazingira kama joto au sauti.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-physics-energy-transfer-efficiency-p3",
-      "prompt": "Does higher power always mean higher efficiency?",
-      "expected_answer": "No; power is transfer rate while efficiency compares useful output with input.",
-      "explanation": "They describe different properties.",
+      "prompt": "Tofautisha nguvu (power) na ufanisi.",
+      "expected_answer": "Nguvu ni kiwango cha uhamishaji wa nishati kwa kila sekunde, hupimwa kwa wati. Ufanisi ni asilimia ya nishati inayoingia inayohamishwa kama matokeo muhimu.",
+      "explanation": "Usichanganye kiwango cha uhamishaji na uwiano wa matokeo muhimu.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-physics-energy-transfer-efficiency-a1",
-      "prompt": "How is efficiency calculated?",
-      "expected_answer": "Useful output energy divided by total input energy, times 100%.",
-      "mark_allocation": 4
+      "prompt": "Kifaa A kinapokea 500 J na kutoa 350 J kama nishati muhimu. Hesabu ufanisi wake na nishati isiyohamishwa kwa njia muhimu. Eleza maana ya matokeo yako. (6 alama)",
+      "expected_answer": "Mwongozo wa alama: 2 alama kwa ufanisi = (350 ÷ 500) × 100% = 70%; 1 alama kwa nishati isiyohamishwa kwa njia muhimu = 500 − 350 = 150 J; 1 alama kwa kutaja kuwa 350 J ni matokeo muhimu; 1 alama kwa kueleza kuwa sehemu iliyobaki huhamishwa kwa mazingira kama joto/sauti; 1 alama kwa kutambua kuwa nishati huhifadhiwa lakini si yote ni muhimu.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-physics-energy-transfer-efficiency-a2",
-      "prompt": "Does higher power always mean higher efficiency?",
-      "expected_answer": "No; power is transfer rate while efficiency compares useful output with input.",
-      "mark_allocation": 6
+      "prompt": "Kifaa kinahamisha nishati ya 300 J kwa sekunde 5. Hesabu nguvu yake na eleza tofauti kati ya nguvu na ufanisi.",
+      "expected_answer": "Mwongozo wa alama: 2 alama kwa P = E ÷ t = 300 ÷ 5 = 60 W; 1 alama kwa kutaja nguvu ni kiwango cha uhamishaji wa nishati; 1 alama kwa kutaja ufanisi ni asilimia ya nishati inayoingia inayotumika kwa matokeo muhimu.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "71879ad5191f4bb498fbe99a16b16edb97129b4832aa1e6ba8657f8ad3540fc3"
+  "content_hash": "8b0981ea5c718ffeac8ebb6784f3964749701ad3a9f683012b509999885305fc"
 }
