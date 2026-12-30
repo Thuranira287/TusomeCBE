@@ -37,7 +37,7 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano",
-      "body": "Soma kifungu hiki cha kubuni:\n\nJuma na dada yake walipanda miche miwili ya mti karibu na shule. Kwanza, walichimba mashimo madogo kwa msaada wa mwalimu. Kisha waliweka miche na kufunika mizizi kwa udongo. Waliimwagilia maji kidogo. Kila Ijumaa waliangalia miche na kuondoa magugu. Baada ya wiki kadhaa, majani mapya yalitokea.\n\nWazo kuu ni utunzaji wa miche ya miti karibu na shule. Wahusika ni Juma, dada yake na mwalimu. Maelezo yanayounga mkono wazo kuu ni kupanda miche miwili, kuimwagilia na kuondoa magugu kila Ijumaa."
+      "body": "Soma kifungu hiki cha kubuni:\n\nJuma na dada yake walipanda miche miwili ya miti karibu na shule. Kwanza, walichimba mashimo madogo kwa msaada wa mwalimu. Kisha waliweka miche na kufunika mizizi kwa udongo. Waliimwagilia maji kidogo. Kila Ijumaa waliangalia miche na kuondoa magugu. Baada ya wiki kadhaa, majani mapya yalitokea.\n\nWazo kuu ni utunzaji wa miche ya miti karibu na shule. Wahusika ni Juma, dada yake na mwalimu. Maelezo yanayounga mkono wazo kuu ni kupanda miche miwili, kuimwagilia na kuondoa magugu kila Ijumaa."
     },
     {
       "section_type": "guided_practice",
@@ -81,7 +81,7 @@
   "assessment_questions": [
     {
       "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-a1",
-      "prompt": "Soma kifungu hiki: Juma na dada yake walipanda miche miwili ya mti karibu na shule. Kwanza, walichimba mashimo madogo kwa msaada wa mwalimu. Kisha waliweka miche na kufunika mizizi kwa udongo. Waliimwagilia maji kidogo. Kila Ijumaa waliangalia miche na kuondoa magugu. Baada ya wiki kadhaa, majani mapya yalitokea. Kisha andika wazo kuu na maelezo mawili yanayounga mkono wazo hilo. (alama 5)",
+      "prompt": "Soma kifungu hiki: Juma na dada yake walipanda miche miwili ya miti karibu na shule. Kwanza, walichimba mashimo madogo kwa msaada wa mwalimu. Kisha waliweka miche na kufunika mizizi kwa udongo. Waliimwagilia maji kidogo. Kila Ijumaa waliangalia miche na kuondoa magugu. Baada ya wiki kadhaa, majani mapya yalitokea. Kisha andika wazo kuu na maelezo mawili yanayounga mkono wazo hilo. (alama 5)",
       "expected_answer": "Wazo kuu: Juma na dada yake wanatunza miche ya miti karibu na shule. Alama 2 kwa wazo kuu sahihi; alama 1 kwa kila maelezo mawili sahihi kutoka kifunguni, kama kupanda miche, kumwagilia au kuondoa magugu.",
       "mark_allocation": 5
     }
@@ -100,7 +100,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "70a9e896a2c08b6170d006c0849ccef2f556c201667fa5a2738e73281185d641",
+  "content_hash": "b0f512dd8360e4fa2bfe36acbbcd165def365b24dfa4da6a642319fddcd9ce5c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
