@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-practice-3",
-      "prompt": "Explain one important idea from \"Free-hand sketching of lines and two-dimensional shapes\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of free-hand sketching of lines and two-dimensional shapes accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "Sketch a rectangle and a triangle free-hand. Describe how you would use light guide lines and proportion checks before darkening the final outlines.",
+      "expected_answer": "Use light marks to estimate width, height and position; construct the main edges with steady strokes; compare opposite sides and angles; adjust proportions before darkening the outlines. The triangle should have three connected sides and the rectangle four sides with opposite sides approximately equal.",
+      "explanation": "Credit a clear process and accurate use of sketching vocabulary; sketches need not be instrument-perfect.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-assessment-1",
       "prompt": "Describe three techniques that can improve free-hand sketching.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: award up to 5 marks: 1 for using light guide lines; 1 for observing the relative width and height/proportion; 1 for using steady, controlled strokes; 1 for checking alignment/angles and correcting before darkening; 1 for keeping the final outline clear and removing or minimising distracting construction marks.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-pre-technical-freehand-sketching-lines-and-shapes-assessment-2",
       "prompt": "Produce a clear free-hand sketch of two labelled 2D shapes and explain how you checked proportion.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for two recognisable shapes; 1 mark for reasonably consistent proportions and alignment; 1 mark for clear labels; 1 mark for explaining a valid proportion check using relative width/height, side length or angle comparison.",
       "mark_allocation": 5
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "84ed10aab97d272ef30924a9d822b35d5c15ffbe916f175f34da9b2008a3b94d",
+  "content_hash": "7a4ee524f592536edb60923161f87de6109a7bffb5113bcd752d6e7f2ddc32f1",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
