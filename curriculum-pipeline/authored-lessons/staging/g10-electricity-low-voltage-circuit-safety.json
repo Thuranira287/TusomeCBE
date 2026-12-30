@@ -65,21 +65,21 @@
       "question_id": "g10-electricity-low-voltage-circuit-safety-p1",
       "prompt": "Name the four main parts in the classroom low-voltage lamp circuit and state the role of the switch.",
       "expected_answer": "The cell/battery supplies energy, wires provide a conducting path, the lamp uses electrical energy to produce light, and the switch opens or closes the path.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "explanation": "Trace the energy source, conducting path, load and switch; explain how the switch changes whether the circuit path is complete.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-p2",
       "prompt": "Predict what happens to the lamp when the switch is open and when it is closed. Explain using the idea of a complete circuit.",
       "expected_answer": "Open switch: the path is broken, so the lamp does not light. Closed switch: the path is complete and current can flow, so the lamp may light if the components and connections work.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "explanation": "Compare the open-switch and closed-switch conditions, then state the assumption that the battery, lamp and connections are working.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-p3",
       "prompt": "A learner finds a damaged wire on a classroom circuit kit. State the safe response and one action that must never be taken.",
       "expected_answer": "Stop using the kit, do not touch exposed conductors, and tell the teacher so the equipment can be isolated and checked by an authorised competent person. Never connect a learner-built circuit to mains electricity.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "explanation": "Prioritise stopping use, avoiding contact with damaged conductors and reporting the fault to the teacher; never use mains electricity.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "921d28e8997c0315cabc03ef54b4f685ad405ebb43a3448041c932a38bdc0cd3"
+  "content_hash": "d98b33e55acdba3e9620209d09d2ee82691b59eec6b032273d2d4f08fec88233"
 }
