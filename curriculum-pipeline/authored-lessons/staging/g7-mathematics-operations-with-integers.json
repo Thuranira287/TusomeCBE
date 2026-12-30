@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-mathematics-operations-with-integers-a1",
-      "prompt": "Evaluate -8 + 13, 4 + (-11), -5 + (-3) and -2 - (-6). Show working.",
-      "expected_answer": "Correct results are 5, -7, -8 and 4, with a valid method.",
+      "prompt": "Evaluate −8 + 13, 4 + (−11), −5 + (−3) and −2 − (−6). Show a number-line or signed-number method for at least two calculations. (5 marks)",
+      "expected_answer": "1 mark for 5; 1 mark for −7; 1 mark for −8; 1 mark for 4; 1 mark for clear valid working on at least two calculations.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-mathematics-operations-with-integers-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to number lines, signs and additive inverses.",
-      "mark_allocation": 3
+      "prompt": "At 6 a.m. the temperature is −3°C. By midday it rises by 8°C, then by evening it falls by 5°C. Calculate the midday and evening temperatures and explain how the signs represent the changes. (5 marks)",
+      "expected_answer": "1 mark for representing the rise as +8; 1 mark for −3 + 8 = 5°C at midday; 1 mark for representing the fall as −5; 1 mark for 5 − 5 = 0°C in the evening; 1 mark for explaining positive and negative changes in context.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "b8da90d63215ab2268e022cfbbcefceab68984a4cd94fad27d7a612c8f19d24c",
+  "content_hash": "a05e901a493079dfc23b9054f7d7082d61fc9a1ef6d49e500e2e677b1eede485",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
