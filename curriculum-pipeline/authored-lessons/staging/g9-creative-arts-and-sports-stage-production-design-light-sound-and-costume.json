@@ -95,15 +95,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-cas-stage-production-design-light-sound-and-costume-a1",
-      "prompt": "Describe how lighting, sound and costume can each support a performance.",
-      "expected_answer": "Lighting can direct attention or suggest mood; sound can establish atmosphere or signal transitions; costume can communicate role or setting while allowing movement.",
-      "mark_allocation": 6
+      "prompt": "A short original scene changes from a classroom to an outdoor meeting place. Propose one lighting choice, one sound cue and one costume or prop choice that help the audience recognise the change. Explain how each supports the scene. (5 marks)",
+      "expected_answer": "1 mark for a practical lighting choice; 1 mark for a suitable sound cue at a comfortable level; 1 mark for a relevant costume/prop choice; 1 mark for explaining how at least two choices communicate setting or mood; 1 mark for keeping the choices clear and suitable for the audience.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-cas-stage-production-design-light-sound-and-costume-a2",
-      "prompt": "Prepare a safe production plan for a short scene and justify two design choices.",
-      "expected_answer": "A suitable plan identifies audience and purpose, practical cues, responsible people, accessible choices, safe equipment use, clear sightlines and unobstructed exits.",
-      "mark_allocation": 6
+      "prompt": "Prepare a cue-sheet entry for the transition. Include the cue, the responsible person, the agreed signal and one accessibility or safety check. Explain why performers should rehearse the transition without electrical equipment first. (5 marks)",
+      "expected_answer": "1 mark for a clearly described cue; 1 mark for assigning a responsible person; 1 mark for an agreed signal/timing; 1 mark for a safety/accessibility check such as clear exits, stable props, comfortable sound or visible routes; 1 mark for explaining that rehearsal without electrical equipment helps coordinate movement and identify hazards before supervised technical setup.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "70e1fa4fe4bae4b57f55de81a5704fab215e62f0f627b22545f4b44ee228d623",
+  "content_hash": "f592de8508be70a3676734afcded0951099f389d03cba3c8a3221af1430568b8",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
