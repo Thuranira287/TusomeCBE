@@ -65,21 +65,21 @@
       "question_id": "g10-building-construction-site-plans-and-scale-p1",
       "prompt": "A site plan is drawn at 1:100. A path measures 6.5 cm on the plan. Calculate its represented ground length in metres.",
       "expected_answer": "At 1:100, 1 cm represents 100 cm = 1 m. Therefore 6.5 cm represents 6.5 m, assuming the drawing is printed or displayed at its stated scale.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "explanation": "Convert the scale ratio into matching units: at 1:100, each centimetre on the plan represents 100 centimetres, or one metre, on the ground.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-building-construction-site-plans-and-scale-p2",
       "prompt": "A plan uses a north arrow and a legend. Explain what each helps a reader establish.",
       "expected_answer": "The north arrow establishes orientation and helps identify directions. The legend explains the meaning of symbols used for features such as paths, entrances or buildings.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "explanation": "The north arrow establishes orientation; the legend explains the symbols. Use each feature shown on the plan to support the explanation.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-building-construction-site-plans-and-scale-p3",
       "prompt": "A 3 cm line on a 1:200 plan is compared with a 4 cm line on a 1:100 plan. Calculate both ground lengths and identify the longer one.",
       "expected_answer": "3 cm × 200 = 600 cm = 6 m. 4 cm × 100 = 400 cm = 4 m. The first represented length is longer by 2 m.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "explanation": "Apply each plan's own scale separately, convert centimetres to metres and compare the resulting ground distances.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "b043b2ca131a03f4530fddd8f43c8da37dec8d9038e74a6d205f0538510c2a58"
+  "content_hash": "d4a791a88d9d97672b44797b72f1a1450b1a616597effe3fafa9cdeb8adf70e0"
 }
