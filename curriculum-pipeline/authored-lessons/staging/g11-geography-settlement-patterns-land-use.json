@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-geography-settlement-patterns-land-use-a1",
-      "prompt": "What is a linear settlement?",
-      "expected_answer": "Buildings arranged along a line such as a road or river.",
+      "prompt": "A fictional map shows homes arranged along a road near a river crossing. Describe the settlement pattern and give two possible factors to investigate, making clear why the map alone cannot prove the cause. (4 marks)",
+      "expected_answer": "The pattern is linear. Possible factors include road access, river crossing, relief, water or services. The map shows spatial arrangement but additional evidence is needed to test why it developed.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-geography-settlement-patterns-land-use-a2",
-      "prompt": "Why check map scale and date?",
-      "expected_answer": "They affect the detail, area and period represented.",
+      "prompt": "Explain why a geographer should check a map's scale and date before comparing settlement patterns, and name one other source that could help test an explanation. (6 marks)",
+      "expected_answer": "Scale affects the area and detail represented; date shows when features were recorded and whether information may be outdated. Other evidence may include field observations, population records, planning documents or local accounts, with privacy respected.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8f79f97c72fa6a69a84e8164a5afbad4d50dd54f2105c5796848f3665a917b37"
+  "content_hash": "cb1588229542a046710666cc0ca6a4d8ae79c8be82979ecb59499202ece0f8a0"
 }
