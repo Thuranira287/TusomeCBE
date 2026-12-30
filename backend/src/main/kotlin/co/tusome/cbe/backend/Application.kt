@@ -1681,6 +1681,19 @@ data class StoredExam(val exam: ChallengeExam, val learnerProfileId: String, val
 data class MessageAuthor(val messageId: String, val learnerProfileId: String)
 
 @kotlinx.serialization.Serializable
+data class StageAuthoredLessonRequest(
+    val lessonId: String,
+    val contentHash: String,
+    val rawJsonText: String
+)
+
+@kotlinx.serialization.Serializable
+data class ApproveAuthoredLessonRequest(
+    val contentHash: String,
+    val notes: String = ""
+)
+
+@kotlinx.serialization.Serializable
 data class RegisterCurriculumSourceRequest(
     val sourceUrl: String,
     val sourceTitle: String,
