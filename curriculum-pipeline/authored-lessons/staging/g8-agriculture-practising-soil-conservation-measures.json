@@ -11,8 +11,9 @@
     "Describe suitable soil conservation measures and explain how their selection depends on slope, water flow and local conditions."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can identify the direction of slope and likely runoff path on a simple garden plan.",
+    "I can select a suitable conservation measure and explain how its placement may slow or control runoff.",
+    "I can describe a fair model comparison by keeping key conditions similar, recording observations and stating one limitation."
   ],
   "key_vocabulary": [
     {
@@ -119,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "945f8fe18c4dbf2a44ce68385dfb067855200e81a61c5af15b817417fae5129d",
+  "content_hash": "3c31673c8513b78af6ed07c496c14dbd84e359ad1a1af4ceda232d195df9af6e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
