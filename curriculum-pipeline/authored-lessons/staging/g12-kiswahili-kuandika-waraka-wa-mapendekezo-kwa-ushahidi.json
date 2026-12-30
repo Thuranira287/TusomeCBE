@@ -97,8 +97,8 @@
     },
     {
       "question_id": "g12-kiswahili-kuandika-waraka-wa-mapendekezo-kwa-ushahidi-a2",
-      "prompt": "Hariri madai mawili yasiyo na ushahidi ili yawe sahihi zaidi.",
-      "expected_answer": "Urekebishaji wa dai (2), sababu (2).",
+      "prompt": "Hariri madai haya mawili ili yaendane na ushahidi uliotolewa, kisha eleza kwa nini kila dai linahitaji kurekebishwa: (1) “Mfumo huu umekidhi mahitaji ya wanafunzi wote.” (2) “Vitabu 48 vyote vilikaguliwa na kukubaliwa kutumika tena.” (alama 2 kwa kila dai; jumla alama 4).",
+      "expected_answer": "Dai la kwanza lirekebishwe: wanafunzi 17 waliomba kuazima vitabu, lakini hakuna taarifa ya idadi ya maombi yaliyokosa kitabu kinachofaa; kwa hiyo haiwezekani kuthibitisha kuwa mahitaji ya wote yalitoshelezwa. Dai la pili lirekebishwe: vitabu 48 vililetwa, lakini 31 pekee ndivyo vilivyokaguliwa na kukubaliwa; hali ya vitabu 17 vingine haijaelezwa. Alama 2 kwa kila dai: urekebishaji unaolingana na ushahidi (alama 1) na sababu inayoeleweka (alama 1).",
       "mark_allocation": 4
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "d71299e6db74470cafbf1849e8c5d32dd65dd1e9e6cd2ed96b547713d13619bd"
+  "content_hash": "17586b034f445d09564ddaa2cdcbd7bce2959bb5b0c0f0b5a3d8b3a446960fd0"
 }
