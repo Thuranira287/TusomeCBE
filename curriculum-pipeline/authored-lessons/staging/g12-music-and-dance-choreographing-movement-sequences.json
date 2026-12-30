@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-music-and-dance-choreographing-movement-sequences-a1",
-      "prompt": "What is a transition in choreography?",
-      "expected_answer": "Movement connecting sections of a performance.",
-      "mark_allocation": 4
+      "prompt": "Design an original eight-count movement sequence for two performers. Show how the performers move from a line formation to a circle, identify one transition and explain how rhythm or dynamics supports the sequence. (5 marks)",
+      "expected_answer": "1 mark for a clear eight-count sequence; 1 mark for a coherent line formation; 1 mark for a clear move into a circle; 1 mark for identifying and explaining a transition; 1 mark for linking rhythm, tempo or dynamics to the intended effect.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-music-and-dance-choreographing-movement-sequences-a2",
-      "prompt": "Why include accessibility adaptations?",
-      "expected_answer": "They allow performers with different movement needs to participate meaningfully and safely.",
-      "mark_allocation": 6
+      "prompt": "A performer cannot safely complete a planned jump during rehearsal. Propose two adaptations that preserve the main artistic idea while allowing meaningful participation. Explain how the group would check whether the revised sequence works. (5 marks)",
+      "expected_answer": "1 mark for recognising the need to stop/revise the unsafe movement; 1 mark for a safe movement alternative; 1 mark for a second adaptation such as altered level, timing, spacing or role; 1 mark for preserving the sequence's artistic intention; 1 mark for checking comfort, access, timing and feedback in a supervised rehearsal.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "6f0222288455351de0d465add8c3b98d2938f159ac0f9917b9cc2d675b363784"
+  "content_hash": "91a150c8730bcf225b3a66109a4339fcb4767ce4ede8984b831f4e6fca2e1be6"
 }
