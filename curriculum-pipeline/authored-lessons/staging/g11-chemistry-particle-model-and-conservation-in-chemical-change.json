@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Tumia vihesabu vya rangi mbili kuwakilisha atomi za hidrojeni na oksijeni. Tengeneza modeli ya molekuli kabla na baada ya mabadiliko na hesabu kila aina ya atomi."
+      "body": "Chunguza mlinganyo wa kubuni H₂ + O₂ → H₂O. Hesabu atomi za kila elementi pande zote, kisha sawazisha kwa kubadilisha coefficients pekee. Tumia modeli ya chembe kueleza kwa nini idadi ya atomi huhifadhiwa na kwa nini subscript haibadilishwi."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-p1",
-      "prompt": "Kwa nini mlinganyo wa kikemia husawazishwa?",
-      "expected_answer": "Ili idadi ya atomi za kila elementi iwe sawa pande zote.",
-      "explanation": "Atomi hupangwa upya katika mabadiliko ya kikemia.",
+      "prompt": "Katika 2H₂ + O₂ → 2H₂O, hesabu atomi za hidrojeni na oksijeni kila upande.",
+      "expected_answer": "Upande wa kushoto: H = 4 na O = 2. Upande wa kulia: H = 4 na O = 2.",
+      "explanation": "Zidisha coefficient kwa subscript ili kupata idadi ya atomi.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-p2",
-      "prompt": "Katika 2H₂ + O₂, kuna atomi ngapi za hidrojeni?",
-      "expected_answer": "4.",
-      "explanation": "Kila molekuli ya H₂ ina atomi mbili na kuna molekuli mbili.",
+      "prompt": "Sawazisha mlinganyo H₂ + O₂ → H₂O kwa kutumia coefficients pekee.",
+      "expected_answer": "2H₂ + O₂ → 2H₂O.",
+      "explanation": "Baada ya kusawazisha, pande zote zina H nne na O mbili. Usibadilishe fomula ya dutu kwa kubadilisha subscript.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-p3",
-      "prompt": "Kwa nini uzito unaweza kuonekana kubadilika kwenye chombo wazi?",
-      "expected_answer": "Gesi inaweza kuingia au kutoka kwenye mfumo.",
-      "explanation": "Kanuni ya uhifadhi hutumika kwa mfumo unaozingatiwa kikamilifu.",
+      "prompt": "Kwa nini kipimo cha uzito katika chombo wazi kinaweza kuonekana kupungua wakati gesi inatoka?",
+      "expected_answer": "Gesi inaweza kutoka nje ya mpaka wa mfumo unaopimwa, hivyo mizani haipimi tena maada yote iliyoshiriki. Atomi bado zimehifadhiwa katika mfumo mpana unaojumuisha gesi iliyotoka.",
+      "explanation": "Tofautisha mfumo unaopimwa na mfumo uliofungwa unaojumuisha bidhaa zote.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-a1",
-      "prompt": "Kwa nini mlinganyo wa kikemia husawazishwa?",
-      "expected_answer": "Ili idadi ya atomi za kila elementi iwe sawa pande zote.",
-      "mark_allocation": 4
+      "prompt": "Mlinganyo H₂ + O₂ → H₂O haujasawazishwa. Andika mlinganyo uliosawazishwa kwa kutumia coefficients, kisha hesabu idadi ya atomi za kila elementi kabla na baada ya kusawazisha. (6 alama)",
+      "expected_answer": "Mwongozo wa alama: 2 alama kwa mlinganyo 2H₂ + O₂ → 2H₂O; 1 alama kwa kutambua kuwa mlinganyo wa awali una H=2, O=2 upande wa kushoto na H=2, O=1 upande wa kulia; 2 alama kwa kuonyesha kuwa mlinganyo uliosawazishwa una H=4 na O=2 kila upande; 1 alama kwa kueleza kuwa coefficients hubadilisha idadi ya molekuli bila kubadilisha utambulisho wa dutu.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-chemistry-particle-model-and-conservation-in-chemical-change-a2",
-      "prompt": "Kwa nini uzito unaweza kuonekana kubadilika kwenye chombo wazi?",
-      "expected_answer": "Gesi inaweza kuingia au kutoka kwenye mfumo.",
-      "mark_allocation": 6
+      "prompt": "Eleza kwa nini subscript haipaswi kubadilishwa wakati wa kusawazisha mlinganyo na kwa nini kipimo cha chombo wazi kinaweza kuonyesha mabadiliko ya uzito.",
+      "expected_answer": "Mwongozo wa alama: 2 alama kwa kueleza kuwa kubadilisha subscript hubadilisha fomula/utambulisho wa dutu badala ya kusawazisha idadi ya chembe; 2 alama kwa kueleza kuwa gesi inaweza kuingia au kutoka kwenye chombo wazi na hivyo kuvuka mpaka wa mfumo unaopimwa.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "ba3dacbd41af40971fb9b6c4d303fa1f3404200af0321da455e9a375a0ede5b5"
+  "content_hash": "363413c2c3d1f463a134de445ab23fd4d3d74b7076b668bcc84e0372878354d8"
 }
