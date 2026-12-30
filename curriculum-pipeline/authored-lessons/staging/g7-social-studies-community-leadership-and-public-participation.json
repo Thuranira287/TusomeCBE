@@ -11,8 +11,9 @@
     "Kueleza majukumu ya viongozi wa jamii na kuchagua njia za kushiriki kwa uwajibikaji katika maamuzi ya pamoja."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
-    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+    "Ninaweza kueleza sifa tatu za uongozi unaowajibika, kama uwazi, kusikiliza maoni na kueleza sababu za maamuzi.",
+    "Ninaweza kuandika pendekezo la kuboresha huduma ya shule au jamii likiwa na tatizo, ushahidi, wadau na njia salama ya mrejesho.",
+    "Ninaweza kutofautisha ushahidi na uvumi na kueleza kwa nini ushiriki lazima uheshimu faragha na usalama wa watu."
   ],
   "key_vocabulary": [
     {
@@ -118,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e5967c49fb162f1ad1ab4de400b4162e1a60d5c39a9a522355a0adf4a3da7e10"
+  "content_hash": "1c0a61d2fd3d4ab5586168255f80337162b0fa0eb21c134be4fdeb6092427640"
 }
