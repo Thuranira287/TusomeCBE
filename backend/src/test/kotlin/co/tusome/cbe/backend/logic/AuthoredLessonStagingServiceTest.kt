@@ -27,11 +27,11 @@ class AuthoredLessonStagingServiceTest {
     init {
         transaction {
             UsersTable.insert {
-                it[id] = adminId
-                it[email] = admin.email
-                it[passwordHash] = admin.passwordHash
-                it[role] = "ADMIN"
-                it[createdAt] = admin.createdAt
+                it[UsersTable.id] = adminId
+                it[UsersTable.email] = admin.email
+                it[UsersTable.passwordHash] = admin.passwordHash
+                it[UsersTable.role] = "ADMIN"
+                it[UsersTable.createdAt] = admin.createdAt
             }
         }
     }
