@@ -36,7 +36,7 @@ This is a source-code audit of the baseline commit, not a claim that every route
 
 | Capability | Backend route | Current client coverage | Notes |
 |---|---|---|---|
-| Overview totals | `GET /v1/admin/overview` | Yes | Totals only; no trends or richer service diagnostics. |
+| Overview totals | `GET /v1/admin/overview` | Yes | Aggregate counts and totals; no time-series trends. |\n| Operational metrics | `GET /v1/admin/metrics` | Not in original dashboard | Database readiness/pool snapshot and aggregate payment states; does not prove gateway connectivity or settlement. |
 | User directory | `GET /v1/admin/users` | Yes | Full list; no server-side search/pagination/filter API. |
 | Change user role | `POST /v1/admin/users/{userId}/role` | Client method exists | Backend permits LEARNER, TEACHER, GUARDIAN, MODERATOR and ADMIN. Requires stronger privilege boundaries and safeguards. |
 | Published curriculum corpus | `GET /v1/admin/corpus` | Yes | Read-only published corpus list. |
@@ -45,7 +45,7 @@ This is a source-code audit of the baseline commit, not a claim that every route
 | Discussion moderation queue | `GET /v1/admin/moderation/messages?status=pending` | Yes | Backend supports pending, approved, removed and all statuses. |
 | Discussion approve/remove | Existing admin moderation action routes | Yes | Must retain server-confirmed refresh and audit trail behaviour. |
 
-### Present in backend but missing from the current admin client/UI
+### Present in backend but missing from the original admin client/UI
 
 | Capability | Backend route(s) | Required work |
 |---|---|---|
