@@ -17,12 +17,16 @@
   ],
   "key_vocabulary": [
     {
-      "term": "Light sources",
-      "meaning": "Light travels from a source. When an opaque object blocks light, a shadow forms on a surface behind it. A shadow's size and position can change when the object, light source or screen moves."
+      "term": "light source",
+      "meaning": "An object or device that produces light, such as the Sun or a torch."
     },
     {
-      "term": "evidence",
-      "meaning": "A detail or observation that supports an answer or conclusion."
+      "term": "opaque object",
+      "meaning": "An object that does not allow light to pass through it and can form a shadow."
+    },
+    {
+      "term": "shadow",
+      "meaning": "A darker area formed on a surface when an object blocks light."
     }
   ],
   "sections": [
@@ -83,14 +87,14 @@
   "assessment_questions": [
     {
       "question_id": "g6-science-and-technology-light-and-shadow-observations-a1",
-      "prompt": "Describe a safe investigation showing how an object's position affects its shadow.",
-      "expected_answer": "A clear method, safe procedure and observations linked to the positions of the object and light.",
+      "prompt": "Using a cool battery-operated torch, an opaque object and a sheet of paper, describe a safe investigation to observe how moving the object closer to the torch changes its shadow. State what you would keep the same. (5 marks)",
+      "expected_answer": "Place the torch, object and screen in line; move only the object while keeping torch and screen positions fixed; observe and record shadow size. The shadow generally becomes larger as the object moves closer to the light source. Do not look directly into the Sun or a bright light.",
       "mark_allocation": 5
     },
     {
       "question_id": "g6-science-and-technology-light-and-shadow-observations-a2",
-      "prompt": "Explain one important step in the lesson and why it is useful.",
-      "expected_answer": "A suitable answer demonstrates understanding of light sources, opaque objects and shadow changes.",
+      "prompt": "Explain why a shadow forms and identify two things that can change its size or position. (3 marks)",
+      "expected_answer": "A shadow forms when an opaque object blocks light from reaching a surface. Moving the object, light source or screen can change the shadow.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "eade5012301b1e0e6630161c1bd81b2dfa7832a0188ed1d1cae23e11f98141a1",
+  "content_hash": "39907454ed68ff8d8c44d72bcf2d3a42086c604ae929f8419970bafdf44669b2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
