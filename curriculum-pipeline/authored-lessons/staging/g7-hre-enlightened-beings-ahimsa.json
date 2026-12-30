@@ -87,14 +87,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-hre-enlightened-beings-ahimsa-assessment-1",
-      "prompt": "Explain Ahimsa and give one safe example of how it could guide conduct at school.",
-      "expected_answer": "A learner should explain non-violence or avoiding harm and give a practical example such as stopping teasing, seeking adult help or caring for shared living spaces.",
-      "mark_allocation": 4
+      "prompt": "Explain Ahimsa in the context of the lesson. A learner sees another learner teasing a classmate and notices a plant being damaged during play. Describe one safe, non-violent response to each situation. (5 marks)",
+      "expected_answer": "1 mark for explaining Ahimsa as non-violence/avoiding harm; 1 mark for a safe response to teasing (for example seek help, speak respectfully or support the affected learner); 1 mark for a safe response to plant damage; 1 mark for explaining how the responses reduce harm; 1 mark for recognising when a responsible adult should be involved.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-hre-enlightened-beings-ahimsa-assessment-2",
-      "prompt": "Describe how a group could investigate a teaching about non-violence respectfully.",
-      "expected_answer": "Use an appropriate HRE resource or knowledgeable resource person, identify the teaching accurately, listen respectfully and distinguish source information from personal interpretation.",
+      "prompt": "A group is preparing a short presentation about a teaching on non-violence. Describe how it should identify a reliable source, represent the teaching accurately and avoid assuming that every tradition explains the principle in exactly the same way. (5 marks)",
+      "expected_answer": "1 mark for selecting an approved HRE source or knowledgeable resource person; 1 mark for identifying the tradition/source; 1 mark for accurately recording the teaching; 1 mark for respectful listening and distinguishing source information from personal interpretation; 1 mark for recognising differences in context between traditions.",
       "mark_allocation": 5
     }
   ],
@@ -117,7 +117,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "356ffaa42269ba7ce55ad2bbc64fc4665d7ed51726fe94558181ba7e8908e239",
+  "content_hash": "975b49b8c9af120e6fe74b3fc2dd24aa5587ca1c1808f427cc1c8fabf6b907f2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

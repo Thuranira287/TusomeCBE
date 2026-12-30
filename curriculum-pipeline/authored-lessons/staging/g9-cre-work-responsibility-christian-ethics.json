@@ -87,14 +87,14 @@
   "assessment_questions": [
     {
       "question_id": "g9-cre-work-responsibility-christian-ethics-assessment-1",
-      "prompt": "Explain two ideas from the Grade 9 CRE focus on work and relate one to a daily responsibility.",
-      "expected_answer": "Discuss biblical teachings on work, Christian work ethics, gifts and abilities, or positive attitudes and connect one idea to a practical responsibility.",
-      "mark_allocation": 4
+      "prompt": "A learner has agreed to help prepare classroom materials but also wants to practise a skill for a future career. Explain two Christian work values that could guide the learner and relate each value to a practical action. (5 marks)",
+      "expected_answer": "1 mark for identifying a relevant value such as diligence, honesty, integrity, reliability or responsibility; 1 mark for explaining it; 1 mark for a practical classroom action; 1 mark for identifying a second relevant value; 1 mark for relating the second value to a realistic action.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-cre-work-responsibility-christian-ethics-assessment-2",
-      "prompt": "Describe a simple plan for developing one ability that may be useful in a future learning or career pathway.",
-      "expected_answer": "Identify an ability, a realistic practice step, support or information needed, and a way to reflect on progress.",
+      "prompt": "Prepare a simple three-step plan for developing one ability that may support a future learning or career pathway. Include practice, reliable information or support, and a way to review progress. (5 marks)",
+      "expected_answer": "1 mark for naming a specific ability; 1 mark for a realistic practice activity; 1 mark for identifying reliable training/career information or a support person; 1 mark for setting a reasonable time or milestone; 1 mark for a measurable way to review progress.",
       "mark_allocation": 5
     }
   ],
@@ -117,7 +117,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "0be69aee34e9c8e4d8b267cbfa2917eed2a8d4df829797477375397708c53c5b",
+  "content_hash": "7244e2df45f0986d5c76364d972860964cb0a829edb204d544a7b8aa0c1b6b3c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
