@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g8-social-studies-peaceful-conflict-resolution-practice-3",
-      "prompt": "Explain one important idea from \"Peaceful conflict resolution in communities\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of peaceful conflict resolution in communities accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "Two learners disagree about how to share a group task. Outline a respectful resolution process and state when the learners should ask an adult for help.",
+      "expected_answer": "Listen to each learner without interruption, describe the issue calmly, identify shared goals, agree on fair task roles and review the arrangement. Ask a trusted adult for help if there are threats, bullying, coercion, violence or a power imbalance.",
+      "explanation": "A learner should not be expected to mediate an unsafe situation or confront a person who may harm them.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g8-social-studies-peaceful-conflict-resolution-assessment-1",
       "prompt": "Describe four steps in a peaceful conflict-resolution process.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark each for four appropriate steps, such as calming the situation, listening to each person's view, identifying the issue/needs, generating fair options, agreeing on an action and reviewing the outcome; 2 additional marks for explaining respectful communication, fairness or how the agreement is checked.",
       "mark_allocation": 6
     },
     {
       "question_id": "g8-social-studies-peaceful-conflict-resolution-assessment-2",
       "prompt": "Explain one situation that requires adult or safeguarding support and why.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for identifying a risk situation (such as threats, violence, bullying, coercion or abuse); 1 mark for stating that a trusted responsible adult/safeguarding lead should be informed; 1 mark for prioritising immediate safety; 1 mark for explaining why forced peer mediation or direct confrontation is inappropriate.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "981f7bb637864383008c3dd82eab0314c212c6ade661d919d1bed820db7e405e",
+  "content_hash": "bb8af0f76370f39789cde9a7dcc27c3bca46277465d8328da955cf3d3a940dc2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
