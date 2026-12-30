@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "pulse",
+      "meaning": "The regular underlying beat that performers can follow to keep time together."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "rhythm",
+      "meaning": "An organised pattern of sounds and silences over time, arranged in relation to a pulse."
+    },
+    {
+      "term": "rest",
+      "meaning": "A planned period of silence in a rhythm pattern, lasting for a stated count or duration."
+    },
+    {
+      "term": "count-in",
+      "meaning": "A spoken or tapped set of beats given before a performance to help performers begin together at the agreed tempo."
     }
   ],
   "sections": [
@@ -111,7 +119,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "20f5956f42c8a24976c3588cb60ae8d2e0f71e5ce5c5474d93bc13b82559e066",
+  "content_hash": "ac3241c7e2e818b80985eaaaa0988c21a1087428a8b6902b6169ae5e15312660",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
