@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-p1",
-      "prompt": "What is one key idea in dharma and responsible action?",
-      "expected_answer": "Explore how dharma can inform responsible conduct and consideration of others.",
+      "prompt": "A learner is assigned to return shared library books but is tempted to leave the task to others. Explain how dharma may inform the learner's decision.",
+      "expected_answer": "The learner can consider duty, honesty, fairness and the effects on others, then complete the agreed responsibility or communicate a genuine difficulty. Interpretations of dharma should be considered in context and tradition.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Why should dharma not be reduced to one fixed English word in every situation?",
+      "expected_answer": "It is a broad concept interpreted across contexts and Hindu traditions; duty, right conduct and sustaining order may be relevant, but no single translation captures every use.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Give one way a learner can consider consequences before acting on a responsibility.",
+      "expected_answer": "Identify who may be affected, consider likely outcomes, seek appropriate advice where needed and choose a response consistent with the responsibility.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-a1",
-      "prompt": "What is one key idea in dharma and responsible action?",
-      "expected_answer": "Explore how dharma can inform responsible conduct and consideration of others.",
+      "prompt": "A learner notices that a group member has been doing most of the assigned work. Use the ideas of dharma, duty and consideration of others to propose a fair response. Explain two actions the group could take. (5 marks)",
+      "expected_answer": "Acknowledge the imbalance honestly, discuss responsibilities respectfully, redistribute tasks fairly and agree how progress will be checked. Explain how the response considers duties and effects on others.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Explain why a responsible interpretation of dharma should consider context rather than apply one rule mechanically. Use a school or community example and acknowledge that interpretations may vary across Hindu traditions. (5 marks)",
+      "expected_answer": "A strong response explains that duties and consequences depend on circumstances and affected people, applies the idea to a relevant example, and avoids claiming that one interpretation represents all Hindu traditions.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "73717d52fa225401dba7529ec979751971960a295a45d431067b0fef45aabd73"
+  "content_hash": "9ad07ad7de3e61123b986893e0623020224e82b07728d48a0c34f7692564f10c"
 }
