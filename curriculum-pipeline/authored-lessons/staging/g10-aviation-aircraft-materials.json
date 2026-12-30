@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "airframe",
-      "meaning": "A key concept used when studying aviation."
+      "meaning": "The structural framework of an aircraft, including components such as the fuselage, wings and supporting structure."
     },
     {
       "term": "alloy",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "A metallic material made by combining a metal with one or more other elements to change its properties."
     },
     {
       "term": "composite",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "A material made by combining distinct constituent materials so the resulting material has useful properties not provided by either constituent alone."
     },
     {
       "term": "fatigue",
-      "meaning": "A concept supporting safe and responsible application."
+      "meaning": "Progressive damage that can develop in a material under repeated or fluctuating loading, potentially leading to cracking or failure."
     }
   ],
   "sections": [
@@ -73,22 +73,22 @@
   "practice_questions": [
     {
       "question_id": "g10-aviation-aircraft-materials-p1",
-      "prompt": "State two important principles involved in aircraft structure and material selection.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "prompt": "A fictional table gives Material A a density of 2.7 g/cm³ and strength of 300 MPa, and Material B a density of 1.6 g/cm³ and strength of 180 MPa. Calculate the strength-to-density indicator for each material.",
+      "expected_answer": "Material A: 300 ÷ 2.7 ≈ 111.1 MPa per (g/cm³). Material B: 180 ÷ 1.6 = 112.5 MPa per (g/cm³). The indicators are close and do not alone determine suitability.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-aviation-aircraft-materials-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "prompt": "Name three further properties or records needed before comparing the materials for an aircraft component.",
+      "expected_answer": "Relevant examples include fatigue performance, corrosion behaviour, joining method, inspection needs, repairability, operating environment and certified material data. Explain why at least three matter.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-aviation-aircraft-materials-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "prompt": "A learner recommends Material B solely because its calculated indicator is slightly higher. Identify one strength and two limitations of that recommendation.",
+      "expected_answer": "The calculation is a useful comparison of the supplied values, but fatigue, corrosion, joining, repair and certification are not represented. A classroom indicator cannot certify a component.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
       "difficulty": "PROFICIENT"
     }
@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-aviation-aircraft-materials-a1",
-      "prompt": "Explain the key principles of aircraft structure and material selection and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "Using the fictional material data in the task, calculate both strength-to-density indicators, compare them and state what the comparison can and cannot establish. (5 marks)",
+      "expected_answer": "Material A ≈ 111.1 and Material B = 112.5 MPa per (g/cm³). Material B has a marginally higher indicator, but the result is limited to the supplied strength and density values; it does not establish overall aircraft suitability.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-aviation-aircraft-materials-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "Recommend the next evidence needed before selecting a material for a non-critical classroom mock-up. Explain why the classroom comparison cannot approve an aircraft part. (5 marks)",
+      "expected_answer": "Identify relevant further data such as fatigue, corrosion, joining, inspection and repair requirements; distinguish a mock-up choice from certified engineering approval; refer aircraft design and release decisions to qualified professionals and applicable certification.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "9aa4ac5d130bdb07ee769e196493a4c7704aa5fafa0ee44a9b3f39e35203acfb"
+  "content_hash": "e33a0d02daa1ab32dcc5b9653d1738587a1e276958be48aa7e8fe46cd04c86e1"
 }
