@@ -1508,6 +1508,41 @@ fun Application.module(corpusDir: File, port: Int) {
                     auditLogs.append(admin.userId, admin.role, "ROLE_CHANGED_$newRole", targetId)
                     call.respond(AdminUserDto(updated.userId, updated.email, updated.role, updated.createdAt))
                 }
+                post("/authored-lessons/staging") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val req = call.receive<StageAuthoredLessonRequest>()
+                    AuthoredLessonStagingService().stage(req.rawJsonText, req.lessonId, req.contentHash, admin).fold(
+                        onSuccess = { result ->
+                            val status = if (result.status == "PENDING_REVIEW") HttpStatusCode.Created else HttpStatusCode.OK
+                            call.respond(status, result)
+                        },
+                        onFailure = { error -> call.respondPublicationFailure(error) }
+                    )
+                }
+                get("/authored-lessons/review-queue") {
+                    val admin = call.requireAdmin() ?: return@get
+                    AuthoredLessonStagingService().reviewQueue(admin).fold(
+                        onSuccess = { call.respond(it) },
+                        onFailure = { error -> call.respondPublicationFailure(error) }
+                    )
+                }
+                post("/authored-lessons/{lessonId}/approve") {
+                    val admin = call.requireAdmin() ?: return@post
+                    val lessonId = call.parameters["lessonId"]
+                        ?: return@post call.respond(HttpStatusCode.BadRequest, mapOf("error" to "lessonId is required"))
+                    val req = call.receive<ApproveAuthoredLessonRequest>()
+                    AuthoredLessonStagingService().approve(lessonId, req.contentHash, req.notes, admin).fold(
+                        onSuccess = { call.respond(it) },
+                        onFailure = { error -> call.respondPublicationFailure(error) }
+                    )
+                }
+                get("/authored-lessons/published") {
+                    val admin = call.requireAdmin() ?: return@get
+                    AuthoredLessonStagingService().published(admin).fold(
+                        onSuccess = { call.respond(it) },
+                        onFailure = { error -> call.respondPublicationFailure(error) }
+                    )
+                }
                 get("/corpus") {
                     if (call.requireAdmin() == null) return@get
                     call.respond(corpus.loadAll().map {
