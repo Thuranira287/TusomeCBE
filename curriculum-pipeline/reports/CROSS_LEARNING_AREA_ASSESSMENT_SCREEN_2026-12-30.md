@@ -62,3 +62,36 @@ These lessons have identifiable subject-specific prompts, but both assessment ex
 - All records remain `PENDING_REVIEW`.
 - No curriculum content was approved or published.
 - No formal KICD alignment is claimed.
+
+
+## D. Twenty-two additional lessons with a boilerplate third practice item
+
+A separate source inspection found a repeated third practice question in the form “Explain one important idea from [lesson title] and support it with a relevant example,” paired with a generated answer that simply repeats the lesson title and asks for an accurate explanation. In isolation this is not as serious as a generic assessment marking guide, and it does not invalidate the first two topic-specific practice questions. However, it is low-value practice: it does not specify the concept, evidence, task or expected response.
+
+| Grade / learning area | Lesson ID | Recommended replacement focus |
+|---|---|---|
+| G7 Pre-Technical Studies | `g7-pre-technical-purpose-and-conventions-of-technical-drawing` | Identify and correct dimensioning/line-convention errors in a simple drawing. |
+| G8 Creative Arts and Sports | `g8-creative-arts-and-sports-elements-of-a-verse` | Quote a specific verse detail and explain how it supports a theme. |
+| G9 Creative Arts and Sports | `g9-creative-arts-and-sports-elements-of-a-play` | Explain how conflict, character action and resolution connect in a short scene. |
+| G9 Social Studies | `g9-social-studies-community-poverty-reduction` | Propose one measurable community intervention and identify an indicator and limitation. |
+| G8 Social Studies | `g8-social-studies-peaceful-conflict-resolution` | Apply a resolution sequence to a fictional low-risk disagreement and identify when adult support is required. |
+| G9 Social Studies | `g9-social-studies-indigenous-knowledge-systems` | Apply consent, attribution and context to a fictional community-research scenario. |
+| G8 Social Studies | `g8-social-studies-population-growth-and-migration` | Interpret a small population-change table and distinguish migration from natural increase. |
+| G7 Social Studies | `g7-social-studies-understanding-early-civilisations` | Separate an archaeological observation from an inference using a supplied artefact description. |
+| G8 Social Studies | `g8-social-studies-east-african-coastal-civilisation` | Explain one specific trade or cultural exchange using evidence from the lesson. |
+| G7 Pre-Technical Studies | `g7-pre-technical-freehand-sketching-lines-and-shapes` | Sketch a named shape and annotate proportion, alignment and guide-line checks. |
+| G9 Social Studies | `g9-social-studies-topographical-maps-human-activities` | Interpret contour spacing and a land-use symbol from a supplied map extract. |
+| G7 Pre-Technical Studies | `g7-pre-technical-metallic-materials-properties-and-uses` | Select a material for a stated product and justify the choice using a property. |
+| G7 Social Studies | `g7-social-studies-locating-african-places-with-coordinates` | Plot or interpret a coordinate pair on a supplied grid. |
+| G7 Social Studies | `g7-social-studies-constitution-and-national-values-in-daily-life` | Match a fictional public-life scenario to a national value and justify the match. |
+| G7 Islamic Religious Education | `g7-ire-ulumul-quran-revelation-guidance` | Distinguish a sourced account from personal reflection using an approved IRE source. |
+| G7 English | `g7-english-summarising-informational-texts` | Produce a concise summary from a short supplied informational passage and justify one omitted detail. |
+| G9 Christian Religious Education | `g9-cre-work-responsibility-christian-ethics` | Apply a stated CRE teaching about work to a realistic responsibility scenario. |
+| G12 English | `g12-english-forum-interpretation-and-response-dossier` | Attribute a claim to its source and qualify the conclusion according to the evidence. |
+| G11 French | `g11-french-interview-listening-and-spoken-account` | Retell a short interview detail using a sequence connector and an uncertainty marker. |
+| G11 English | `g11-english-critical-listening-and-panel-response` | Distinguish a panel speaker's evidence from opinion and formulate a fair response. |
+| G11 Arabic | `g11-arabic-extended-interview-reading-and-oral-retelling` | Retell a sourced detail while preserving attribution and uncertainty. |
+| G8 Creative Arts and Sports | `g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture` | Evaluate the stability and safe material choice of a simple sculpture plan. |
+
+These are practice-item quality improvements, not automatic content-rejection findings. Replace the generic item with a short task directly tied to the lesson's learning intention and retain language appropriate to the lesson.
+
