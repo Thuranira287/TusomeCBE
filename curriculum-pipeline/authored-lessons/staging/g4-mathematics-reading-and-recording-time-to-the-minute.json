@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g4-mathematics-reading-and-recording-time-to-the-minute-a1",
-      "prompt": "Draw or describe two clock times and calculate the elapsed time between them.",
-      "expected_answer": "Clock times are read accurately and elapsed time is calculated using hours and minutes.",
+      "prompt": "A school club starts at 8:35 a.m. and finishes at 9:20 a.m. Calculate the elapsed time. Show how you count from the start time to the end time. (5 marks)",
+      "expected_answer": "1 mark for counting 8:35 to 9:00 as 25 minutes; 1 mark for counting 9:00 to 9:20 as 20 minutes; 1 mark for adding 25 + 20; 1 mark for the correct answer of 45 minutes; 1 mark for a clear explanation or number-line/clock method.",
       "mark_allocation": 5
     },
     {
       "question_id": "g4-mathematics-reading-and-recording-time-to-the-minute-a2",
-      "prompt": "A reading session starts at 9:25 and ends at 10:05. Calculate the elapsed time and explain how you counted it.",
-      "expected_answer": "From 9:25 to 10:00 is 35 minutes; from 10:00 to 10:05 is 5 minutes. Total elapsed time = 35 + 5 = 40 minutes.",
-      "mark_allocation": 3
+      "prompt": "Draw or describe an analogue clock showing 7:18 and a digital clock showing the same time. Explain where the hour and minute hands should point. (5 marks)",
+      "expected_answer": "1 mark for showing the short hour hand just past 7; 1 mark for showing the long minute hand at 18 minutes (between 3 and 4, just before the 4); 1 mark for writing 7:18 correctly; 1 mark for distinguishing hour and minute hands; 1 mark for a clear labelled drawing or description.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "f354f91660bbbf3a90ee969ad2fd890a4fd73de07f3da9dc205fbaff140c571d",
+  "content_hash": "129d3e73b17532d3ad636430e9de4f57c01917172064c7340e52bc66b0f1e9e0",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-agriculture-practising-soil-conservation-measures-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "To reduce soil loss and maintain soil quality. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "A school garden is on a gentle slope and rainwater flows across the bare soil toward a path. Recommend one suitable soil-conservation measure and explain how it could reduce erosion. (5 marks)",
+      "expected_answer": "1 mark for selecting a suitable measure such as a grass strip or contour-aligned barrier; 1 mark for relating its placement to the slope/runoff direction; 1 mark for explaining how it slows or redirects runoff; 1 mark for linking reduced flow speed to less soil movement; 1 mark for noting that local conditions and safe drainage must be checked with the teacher.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-agriculture-practising-soil-conservation-measures-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Grass strips, stone lines, trash lines or soil bunds. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Describe a fair classroom model investigation comparing bare soil with soil protected by grass or a barrier. State two things to keep the same and one limitation of the model. (5 marks)",
+      "expected_answer": "1 mark for describing the two model conditions; 1 mark for using equal small amounts of water; 1 mark for keeping slope/tray and soil quantity similar; 1 mark for observing or comparing runoff/soil movement; 1 mark for identifying a limitation such as a tray model not fully representing field soil, rainfall or vegetation growth.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "c6e1672c207eadedbc909ce86b23b305e242839d19a9b85d9f69a0db1c18a3f5",
+  "content_hash": "9f3a2baa37ebffb82cf390497d0da1f31a5af0ff2dafadafabf658df246a68ff",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "Interests, abilities, required skills, learning routes or working conditions. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "A learner enjoys solving practical problems and using digital tools. Compare two possible occupations that use these interests. For each, identify one typical task and one skill the learner may need to develop. (5 marks)",
+      "expected_answer": "1 mark for naming two plausible occupations; 1 mark for an accurate task for the first; 1 mark for an accurate task for the second; 1 mark for a relevant skill for either occupation; 1 mark for a second skill or a clear comparison. Do not rank careers by gender, status or assumed income.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "To reduce the risk of making choices based on outdated or inaccurate claims. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Before choosing a training route, identify two reliable sources of career or course information and write two questions the learner should verify. Explain why interests alone are not enough to make a final decision. (5 marks)",
+      "expected_answer": "1 mark each for two reliable sources (for example an accredited training provider, official regulator/course directory or a trusted career adviser); 1 mark each for two useful verification questions (entry requirements, duration, cost, accreditation or practical tasks); 1 mark for explaining the need to consider skills, learning opportunities and working conditions as well as interests.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "c7acef4558b889cec14f20aaf9a17c2f48017d90813742ae56307e7d8c0acb4c",
+  "content_hash": "2c9fb38f84129f37b6b995f6c2d09b02a384ac706ef372af715c8bfbdc19d7d4",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

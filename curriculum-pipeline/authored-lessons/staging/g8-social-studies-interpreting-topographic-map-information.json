@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-social-studies-interpreting-topographic-map-information-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "The relationship between a distance on the map and the corresponding distance on the ground. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "A practice map has a statement scale of 1 cm represents 2 km. The straight-line distance between two marked points is 3.5 cm. Calculate the ground distance and show your working. (5 marks)",
+      "expected_answer": "1 mark for identifying the scale as 2 km per centimetre; 1 mark for setting up 3.5 × 2; 1 mark for correct multiplication; 1 mark for the answer 7 km; 1 mark for stating that this is a straight-line estimate, not necessarily the road distance.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-social-studies-interpreting-topographic-map-information-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "10 km. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Explain why a map reader should check the title, key, north direction and scale before interpreting a place. Give one limitation of using a straight-line measurement to estimate a journey by road. (5 marks)",
+      "expected_answer": "1 mark for explaining the title identifies the mapped area/theme; 1 mark for the key explains symbols; 1 mark for north direction supports orientation; 1 mark for scale converts map distance to ground distance; 1 mark for noting that roads curve, follow terrain or use different routes, so road distance may be longer.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "0fa002e3720b4dd52984193866f47e78bb2985c3ac0717cb93379de8200ec131",
+  "content_hash": "9a61c3299dbc3e9b69a58dff1d4f5d25a6fd27c27154376e9904051373ef4c45",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

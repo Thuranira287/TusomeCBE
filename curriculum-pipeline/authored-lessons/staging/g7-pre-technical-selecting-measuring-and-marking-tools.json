@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "A ruler or steel rule. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "Choose a suitable tool for each task: measuring a book's length, measuring the perimeter of a desk and marking a straight 12 cm line on cardboard. Explain one reason for each choice. (5 marks)",
+      "expected_answer": "1 mark for selecting a ruler/steel rule for the book; 1 mark for a tape measure or suitable longer measuring tool for the desk; 1 mark for a ruler/steel rule and pencil for the cardboard line; 1 mark for explaining suitable range/accuracy; 1 mark for explaining that the tool must match the material and task.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-pre-technical-selecting-measuring-and-marking-tools-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Measuring determines a dimension; marking out transfers a line or position onto a material. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Describe the steps for marking a 12 cm straight line on cardboard accurately. State two ways to care for measuring tools and one safety precaution for workshop tools. (5 marks)",
+      "expected_answer": "1 mark for aligning the zero mark at the starting point; 1 mark for marking the 12 cm point and drawing along the ruler; 1 mark for checking the measurement; 1 mark for two care practices such as keeping tools clean/dry and storing safely; 1 mark for using specialised/sharp tools only with teacher guidance and appropriate supervision.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "66be1536e79c8b9a3a1ea4f5f6da6fbb0e69b6bc2f44497ac6b94f0db920b796",
+  "content_hash": "cc2cecdc5da424f1d8e7750fa855687cd6857cab5a237310895bdcb265025067",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
