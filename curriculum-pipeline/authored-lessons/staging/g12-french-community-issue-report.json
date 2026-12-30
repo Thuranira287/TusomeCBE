@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided analysis and rehearsal",
-      "body": "Review a fictional evidence sheet containing dated observations and one unverified comment. Decide which details can appear as findings, which require attribution and which should be excluded. Draft a report outline with a recommendation linked to the evidence.\n\nASSESSMENT RUBRIC — 24 MARKS\nTask 1: French report (18): purpose and structure (4), accurate findings (4), limitation and attribution (3), evidence-linked recommendation (3), language and register (4).\nTask 2: statement editing (6): correctly classify and revise each of the three statements to distinguish observation, attribution and opinion (2 marks each).\nTeacher reads the script twice; no recording is implied. Qualified language reviewer must validate grammar, idiom, register and pronunciation before approval."
+      "body": "Review the following fictional evidence sheet. A waste-collection service was tested for three weeks. 42 collection visits were scheduled and 35 were completed. Residents in two streets reported delays. The report gives neither the reasons for the seven missed visits nor the total volume of waste collected. Distinguish recorded figures from attributed comments and unsupported conclusions. Draft a report outline with a recommendation linked to the evidence.\n\nASSESSMENT RUBRIC — 24 MARKS\nTask 1: French report (18): purpose and structure (4), accurate findings (4), limitation and attribution (3), evidence-linked recommendation (3), language and register (4).\nTask 2: statement editing (6): correctly classify and revise each of the three supplied statements to distinguish observation, attribution and opinion (2 marks each).\nTeacher reads the script twice; no recording is implied. Qualified language reviewer must validate grammar, idiom, register and pronunciation before approval."
     },
     {
       "section_type": "independent_practice",
@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-french-community-issue-report-a1",
-      "prompt": "Write a structured French report using a supplied fictional evidence sheet.",
+      "prompt": "Write a structured French report using this fictional evidence: during a three-week trial, 42 collection visits were scheduled and 35 were completed; residents in two streets reported delays; the report gives no reasons for the seven missed visits and no total waste volume. Distinguish recorded findings from attributed comments and state the limits of the evidence. (18 marks)",
       "expected_answer": "Purpose and structure (4), accurate findings (4), limitation/attribution (3), recommendation (3), language/register (4).",
       "mark_allocation": 18
     },
     {
       "question_id": "g12-french-community-issue-report-a2",
-      "prompt": "Edit three statements to distinguish observation, attribution and opinion.",
-      "expected_answer": "Correct classification and revision (2 marks each).",
+      "prompt": "Classify and revise these three statements so that each reflects the evidence: (1) “35 of 42 scheduled collection visits were completed during the three-week trial.” (2) “According to residents in two streets, delays occurred.” (3) “The service is ineffective throughout the entire neighbourhood.” (6 marks)",
+      "expected_answer": "Statement 1 is a directly recorded finding; retain it accurately. Statement 2 is an attributed report and must remain attributed to residents in two streets. Statement 3 is an unsupported generalisation; revise it to state that the available information is insufficient to judge overall effectiveness because the reasons for seven missed visits and the total waste volume were not reported. Award 2 marks for each statement's correct classification and evidence-faithful revision.",
       "mark_allocation": 6
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "10ec7c49888501f4fa68555d3c2f860a6a7a1dd8413f38e5c212de0b2cc048db"
+  "content_hash": "3867954554af408e437145c7a1c36655bcdb6ed2b419f7e8bda67dd4ca27c31c"
 }
