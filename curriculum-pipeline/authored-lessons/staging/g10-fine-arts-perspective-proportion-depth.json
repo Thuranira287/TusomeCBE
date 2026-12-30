@@ -17,15 +17,15 @@
   "key_vocabulary": [
     {
       "term": "perspective",
-      "meaning": "Representing space on a flat surface"
+      "meaning": "A method of representing three-dimensional space on a flat surface. Artists use viewpoint, scale, overlap and converging lines to suggest depth."
     },
     {
       "term": "proportion",
-      "meaning": "Relative size of parts"
+      "meaning": "The relative size of one part compared with another part or the whole artwork. Accurate proportion helps objects appear coherent."
     },
     {
       "term": "overlap",
-      "meaning": "One form placed partly in front of another"
+      "meaning": "Placing one shape partly in front of another so the viewer can judge which form is nearer and which is farther away."
     }
   ],
   "sections": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "59fd602f343681e3dda013ba146c0047f18d8ad0729637e013eeb973bd7bf6b0"
+  "content_hash": "de2ae20fc975cbdb085628009e8f660e9351562a2ba112ba1d73a2fcbe9950f0"
 }
