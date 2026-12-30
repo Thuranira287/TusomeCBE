@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-english-formal-email-writing-a1",
-      "prompt": "Write a formal email requesting information about joining a school club.",
-      "expected_answer": "The email includes a relevant subject, greeting, clear purpose, polite questions and closing.",
+      "prompt": "Write a formal email to the teacher in charge of a school club asking how to join. Include a clear subject line, suitable greeting, a brief introduction, two relevant questions and a polite closing. (5 marks)",
+      "expected_answer": "1 mark for a relevant subject line; 1 mark for an appropriate greeting and introduction; 1 mark for two clear questions about joining; 1 mark for polite, formal language; 1 mark for an appropriate closing and readable layout.",
       "mark_allocation": 5
     },
     {
       "question_id": "g8-english-formal-email-writing-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to purpose, audience, subject, greeting and closing.",
-      "mark_allocation": 3
+      "prompt": "Rewrite this message as a formal email: “hi, i want to join the science club. tell me when you meet and what i need. thanks.” Explain two changes you made for the audience and purpose. (5 marks)",
+      "expected_answer": "1 mark for a suitable subject; 1 mark for capitalisation, greeting and closing; 1 mark for replacing informal wording with polite formal language; 1 mark for retaining the two information requests clearly; 1 mark for explaining two changes linked to audience/purpose.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "883f2ccbbcd008a0c932cbf266142f78cc576760fa2e24bc1034faa8f4f8b4e0",
+  "content_hash": "950ddcf643528442baf5a64ad191bb8b1592f6dd2318bb3ce2655cf11074d516",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
