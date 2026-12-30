@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g10-physics-measuring-motion-p1",
-      "prompt": "Explain one key principle in measuring motion with distance–time data.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A learner travels 36 m in 24 s. Calculate the average speed and include the unit.",
+      "expected_answer": "Average speed = distance ÷ time = 36 m ÷ 24 s = 1.5 m/s.",
+      "explanation": "Use average speed = total distance / total time. Convert neither value because both are already in SI units.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-physics-measuring-motion-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "A trolley's distance from its start is 0, 8, 16 and 24 m at 0, 10, 20 and 30 s. Calculate the speed in each interval and describe the distance–time graph.",
+      "expected_answer": "Each 10 s interval covers 8 m, so each interval speed is 0.8 m/s. The graph is a straight line with constant gradient.",
+      "explanation": "Interval speed = change in distance ÷ change in time. Equal distance changes in equal times indicate uniform speed.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-physics-measuring-motion-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "A learner records distances of 0, 8, 16 and 16 m at 0, 10, 20 and 30 s. Identify when the object is stationary and calculate its average speed over all 30 s.",
+      "expected_answer": "The object is stationary from 20 to 30 s because its distance does not change. Overall average speed = 16 m ÷ 30 s ≈ 0.53 m/s.",
+      "explanation": "A horizontal section on a distance–time graph has zero gradient. Overall average speed uses the total distance and total elapsed time, including the stationary interval.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-physics-measuring-motion-a1",
-      "prompt": "Describe the main ideas in measuring motion with distance–time data and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "A trolley's distance from its starting point is 0, 9, 18 and 27 m at 0, 6, 12 and 18 s. (a) Calculate its average speed for the full journey. (b) Calculate the speed in each interval. (c) State what the graph gradient shows. (6 marks)",
+      "expected_answer": "(a) 27 ÷ 18 = 1.5 m/s (2). (b) Each interval: 9 m ÷ 6 s = 1.5 m/s (2). (c) The constant gradient represents constant speed; a steeper gradient would represent greater speed (2).",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-physics-measuring-motion-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Two learners each cover 30 m. Learner A takes 20 s and learner B takes 25 s. Compare their average speeds and give one limitation of using only these averages to describe their motion. (4 marks)",
+      "expected_answer": "A: 30/20 = 1.5 m/s (1). B: 30/25 = 1.2 m/s (1). A has the greater average speed (1). An average does not show changes in speed during the journey; timed intervals or a distance–time graph would add detail (1).",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "64cb00e9248eeed3e45b13bb4e16278fa8202c49ad2ed2785313a8e4b4acb1a7"
+  "content_hash": "0fc0b5f5095ccee51cff782e4b095e8c0e2d20bcd8e39787ac77a369d36ef70c"
 }
