@@ -62,21 +62,21 @@
       "question_id": "g8-english-formal-email-writing-p1",
       "prompt": "What is the purpose of an email subject line?",
       "expected_answer": "It briefly tells the recipient what the message concerns.",
-      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "explanation": "A subject line gives the recipient a quick, accurate summary of the email's purpose, such as “Request to join the Science Club”.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g8-english-formal-email-writing-p2",
       "prompt": "Why should a formal email avoid slang?",
       "expected_answer": "Slang may be unclear or unsuitable for an official audience.",
-      "explanation": "Make sure your answer connects the concept to the example.",
+      "explanation": "Formal emails use respectful, clear language because the writer is communicating with a teacher, organisation or other official recipient.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g8-english-formal-email-writing-p3",
       "prompt": "Write a formal email requesting information about joining a school club.",
       "expected_answer": "The email includes a relevant subject, greeting, clear purpose, polite questions and closing.",
-      "explanation": "Answer in clear steps and give relevant reasons.",
+      "explanation": "A complete request email includes a relevant subject, greeting, reason for writing, specific questions or details and a polite closing.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "950ddcf643528442baf5a64ad191bb8b1592f6dd2318bb3ce2655cf11074d516",
+  "content_hash": "92538e2516a23b9d717554f746a914c29d74fa9ee7d23faadaa3d33da94b313d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
