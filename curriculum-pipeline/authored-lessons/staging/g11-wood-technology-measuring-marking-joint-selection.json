@@ -63,23 +63,23 @@
   "practice_questions": [
     {
       "question_id": "g11-wood-technology-measuring-marking-joint-selection-p1",
-      "prompt": "What is one key idea in measuring, marking and selecting wood joints?",
-      "expected_answer": "Explain accurate marking-out and compare common wood-joint purposes before supervised work.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "prompt": "Mchoro unaonyesha kipande cha mbao chenye urefu wa 300 mm kutoka kwenye ukingo wa datum. Eleza hatua za kupima na kuweka alama ili kupunguza kosa la kipimo.",
+      "expected_answer": "Tumia ukingo wa datum kama rejea, weka sifuri ya rula kwenye rejea, pima 300 mm, weka alama nyembamba kwa kifaa kinachofaa na hakiki kipimo na kitengo kabla ya kazi kusimamiwa.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-wood-technology-measuring-marking-joint-selection-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "prompt": "Fremu ndogo ya mbao inahitaji vipande viwili kuunganishwa kwa pembe ya nyuzi 90. Taja mambo mawili yanayoathiri uchaguzi wa kiungo na ueleze sababu.",
+      "expected_answer": "Mambo ni mwelekeo/ukubwa wa mzigo, aina na unene wa mbao, mwonekano, mazingira ya matumizi na zana zinazopatikana. Eleza jinsi yanavyoathiri uimara, usahihi au matengenezo.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-wood-technology-measuring-marking-joint-selection-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "prompt": "Kwa nini kipimo sahihi pekee hakitoshi kuthibitisha kuwa kiungo cha mbao kinafaa? Taja ukaguzi mbili kabla ya bidhaa kutumika.",
+      "expected_answer": "Ufaafu pia hutegemea aina ya kiungo, mwelekeo wa nyuzi, ubora wa mbao, namna ya kufunga na matumizi yaliyokusudiwa. Ukaguzi ni kukaza, kutokuwepo kwa nyufa/mipasuko, kingo salama na ukaguzi wa mtu mwenye uwezo.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "cf3d933c88291db5b6574aa4366ea088ef87e040773cf6c7c622ee217a9481e1"
+  "content_hash": "9c39693c5e7c70d8d7e7aa9bc45066f2da454f180e295fa3f0e3020b6876387b"
 }
