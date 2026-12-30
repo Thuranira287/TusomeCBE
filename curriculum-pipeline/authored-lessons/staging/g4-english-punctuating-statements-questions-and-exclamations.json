@@ -18,11 +18,11 @@
   "key_vocabulary": [
     {
       "term": "Full stops",
-      "meaning": "Punctuation helps a reader understand how a sentence is meant to be read. A full stop ends a statement. A question mark ends a direct question. An exclamation mark can show strong feeling. Commas separate items in a list and can mark a shor"
+      "meaning": "A full stop (.) ends a statement. A question mark (?) ends a direct question, and an exclamation mark (!) can show strong feeling or emphasis. A comma (,) separates items in a list."
     },
     {
       "term": "evidence",
-      "meaning": "A detail or observation that supports an explanation or conclusion."
+      "meaning": "A detail or observation from a sentence or text that supports an answer or conclusion."
     }
   ],
   "sections": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "643ba20b2cc02a9c46fc38d88f2010c73420fbd08cf8e458c5f85b134d0f92a3",
+  "content_hash": "dee3ffcf6afc6aafd6b38b45faf12eb830dbbefc3343381e572c3d9b53a723af",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
