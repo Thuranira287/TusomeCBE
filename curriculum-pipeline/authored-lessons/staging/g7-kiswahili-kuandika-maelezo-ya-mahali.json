@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-a1",
-      "prompt": "Ni kwa nini maelezo yapangwe kwa utaratibu?",
-      "expected_answer": "Ili msomaji afuatilie picha ya mahali bila kuchanganyikiwa.",
-      "mark_allocation": 4
+      "prompt": "Andika aya mbili za maneno 100–130 kuhusu maktaba ya shule au sehemu nyingine unayoifahamu. Taja mahali ilipo, eleza vipengele vitatu vinavyoonekana na tumia angalau maneno manne yanayoonyesha nafasi. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambulisha mahali na mahali lilipo; alama 1 kwa kueleza vipengele vitatu vinavyoonekana; alama 1 kwa kutumia maneno manne au zaidi ya nafasi kwa usahihi; alama 1 kwa kupanga maelezo kutoka jumla hadi mahususi; alama 1 kwa kutumia vivumishi bainifu na lugha inayoeleweka bila kufichua taarifa binafsi.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-kiswahili-kuandika-maelezo-ya-mahali-a2",
-      "prompt": "Ni nini kinachofanya kivumishi kiwe bainifu?",
-      "expected_answer": "Hutaja sifa maalumu inayoonekana au inayoweza kuthibitishwa.",
-      "mark_allocation": 6
+      "prompt": "Rekebisha maelezo haya: “Maktaba iko karibu na ofisi. Ina meza. Ina madirisha.” Yaunganishe katika sentensi tatu zenye maelezo bainifu. Tumia maneno mawili ya nafasi na vivumishi viwili vinavyoeleweka. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuunganisha sentensi kwa mtiririko; alama 1 kwa kutumia neno la nafasi la kwanza; alama 1 kwa kutumia neno la nafasi la pili; alama 1 kwa vivumishi viwili vinavyofaa na vinavyoweza kuthibitishwa; alama 1 kwa kuhifadhi maana na kuepuka marudio.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "42855501f9c4def1729b6a1ec48a86789862d27f764387a9839828bea56ec042"
+  "content_hash": "7d2cefbafe314cabb80a7465e72ece35b6c9b9554e771b55b58e621888950811"
 }

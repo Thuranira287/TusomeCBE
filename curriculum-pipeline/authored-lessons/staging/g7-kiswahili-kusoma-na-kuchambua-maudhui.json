@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-a1",
-      "prompt": "Andika muhtasari wa kifungu utakachopewa na mwalimu.",
-      "expected_answer": "Muhtasari sahihi wenye hoja kuu na maelezo muhimu kwa maneno ya mwanafunzi.",
+      "prompt": "Soma kifungu: “Shule ilianzisha bustani ya mboga nyuma ya maktaba. Wanafunzi hupanda sukuma wiki na mchicha. Mwalimu huwaonyesha jinsi ya kutumia maji kwa uangalifu. Siku ya Ijumaa darasa hufanya mazoezi ya kuimba.” Taja wazo kuu na maelezo mawili yanayoliunga mkono. (Alama 5)",
+      "expected_answer": "Alama 2 kwa wazo kuu kuwa shule ina bustani ya mboga/inafundisha utunzaji wa bustani; alama 1 kwa kutaja mazao mawili au moja ya shughuli za bustani; alama 1 kwa kutaja matumizi ya maji kwa uangalifu; alama 1 kwa kutofautisha taarifa ya mazoezi ya kuimba kuwa haiungi mkono wazo kuu.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-kiswahili-kusoma-na-kuchambua-maudhui-a2",
-      "prompt": "Eleza hatua moja muhimu katika somo hili na kwa nini inafaa.",
-      "expected_answer": "Jibu sahihi litaeleza hatua na sababu inayohusiana na wazo kuu, maelezo saidizi na muhtasari.",
-      "mark_allocation": 3
+      "prompt": "Andika muhtasari wa sentensi mbili au tatu wa kifungu hicho kwa maneno yako mwenyewe. Usijumuishe maelezo yasiyohusiana na wazo kuu. (Alama 5)",
+      "expected_answer": "Alama 2 kwa kuhifadhi wazo kuu; alama 1 kwa kujumuisha maelezo saidizi muhimu; alama 1 kwa kuandika kwa maneno yake mwenyewe bila kubadilisha maana; alama 1 kwa kuacha taarifa ya mazoezi ya kuimba.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "4f25fafb5e7a249a70a7d1eac8071038ddaa0997bfa41d09ec7929aa980ed4a2",
+  "content_hash": "c14bb4f81f3b8f4e4aed0e8eb2cdced25c9a27944ae0b0d541c17b812f30cd67",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

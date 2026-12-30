@@ -87,15 +87,15 @@
   "assessment_questions": [
     {
       "question_id": "g7sw-a1",
-      "prompt": "Andika aya mbili kuhusu mahali unapoipenda na utumie vivumishi.",
-      "expected_answer": "Aya zenye mpangilio na lugha sahihi.",
+      "prompt": "Andika aya fupi ya sentensi tano kuhusu soko au bustani unayoifahamu. Tumia angalau vivumishi vitano vinavyotoa sifa mahususi na uhakikishe vinaafikiana na nomino zake. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambulisha mahali; alama 1 kwa kutumia vivumishi vitano vinavyofaa; alama 1 kwa upatanisho sahihi wa vivumishi na nomino; alama 1 kwa mpangilio wa mawazo; alama 1 kwa lugha iliyo wazi na isiyorudia sifa bila sababu.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7sw-a2",
-      "prompt": "Eleza marekebisho mawili uliyofanya.",
-      "expected_answer": "Kutambua marudio, mpangilio au uchaguzi wa maneno.",
-      "mark_allocation": 3
+      "prompt": "Rekebisha sentensi hizi: “Miti mrefu iko karibu na madarasa kubwa.” Andika sentensi sahihi na eleza marekebisho mawili ya upatanisho wa kivumishi na nomino. (Alama 5)",
+      "expected_answer": "Alama 2 kwa sentensi sahihi “Miti mirefu iko karibu na madarasa makubwa”; alama 1 kwa kueleza upatanisho wa “miti mirefu”; alama 1 kwa kueleza upatanisho wa “madarasa makubwa”; alama 1 kwa kutumia istilahi au maelezo sahihi ya kivumishi na nomino.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "61298ba1cc8bbfdc4a4b77822d5133f366bc77319b76270d79352d23863b0009",
+  "content_hash": "fa3f9a4465510542c20bc27c17f756d909932a06b2db91300f149713060b228e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
