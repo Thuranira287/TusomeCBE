@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g4-mathematics-reading-and-recording-time-to-the-minute-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of clock faces, hours, minutes and elapsed time and gives a relevant example.",
+      "prompt": "A reading session starts at 9:25 and ends at 10:05. Calculate the elapsed time and explain how you counted it.",
+      "expected_answer": "From 9:25 to 10:00 is 35 minutes; from 10:00 to 10:05 is 5 minutes. Total elapsed time = 35 + 5 = 40 minutes.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "9d8b7f59edc7defb793c749a5720dcc39f574b83b0e2b1e4137732f8163323d9",
+  "content_hash": "f354f91660bbbf3a90ee969ad2fd890a4fd73de07f3da9dc205fbaff140c571d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
