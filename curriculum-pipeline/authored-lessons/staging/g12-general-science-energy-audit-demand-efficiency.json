@@ -64,37 +64,37 @@
   "practice_questions": [
     {
       "question_id": "g12-general-science-energy-audit-demand-efficiency-p1",
-      "prompt": "State the central principle used in this lesson and define one key term.",
-      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
-      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "prompt": "Eight fans rated at 75 W each operate for 5 h. Calculate their combined power in kW and their energy use in kWh for that period.",
+      "expected_answer": "Combined power = 8 × 75 W = 600 W = 0.60 kW. Energy = 0.60 kW × 5 h = 3.0 kWh.",
+      "explanation": "Convert watts to kilowatts by dividing by 1,000, then multiply power by operating time.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-general-science-energy-audit-demand-efficiency-p2",
-      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
-      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
-      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "prompt": "The fans in the previous question operate for 20 days. Calculate total energy use and estimated cost at KES 24 per kWh.",
+      "expected_answer": "Energy = 3.0 kWh/day × 20 = 60 kWh. Cost = 60 × KES 24 = KES 1,440.",
+      "explanation": "Multiply daily energy by the number of days, then by the stated tariff. Exclude fixed charges unless supplied.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-general-science-energy-audit-demand-efficiency-p3",
-      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
-      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
-      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "prompt": "Explain why appliance nameplate power and operating hours may not give an exact energy bill, and identify two measurements that would improve an audit.",
+      "expected_answer": "Actual power can vary with load, operating mode and condition; usage hours may be estimated; tariffs and fixed charges may vary. A plug-in energy meter or whole-building meter readings and a recorded operating schedule improve the estimate.",
+      "explanation": "Separate a model estimate from measured consumption. Do not open or modify mains equipment; measurements involving fixed wiring require qualified personnel.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-general-science-energy-audit-demand-efficiency-a1",
-      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
-      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "prompt": "A school uses twelve 60 W lamps for 4 h each day over 25 days. Calculate total power in kW, total energy in kWh and estimated energy cost at KES 30/kWh. (6 marks)",
+      "expected_answer": "Total power = 12×60 = 720 W = 0.72 kW (2). Energy = 0.72×4×25 = 72 kWh (2). Cost = 72×30 = KES 2,160 (2).",
       "mark_allocation": 6
     },
     {
       "question_id": "g12-general-science-energy-audit-demand-efficiency-a2",
-      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
-      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "prompt": "The school considers replacing the twelve 60 W lamps with twelve 40 W lamps for the same operating hours. Calculate the modelled energy saving over 25 days and its cost value at KES 30/kWh. State one assumption. (4 marks)",
+      "expected_answer": "Power reduction = 12×20 W = 240 W = 0.24 kW (1). Saving = 0.24×4×25 = 24 kWh (1). Cost saving = 24×30 = KES 720 (1). Assumes actual power and operating hours match the ratings/schedule and service remains equivalent (1).",
       "mark_allocation": 4
     }
   ],
@@ -120,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "80d3a3e5c03d11f88edf358620a8a9fe073423fd1c433dc2adf1cb08a2c47fbf"
+  "content_hash": "3409aaf7ee7e9994d217a7fe158710660f4b32fa4d1cff4c95ebd0a748a8661c"
 }
