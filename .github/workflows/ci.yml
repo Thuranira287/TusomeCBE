@@ -77,6 +77,8 @@ jobs:
         run: python -m unittest discover -s curriculum-pipeline -p 'test_*.py' -v
       - name: Validate original Tusome lesson packages
         run: python curriculum-pipeline/validate_authored_lessons.py --build-index
+      - name: Preflight production authored lesson import (read-only)
+        run: python curriculum-pipeline/import_authored_lessons.py
       - name: Build approved curriculum index
         run: python curriculum-pipeline/ingest.py build-index
       - name: Generate Grade 1-12 content coverage report

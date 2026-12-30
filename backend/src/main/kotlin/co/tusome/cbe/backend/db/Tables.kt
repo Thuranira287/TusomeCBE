@@ -196,6 +196,24 @@ object PublishedAuditTable : Table("published_curriculum_audit") {
     override val primaryKey = PrimaryKey(auditId)
 }
 
+
+object AuthoredCurriculumLessonsTable : Table("authored_curriculum_lessons") {
+    val lessonId = varchar("lesson_id", 120)
+    val contentHash = varchar("content_hash", 64)
+    val grade = varchar("grade", 2)
+    val learningArea = varchar("learning_area", 100)
+    val topic = varchar("topic", 160)
+    val contentJson = text("content_json")
+    val status = varchar("status", 20)
+    val isPublished = bool("is_published")
+    val submittedBy = uuid("submitted_by")
+    val submittedAt = long("submitted_at")
+    val reviewedBy = uuid("reviewed_by").nullable()
+    val reviewedAt = long("reviewed_at").nullable()
+    val reviewNotes = varchar("review_notes", 2000)
+    override val primaryKey = PrimaryKey(lessonId, contentHash)
+}
+
 object LearnerPathwaySelectionsTable : Table("learner_pathway_selections") {
     val learnerProfileId = uuid("learner_profile_id")
     val pathway = varchar("pathway", 50)
