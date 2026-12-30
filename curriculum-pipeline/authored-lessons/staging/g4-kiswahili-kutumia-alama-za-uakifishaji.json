@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g4-kiswahili-kutumia-alama-za-uakifishaji-a2",
-      "prompt": "Eleza dhana moja muhimu ya somo na utoe mfano unaoonyesha matumizi yake.",
-      "expected_answer": "Jibu linaonyesha uelewa wa nukta, koma, alama ya kuuliza na alama ya mshangao na linatoa mfano unaofaa.",
+      "prompt": "Andika upya sentensi hizi kwa kutumia herufi kubwa na alama zinazofaa: “kesho tutapanda miti je utaleta jembe na ndoo” (alama 3)",
+      "expected_answer": "“Kesho tutapanda miti. Je, utaleta jembe na ndoo?” Alama 1 kwa herufi kubwa mwanzoni; alama 1 kwa nukta baada ya kauli; alama 1 kwa alama ya kuuliza mwishoni mwa swali.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "2e966821b525e5987cdf0da537ab3408a29aaedb9cf076a2f8b02c322b2514cf",
+  "content_hash": "d8a2db7a0724428df4adca36694e17fb8098a93a7a14081653785d1cf64022c8",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

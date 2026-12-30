@@ -84,6 +84,12 @@
       "prompt": "Soma kifungu kifupi na uandike wazo kuu pamoja na maelezo mawili.",
       "expected_answer": "Jibu hutegemea kifungu; wazo kuu liwe sahihi na maelezo yawe yametajwa kwenye kifungu.",
       "mark_allocation": 5
+    },
+    {
+      "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-a2",
+      "prompt": "Soma kifungu: “Jumamosi, wanafunzi wa darasa la nne walipanda miti karibu na uwanja. Mwalimu aliwaonyesha jinsi ya kuweka miche kwenye mashimo madogo. Baada ya kupanda, wanafunzi walimwagilia miche na kuondoa taka zilizokuwa karibu.” Andika wazo kuu na maelezo mawili yanayoliunga mkono. (alama 3)",
+      "expected_answer": "Alama 1 kwa wazo kuu: wanafunzi walishiriki kupanda miti na kutunza mazingira ya shule; alama 1 kwa maelezo sahihi kuhusu jinsi walivyopanda miche; alama 1 kwa maelezo mengine sahihi kama kumwagilia miche au kuondoa taka.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -100,7 +106,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "8cd78423295e43a92b569b6e34f74308bb2cfd58049f8658a81b2b1cdc2f1963",
+  "content_hash": "0643fd6c9ab0e57c81ec040ac81c0878402fdca0d04dd1bb2febd5b28e9f710b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
