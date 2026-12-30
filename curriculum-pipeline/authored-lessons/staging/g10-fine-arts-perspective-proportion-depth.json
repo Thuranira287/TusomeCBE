@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-fine-arts-perspective-proportion-depth-a1",
-      "prompt": "How can overlap show depth?",
-      "expected_answer": "It indicates that one form is in front of another.",
-      "mark_allocation": 4
+      "prompt": "Draw a simple pathway or room using one-point perspective. Mark the horizon and vanishing point, and use at least two sets of lines that appear to recede toward the vanishing point. (5 marks)",
+      "expected_answer": "1 mark for a clear horizon line; 1 mark for a correctly placed vanishing point; 1 mark for receding lines directed toward the point; 1 mark for coherent relative size or placement of forms; 1 mark for a recognisable spatial composition.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-fine-arts-perspective-proportion-depth-a2",
-      "prompt": "Why is proportion important?",
-      "expected_answer": "It keeps relative sizes visually coherent.",
-      "mark_allocation": 6
+      "prompt": "Annotate the drawing to explain how overlap and relative size help the viewer judge which objects are nearer or farther away. Identify one proportion or perspective choice you would revise. (5 marks)",
+      "expected_answer": "1 mark for explaining overlap as a depth cue; 1 mark for explaining relative size; 1 mark for linking both cues to specific parts of the drawing; 1 mark for identifying a realistic revision; 1 mark for explaining how the revision would improve spatial coherence.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0cbe74c629f35396790342943664d9d35a3aa6d812ca9b0c5a1017e018e12446"
+  "content_hash": "59fd602f343681e3dda013ba146c0047f18d8ad0729637e013eeb973bd7bf6b0"
 }
