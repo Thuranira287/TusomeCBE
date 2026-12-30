@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "microphone",
-      "meaning": "A key term for explaining planning a clear audio recording accurately."
+      "meaning": "A transducer that converts sound waves into an electrical audio signal."
     },
     {
       "term": "gain",
-      "meaning": "A key term for explaining planning a clear audio recording accurately."
+      "meaning": "The amount of amplification applied to an audio signal at an input stage."
     },
     {
       "term": "clipping",
-      "meaning": "A key term for explaining planning a clear audio recording accurately."
+      "meaning": "Distortion that occurs when an audio signal exceeds the maximum level a recording system can represent."
     },
     {
       "term": "acoustics",
-      "meaning": "A key term for explaining planning a clear audio recording accurately."
+      "meaning": "The way sound behaves in a space, including reflections, reverberation and absorption."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine a second example of planning a clear audio recording. Identify the information supplied, choose a method, record the steps and check whether the result is reasonable. Use a diagram, dataset or simulation where practical work would introduce risk."
+      "body": "Three fictional test takes of the same school announcement are recorded: Take A peaks at −1 dBFS and has audible clipped peaks; Take B peaks at −12 dBFS and sounds clear; Take C peaks at −28 dBFS and contains noticeable room noise when amplified. Choose the most usable take and explain what you would adjust before the final recording."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g10-media-technology-audio-recording-levels-p1",
-      "prompt": "Explain one key principle in planning a clear audio recording.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "Explain why a recording with clipped peaks may remain distorted even after its volume is reduced during editing.",
+      "expected_answer": "Clipping removes or distorts waveform detail when the signal exceeds the system's maximum level. Lowering playback volume later does not reliably restore the lost waveform detail.",
+      "explanation": "Distinguish reducing playback level from preventing overload during recording.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-media-technology-audio-recording-levels-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Using the three fictional test takes in the guided task, identify the most usable starting point and justify your choice.",
+      "expected_answer": "Take B is the best starting point because it is described as clear and has headroom below the maximum level. Take A has clipped peaks; Take C is very low and room noise becomes noticeable when amplified.",
+      "explanation": "The peak reading alone is not enough; the stated listening observation also matters.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-media-technology-audio-recording-levels-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "State two changes that could improve a recording made in a noisy or reverberant room without simply increasing input gain.",
+      "expected_answer": "Move to a quieter, softer-furnished room; position the microphone appropriately close to the speaker; reduce background noise; use suitable directional placement; record and listen to a short test.",
+      "explanation": "Accept practical changes that improve the sound-to-noise ratio or reduce unwanted reflections.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-media-technology-audio-recording-levels-a1",
-      "prompt": "Describe the main ideas in planning a clear audio recording and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Evaluate Takes A, B and C from the guided task. Select the best starting take, explain the problem with each rejected take and state how you would set up a fresh test recording. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for selecting Take B and explaining its clear sound/headroom; 1 mark for identifying clipping in A; 1 mark for identifying low level and amplified room noise in C; 1 mark for a sensible microphone-position or room-noise adjustment; 1 mark for recording and listening to a test before the full programme.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-media-technology-audio-recording-levels-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Explain the difference between gain and microphone distance, and give one reason to check the recording level before recording the full announcement. (4 marks)",
+      "expected_answer": "Marking guide: 2 marks for explaining gain as input amplification and distance as the physical position of the microphone relative to the sound source; 1 mark for identifying a risk such as clipping or excessive room noise; 1 mark for explaining that a test allows correction before the full recording.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1ca9d8ca1bb0bad4555af32117a3f44510acb22af4e7b317844272bae4e8a7fe"
+  "content_hash": "739bd87edc0904a3333d9352310d01df88c5b085964a79f3fe931589deff9d30"
 }
