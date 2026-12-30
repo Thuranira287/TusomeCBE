@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-a1",
-      "prompt": "Explain the key concepts in using rehearsal evidence to refine a staged scene and apply them to a new example.",
-      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "prompt": "In the worked example, two performers begin far apart. One turns away during an apology; after a pause, the distance narrows. Identify two observable rehearsal details and explain how each could communicate a change in the relationship to an audience. (5 marks)",
+      "expected_answer": "1 mark for identifying the initial distance; 1 mark for identifying the turn away or pause; 1 mark for explaining how distance may suggest separation/hesitation; 1 mark for explaining how the later movement may suggest cautious change; 1 mark for linking interpretation to audience observation rather than assuming a single meaning.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-theatre-film-rehearsal-directing-performance-notes-a2",
-      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
-      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "prompt": "After a rehearsal, three audience members say the apology scene was unclear. Propose two specific changes to test, explain how performers' objectives should guide the changes, and state what evidence to collect in the next rehearsal. (5 marks)",
+      "expected_answer": "1 mark for a practical blocking or pacing adjustment; 1 mark for a second specific adjustment (for example pause, focus, vocal emphasis or sightline); 1 mark for linking choices to character objective/subtext; 1 mark for collecting observable audience feedback or rehearsal notes; 1 mark for comparing the next rehearsal with the original without treating one opinion as conclusive.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d20928bd0ed156b5d6e02967260efc9be2ab8b3f181c517e5847a639e38e5410"
+  "content_hash": "10421fb0adb5d8495c26417c7c9502acdca591475821f3a3bc445c21798e3d22"
 }
