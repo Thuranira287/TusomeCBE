@@ -75,21 +75,21 @@
       "question_id": "g11-wood-joint-load-paths-p1",
       "prompt": "A rectangular frame may rack sideways under a push. Explain how a reinforced joint can help resist this movement compared with an unreinforced butt joint.",
       "expected_answer": "A reinforced joint adds suitable mechanical connection or interlocking contact that helps transfer forces and resist movement; exact performance depends on design, material and workmanship.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "A reinforced joint or brace can resist sideways racking by providing a more stable load path and reducing relative movement between frame members.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-wood-joint-load-paths-p2",
       "prompt": "A joint is intended to carry a load mainly in tension. Name two details that should be considered before selecting it.",
       "expected_answer": "Consider force direction/magnitude, joint geometry, timber condition/grain, fastener or adhesive suitability, edge distances, service conditions and manufacturer guidance.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Consider load direction and size, grain direction, timber condition, joint geometry, fastener type and placement, and the environment where the joint will be used.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-wood-joint-load-paths-p3",
       "prompt": "Why should a classroom joint diagram not be treated as proof that a real frame is safe?",
       "expected_answer": "It may omit dimensions, material properties, fastener details, workmanship and actual loading. Real design and assessment require appropriate qualified review.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "A diagram alone does not establish real-world safety. Material quality, dimensions, workmanship, connections, loading and service conditions all require appropriate assessment.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "661d2927bc2384210b198f31edf972c8d85e85e4b3b5078d7069d640abd59378"
+  "content_hash": "f815c6962cab075617d1193907d49a0abe121674687c99fc19a37a8e07e84d75"
 }
