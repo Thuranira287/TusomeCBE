@@ -87,15 +87,15 @@
   "assessment_questions": [
     {
       "question_id": "g8sw-a1",
-      "prompt": "Tunga tashbihi na sitiari moja moja na ueleze maana.",
-      "expected_answer": "Mifano sahihi na maelezo yanayoonyesha tofauti.",
+      "prompt": "Soma sentensi hizi: “Uso wake unang'aa kama mwezi.” na “Darasa lilikuwa bahari ya sauti.” Tambua tamathali iliyotumika katika kila sentensi na ueleze maana inayokusudiwa. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua tashbihi katika sentensi ya kwanza; alama 1 kwa kueleza ulinganisho wa uso na mwezi; alama 1 kwa kutambua sitiari katika sentensi ya pili; alama 1 kwa kueleza picha ya darasa lenye sauti nyingi; alama 1 kwa kuonyesha jinsi muktadha unavyosaidia kufasiri maana.",
       "mark_allocation": 5
     },
     {
       "question_id": "g8sw-a2",
-      "prompt": "Kwa nini muktadha ni muhimu?",
-      "expected_answer": "Husaidia kubaini maana iliyokusudiwa.",
-      "mark_allocation": 3
+      "prompt": "Tunga sentensi moja yenye tashbihi na nyingine yenye sitiari kuhusu mazingira ya shule. Eleza tofauti ya matumizi ya lugha katika sentensi zako. (Alama 5)",
+      "expected_answer": "Alama 1 kwa tashbihi inayofaa; alama 1 kwa matumizi sahihi ya kiunganishi kama/kama vile; alama 1 kwa sitiari inayofaa; alama 1 kwa kueleza tofauti kati ya ulinganisho wa wazi na wa moja kwa moja; alama 1 kwa kuonyesha maana inayokusudiwa kwa kila sentensi.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "ccbd0dd5c8eef43f48a88d7e89364c5b9bb02c586b37f19cf4b4b74490de8104",
+  "content_hash": "570952514f292d9b46e165c743cfa0c5f0aa2dd82f709876e722c6e38453af7f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
