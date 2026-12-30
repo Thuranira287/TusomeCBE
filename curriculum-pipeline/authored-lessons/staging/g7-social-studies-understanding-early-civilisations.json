@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-social-studies-understanding-early-civilisations-practice-3",
-      "prompt": "Explain one important idea from \"Understanding early civilisations and their contributions\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of understanding early civilisations and their contributions accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A fictional excavation record describes a clay storage jar, grain remains and several nearby house foundations. State two observations and one interpretation that the evidence may support.",
+      "expected_answer": "Observations: a clay storage jar was found; grain remains were recorded; house foundations occur nearby. A possible interpretation is that people stored food and lived in a settled community, but further evidence is needed to establish the scale and organisation of the settlement.",
+      "explanation": "Label observations separately from the interpretation and state that one find does not prove every feature of a civilisation.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g7-social-studies-understanding-early-civilisations-assessment-1",
       "prompt": "Describe three features of an early civilisation and explain one contribution to later society.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark each for three features (such as organised settlements, food production, specialised work, trade, leadership, belief systems or record keeping); 2 marks for explaining one contribution with a relevant example; 1 mark for linking the contribution to later social, economic or cultural development without claiming all societies followed the same path.",
       "mark_allocation": 6
     },
     {
       "question_id": "g7-social-studies-understanding-early-civilisations-assessment-2",
       "prompt": "Distinguish an observation from an interpretation using one example of historical evidence.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for a direct observation (what the source actually shows); 1 mark for a separate interpretation (what it may mean); 1 mark for explaining how the observation supports the interpretation; 1 mark for identifying a limitation or alternative explanation.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "3f7f2b174cbfd0af43f17035ca3ab555fa5e68b27f6673c63284da96411b15ad",
+  "content_hash": "b93a690eafe8a7539a419ae9220911f2a6ab00d5b9a5df1e3928684b64a2f301",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
