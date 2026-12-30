@@ -66,36 +66,36 @@
       "question_id": "g7en-p1",
       "prompt": "What should a reader do before deciding what an unfamiliar word means?",
       "expected_answer": "Read nearby sentences and find clues.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Read the full sentence and nearby words; use the phrase about avoiding a fall to infer what cautiously means.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g7en-p2",
       "prompt": "How can a contrast clue help?",
       "expected_answer": "It shows how an unfamiliar idea differs from a known one.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "The word unlike signals a contrast; compare the unfamiliar idea with the familiar description to infer meaning.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g7en-p3",
       "prompt": "Why check a guessed meaning in the whole sentence?",
       "expected_answer": "To ensure it fits the context and does not distort meaning.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Replace the unfamiliar word with the suggested meaning and check whether the whole sentence still makes sense; consult a dictionary if it remains uncertain.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g7en-a1",
-      "prompt": "Infer a word's meaning and identify two clues.",
-      "expected_answer": "A reasonable meaning supported by relevant clues.",
+      "prompt": "Read: “After the rain, the path was slippery; Amina moved cautiously, taking small steps to avoid falling.” Infer the meaning of “cautiously” and identify two clues that support your answer. (5 marks)",
+      "expected_answer": "1 mark for a suitable meaning such as carefully; 1 mark for noticing the path was slippery; 1 mark for noticing she took small steps; 1 mark for linking the clues to avoiding a fall; 1 mark for explaining how the clues support the inference.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7en-a2",
-      "prompt": "When may context be insufficient?",
-      "expected_answer": "When clues are limited or several meanings are possible, consult a dictionary or teacher.",
-      "mark_allocation": 3
+      "prompt": "Read: “Unlike the crowded, noisy hall, the library was tranquil. Learners read quietly at separate tables.” Infer the meaning of “tranquil”, identify one clue and explain what to do if the context still leaves more than one possible meaning. (3 marks)",
+      "expected_answer": "1 mark for a suitable meaning such as calm or peaceful; 1 mark for identifying a clue such as “quietly” or the contrast with the noisy hall; 1 mark for explaining that a learner should check a reliable dictionary or ask a teacher when context is insufficient.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "bb068b91881ee9a5ae9b8561be0f1d7f6f9adfa556f45ccc49266f70594aa80b",
+  "content_hash": "9869f3bbe09c7d7cd1aca170d5e417edfea4419bd77f4ed4517f97acacb40956",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
