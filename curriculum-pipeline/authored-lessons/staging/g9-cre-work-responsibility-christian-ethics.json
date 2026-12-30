@@ -11,9 +11,10 @@
     "Interpret selected biblical teachings about work and relate responsibility, integrity and personal abilities to everyday tasks and future learning choices."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify a relevant action or interpretation.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
-    "I can identify an appropriate source or person to consult when a detail needs clarification."
+    "I can identify the lesson's stated CRE focus, Work: God Worked, and locate a relevant teaching in an approved Bible passage.",
+    "I can explain two work-related values, such as diligence, honesty or responsibility, and connect each to a specific action.",
+    "I can prepare a realistic three-step plan for developing an ability, including practice, reliable guidance and a way to review progress.",
+    "I can explain how personal abilities and reliable career information can inform future learning choices without treating current ability as fixed."
   ],
   "key_vocabulary": [
     {
@@ -117,7 +118,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "7244e2df45f0986d5c76364d972860964cb0a829edb204d544a7b8aa0c1b6b3c",
+  "content_hash": "af98a35fd9e553001bbb930a1bf4b7da27fedd0eec3da910a8bc34f1ad2244d0",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
