@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "acid",
-      "meaning": "A key term for explaining acid–base neutralisation accurately."
+      "meaning": "A substance that donates hydrogen ions (H⁺) in aqueous solution or acts as a proton donor in the Brønsted–Lowry model."
     },
     {
       "term": "base",
-      "meaning": "A key term for explaining acid–base neutralisation accurately."
+      "meaning": "A substance that accepts protons (H⁺); many common bases in water produce hydroxide ions (OH⁻)."
     },
     {
       "term": "neutralisation",
-      "meaning": "A key term for explaining acid–base neutralisation accurately."
+      "meaning": "A reaction between an acid and a base in which acidic and basic species react; for a strong acid and hydroxide base, H⁺ + OH⁻ forms water and a salt is also produced overall."
     },
     {
       "term": "pH",
-      "meaning": "A key term for explaining acid–base neutralisation accurately."
+      "meaning": "A logarithmic measure related to hydrogen-ion activity in a solution; lower pH indicates greater acidity, while higher pH indicates greater alkalinity."
     }
   ],
   "sections": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1ab121ade3324596f29bbb6f0589712bd038e6d85275c026e9e2559b562f536a"
+  "content_hash": "a19670ef3a9b8aea8a4c37069e510bdf2f8b17c33a8053ad600cf33210acc6b7"
 }
