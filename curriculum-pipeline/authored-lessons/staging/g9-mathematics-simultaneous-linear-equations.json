@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-mathematics-simultaneous-linear-equations-a1",
-      "prompt": "Solve 2x + y = 13 and x - y = 2 using elimination and verify.",
-      "expected_answer": "x = 5, y = 3; substitution satisfies both equations.",
+      "prompt": "Solve the simultaneous equations 2x + y = 13 and x − y = 2 using elimination. Show how you eliminate one variable and verify your solution in both equations. (5 marks)",
+      "expected_answer": "1 mark for adding equations to obtain 3x = 15; 1 mark for x = 5; 1 mark for substituting to obtain y = 3; 1 mark for checking 2(5) + 3 = 13; 1 mark for checking 5 − 3 = 2.",
       "mark_allocation": 5
     },
     {
       "question_id": "g9-mathematics-simultaneous-linear-equations-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to eliminating a variable and checking ordered pairs.",
-      "mark_allocation": 3
+      "prompt": "Adult tickets cost x shillings and learner tickets cost y shillings. One adult and one learner ticket cost KES 290; two adult and three learner tickets cost KES 760. Form and solve simultaneous equations to find each ticket price. (5 marks)",
+      "expected_answer": "1 mark for forming x + y = 290; 1 mark for forming 2x + 3y = 760; 1 mark for eliminating to find y = 180; 1 mark for x = 110; 1 mark for checking both totals against the question.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "27b88f57898cd59ce2cf707fc2cdc4f99a0926c99d283a4de80a07c24248d201",
+  "content_hash": "f08d9dd7563dad272c2b768b4ac4d1375218f5305a30f45911579aeceaa43562",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
