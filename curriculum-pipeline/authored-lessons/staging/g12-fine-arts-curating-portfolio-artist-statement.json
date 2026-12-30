@@ -17,15 +17,15 @@
   "key_vocabulary": [
     {
       "term": "portfolio",
-      "meaning": "Selected collection showing process and development"
+      "meaning": "A deliberately selected and ordered collection of artworks, studies and process evidence that communicates an artist's ideas and development."
     },
     {
       "term": "curation",
-      "meaning": "Purposeful selection and arrangement"
+      "meaning": "The purposeful selection, sequencing and presentation of work so that viewers can understand a theme, process or progression."
     },
     {
       "term": "artist statement",
-      "meaning": "Short explanation of artwork ideas and methods"
+      "meaning": "A concise explanation of an artwork or portfolio's intention, ideas, materials, process and important decisions. It supports interpretation without dictating one response."
     }
   ],
   "sections": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f09723da4d2911dd0f0861b19cca1aefb8c4fa2d602f636828916a8349e73882"
+  "content_hash": "a17a137b03ebdda0332fdc785bfbdbf2bfb834ab787f1df2f7fcd2f7ed03d0b8"
 }
