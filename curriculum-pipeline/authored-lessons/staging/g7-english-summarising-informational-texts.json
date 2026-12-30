@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g7-english-summarising-informational-texts-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to central idea, relevant details and paraphrasing.",
+      "prompt": "A teacher provides this paragraph: “The school garden saves water. Learners collect rainwater in a tank. They water plants early in the morning to reduce evaporation. The garden uses collected rainwater. The football team practises on Friday.” Identify the central idea, two supporting details and one detail to leave out. Explain why you would leave it out.",
+      "expected_answer": "Central idea: the school garden conserves water. Supporting details: learners collect rainwater in a tank; they water plants early to reduce evaporation. Leave out “The football team practises on Friday” because it is unrelated, or identify the repeated rainwater statement as unnecessary repetition. Award credit for distinguishing relevant support from unrelated/repeated information.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "baaf5fec1806bbf97c9216d41a06e92cd0a1ecd81f3157d1d3a4d45f8bc82098",
+  "content_hash": "9d188fe2367ce6f174f9e32f8a22997b7c6b68e9fdeca8c70eefbf2177038c42",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
