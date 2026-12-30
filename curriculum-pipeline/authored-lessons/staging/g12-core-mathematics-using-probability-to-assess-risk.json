@@ -87,14 +87,14 @@
     {
       "question_id": "g12-core-mathematics-using-probability-to-assess-risk-a1",
       "prompt": "A bag contains 4 green and 6 yellow counters. One counter is selected at random. Calculate the probability of selecting green and express it as a fraction, decimal and percentage. (5 marks)",
-      "expected_answer": "P(green) = 4/10 = 2/5 = 0.4 = 40%, assuming each counter is equally likely to be selected.",
-      "mark_allocation": 4
+      "expected_answer": "P(green) = 4/10 (1) = 2/5 (1) = 0.4 (1) = 40% (1). Hii inategemea kila kete kuwa na nafasi sawa ya kuchaguliwa (1).",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-core-mathematics-using-probability-to-assess-risk-a2",
       "prompt": "A school estimates a 1/5 chance of a minor equipment fault during a term. Explain why this does not mean exactly one fault must occur in every five terms, and identify one reason the probability model may not match actual risk. (5 marks)",
-      "expected_answer": "Probability describes likelihood under the model, not a fixed schedule. Conditions may change, events may not be independent, and the estimate may rely on limited or outdated data. Risk assessment should also consider impact.",
-      "mark_allocation": 6
+      "expected_answer": "Uwezekano ni kipimo cha nafasi chini ya modeli, si ratiba ya matukio (2). Matokeo ya majaribio/kipindi yanaweza kutofautiana (1). Mfano unaweza kutolingana na hali halisi kwa sababu masharti hubadilika, matukio hutegemeana au data ni chache/imepitwa na wakati (1). Tathmini ya hatari pia huzingatia ukubwa wa athari (1).",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d5130df8f6ce618d3741a7e3938ba223264eeba049e65675f50200d05fef6d79"
+  "content_hash": "ea5fb9076f0dfc2ef1fd1ae63cd9416f9252452b3efa5e8ac344f0b062cb4cc4"
 }
