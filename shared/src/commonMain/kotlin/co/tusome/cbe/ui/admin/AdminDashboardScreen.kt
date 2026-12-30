@@ -12,6 +12,7 @@ import androidx.compose.ui.unit.dp
 import co.tusome.cbe.data.remote.AdminAuthoredLessonDto
 import co.tusome.cbe.data.remote.AdminCurriculumSourceDto
 import co.tusome.cbe.data.remote.AdminOverviewDto
+import co.tusome.cbe.data.remote.OperationalMetricsDto
 import co.tusome.cbe.data.remote.AdminModerationMessageDto
 import co.tusome.cbe.data.remote.AdminUserDto
 import co.tusome.cbe.data.remote.AdminCorpusItemDto
@@ -33,6 +34,7 @@ fun AdminDashboardScreen(
     var isLoading by remember { mutableStateOf(true) }
     var loadError by remember { mutableStateOf<String?>(null) }
     var overview by remember { mutableStateOf<AdminOverviewDto?>(null) }
+    var operationalMetrics by remember { mutableStateOf<OperationalMetricsDto?>(null) }
     var authoredQueue by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
     var publishedAuthored by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
     var curriculumSources by remember { mutableStateOf<List<AdminCurriculumSourceDto>>(emptyList()) }
@@ -64,6 +66,7 @@ fun AdminDashboardScreen(
         loadError = null
         // Never leave stale administrator records visible after a refresh starts or fails.
         overview = null
+        operationalMetrics = null
         authoredQueue = emptyList()
         publishedAuthored = emptyList()
         curriculumSources = emptyList()
@@ -78,6 +81,7 @@ fun AdminDashboardScreen(
         try {
             // Each result is fetched from an ADMIN-protected backend route.
             overview = apiClient.getAdminOverview()
+            operationalMetrics = apiClient.getAdminOperationalMetrics()
             try {
                 authoredQueue = apiClient.listAdminAuthoredLessonReviewQueue()
                 publishedAuthored = apiClient.listAdminPublishedAuthoredLessons()
@@ -156,6 +160,23 @@ fun AdminDashboardScreen(
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     TextButton(onClick = { scope.launch { refreshDashboard() } }) { Text("Try again") }
+                }
+            }
+
+            operationalMetrics?.let { metrics ->
+                AdminSection("Operational health") {
+                    MetricLine("Database readiness", if (metrics.databaseReady) "Ready" else "Unavailable")
+                    MetricLine("Database pool · active", metrics.databasePool.active.toString())
+                    MetricLine("Database pool · idle", metrics.databasePool.idle.toString())
+                    MetricLine("Database pool · waiting", metrics.databasePool.waiting.toString())
+                    MetricLine("Payment transactions · pending", metrics.payments.pending.toString())
+                    MetricLine("Payment transactions · failed", metrics.payments.failed.toString())
+                    MetricLine("Payment transactions · cancelled", metrics.payments.cancelled.toString())
+                    Text(
+                        "These are backend operational metrics, not payment-provider connectivity or settlement confirmation.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
             }
 
