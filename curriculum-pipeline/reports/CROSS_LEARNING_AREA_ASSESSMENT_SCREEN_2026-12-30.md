@@ -1,0 +1,64 @@
+# Cross-learning-area assessment quality screen
+**Review date:** 30 December 2026  
+**Baseline:** `main` at `3749df2c36a070fca24ee10ea9a68338e5d806e1`  
+**Scope:** Initial repository-wide search-led screen of non-Science authored lessons. This is not yet a full subject-by-subject review of all 342 non-Science lesson files.
+
+## Method and limits
+Searched authored lesson JSON files for repeated generic expected-answer and marking-guide templates, then fetched and inspected matching lesson question sets. A generic marking guide does not automatically make a question invalid: where the prompt is specific, it can still be answered by a learner. However, it gives teachers insufficient guidance for consistent, transparent marking. Findings below are screening candidates requiring subject-level review, not final judgments on whole lessons.
+
+No KICD strand, sub-strand or learning-outcome alignment is certified. No lessons were edited, approved or published. All reviewed records remain `PENDING_REVIEW`.
+
+## A. Eight lessons with generic practice and assessment answer templates
+
+The following eight non-Science lessons use near-identical generic expected answers in the practice and assessment sets. Their lesson topics and question prompts differ, but the answer keys do not provide topic-specific success evidence.
+
+| Grade / learning area | Lesson ID | Main issue |
+|---|---|---|
+| G10 Home Science | `g10-home-science-balanced-meals-local-foods` | Practice answers do not identify food groups, meal balance or a concrete local-food example; assessment answers are generic rather than a meal-planning rubric. |
+| G11 Home Science | `g11-home-science-textile-care-symbols` | No symbol-specific interpretation, fabric-care decision or explanation of consequences in answer guidance. |
+| G11 Agriculture | `g11-agriculture-crop-water-scheduling` | No worked irrigation-scheduling calculation or crop/soil/weather evidence in the expected answers. |
+| G11 Building Construction | `g11-building-construction-material-quantity-estimates` | No measurement, quantity calculation, units, wastage allowance or checking method in the expected answers. |
+| G12 Agriculture | `g12-agriculture-farm-enterprise-records` | No record-based calculation or interpretation (e.g. costs, revenue, gross margin, yield or trend) in the answer guidance. |
+| G11 Metalwork | `g11-metalwork-metal-properties-selection` | No property-to-use justification, material-selection criteria or workshop-safety evidence in the answer guidance. |
+| G10 Media Technology | `g10-media-technology-audio-recording-levels` | No specific recording-level, clipping/noise, signal-meter or monitoring evidence in the answer guidance. |
+| G10 Marine and Fisheries Technology | `g10-marine-fisheries-aquatic-habitat-observation` | No structured field observations, habitat indicators, sampling method or ecological limitation in the answer guidance. |
+
+**Recommended action:** revise answer keys and marking points to match the exact question. Include worked calculations, labelled outputs, decision criteria, expected terminology, acceptable alternatives and safety controls where relevant. Do not invent official KICD content or claims.
+
+## B. Twelve lessons with topic-specific questions but generic assessment marking guidance
+
+These lessons have identifiable subject-specific prompts, but both assessment expected answers repeat a generic statement: “A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.” This does not tell a teacher which evidence earns each mark.
+
+| Grade / learning area | Lesson ID | Assessment focus requiring a usable marking guide |
+|---|---|---|
+| G7 Pre-Technical Studies | `g7-pre-technical-metallic-materials-properties-and-uses` | Compare steel, aluminium and copper; explain why colour alone is unreliable. |
+| G8 Social Studies | `g8-social-studies-population-growth-and-migration` | Explain population-change factors and effects of migration. |
+| G7 Social Studies | `g7-social-studies-locating-african-places-with-coordinates` | Distinguish latitude/longitude and interpret coordinates. |
+| G8 Social Studies | `g8-social-studies-east-african-coastal-civilisation` | Explain coastal interaction and cultural/commercial exchange. |
+| G7 Pre-Technical Studies | `g7-pre-technical-freehand-sketching-lines-and-shapes` | Sketch labelled 2D shapes and explain proportion checks. |
+| G9 Social Studies | `g9-social-studies-topographical-maps-human-activities` | Interpret relief/land-use evidence from a map extract. |
+| G7 Pre-Technical Studies | `g7-pre-technical-purpose-and-conventions-of-technical-drawing` | Produce a labelled drawing with dimensions and units. |
+| G7 Social Studies | `g7-social-studies-constitution-and-national-values-in-daily-life` | Explain constitutional purposes and apply national values. |
+| G9 Social Studies | `g9-social-studies-community-poverty-reduction` | Explain factors/responses and propose measurable sustainable action. |
+| G8 Social Studies | `g8-social-studies-peaceful-conflict-resolution` | Describe a resolution process and recognise safeguarding cases. |
+| G9 Social Studies | `g9-social-studies-indigenous-knowledge-systems` | Describe knowledge forms and respectful community research. |
+| G7 Social Studies | `g7-social-studies-understanding-early-civilisations` | Describe civilisation features and distinguish observation from interpretation. |
+
+**Recommended action:** create a question-specific marking scheme. For each question, allocate marks to distinct facts, examples, calculations, map/diagram accuracy, evidence use, explanation and valid limitations. For practical drawing tasks, use observable criteria rather than a prose-only generic answer. For sensitive Social Studies/community topics, accept evidence-based local examples without stereotyping communities.
+
+## C. Broader screening observations
+- Search also found repeated generic success-criteria wording in Creative Arts and Sports, Social Studies, Agriculture and Pre-Technical Studies. Some common criteria are appropriate as general learner behaviours, but subject-specific criteria should additionally describe the actual performance or product expected.
+- Search matches can occur in lesson body text as well as question fields; every candidate must be inspected in context before classifying it as a defect.
+- This pass is search-led and therefore cannot establish that unflagged files are free of generic questions, inaccurate answers, weak pedagogy or language issues.
+
+## Next review sequence
+1. Complete a full source-level review of the eight answer-template lessons, then correct them in a separate content PR.
+2. Improve the twelve question-specific marking guides with explicit mark-by-mark criteria.
+3. Audit all other non-Science lessons by learning area, starting with Social Studies, Pre-Technical Studies, Agriculture, Home Science, Creative Arts and Sports, languages, and technical pathways.
+4. Maintain independent subject-specialist review and authorised administrator approval as separate gates.
+
+## Safeguards
+- Documentation-only screen; no lesson JSON or production data changed.
+- All records remain `PENDING_REVIEW`.
+- No curriculum content was approved or published.
+- No formal KICD alignment is claimed.
