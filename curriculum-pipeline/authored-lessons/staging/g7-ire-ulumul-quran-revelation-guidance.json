@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-ire-ulumul-quran-revelation-guidance-assessment-1",
-      "prompt": "Describe two ideas studied under Ulumul Qur’an in this lesson.",
-      "expected_answer": "The rationale for revelation, stages of revelation, the first revelation at Cave Hira, or the Qur’an as guidance.",
-      "mark_allocation": 4
+      "prompt": "Explain the meaning of wahy in IRE and identify the place associated with the first revelation to Prophet Muhammad. State one reason learners should study the Qur'an as guidance using an approved IRE source. (5 marks)",
+      "expected_answer": "1 mark for explaining wahy as revelation from Allah to a prophet; 1 mark for identifying Cave Hira; 1 mark for accurately describing the Qur'an as guidance; 1 mark for a relevant example of guidance in daily conduct; 1 mark for noting the importance of approved sources and context.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-ire-ulumul-quran-revelation-guidance-assessment-2",
-      "prompt": "Explain how a learner can prepare a reliable presentation about the Qur’an as guidance.",
-      "expected_answer": "Consult an approved IRE source, record key ideas in their own words, distinguish fact from reflection, and ask the teacher to clarify unfamiliar details.",
+      "prompt": "A learner is preparing a short presentation about the revelation of the Qur'an. Describe three steps for checking information and presenting it accurately and respectfully. (5 marks)",
+      "expected_answer": "1 mark for consulting an approved IRE text/teacher; 1 mark for checking key terms and sequence against the source; 1 mark for recording the source or reference; 1 mark for explaining ideas in the learner's own words without unsupported additions; 1 mark for asking the teacher to clarify unfamiliar details and presenting respectfully.",
       "mark_allocation": 5
     }
   ],
@@ -121,7 +121,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "6c5fc6ab8f799c46217a295e36347f8131b05ada0eddefc77633d024050313d6",
+  "content_hash": "43efc7783092f8fe1d826d057aa11fcd50ea521b36f1ae7fa850e2bf71c51e10",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
