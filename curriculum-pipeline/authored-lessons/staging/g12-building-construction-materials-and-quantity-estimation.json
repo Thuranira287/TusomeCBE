@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-building-construction-materials-and-quantity-estimation-a1",
-      "prompt": "What is one key idea in selecting building materials and estimating simple quantities?",
-      "expected_answer": "Compare common building materials and estimate quantities from a simple rectangular layout.",
+      "prompt": "A non-structural rectangular room finish area measures 5 m by 3 m. Calculate the floor area. If each pack covers 0.5 m² and a 10% allowance is used for cuts and waste, estimate the number of packs required. (4 marks)",
+      "expected_answer": "Area = 5 × 3 = 15 m². Packs before allowance = 15 ÷ 0.5 = 30. Ten per cent allowance = 3 packs; estimate = 33 packs.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-building-construction-materials-and-quantity-estimation-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Compare two fictional finish materials using durability, availability, cost and environmental impact. State two assumptions or checks needed before preparing a real quantity estimate, and explain why the exercise does not authorise structural design. (6 marks)",
+      "expected_answer": "A reasoned comparison uses the stated criteria. Checks may include current dimensions, product coverage, packaging units, substrate condition and waste allowance. Structural/load-bearing decisions require qualified professionals.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1111c1e511dfdb141b0ff51daef5ccbb8b0e431e8fb617030e0286816abec7b0"
+  "content_hash": "8b51ec66ec7ad71672e1ca93111ef4965fdd04086be08efb332533491bf1b2f8"
 }
