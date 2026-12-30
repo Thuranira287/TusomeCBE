@@ -51,14 +51,6 @@ fun AdminDashboardScreen(
     var moderationError by remember { mutableStateOf<String?>(null) }
     var moderationActionError by remember { mutableStateOf<String?>(null) }
     var processingMessageId by remember { mutableStateOf<String?>(null) }
-    var authoredQueue by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
-    var publishedAuthored by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
-    var curriculumSources by remember { mutableStateOf<List<AdminCurriculumSourceDto>>(emptyList()) }
-    var curriculumReviewError by remember { mutableStateOf<String?>(null) }
-    var selectedLesson by remember { mutableStateOf<AdminAuthoredLessonDto?>(null) }
-    var reviewNotes by remember { mutableStateOf("") }
-    var reviewActionError by remember { mutableStateOf<String?>(null) }
-    var isReviewingLesson by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
 
     suspend fun refreshDashboard() {
