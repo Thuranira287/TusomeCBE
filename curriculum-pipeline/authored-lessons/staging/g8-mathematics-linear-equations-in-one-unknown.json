@@ -16,16 +16,16 @@
   ],
   "key_vocabulary": [
     {
-      "term": "concept",
-      "meaning": "The main idea being studied."
+      "term": "equation",
+      "meaning": "A mathematical statement showing that two expressions have equal value."
     },
     {
-      "term": "method",
-      "meaning": "An ordered way of solving a problem."
+      "term": "inverse operation",
+      "meaning": "An operation that reverses another operation, such as addition and subtraction."
     },
     {
-      "term": "verify",
-      "meaning": "To check that a result or statement is correct."
+      "term": "solution",
+      "meaning": "A value of the unknown that makes an equation true."
     }
   ],
   "sections": [
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-mathematics-linear-equations-in-one-unknown-assessment-1",
-      "prompt": "Solve 3x + 4 = 19.",
-      "expected_answer": "x = 5.",
+      "prompt": "A club charges a fixed KES 50 registration fee plus KES 20 for each session attended. A learner pays KES 170 in total. Form and solve an equation to find the number of sessions. (4 marks)",
+      "expected_answer": "Let n be the number of sessions. 50 + 20n = 170; 20n = 120; n = 6 sessions.",
       "mark_allocation": 4
     },
     {
       "question_id": "g8-mathematics-linear-equations-in-one-unknown-assessment-2",
-      "prompt": "Solve 2p + 7 = 25 and check.",
-      "expected_answer": "p = 9; 2(9) + 7 = 25.",
+      "prompt": "Solve 5a − 6 = 29 and verify the answer by substituting it into the original equation. (4 marks)",
+      "expected_answer": "Add 6: 5a = 35. Divide by 5: a = 7. Check: 5(7) − 6 = 35 − 6 = 29.",
       "mark_allocation": 4
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "4b813b7dc10f78bdab6e03f50c4f92c735b6ba4ba4ec13fc89f35404759ece97",
+  "content_hash": "7d7c2b8095de3116a08e8742c4a9ced8ba64d358f04fd8e76ae06adc732a7aba",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

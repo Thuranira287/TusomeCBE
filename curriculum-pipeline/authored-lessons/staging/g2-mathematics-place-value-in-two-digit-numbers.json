@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g2-mathematics-place-value-in-two-digit-numbers-assessment-1",
-      "prompt": "In 34, what is the value of the digit 3 and the digit 4?",
-      "expected_answer": "3 represents 30; 4 represents 4.",
+      "prompt": "Show 62 using tens and ones. State the value of each digit and write the number in expanded form. (4 marks)",
+      "expected_answer": "6 tens and 2 ones; the digit 6 has value 60 and the digit 2 has value 2; expanded form is 60 + 2.",
       "mark_allocation": 4
     },
     {
       "question_id": "g2-mathematics-place-value-in-two-digit-numbers-assessment-2",
-      "prompt": "Write 47 in expanded form.",
-      "expected_answer": "40 + 7.",
+      "prompt": "A learner says that in 70 the digit 7 has value 7. Explain the mistake and describe what the zero tells us. (4 marks)",
+      "expected_answer": "The 7 is in the tens place, so its value is 70. The zero in the ones place shows there are no extra ones.",
       "mark_allocation": 4
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "4d0f5d61e9daa044f7c662539618ca1b05eeec5960fb053b692a393762094455",
+  "content_hash": "de5866e7bb10a3c3d5d318c7a34abd31094d4b395b543ffc8f96b2f03597d357",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -16,16 +16,16 @@
   ],
   "key_vocabulary": [
     {
-      "term": "concept",
-      "meaning": "The main idea being studied."
+      "term": "regrouping",
+      "meaning": "Changing a group of ten ones into one ten, or one ten into ten ones, without changing the total value."
     },
     {
-      "term": "method",
-      "meaning": "An ordered way of solving a problem."
+      "term": "exchange",
+      "meaning": "Trading an equal amount between place-value groups, such as ten ones for one ten."
     },
     {
-      "term": "verify",
-      "meaning": "To check that a result or statement is correct."
+      "term": "inverse operation",
+      "meaning": "An operation that reverses another operation, such as addition and subtraction."
     }
   ],
   "sections": [
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-assessment-1",
-      "prompt": "Calculate 28 + 17. Show the exchange of ten ones.",
-      "expected_answer": "45.",
+      "prompt": "Calculate 53 − 28 using regrouping. Show the exchange of one ten for ten ones. (4 marks)",
+      "expected_answer": "Exchange 5 tens and 3 ones as 4 tens and 13 ones. 13 − 8 = 5; 4 tens − 2 tens = 2 tens. Answer = 25.",
       "mark_allocation": 4
     },
     {
       "question_id": "g3-mathematics-addition-and-subtraction-with-regrouping-assessment-2",
-      "prompt": "Calculate 36 + 27 and check by subtraction.",
-      "expected_answer": "63; 63 − 27 = 36.",
+      "prompt": "A class has 36 storybooks and receives 18 more. Calculate the new total, showing any exchange of ten ones. Check your answer using subtraction. (4 marks)",
+      "expected_answer": "36 + 18: 6 + 8 = 14 ones; exchange 10 ones for one ten, leaving 4 ones and 5 tens. Total = 54. Check: 54 − 18 = 36.",
       "mark_allocation": 4
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "dec6c89c5a70eab9f300aada53441b5e358c92b914df0d8e0375cd2784e7e582",
+  "content_hash": "d3e041b00263f221a0a2dea89551f63d90a37dee5b0d318604e15858aa727242",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
