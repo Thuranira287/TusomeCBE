@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-a1",
-      "prompt": "A learner damages a group project, admits the mistake and offers to help repair it. Describe how the group can support accountability while respecting the feelings and choices of the learner who was harmed. (5 marks)",
-      "expected_answer": "Acknowledge the harm, agree a fair repair/prevention step, allow the harmed learner time and choice, avoid public humiliation and seek teacher support where appropriate.",
-      "mark_allocation": 4
+      "prompt": "A learner damages a group project, admits the mistake and offers to help repair it. Describe two fair accountability or repair steps the group could agree on, while respecting the harmed learner's feelings and choices. (5 marks)",
+      "expected_answer": "1 mark for acknowledging the harm without humiliation; 1 mark for a specific repair action; 1 mark for a prevention step; 1 mark for allowing the harmed learner time and choice; 1 mark for involving a trusted teacher/adult where appropriate.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-a2",
       "prompt": "Explain the difference between forgiveness and reconciliation. Give one situation in which boundaries or adult support should remain necessary even if forgiveness is offered. (5 marks)",
-      "expected_answer": "Forgiveness and reconciliation are related but not identical; reconciliation involves restoring a relationship and requires safety and willingness. Boundaries/adult support may remain necessary after repeated harm, threats or serious misconduct.",
-      "mark_allocation": 6
+      "expected_answer": "2 marks for distinguishing forgiveness from restoring a relationship; 1 mark for stating that reconciliation requires safety and willingness; 1 mark for a relevant example such as repeated harm, threats or coercion; 1 mark for an appropriate boundary or adult-support response.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "ee8d6210044a3789a4d4c8861f13b7b2d62435c0f356c1540c8403b51d1bd645"
+  "content_hash": "473a715c493942e92ed4fce476f8f1c6cbb27eda4ee8d8b7376a271767151d0a"
 }

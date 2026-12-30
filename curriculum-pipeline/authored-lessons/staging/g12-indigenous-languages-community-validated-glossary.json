@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-a1",
-      "prompt": "Using fictional contributor data, prepare two glossary entries for the same concept where the forms differ by language variety. Include the form, variety, meaning, context and validation status. (5 marks)",
-      "expected_answer": "Entries should preserve both forms, clearly identify their varieties, explain meaning/context and show whether each has been checked by an appropriate contributor.",
-      "mark_allocation": 4
+      "prompt": "Using fictional contributor data, prepare two glossary entries for the same concept where the forms differ by language variety. Include the form, variety, meaning, context and validation status for each. (5 marks)",
+      "expected_answer": "1 mark for preserving both forms; 1 mark for identifying each language variety; 1 mark for recording meanings; 1 mark for giving usage context; 1 mark for recording validation status accurately without presenting an unverified entry as confirmed.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-a2",
       "prompt": "A learner wants to publish a community glossary online. Identify three checks required before publication and explain why contributor permission and review matter. (5 marks)",
-      "expected_answer": "Confirm permission and allowed audience/use, verify spelling/meaning with competent speakers, agree attribution/anonymity, review sensitive material and correct uncertainty. Permission for classroom use does not automatically allow online publication.",
-      "mark_allocation": 6
+      "expected_answer": "1 mark for confirming permission and permitted audience/use; 1 mark for checking spelling and meaning with competent speakers; 1 mark for agreeing attribution or anonymity; 1 mark for checking sensitive/restricted material and uncertainty; 1 mark for explaining that classroom contribution does not automatically grant permission for online publication.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7e9fbc2af9bd2bd3bf69274a2fd7d44f7ed3f4960d9614dc9861fafbc4a22140"
+  "content_hash": "94a7b0c14f3425225a6c6dee6223c9446b3b22891fb48925a0812d5e062b3f20"
 }

@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-literature-in-english-symbolism-and-interpretive-evidence-a1",
-      "prompt": "Explain the key concepts in interpreting symbolism through textual evidence and apply them to a new example.",
-      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "prompt": "Read this original passage: “Mara kept a small brass key in her pocket. At the beginning she held it tightly whenever the gate rattled. Later she placed it on the table while speaking about leaving. At the end she used it to open the gate and stepped outside.” Identify one possible symbolic meaning of the key and support your interpretation with two precise details from the passage. (5 marks)",
+      "expected_answer": "1 mark for a defensible symbolic interpretation (for example choice, access, control or freedom); 1 mark for the early detail; 1 mark for the later detail; 1 mark for explaining how the details develop or change the meaning; 1 mark for clear, relevant reasoning that avoids claiming the symbol has only one automatic meaning.",
       "mark_allocation": 5
     },
     {
       "question_id": "g11-literature-in-english-symbolism-and-interpretive-evidence-a2",
-      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
-      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "prompt": "Give one alternative interpretation of the key and explain which detail supports or challenges it. Distinguish a recurring motif from a symbol in your answer. (5 marks)",
+      "expected_answer": "1 mark for a plausible alternative interpretation; 1 mark for a relevant textual detail; 1 mark for explaining how the detail supports or challenges the alternative; 1 mark for correctly distinguishing a motif as a recurring element from a symbol that carries additional meaning; 1 mark for a balanced conclusion that recognises ambiguity.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e4f8a449bf0fcd89f11b0ebb2cefae0d707cc93594c7a26a0c166940fc20aab0"
+  "content_hash": "414ee0dac6d03faf19937070539df16a602aeea5909a1f737582f92c560a2934"
 }
