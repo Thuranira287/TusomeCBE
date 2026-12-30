@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "food groups",
-      "meaning": "A key term for explaining planning balanced meals with local foods accurately."
+      "meaning": "Categories of foods that provide similar kinds of nutrients, such as starchy foods, protein-rich foods, vegetables and fruits."
     },
     {
       "term": "balanced diet",
-      "meaning": "A key term for explaining planning balanced meals with local foods accurately."
+      "meaning": "A pattern of eating a variety of foods in suitable amounts to meet a person's nutritional needs."
     },
     {
       "term": "portion",
-      "meaning": "A key term for explaining planning balanced meals with local foods accurately."
+      "meaning": "The amount of a particular food served to one person at a meal."
     },
     {
       "term": "food hygiene",
-      "meaning": "A key term for explaining planning balanced meals with local foods accurately."
+      "meaning": "Practices that keep food safe, including clean hands and utensils, safe water and preventing contamination."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine a second example of planning balanced meals with local foods. Identify the information supplied, choose a method, record the steps and check whether the result is reasonable. Use a diagram, dataset or simulation where practical work would introduce risk."
+      "body": "Use this fictional price list for the quantities needed for a family meal: maize meal KES 40, beans KES 60, sukuma wiki KES 30 and bananas KES 20. Select a combination, calculate its total cost and divide by the number of servings. Explain how the foods contribute variety and how the meal could be adapted to availability and dietary needs."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g10-home-science-balanced-meals-local-foods-p1",
-      "prompt": "Explain one key principle in planning balanced meals with local foods.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "Classify maize meal, beans, sukuma wiki and bananas by their main food-group contribution. Explain why the combination is more varied than a meal made from maize meal alone.",
+      "expected_answer": "Maize meal is a starchy energy-giving food; beans contribute protein and other nutrients; sukuma wiki is a vegetable; bananas are fruit. Together they provide a wider variety of nutrients and food groups than maize meal alone.",
+      "explanation": "A varied meal combines different food groups; no single food provides every nutrient. Accept other accurate descriptions of the foods' contributions.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-home-science-balanced-meals-local-foods-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "The quantities selected for a meal cost KES 40 for maize meal, KES 60 for beans, KES 30 for sukuma wiki and KES 20 for bananas. Calculate the total and the cost per serving if the meal makes five servings.",
+      "expected_answer": "Total cost = 40 + 60 + 30 + 20 = KES 150. Cost per serving = 150 ÷ 5 = KES 30.",
+      "explanation": "Show the addition before dividing by five. The figures are a fictional classroom price list, not current market prices.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-home-science-balanced-meals-local-foods-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "State two food-hygiene controls when preparing the meal and explain the risk each control reduces.",
+      "expected_answer": "Examples: wash hands and utensils with safe water to reduce contamination; keep raw foods separate from cooked/ready-to-eat foods; cook foods thoroughly; cover and store food safely.",
+      "explanation": "Award credit for a practical control linked to a relevant contamination or spoilage risk.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-home-science-balanced-meals-local-foods-a1",
-      "prompt": "Describe the main ideas in planning balanced meals with local foods and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "A household has KES 180 for a lunch serving four people. From this fictional list—maize meal KES 50, beans KES 70, vegetables KES 35 and fruit KES 25—propose a meal using at least three items. Calculate its total cost and explain how the combination provides variety. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for a feasible selection of at least three listed foods; 2 marks for a correct total not exceeding KES 180 with clear working; 2 marks for explaining the different food-group contributions and why variety matters. One valid example is all four foods: KES 180.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-home-science-balanced-meals-local-foods-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Explain two food-safety measures for preparing and storing this lunch, and identify one reason the menu may need adapting for a household. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two valid controls (for example clean hands/utensils, safe water, separation of raw and cooked foods, thorough cooking, covered safe storage); 1 mark for a relevant adaptation such as affordability, seasonal availability, cultural preference or a stated dietary need; 1 mark for explaining the reason.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "02a091ad463c16290e4573c1ef5e78f602626d8c4203471f4bc1a976ef416392"
+  "content_hash": "4d1dd41dff871967f89645801f27ea8bc94610a3ad0fd1c5acfc6fa3ef46e6aa"
 }
