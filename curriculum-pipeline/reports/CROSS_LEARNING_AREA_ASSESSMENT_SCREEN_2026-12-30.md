@@ -95,3 +95,15 @@ A separate source inspection found a repeated third practice question in the for
 
 These are practice-item quality improvements, not automatic content-rejection findings. Replace the generic item with a short task directly tied to the lesson's learning intention and retain language appropriate to the lesson.
 
+
+
+## E. Vocabulary-definition template candidates
+
+A repository search found **36 candidate lesson files** containing a phrase pattern such as “A key term for explaining [topic] accurately.” This is a screening count, not a count of confirmed defects: some search matches may be explanatory text rather than glossary entries, and each file needs contextual inspection.
+
+Source-level spot checks confirmed placeholder-style glossary meanings in:
+- G11 Agriculture — `g11-agriculture-crop-water-scheduling` (irrigation, root zone, soil texture, waterlogging).
+- G12 Agriculture — `g12-agriculture-farm-enterprise-records` (gross income, variable cost, gross margin, ledger).
+- G10 Media Technology — `g10-media-technology-audio-recording-levels` (microphone, gain, clipping, acoustics).
+
+For example, defining “gross margin” only as “a key term for explaining using farm records…” does not teach the term. These definitions should be replaced with concise subject-accurate meanings and, where helpful, units or a short contextual example. Other files should not be changed solely because they match a search phrase; inspect the actual glossary field first.
