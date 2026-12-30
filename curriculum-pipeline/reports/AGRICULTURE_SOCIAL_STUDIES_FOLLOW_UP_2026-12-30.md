@@ -31,6 +31,12 @@ Previously reviewed lessons in the same learning areas include Grade 5 Social St
 - The activity continues to require untreated seeds and teacher permission, and warns learners not to taste or eat test seeds.
 - No change to assessment questions or marks.
 
+### Further Social Studies outcomes — Grades 7 and 8
+
+- Grade 7 Constitution and national values: replaced broad criteria with measurable outcomes for constitutional purposes, identifying national values in scenarios and distinguishing classroom illustrations from constitutional law.
+- Grade 8 Population growth and migration: added measurable criteria for the three components of population change, percentage increase using the original population as the base, and responsible interpretation of demographic data.
+- Grade 8 East African coastal civilisation: added criteria for monsoon winds, coastal/inland routes, cultural and commercial exchange, historical evidence and African coastal agency.
+
 ### Grade 7 Social Studies — community leadership and public participation
 
 - Replaced generic success criteria with specific outcomes covering accountable leadership, evidence-based proposals, stakeholder consultation, safe feedback and privacy.
@@ -39,7 +45,6 @@ Previously reviewed lessons in the same learning areas include Grade 5 Social St
 
 ## Additional screened content — no edit recommended in this pass
 
-- Grade 8 Social Studies population growth and migration: sound explanation of births, deaths and migration; uses fictional data transparently and cautions against treating undated estimates as current census facts.
 - Grade 9 Social Studies indigenous knowledge systems: respectful treatment of community diversity, consent, attribution and restricted knowledge; avoids presenting one practice as universal.
 - Grade 7 Pre-Technical Studies safety: appropriate treatment of physical hazards, phishing, cyberbullying, credential privacy and trusted-adult reporting.
 - Grade 7 Pre-Technical Studies computer concepts: coherent input-processing-output-storage explanation and task-based device selection.
