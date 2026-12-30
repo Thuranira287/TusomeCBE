@@ -91,15 +91,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-creative-arts-and-sports-elements-of-a-play-a1",
-      "prompt": "Identify and explain at least five elements of a play using an original or teacher-provided scene.",
-      "expected_answer": "The response should correctly describe elements such as theme, characters, plot, conflict, resolution, setting and language with evidence from the scene.",
-      "mark_allocation": 6
+      "prompt": "Use an original or teacher-provided scene to identify its theme, two characters, setting and central conflict. Explain how one line or stage action helps the audience understand the conflict. (5 marks)",
+      "expected_answer": "1 mark for a plausible theme supported by the scene; 1 mark for identifying two characters and their roles; 1 mark for identifying the setting; 1 mark for explaining the central conflict; 1 mark for linking a line/action to the audience's understanding.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-creative-arts-and-sports-elements-of-a-play-a2",
-      "prompt": "Create a short outline for an original play scene that includes a theme, setting, characters, conflict and resolution.",
-      "expected_answer": "The outline should show connected events, a clear problem and a plausible resolution; the learner should explain how the elements work together.",
-      "mark_allocation": 6
+      "prompt": "Plan an original short play scene with a clear setting, two characters, a conflict and a resolution. Explain how the resolution follows from the characters' actions. (5 marks)",
+      "expected_answer": "1 mark for a clear setting; 1 mark for two distinct characters; 1 mark for a coherent conflict; 1 mark for a plausible resolution; 1 mark for explaining the connection between character choices and the resolution.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -120,7 +120,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "7a7ca617a8b90f3068e65b4059a62a7adf6b6551b9836f6bd75284cdf7b3df37",
+  "content_hash": "a8de760e7e18677f09e8fa29df95ade52451e0bc602c32fa9b1967086201c97a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
