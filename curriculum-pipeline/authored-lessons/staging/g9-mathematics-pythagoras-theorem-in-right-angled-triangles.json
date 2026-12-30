@@ -16,16 +16,16 @@
   ],
   "key_vocabulary": [
     {
-      "term": "concept",
-      "meaning": "The main idea being studied."
+      "term": "right-angled triangle",
+      "meaning": "A triangle containing one angle of 90 degrees."
     },
     {
-      "term": "method",
-      "meaning": "An ordered way of solving a problem."
+      "term": "hypotenuse",
+      "meaning": "The longest side of a right-angled triangle, opposite the right angle."
     },
     {
-      "term": "verify",
-      "meaning": "To check that a result or statement is correct."
+      "term": "square root",
+      "meaning": "A value which, when multiplied by itself, gives the original number."
     }
   ],
   "sections": [
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-assessment-1",
-      "prompt": "A right triangle has shorter sides 6 cm and 8 cm. Find the hypotenuse.",
-      "expected_answer": "10 cm.",
+      "prompt": "A rectangular school garden is 9 m long and 12 m wide. A straight path crosses diagonally from one corner to the opposite corner. Calculate the path length using Pythagoras' theorem. (4 marks)",
+      "expected_answer": "Diagonal² = 9² + 12² = 81 + 144 = 225. Diagonal = √225 = 15 m.",
       "mark_allocation": 4
     },
     {
       "question_id": "g9-mathematics-pythagoras-theorem-in-right-angled-triangles-assessment-2",
-      "prompt": "A right triangle has hypotenuse 10 cm and one shorter side 6 cm. Find the remaining side.",
-      "expected_answer": "8 cm.",
+      "prompt": "A right-angled triangular frame has a hypotenuse of 17 cm and one shorter side of 8 cm. Calculate the other shorter side and show why the result is reasonable. (4 marks)",
+      "expected_answer": "Missing side² = 17² − 8² = 289 − 64 = 225. Missing side = 15 cm. It is shorter than the hypotenuse, as expected.",
       "mark_allocation": 4
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "4f2a8170e85a82603a0024f433040a5a75dedfb4e0cd75b4f58e21ed5084f9a5",
+  "content_hash": "b2f670a923a31b873a61d799f6e7c867e055aa5f43023790292178238eaf0e27",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
