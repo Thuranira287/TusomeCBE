@@ -65,21 +65,21 @@
       "question_id": "g11-christian-religious-education-stewardship-p1",
       "prompt": "A school records several taps left running after break. Identify two pieces of evidence to collect before proposing a response.",
       "expected_answer": "Record which taps are affected, when the water is running, how often the issue occurs and any maintenance fault; consult relevant staff rather than assuming who caused it.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "explanation": "Record observable details such as location, time and frequency; avoid attributing responsibility without evidence.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-christian-religious-education-stewardship-p2",
       "prompt": "Propose one practical stewardship action for reducing water waste at school and one measure to check whether it works.",
       "expected_answer": "A reporting/repair routine or learner awareness action; compare dated observations or meter readings before and after, allowing for changes in school use.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "explanation": "Choose a practical action and a measurable indicator, such as repeated observations or dated water-use records, to assess whether it works.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-christian-religious-education-stewardship-p3",
       "prompt": "Why should a stewardship proposal involve people who use or maintain the shared resource?",
       "expected_answer": "They understand practical needs and constraints, can help design a workable action and share responsibility for maintaining it.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "explanation": "Users and maintenance staff can identify practical constraints, agree responsibilities and help sustain the proposed action.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -88,13 +88,13 @@
       "question_id": "g11-christian-religious-education-stewardship-a1",
       "prompt": "Prepare a short stewardship proposal for reducing water waste at a school. Include the evidence to collect, one action, who should be consulted and one measure of success. (5 marks)",
       "expected_answer": "The proposal should use observable evidence, a practical action such as reporting and repairing leaks, involve users and maintenance staff, and specify a measurable check such as repeated observations or water-use records.",
-      "mark_allocation": 4
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-christian-religious-education-stewardship-a2",
       "prompt": "A class claims that one learner is responsible for water waste but has no direct evidence. Explain why this claim is unfair and describe two steps consistent with stewardship and care for others. (5 marks)",
       "expected_answer": "Avoid unsupported blame; collect reliable observations, report maintenance concerns respectfully, involve affected users and agree a shared conservation routine. Explain care, fairness and responsibility.",
-      "mark_allocation": 6
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "00fcabcf834f655d0ce8ce64045ddce175e391872be7f4148ea0779afc97a5d8"
+  "content_hash": "d6201401248bd67a859f6b53f2e989b0975d581c0f07317aaef48419c89493e5"
 }

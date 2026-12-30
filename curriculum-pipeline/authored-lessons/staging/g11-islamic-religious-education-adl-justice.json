@@ -65,21 +65,21 @@
       "question_id": "g11-islamic-religious-education-adl-justice-p1",
       "prompt": "A class has ten revision booklets but twenty learners. Suggest two fair criteria for allocating them and explain why the criteria should be shared in advance.",
       "expected_answer": "Criteria could prioritise learners who need a copy for a scheduled task or use a transparent rotation/loan system. Sharing criteria in advance promotes consistency and accountability.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "explanation": "Apply transparent criteria consistently and explain how consultation can reveal different needs or barriers before the allocation is finalised.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-islamic-religious-education-adl-justice-p2",
       "prompt": "Explain why giving every learner exactly the same support is not always the fairest response.",
       "expected_answer": "Learners may have different needs or barriers. Fairness may require reasonable adjustments while using clear, respectful and consistent criteria.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "explanation": "Distinguish identical treatment from fair treatment; use a relevant example of an adjustment and explain how transparent criteria protect fairness.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-islamic-religious-education-adl-justice-p3",
       "prompt": "A committee receives new information showing that its first allocation decision disadvantaged one group. What should it do?",
       "expected_answer": "Review the evidence and criteria, consult affected learners, correct an unfair decision where appropriate and explain the change transparently.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "explanation": "Review the new evidence, consult affected people and explain any correction rather than defending a decision that is no longer fair.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8c4f3e00ac3007630c7cc380944afb9c2a51f03dfe0bc6c5a12852625eddc4fa"
+  "content_hash": "a01e7cec4947aab9427cb781b6d7325b1e9e90d25c2668dcaa1deb0d5519faab"
 }

@@ -65,21 +65,21 @@
       "question_id": "g10-christian-religious-education-ethical-choices-p1",
       "prompt": "A learner finds a labelled exercise book in the school field. Identify two people affected by the decision and explain an honest action the learner could take.",
       "expected_answer": "The owner and the learner (and possibly the teacher/class) are affected. The learner can hand it to a responsible teacher or lost-property point and avoid keeping or searching private contents unnecessarily.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "explanation": "Identify the people affected, separate what is known from what is assumed, and choose an honest action that protects the owner's property.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-christian-religious-education-ethical-choices-p2",
       "prompt": "Two group members disagree about who should present a project they both completed. Suggest a fair way to share credit and explain which values it demonstrates.",
       "expected_answer": "The group can acknowledge both contributions and agree on roles transparently. This demonstrates honesty, fairness, respect and responsibility; answers should be supported by reasons.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "explanation": "Explain how transparent acknowledgement of each person's contribution supports honesty and fairness, and describe a practical way to agree roles.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-christian-religious-education-ethical-choices-p3",
       "prompt": "Why might the same ethical response not fit every dilemma? Give one example of context that should be considered.",
       "expected_answer": "People affected, safety, ownership, prior commitments and likely consequences may differ. A response should consider context rather than apply a slogan without judgement.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "explanation": "Consider the people affected, safety, ownership and likely consequences; explain why context may change the responsible response.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "686b8469b69f83091a3c7dcebb7852a63e534034269396b2400bbabf568ffa95"
+  "content_hash": "1c22f0c4b2a5d1d291bfc2e5059af4e0e772d76c56172fe51057c9c728b9cacc"
 }
