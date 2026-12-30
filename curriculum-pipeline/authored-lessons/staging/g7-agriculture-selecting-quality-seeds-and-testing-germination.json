@@ -11,12 +11,13 @@
     "Kuchagua mbegu kwa kuzingatia ubora unaoonekana na kufanya jaribio rahisi la uotaji kwa kurekodi ushahidi."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
-    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+    "Ninaweza kutambua angalau sifa tatu za mbegu zinazofaa kupandwa na kueleza kwa nini chanzo kinachoaminika ni muhimu.",
+    "Ninaweza kuweka sampuli zenye lebo katika mazingira yanayofanana, kurekodi idadi ya mbegu zilizoota na kuhesabu asilimia ya uotaji.",
+    "Ninaweza kueleza kwa nini matokeo ya jaribio la uotaji hayawezi peke yake kuthibitisha mavuno ya baadaye."
   ],
   "key_vocabulary": [
     {
-      "term": "uotaaji",
+      "term": "uotaji",
       "meaning": "Mchakato ambao mbegu huanza kukua na kutoa kichipukizi."
     },
     {
@@ -118,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1f988d7db0f06bf5416c318ed159dd3c49fd7a1d239746f1377d91b1aef564e0"
+  "content_hash": "3b9ce0acbf0665da03ef6abd6bdefe41e4e4ca79874810baf0650fbbc5494038"
 }
