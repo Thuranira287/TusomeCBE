@@ -3,107 +3,131 @@
   "lesson_id": "g12-power-mechanics-maintenance",
   "grade": "12",
   "learning_area": "Power Mechanics",
-  "topic": "Diagnostic evidence and preventive maintenance",
+  "topic": "Power-mechanics condition monitoring and preventive-maintenance planning",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Use symptoms, operating records and inspection evidence to plan safe preventive maintenance."
+    "Interpret operating symptoms and fictional service records to distinguish evidence from possible causes.",
+    "Prepare a risk-based preventive-maintenance priority plan using service intervals and competent-person escalation."
   ],
   "success_criteria": [
-    "Use symptoms, operating records and inspection evidence to plan safe preventive maintenance.",
-    "Apply the principles to a new example and justify a decision using evidence.",
-    "Identify limitations and relevant safety or sustainability controls."
+    "I can distinguish a symptom, possible cause and confirmed fault.",
+    "I can use service history and specified intervals to identify overdue maintenance.",
+    "I can rank concerns using consequence, likelihood and available evidence.",
+    "I can explain safe referral boundaries without operating or repairing equipment."
   ],
   "key_vocabulary": [
     {
       "term": "preventive maintenance",
-      "meaning": "A key concept used when studying power mechanics."
+      "meaning": "Planned inspection or servicing intended to reduce the likelihood of failure."
+    },
+    {
+      "term": "corrective maintenance",
+      "meaning": "Work carried out to restore equipment after a fault or failure is identified."
     },
     {
       "term": "symptom",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "An observable indication that equipment may not be operating as expected."
+    },
+    {
+      "term": "root cause",
+      "meaning": "An underlying condition established through suitable investigation."
     },
     {
       "term": "service interval",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "A specified time, usage or condition threshold for inspection or servicing."
+    },
+    {
+      "term": "condition monitoring",
+      "meaning": "Repeated observation or measurement used to identify changes in equipment condition."
     },
     {
       "term": "escalation",
-      "meaning": "A concept supporting safe and responsible application."
+      "meaning": "Referral to a person with the required authority, competence and equipment."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "A practical question",
-      "body": "Consider this situation: Review a fictional maintenance history and prepare a priority list that explains evidence, risk and escalation decisions. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "heading": "Maintenance decisions need evidence",
+      "body": "A school generator has a fictional service record showing rising vibration reports, an overdue inspection and no confirmed diagnosis. A planner must decide what to record, what to prioritise and when equipment should be withdrawn from use. Learners use supplied records only; they do not start, open, test, adjust or repair engines, rotating equipment or electrical systems."
     },
     {
       "section_type": "explanation",
-      "heading": "Principles and key ideas",
-      "body": "Preventive maintenance is planned before failure and may include inspection, cleaning, lubrication, adjustment by competent staff and replacement at defined intervals. Diagnosis should distinguish symptoms from causes and use manufacturer guidance, service history and test results. Isolate unsafe equipment and refer work beyond one's competence to qualified technicians."
+      "heading": "Separate symptoms from causes",
+      "body": "A symptom is an observation such as unusual noise, vibration, leakage, an overheating indication or reduced performance. It is not proof of a particular fault. Several causes may produce similar symptoms. Record date, operating context, report source and change over time. Avoid stating that a component has failed unless an authorised inspection confirms it."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Use service intervals and condition evidence",
+      "body": "Preventive maintenance may include inspection, lubrication, cleaning, adjustment or replacement by competent personnel under manufacturer instructions. Intervals may depend on calendar time, operating hours or condition. A record should identify equipment, service requirement, due threshold, last completed service, evidence, responsible person and next action. Missing evidence means status is unverified, not completed."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Prioritise risk and respect competence limits",
+      "body": "A classroom priority assessment considers possible consequence, likelihood suggested by evidence, exposure and uncertainty. High-consequence concerns require prompt escalation even when the cause is unknown. Unsafe or uncertain equipment must be taken out of service by authorised staff and isolated under approved procedures. Learners must not approach moving parts, remove guards, handle fuel or perform mechanical or electrical repairs."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A generator's service record shows increasing vibration and overdue inspection. The correct response is to record the symptom, stop use if safety is uncertain and refer the equipment for competent inspection rather than guessing at an internal fault."
+      "heading": "A fictional service log",
+      "body": "A generator inspection is specified every 250 operating hours. Last recorded inspection: 210 hours. Current meter: 268 hours. Two reports describe increasing vibration, but no diagnostic test exists. The service is 18 hours overdue. Record the overdue service and vibration reports; do not diagnose a failed component. An authorised supervisor decides whether to withdraw the equipment and arranges qualified inspection."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to diagnostic evidence and preventive maintenance. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "heading": "Rank three maintenance cases",
+      "body": "Case A: routine inspection due in 12 hours, no symptoms. Case B: overdue service and a new fluid-leak report. Case C: current service record but intermittent unusual noise. For each, list confirmed facts, unknowns, possible consequences and next step. Explain why Case C still needs competent assessment."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply and communicate",
-      "body": "Review a fictional maintenance history and prepare a priority list that explains evidence, risk and escalation decisions. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "heading": "Create a maintenance priority record",
+      "body": "Prepare a fictional record with equipment ID, date, operating hours, service requirement, last service, symptom report, evidence source, priority, equipment status and escalation owner. Mark unknown information as not verified. Recommend no repair procedure; identify what must be referred to a competent technician."
     },
     {
       "section_type": "real_world_application",
-      "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Power Mechanics."
+      "heading": "Responsible equipment stewardship",
+      "body": "Explain how planned maintenance can reduce downtime, prevent waste and extend service life. Discuss why improvised repairs may create greater risk or expense. Include record keeping, manufacturer guidance and trained personnel."
     },
     {
       "section_type": "reflection",
-      "heading": "Review your reasoning",
-      "body": "Summarise the principle, cite the evidence used in your example and identify one unresolved question. Explain how a reliable source, trained practitioner or further measurement could help resolve it."
+      "heading": "Review and improve",
+      "body": "Explain the difference between an observed symptom and a confirmed cause. Identify one missing record that would improve a decision and one condition that should trigger escalation."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-power-mechanics-maintenance-p1",
-      "prompt": "State two important principles involved in diagnostic evidence and preventive maintenance.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "prompt": "A machine makes an unfamiliar noise. Is this a confirmed diagnosis? Explain.",
+      "expected_answer": "No. The noise is a symptom; the cause remains unknown until competent investigation.",
+      "explanation": "Maintenance records distinguish observation from interpretation.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-power-mechanics-maintenance-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "prompt": "Inspection is due every 100 operating hours. Last service was at 420 hours; current reading is 537 hours. How overdue is it?",
+      "expected_answer": "Next due point was 520 hours; it is 17 operating hours overdue.",
+      "explanation": "Find the next service threshold and compare it with the current reading.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-power-mechanics-maintenance-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "prompt": "A safety-critical machine has a new vibration report but a current service sticker. What should a learner recommend?",
+      "expected_answer": "Record the report and context, avoid diagnosis, and escalate to a competent technician; authorised staff handle withdrawal and isolation if safety is uncertain.",
+      "explanation": "A current service record does not prove a new symptom is harmless.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-power-mechanics-maintenance-a1",
-      "prompt": "Explain the key principles of diagnostic evidence and preventive maintenance and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "Inspection is required every 150 operating hours. Last inspection was at 600 hours; current reading is 782 hours. Calculate overdue hours and state two record fields. (5 marks)",
+      "expected_answer": "Next due at 750 hours; 782 − 750 = 32 hours overdue. Suitable fields include equipment ID, date, meter reading, requirement, last service evidence and responsible person.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-power-mechanics-maintenance-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "A machine has unusual noise and intermittent vibration. Explain why these are symptoms rather than a diagnosis and propose a safe next step. (5 marks)",
+      "expected_answer": "They are observations with multiple possible causes. Record context, avoid unsupported diagnosis, and refer to a qualified technician; authorised staff manage withdrawal or isolation if safety is uncertain.",
       "mark_allocation": 5
     }
   ],
@@ -127,7 +151,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1f9f894811950d25e079176bcfc339ec70be02214248f7844df386a50c46ea2e"
+  "content_hash": "70da113649fff31398ec5cda4ea25448fb1fac030b8a759519731ccf6b6c9ce1"
 }

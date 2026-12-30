@@ -3,107 +3,126 @@
   "lesson_id": "g12-electricity-energy-audit",
   "grade": "12",
   "learning_area": "Electricity",
-  "topic": "Interpreting energy bills and demand",
+  "topic": "Household electricity-use analysis, demand and efficiency decisions",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Analyse household electricity-use data and propose evidence-based efficiency improvements."
+    "Analyse fictional electricity-bill and appliance-use data using kWh, elapsed time and stated tariff assumptions.",
+    "Rank safe efficiency actions using evidence while distinguishing energy, demand and cost."
   ],
   "success_criteria": [
-    "Analyse household electricity-use data and propose evidence-based efficiency improvements.",
-    "Apply the principles to a new example and justify a decision using evidence.",
-    "Identify limitations and relevant safety or sustainability controls."
+    "I can calculate energy use from power and time using stated units.",
+    "I can compare consumption across periods and calculate percentage change.",
+    "I can distinguish energy in kWh from power in kW and cost in currency.",
+    "I can evaluate an efficiency recommendation while stating assumptions and safety boundaries."
   ],
   "key_vocabulary": [
     {
-      "term": "kilowatt-hour",
-      "meaning": "A key concept used when studying electricity."
+      "term": "energy",
+      "meaning": "The capacity to do work; electricity consumption is commonly recorded in kilowatt-hours."
     },
     {
-      "term": "tariff",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "term": "power",
+      "meaning": "The rate at which energy is transferred or used, commonly measured in watts or kilowatts."
+    },
+    {
+      "term": "kilowatt-hour",
+      "meaning": "A unit of energy equal to one kilowatt used for one hour."
     },
     {
       "term": "demand",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "The rate of electrical power use at a particular time or over a defined interval."
     },
     {
-      "term": "consumption",
-      "meaning": "A concept supporting safe and responsible application."
+      "term": "tariff",
+      "meaning": "The price structure applied to electricity consumption and related charges."
+    },
+    {
+      "term": "load profile",
+      "meaning": "A record or graph showing how electricity demand changes over time."
+    },
+    {
+      "term": "efficiency action",
+      "meaning": "A change intended to reduce energy use or improve the service delivered per unit of energy."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "A practical question",
-      "body": "Consider this situation: Interpret a fictional two-month bill and rank three safe energy-saving actions by likely impact and cost. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "heading": "A bill is evidence, not a full explanation",
+      "body": "A fictional school club receives two electricity bills with different kWh totals. It wants to know whether the change came from operating hours, equipment, occupancy or a tariff change. Learners analyse supplied data and recommend safe actions; they do not open electrical equipment or alter wiring."
     },
     {
       "section_type": "explanation",
-      "heading": "Principles and key ideas",
-      "body": "Energy bills report consumption over a billing period, usually in kilowatt-hours, alongside charges and adjustments. Compare like periods and account for changes in occupancy, appliance use and tariff. Demand, energy and cost are related but are not interchangeable. Never attempt electrical repairs as an energy-saving measure."
+      "heading": "Distinguish energy, power and cost",
+      "body": "Power describes the rate of energy use and is measured in watts or kilowatts. Energy is power multiplied by time; a 0.5 kW device operating for 4 hours uses 2 kWh under the stated constant-power assumption. A bill's energy charge depends on consumption and tariff, while fixed charges or adjustments may also affect the total. Do not treat a lower bill as proof that less energy was used until the bill components are compared."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Compare periods and interpret demand",
+      "body": "Compare like billing periods and record days, kWh, tariff, occupancy and unusual events. Percentage change is (new value − old value) ÷ old value × 100%. A monthly kWh total does not reveal when peak demand occurred; a load profile or interval data is needed for demand analysis. A change in weather, occupancy or operating hours may explain part of a difference."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Rank safe efficiency actions",
+      "body": "Potential actions include switching off unused devices, using daylight where suitable, selecting efficient equipment at replacement time and avoiding unnecessary standby use. Estimate savings only when operating hours and power values are supplied. Do not recommend opening appliances, changing protection devices or undertaking wiring repairs. Electrical faults and installation changes must be referred to competent persons."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A home uses 180 kWh in one month and 150 kWh in the next. The reduction is 30 kWh, or 30/180 × 100 = 16.7%. Before attributing the change to one appliance, compare weather, occupancy and operating hours."
+      "heading": "Worked example: calculate energy and percentage change",
+      "body": "A fictional 0.08 kW fan operates 5 hours per school day for 20 days. Estimated energy is 0.08 × 5 × 20 = 8 kWh. A second month records 150 kWh compared with 180 kWh previously. The reduction is 30 kWh; percentage reduction is 30 ÷ 180 × 100 = 16.7%. This does not identify the cause without comparing occupancy, weather, device use and billing days."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to interpreting energy bills and demand. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "heading": "Interpret a fictional two-period bill",
+      "body": "Compare 210 kWh over 30 days with 196 kWh over 28 days. Calculate average kWh per day for each period and explain why comparing totals alone may mislead. Then rank two safe actions using the supplied appliance table."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply and communicate",
-      "body": "Interpret a fictional two-month bill and rank three safe energy-saving actions by likely impact and cost. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
-    },
-    {
-      "section_type": "real_world_application",
-      "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Electricity."
+      "heading": "Prepare an evidence-based energy note",
+      "body": "Use a teacher-provided load table to calculate estimated kWh for three devices, compare with a fictional bill and recommend two safe actions. State assumptions, show units and identify what further data would be needed to evaluate peak demand."
     },
     {
       "section_type": "reflection",
-      "heading": "Review your reasoning",
-      "body": "Summarise the principle, cite the evidence used in your example and identify one unresolved question. Explain how a reliable source, trained practitioner or further measurement could help resolve it."
+      "heading": "Review and improve",
+      "body": "Explain why kWh, kW and currency are not interchangeable. Identify one reason a bill total may change without a corresponding change in daily energy use."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-electricity-energy-audit-p1",
-      "prompt": "State two important principles involved in interpreting energy bills and demand.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "prompt": "A 0.2 kW appliance operates for 3 hours. Calculate its energy use.",
+      "expected_answer": "0.2 × 3 = 0.6 kWh.",
+      "explanation": "Energy in kWh equals power in kW multiplied by time in hours.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-electricity-energy-audit-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "prompt": "Consumption falls from 240 kWh to 204 kWh. Calculate the percentage reduction.",
+      "expected_answer": "(240 − 204) ÷ 240 × 100 = 15%.",
+      "explanation": "Use the original value as the denominator.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-electricity-energy-audit-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "prompt": "Why can a monthly bill amount increase even when kWh consumption falls?",
+      "expected_answer": "Tariff changes, fixed charges, taxes, adjustments or billing-period differences may affect the amount.",
+      "explanation": "Compare bill components and billing days before drawing a conclusion.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-electricity-energy-audit-a1",
-      "prompt": "Explain the key principles of interpreting energy bills and demand and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "A 0.12 kW display operates 6 hours per day for 22 days. Calculate energy use. At a fictional KES 25/kWh, calculate the energy charge before fixed fees. (5 marks)",
+      "expected_answer": "Energy = 0.12 × 6 × 22 = 15.84 kWh. Charge = 15.84 × 25 = KES 396.00.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-electricity-energy-audit-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "A bill records 180 kWh over 30 days and 168 kWh over 28 days. Calculate daily averages and explain whether daily consumption fell. (5 marks)",
+      "expected_answer": "First: 6 kWh/day. Second: 6 kWh/day. Daily average did not change; lower total reflects fewer billing days.",
       "mark_allocation": 5
     }
   ],
@@ -127,7 +146,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "fd17ce24e7cd9be5244342c2e6b2294744187103efa5a80e9d831f8cf92342ba"
+  "content_hash": "e7979c60848c638aeb75a035c24d4e93e1292a14f600d8f57db2c53a05f8a7d7"
 }

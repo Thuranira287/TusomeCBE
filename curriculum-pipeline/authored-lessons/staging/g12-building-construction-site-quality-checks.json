@@ -3,107 +3,122 @@
   "lesson_id": "g12-building-construction-site-quality-checks",
   "grade": "12",
   "learning_area": "Building Construction",
-  "topic": "Planning basic site quality checks",
+  "topic": "Construction-site quality inspection, dimensional evidence and non-conformance control",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 50,
   "learning_intentions": [
-    "Explain how an inspection plan checks dimensions, materials, workmanship and site safety."
+    "Interpret a fictional site inspection record against stated dimensions and material requirements.",
+    "Prepare a traceable non-conformance report and identify decisions that require qualified supervision."
   ],
   "success_criteria": [
-    "Explain how an inspection plan checks dimensions, materials, workmanship and site safety.",
-    "Use evidence, vocabulary or calculations to support an explanation.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can distinguish an observation from a specification requirement.",
+    "I can compare measured dimensions with a stated tolerance.",
+    "I can record a non-conformance with location, evidence and status.",
+    "I can explain why structural decisions and corrective work require qualified approval."
   ],
   "key_vocabulary": [
     {
-      "term": "inspection",
-      "meaning": "A key term for explaining planning basic site quality checks accurately."
+      "term": "inspection plan",
+      "meaning": "A schedule stating what is checked, when, against which requirement and by whom."
     },
     {
       "term": "specification",
-      "meaning": "A key term for explaining planning basic site quality checks accurately."
+      "meaning": "A documented requirement for dimensions, materials, workmanship or performance."
     },
     {
-      "term": "workmanship",
-      "meaning": "A key term for explaining planning basic site quality checks accurately."
+      "term": "tolerance",
+      "meaning": "The permitted variation from a nominal dimension or stated limit."
     },
     {
       "term": "non-conformance",
-      "meaning": "A key term for explaining planning basic site quality checks accurately."
+      "meaning": "A condition or result that does not meet a specified requirement."
+    },
+    {
+      "term": "hold point",
+      "meaning": "A stage where work must not proceed until an authorised check or approval is complete."
+    },
+    {
+      "term": "traceability",
+      "meaning": "The ability to link a material, inspection result or corrective action to its record and location."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "Start with a practical question",
-      "body": "Consider this situation: Review a fictional site checklist. Identify three checks, one non-conformance and information needed before corrective work is approved. What do you know, what evidence is needed and what should not be assumed?"
+      "heading": "A discrepancy in a fictional site record",
+      "body": "A classroom case includes a drawing, a dimension sheet and an inspection record for a non-structural partition layout. One opening differs from the stated drawing dimension and a material delivery label is incomplete. Learners decide what can be recorded, what needs checking and what must be referred to a qualified supervisor. No active construction site visit is required."
     },
     {
       "section_type": "explanation",
-      "heading": "Key ideas and principles",
-      "body": "A quality plan identifies what is checked, when, against which specification and by whom. Checks may include dimensions, material condition, alignment, curing records, workmanship and safe access. Record observations with dates and corrective actions. Learners must not enter active construction zones or make structural judgements beyond their training."
+      "heading": "Plan checks against requirements",
+      "body": "A quality inspection plan identifies the item, characteristic, acceptance requirement, method, timing, responsible person and record. Checks may cover dimensions, material identification, visible condition, alignment, workmanship and site housekeeping. A check is meaningful only when the acceptance criterion is known. A photograph or measurement without location, date and reference requirement may be difficult to interpret later."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Compare dimensions and tolerances",
+      "body": "For a fictional opening specified as 900 mm ± 5 mm, the acceptable range is 895–905 mm. A recorded value of 908 mm is outside the stated range, assuming a suitable instrument and measurement method. The record should preserve the actual reading; it must not be rounded or altered to make it pass. Measurement uncertainty, instrument condition and the location of the measurement should be stated where relevant."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Record and control non-conformance",
+      "body": "A non-conformance record should include unique reference, drawing/specification revision, exact location, observed condition, measured value and units, date, evidence source, immediate status and person notified. A hold point prevents affected work from proceeding until the authorised person reviews the evidence and approves a disposition. Learners must not decide structural adequacy, change drawings or direct corrective construction work."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A classroom case provides a wall layout and inspection record. An opening dimension differs from the drawing. Document the difference and refer it to the qualified supervisor before work proceeds."
+      "heading": "Worked example: dimensional discrepancy",
+      "body": "A fictional drawing specifies a 1,200 mm clear opening with ±5 mm tolerance. The supplied inspection record reports 1,208 mm. The acceptable range is 1,195–1,205 mm, so the recorded value is 3 mm above the upper limit. The correct classroom response is to preserve the reading, identify the drawing revision and location, mark the item for review and refer it to the qualified supervisor. The learner must not recommend cutting, moving or altering structural elements."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Examine another example of planning basic site quality checks. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "heading": "Review a material and inspection log",
+      "body": "A fictional delivery has a product label that does not match the purchase specification, and one dimension is recorded without units. Identify which facts are verified, which are incomplete and which checks should be repeated by an authorised person. Explain why material identity cannot be assumed from appearance alone."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply your understanding",
-      "body": "Review a fictional site checklist. Identify three checks, one non-conformance and information needed before corrective work is approved. Present your reasoning in a labelled diagram, calculation, comparison table or short report. Separate observations from assumptions."
-    },
-    {
-      "section_type": "real_world_application",
-      "heading": "Application in context",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, farm, workshop or community. Consider safety, cost and sustainability."
+      "heading": "Prepare a non-conformance report",
+      "body": "Using a supplied fictional plan and inspection record, write a concise report with reference, location, requirement, observation, measurement, evidence, immediate status and escalation owner. Include one question that the qualified supervisor must resolve before work continues."
     },
     {
       "section_type": "reflection",
       "heading": "Review and improve",
-      "body": "Summarise the principle, identify supporting evidence and state one limitation. Explain what further measurement or reliable information could improve the decision."
+      "body": "Explain why an inspection result must be linked to a current drawing or specification revision. Identify one limitation of a single measurement and one reason learners must not enter active construction zones."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-building-construction-site-quality-checks-p1",
-      "prompt": "Explain one key principle in planning basic site quality checks.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A dimension is specified as 900 mm ± 5 mm. State the acceptable range.",
+      "expected_answer": "895 mm to 905 mm inclusive.",
+      "explanation": "Subtract and add the tolerance to the nominal dimension.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-building-construction-site-quality-checks-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "A reading is 908 mm against the 900 mm ± 5 mm requirement. State the result and two record details.",
+      "expected_answer": "Outside tolerance by 3 mm. Record location, drawing revision, date, instrument/method, units and person notified.",
+      "explanation": "Preserve the actual measurement and compare it with the correct requirement.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-building-construction-site-quality-checks-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Why should a learner not decide how to correct a structural discrepancy?",
+      "expected_answer": "Structural decisions require qualified assessment, current design information and authorised approval; learners should record and escalate.",
+      "explanation": "The learning task is evidence recording, not structural design or site instruction.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-building-construction-site-quality-checks-a1",
-      "prompt": "Describe the main ideas in planning basic site quality checks and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
+      "prompt": "A fictional drawing specifies 1,200 mm ± 5 mm. Inspection readings are 1,198 mm, 1,204 mm and 1,208 mm. Classify each and identify the next action for the non-conforming result. (5 marks)",
+      "expected_answer": "Acceptable range 1,195–1,205 mm. First two pass; 1,208 mm fails. Preserve the reading, record location/drawing revision and refer to qualified supervisor.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-building-construction-site-quality-checks-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
+      "prompt": "List five fields required in a useful non-conformance report and explain the purpose of a hold point. (5 marks)",
+      "expected_answer": "Fields may include reference, location, requirement/revision, observation/measurement/units, date, evidence, status and notified person. A hold point prevents affected work proceeding before authorised review.",
       "mark_allocation": 5
     }
   ],
@@ -127,7 +142,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a6b024b046ea35de4b25f265b52b2685d24d96e2fa56455c4b78348c26a65149"
+  "content_hash": "d376239dc710b7f2662cb532c1c5c493d8d90a1990f6ac55579316cd99e00d17"
 }

@@ -3,107 +3,131 @@
   "lesson_id": "g12-wood-production-quality",
   "grade": "12",
   "learning_area": "Wood Technology",
-  "topic": "Production planning, costing and quality control",
+  "topic": "Wood-product production planning, cutting-list yield and dimensional quality control",
   "sequence": 2,
   "language": "en",
   "estimated_minutes": 55,
   "learning_intentions": [
-    "Prepare a simple production plan and quality checklist for a small wooden product."
+    "Prepare a traceable production plan and cutting-list estimate from a simple product specification.",
+    "Use tolerances, material yield and inspection evidence to evaluate a fictional wooden-product plan."
   ],
   "success_criteria": [
-    "Prepare a simple production plan and quality checklist for a small wooden product.",
-    "Apply the principles to a new example and justify a decision using evidence.",
-    "Identify limitations and relevant safety or sustainability controls."
+    "I can translate a specification into a labelled parts list and sequence.",
+    "I can calculate theoretical material area and estimated cost using supplied values.",
+    "I can distinguish a nominal dimension from an acceptable tolerance range.",
+    "I can propose inspection points without operating machinery or undertaking unsupervised workshop work."
   ],
   "key_vocabulary": [
     {
       "term": "specification",
-      "meaning": "A key concept used when studying wood technology."
+      "meaning": "A documented statement of a product's required dimensions, function, material and quality."
     },
     {
       "term": "cutting list",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "A schedule of component names, quantities, finished dimensions and material requirements."
     },
     {
       "term": "tolerance",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "The permitted variation from a stated nominal dimension."
+    },
+    {
+      "term": "material yield",
+      "meaning": "The proportion of purchased material converted into required components."
     },
     {
       "term": "unit cost",
-      "meaning": "A concept supporting safe and responsible application."
+      "meaning": "Relevant production cost divided by the number of acceptable units."
+    },
+    {
+      "term": "inspection point",
+      "meaning": "A planned stage where a feature is checked against a specification."
+    },
+    {
+      "term": "non-conformance",
+      "meaning": "A measured or observed result that does not meet a stated requirement."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
-      "heading": "A practical question",
-      "body": "Consider this situation: Prepare a cutting-list and cost estimate for a small storage box using a fictional price list. Include at least three quality checks. What information would you need before making a reliable decision? Separate what can be observed directly from what requires further evidence."
+      "heading": "Plan from a specification",
+      "body": "A school club wants a small non-load-bearing desktop organiser. The design brief gives outside dimensions, compartments, material limits and a budget. A production plan translates the brief into components, material quantities, sequence and checks. Use a fictional plan and supplied prices; do not cut timber, operate machines or apply finishes."
     },
     {
       "section_type": "explanation",
-      "heading": "Principles and key ideas",
-      "body": "A production plan identifies the product specification, materials, dimensions, sequence of operations, time, labour, waste and inspection points. Costing should distinguish fixed and variable costs where relevant. Quality checks compare the finished product with stated tolerances and safety requirements. Estimates must be labelled and updated using actual workshop data."
+      "heading": "From design brief to cutting list",
+      "body": "Identify the product function and measurable features. Draw a labelled sketch and list each component, quantity, finished length, width and thickness. Check dimensional consistency, including panel thickness and stated joint allowances. A cutting list connects the drawing to material planning; it is not merely a shopping list. State units, reference faces where relevant and assumptions requiring confirmation."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Estimate material, yield and cost",
+      "body": "For a rectangular panel, area equals length multiplied by width. Sum component areas to estimate theoretical material area. Actual yield also depends on grain direction, defects, layout, kerf and safe cutting constraints, so an area estimate is not a cutting layout. Apply only a clearly supplied planning allowance. Separate material, hardware, finishing and labour costs when data is available; divide relevant total cost by acceptable units to estimate unit cost."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Control dimensions and quality",
+      "body": "A specification of 300 mm ± 1 mm accepts values from 299 mm to 301 mm, assuming a suitable measuring method. Plan checks for material identity, component dimensions, joint fit, alignment and finished-product requirements. Record the method, result, date and disposition. Hold and refer a non-conforming part rather than silently altering the drawing."
     },
     {
       "section_type": "worked_example",
-      "heading": "Worked example",
-      "body": "A classroom case estimates timber, fasteners, finishing material and labour separately. The learner totals the planned cost, adds a clearly stated contingency and checks whether the design can be made within the available resources."
+      "heading": "Estimate a simple panel set",
+      "body": "A fictional organiser needs two panels 300 mm × 120 mm and three panels 260 mm × 120 mm. Theoretical area is 2(300 × 120) + 3(260 × 120) = 165,600 mm² = 0.1656 m². With a teacher-supplied 20% planning allowance, area is 0.1656 × 1.20 = 0.19872 m². At a fictional KES 1,250/m², the area-based estimate is KES 248.40. This excludes grain direction, defects, hardware, labour and supplier minimums."
     },
     {
       "section_type": "guided_practice",
-      "heading": "Guided investigation",
-      "body": "Work through a fictional or teacher-provided case related to production planning, costing and quality control. Identify the variables, record evidence in a table, state the method and discuss one limitation. Use diagrams or simulation unless a qualified teacher has approved and supervises a safe practical activity."
+      "heading": "Check a cutting list and tolerance",
+      "body": "A supplied list gives component lengths 250, 300, 300 and 180 mm, each ±1 mm. Classify readings 250.4, 301.3, 299.2 and 178.8 mm. Explain why an out-of-tolerance value must be recorded and referred rather than hidden by changing the drawing."
     },
     {
       "section_type": "independent_practice",
-      "heading": "Apply and communicate",
-      "body": "Prepare a cutting-list and cost estimate for a small storage box using a fictional price list. Include at least three quality checks. Present your response as a labelled diagram, calculation, comparison table or short technical report. Distinguish measured or supplied evidence from assumptions and recommendations."
+      "heading": "Prepare a production and inspection plan",
+      "body": "For a fictional non-load-bearing book stand, list components, quantities and dimensions; state two assumptions; estimate material area and cost from supplied prices; and identify three inspection points. Include a non-conformance and a record-and-escalate response. Do not provide machine settings or carry out workshop operations."
     },
     {
       "section_type": "real_world_application",
-      "heading": "Responsible application",
-      "body": "Explain how this knowledge could support a responsible decision in a Kenyan home, school, workshop or community. Include safety, environmental and ethical considerations relevant to Wood Technology."
+      "heading": "Responsible material planning",
+      "body": "Compare fictional materials using cost, durability, sourcing, repairability and waste. Explain why the lowest purchase price may not be the lowest whole-life cost. Consider reuse only where it does not compromise quality or safety."
     },
     {
       "section_type": "reflection",
-      "heading": "Review your reasoning",
-      "body": "Summarise the principle, cite the evidence used in your example and identify one unresolved question. Explain how a reliable source, trained practitioner or further measurement could help resolve it."
+      "heading": "Review and improve",
+      "body": "State one limitation of an area-based estimate and one item of information needed before a real plan could be approved. Explain how a clear specification and recorded inspections reduce rework."
     }
   ],
   "practice_questions": [
     {
       "question_id": "g12-wood-production-quality-p1",
-      "prompt": "State two important principles involved in production planning, costing and quality control.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "prompt": "A component is 300 mm ± 1 mm. State the acceptable range.",
+      "expected_answer": "299 mm to 301 mm inclusive.",
+      "explanation": "Subtract and add the tolerance to the nominal dimension.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-wood-production-quality-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "prompt": "A panel set needs 0.24 m² theoretical material. A 15% allowance is supplied. Calculate the planning area and one limitation.",
+      "expected_answer": "0.24 × 1.15 = 0.276 m². Actual yield depends on layout, grain direction, defects and constraints.",
+      "explanation": "Apply the allowance as a multiplier and state why the result is an estimate.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-wood-production-quality-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "prompt": "An inspection finds a component outside tolerance. Describe a traceable response.",
+      "expected_answer": "Hold or identify it, record measured value and method, compare with specification and refer for authorised disposition.",
+      "explanation": "Do not conceal a non-conformance or make an unauthorised repair.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-wood-production-quality-a1",
-      "prompt": "Explain the key principles of production planning, costing and quality control and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "A product needs two panels 400 mm × 150 mm and two panels 250 mm × 150 mm. Calculate total theoretical area in m² and apply a 10% allowance. (5 marks)",
+      "expected_answer": "Area = 2(60,000) + 2(37,500) = 195,000 mm² = 0.195 m². Adjusted = 0.195 × 1.10 = 0.2145 m².",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-wood-production-quality-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "A width is specified as 80 mm ± 0.5 mm. Readings are 79.7, 80.4 and 80.8 mm. Classify each and explain action for any non-conforming reading. (5 marks)",
+      "expected_answer": "Range 79.5–80.5 mm. First two pass; 80.8 mm fails and must be recorded, held and referred for authorised disposition.",
       "mark_allocation": 5
     }
   ],
@@ -127,7 +151,7 @@
     "reviewed_by": null,
     "reviewed_at": null,
     "reviewed_content_hash": null,
-    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+    "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "23bc4fa93d563bcbe994cf1d0863be4821e87aa55f5be420e9e1352cf01b3a19"
+  "content_hash": "179bca9e0d0cdb929d5cb89d99600f1996c559d730688311744e891cdae75338"
 }
