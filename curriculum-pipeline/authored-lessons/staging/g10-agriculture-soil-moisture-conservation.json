@@ -93,7 +93,7 @@
     {
       "question_id": "g10-agriculture-soil-moisture-conservation-a2",
       "prompt": "A vegetable plot is on a gentle slope. Prepare a moisture-conservation plan that uses mulch, root-zone watering and one runoff-control method. Include one precaution to prevent waterlogging or stem decay. (5 marks)",
-      "expected_answer": "1 mark for applying suitable mulch to reduce evaporation; 1 mark for keeping mulch away from stems; 1 mark for checking soil moisture before watering; 1 mark for directing water to the root zone or using a suitable contour barrier to slow runoff; 1 mark for checking drainage and avoiding excess water.",
+      "expected_answer": "1 mark for selecting and applying suitable mulch to reduce evaporation; 1 mark for directing measured water to the crop root zone; 1 mark for naming a suitable runoff-control method, such as a contour-aligned barrier or vegetated strip across the slope; 1 mark for keeping mulch clear of stems to reduce decay; 1 mark for checking soil moisture and drainage and avoiding excess water to prevent waterlogging.",
       "mark_allocation": 5
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "b77b1b3cefbfdbe18f4be51bc010aa1ee1241ef381999219c748804558fe4b13"
+  "content_hash": "52de6b05a4e1451a8a5ca40ff097bb7f1b88ab41c5bb2b5edd5f06406c93ccfa"
 }
