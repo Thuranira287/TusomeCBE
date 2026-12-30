@@ -33,10 +33,10 @@ This is a targeted editorial and content-quality screen, not a complete subject 
 - **Grade 9 sorting and reusing waste:** good safeguards for sharp, contaminated and unidentified materials. Generic editorial wording should be replaced with a concrete material-use plan and explicit sorting/safety criteria.
 
 ## Review disposition
-- The sampled Social Studies, Agriculture and Pre-Technical lessons are suitable for a focused editorial refinement pass; no lesson was approved.
+- The Grade 8 and Grade 9 Social Studies criteria/reflection prompts were made topic-specific. Grade 5 Agriculture composting criteria were made observable. Pre-Technical Studies Grades 7–9 received topic-specific success criteria and learner-facing examples, practice instructions and reflections.
 - Religious Education content should receive tradition-specific specialist review before substantive expansion.
 - No KICD alignment certification is claimed.
 - All inspected lessons remain in their existing review state; no review metadata or publication state was changed.
 
 ## Safeguards
-No production database changes, lesson approvals, publication, or learner-visibility changes were performed. The branch contains this review report only; source lesson files are unchanged.
+No production database changes, lesson approvals, publication, or learner-visibility changes were performed. Six lesson files were refined on this branch. All six remain PENDING_REVIEW with reviewer identity and timestamp unchanged; no approval or publication occurred.
