@@ -16,12 +16,12 @@
   ],
   "key_vocabulary": [
     {
-      "term": "gharama",
-      "meaning": "Thamani ya rasilimali zinazotumika katika shughuli."
+      "term": "mzigo wa mazoezi",
+      "meaning": "Kiasi na kiwango cha shughuli za mwili anazofanya mtu katika kipindi fulani."
     },
     {
-      "term": "mchango",
-      "meaning": "Kiasi kinachobaki baada ya kuondoa gharama inayobadilika."
+      "term": "maendeleo ya taratibu",
+      "meaning": "Kuongeza muda, marudio au kiwango cha mazoezi hatua kwa hatua ili mwili upate muda wa kuzoea."
     }
   ],
   "sections": [
@@ -59,22 +59,22 @@
   "practice_questions": [
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-p1",
-      "prompt": "Kwa nini mzigo wa mazoezi uongezwe taratibu?",
-      "expected_answer": "Ili mwili upate muda wa kuzoea na kupunguza hatari ya kuumia.",
+      "prompt": "Kwa nini mzigo wa mazoezi uongezwe taratibu badala ya kuongezwa maradufu ghafla?",
+      "expected_answer": "Mwili unahitaji muda wa kuzoea ongezeko la shughuli; kuongeza ghafla kunaweza kuongeza hatari ya uchovu au jeraha.",
       "explanation": "Maendeleo ya taratibu huzingatia uwezo wa mtu.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-p2",
-      "prompt": "Taja sehemu tatu za kipindi cha mazoezi.",
-      "expected_answer": "Maandalizi, shughuli kuu na kupunguza kasi mwishoni.",
+      "prompt": "Taja sehemu tatu za kipindi cha mazoezi na eleza kazi ya kila sehemu.",
+      "expected_answer": "Maandalizi huandaa mwili; shughuli kuu hutimiza lengo la mazoezi; kupunguza kasi husaidia mwili kurejea hali ya kawaida taratibu.",
       "explanation": "Muundo huu huandaa mwili na kusaidia kuhitimisha shughuli kwa utulivu.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-p3",
-      "prompt": "Taja dhana moja ya modeli au mpango uliotumia na eleza kwa nini ni muhimu.",
-      "expected_answer": "Jibu linaloeleza dhana inayotumika na athari yake kwa matokeo.",
+      "prompt": "Mwanafunzi anahisi kizunguzungu na maumivu makali wakati wa mazoezi. Eleza hatua salama anayopaswa kuchukua.",
+      "expected_answer": "Aache mazoezi mara moja, aende sehemu salama na amjulishe mtu mzima/mwalimu au mtaalamu ili apate msaada; asijilazimishe kuendelea.",
       "explanation": "Kutambua dhana husaidia kuelewa mipaka ya modeli au mpango.",
       "difficulty": "PROFICIENT"
     }
@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-a1",
-      "prompt": "Kwa nini mzigo wa mazoezi uongezwe taratibu?",
-      "expected_answer": "Ili mwili upate muda wa kuzoea na kupunguza hatari ya kuumia.",
+      "prompt": "Tengeneza mpango wa siku tatu kwa mtu wa kubuniwa anayeanza kutembea kwa ajili ya kuboresha uvumilivu. Onyesha maandalizi, shughuli kuu, kupunguza kasi na siku ya mapumziko. (5 marks)",
+      "expected_answer": "Mpango una shughuli zinazofaa uwezo wa anayeanza, ongezeko dogo au muda unaofaa, maandalizi, shughuli kuu, kupunguza kasi na mapumziko; unazingatia mazingira salama.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-a2",
-      "prompt": "Taja sehemu tatu za kipindi cha mazoezi.",
-      "expected_answer": "Maandalizi, shughuli kuu na kupunguza kasi mwishoni.",
+      "prompt": "Eleza dalili mbili zinazopaswa kumfanya mwanafunzi asimamishe mazoezi na kutafuta msaada, kisha eleza kwa nini mpango wa mazoezi unapaswa kurekebishwa kulingana na mwitikio wa mwili. (5 marks)",
+      "expected_answer": "Dalili ni pamoja na maumivu makali, kizunguzungu au shida ya kupumua. Kusimama na kutafuta msaada huzuia madhara; kurekebisha mpango huzingatia uwezo, uchovu, maendeleo na usalama.",
       "mark_allocation": 6
     }
   ],
@@ -114,5 +114,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "bbedd9368226c7c6875adaae47c4bfe28792698598f14867a3b3b883cbca5b44"
+  "content_hash": "6ff0ec903b118f5b52e648854c6f5403b291a1581ca57af6152a4f2a16eef35f"
 }

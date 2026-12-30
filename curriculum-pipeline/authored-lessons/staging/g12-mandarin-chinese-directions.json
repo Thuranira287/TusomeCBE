@@ -17,19 +17,19 @@
   "key_vocabulary": [
     {
       "term": "请问，图书馆在哪里？(Qǐngwèn, túshūguǎn zài nǎlǐ?)",
-      "meaning": "A common Mandarin greeting used to say hello politely."
+      "meaning": "A polite question meaning “Excuse me, where is the library?”"
     },
     {
       "term": "一直走 (Yìzhí zǒu)",
-      "meaning": "Go straight ahead"
+      "meaning": "Go straight ahead; a direction instruction."
     },
     {
       "term": "向左转 (Xiàng zuǒ zhuǎn)",
-      "meaning": "Turn left"
+      "meaning": "Turn left; a direction instruction."
     },
     {
       "term": "它在银行旁边 (Tā zài yínháng pángbiān)",
-      "meaning": "It is beside the bank"
+      "meaning": "It is beside the bank; a phrase describing a location."
     }
   ],
   "sections": [
@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g12-mandarin-chinese-directions-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
+      "prompt": "What does 请问，图书馆在哪里？ (Qǐngwèn, túshūguǎn zài nǎlǐ?) mean in English?",
+      "expected_answer": "“Excuse me, where is the library?” 请问 is a polite way to begin the question.",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-mandarin-chinese-directions-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Match 一直走 and 向左转 to their English directions.",
+      "expected_answer": "一直走 means “go straight ahead”; 向左转 means “turn left”.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-mandarin-chinese-directions-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Use the phrase 它在银行旁边 to explain where the library is in the worked dialogue.",
+      "expected_answer": "It means “It is beside the bank.” The phrase gives a nearby landmark.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,14 +90,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-mandarin-chinese-directions-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
+      "prompt": "Translate 请问，图书馆在哪里？ and 一直走 into English. Explain which phrase is the polite question and which gives a direction. (5 marks)",
+      "expected_answer": "The first means “Excuse me, where is the library?” and is a polite question. The second means “Go straight ahead” and is an instruction.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-mandarin-chinese-directions-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write a short two-line Mandarin directions dialogue using characters and pinyin. Include a polite question and one direction, then provide the English meaning. (5 marks)",
+      "expected_answer": "A suitable answer includes a polite question such as 请问，图书馆在哪里？ and a direction such as 一直走 or 向左转, with accurate pinyin and English gloss.",
       "mark_allocation": 6
     }
   ],
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a81286d9414173df20dd95e0685adb53372923101b994dfbf617f72498437e2e"
+  "content_hash": "f47a5b5e740ab40482e1eadd0ecaec429734135394ff60c9aa26424d59e4294c"
 }

@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-geography-urban-growth-service-access-p1",
-      "prompt": "Why is distance alone incomplete?",
-      "expected_answer": "Cost, travel time, transport, capacity and individual needs also matter.",
+      "prompt": "A fictional neighbourhood is 1.5 km from a clinic but has an infrequent bus service. Explain why distance alone may not describe residents' access.",
+      "expected_answer": "Travel time, transport frequency, cost, mobility needs, opening hours and clinic capacity also affect access.",
       "explanation": "Accessibility has several dimensions.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-geography-urban-growth-service-access-p2",
-      "prompt": "What is an indicator?",
-      "expected_answer": "A measurable feature used to describe or monitor a condition.",
+      "prompt": "A service-access indicator records the number of households within 2 km of a clinic. State one strength and one limitation of this indicator.",
+      "expected_answer": "It is measurable and allows comparison, but it does not show travel time, cost, barriers, clinic capacity or whether the route is safe.",
       "explanation": "Clear definitions support comparison.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-geography-urban-growth-service-access-p3",
-      "prompt": "Why date service data?",
-      "expected_answer": "Locations, population and capacity change over time.",
+      "prompt": "Why should a service-access dataset include the date and method of collection?",
+      "expected_answer": "Services, routes, population and capacity change; dates and methods help judge whether comparisons are current and reliable.",
       "explanation": "Old information may not describe current access.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-geography-urban-growth-service-access-a1",
-      "prompt": "Why is distance alone incomplete?",
-      "expected_answer": "Cost, travel time, transport, capacity and individual needs also matter.",
+      "prompt": "Use this fictional data: Area A is 1.5 km from a clinic, has a bus every 60 minutes and a fare of KES 40; Area B is 4 km away, has a bus every 15 minutes and a fare of KES 20. Compare access in the two areas using at least two indicators and explain why no single measure is sufficient. (5 marks)",
+      "expected_answer": "Area A is closer, but its bus is less frequent and fare higher; Area B is farther but has more frequent and cheaper transport. Access depends on distance, frequency, cost, travel time, personal needs and clinic capacity.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-geography-urban-growth-service-access-a2",
-      "prompt": "Why date service data?",
-      "expected_answer": "Locations, population and capacity change over time.",
+      "prompt": "Propose two indicators for monitoring access to a public service during urban growth. State one limitation of each and explain why the data must be dated. (5 marks)",
+      "expected_answer": "Suitable indicators include travel time, transport frequency, cost, distance, capacity or population served. Explain limitations such as incomplete route data or unequal user needs; dated data reflects changing urban conditions.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "954ad6aa81d7602b315f6b39f6e227734dc960dd414726e4cf638236c9eacb99"
+  "content_hash": "523f924b301963c857a1d74d4556e4e8f3bc0b703bb01fbc33495436ed20e706"
 }

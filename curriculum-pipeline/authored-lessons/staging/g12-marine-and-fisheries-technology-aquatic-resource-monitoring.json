@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring-p1",
-      "prompt": "What is one key idea in monitoring aquatic resources and safe sustainable practice?",
-      "expected_answer": "Identify basic aquatic-resource indicators and explain safe, sustainable practices.",
+      "prompt": "A shoreline record notes cloudy water, litter and fewer visible fish at one visit. Separate two direct observations from one possible explanation.",
+      "expected_answer": "Observations: cloudy water and litter (and the recorded number/visibility of fish). A possible explanation such as pollution or habitat disturbance is an inference requiring more evidence.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Name three indicators that could be included in a supervised aquatic-resource monitoring plan and state what each helps describe.",
+      "expected_answer": "Examples: water temperature, turbidity/clarity, dissolved oxygen, salinity, habitat condition or organism observations. Explain what each measures or indicates.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Why should a learner not enter unsafe water or collect samples without permission and supervision?",
+      "expected_answer": "Water depth, currents, contamination, wildlife and access hazards can cause harm; permission and supervision protect people and habitats.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring-a1",
-      "prompt": "What is one key idea in monitoring aquatic resources and safe sustainable practice?",
-      "expected_answer": "Identify basic aquatic-resource indicators and explain safe, sustainable practices.",
+      "prompt": "Prepare a safe monitoring plan for a fictional shoreline site. Include three indicators, when and where observations will be recorded, required permission/supervision and one limitation. (5 marks)",
+      "expected_answer": "Plan includes relevant indicators such as temperature, turbidity or habitat observations; consistent time/location and records; safe observation from an approved position; permission and supervision; and a limitation such as one visit or missing seasonal data.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-marine-and-fisheries-technology-aquatic-resource-monitoring-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A single visit records cloudy water and litter. State what can be concluded, what cannot be concluded and two further measurements or records needed before recommending action. (5 marks)",
+      "expected_answer": "Conclude only that cloudiness and litter were observed at that place/time. Do not infer the cause or overall ecosystem health. Further evidence may include repeated observations, turbidity, dissolved oxygen, salinity, rainfall/runoff records or habitat surveys.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f1e81e3a4ff480b5f4737823f8465c278558d7d223eda8767e18f74879aa60bc"
+  "content_hash": "46398c1c53058861ca9c77b2abcfe1ba2cb245252731c091c12ad3dfe7c78e35"
 }

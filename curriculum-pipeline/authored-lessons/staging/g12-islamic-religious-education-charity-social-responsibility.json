@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-p1",
-      "prompt": "What is one key idea in charity, social responsibility and dignity?",
-      "expected_answer": "Explore how charitable responsibility can support others while protecting dignity.",
+      "prompt": "A class plans a voluntary collection for a family that has requested support. State two ways to confirm the need while protecting the family's privacy.",
+      "expected_answer": "Use a trusted authorised contact, ask what support is wanted, avoid public disclosure of personal details and share information only with people who need it.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Explain why a person receiving help should not be humiliated or pressured to disclose private information.",
+      "expected_answer": "Support should protect dignity and choice. Public exposure or pressure can harm the person and undermine the purpose of assistance.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Why should a committee keep a clear record of voluntary contributions and how they are used?",
+      "expected_answer": "Accurate records support transparency, accountability and trust, and help ensure resources reach the agreed purpose.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-a1",
-      "prompt": "What is one key idea in charity, social responsibility and dignity?",
-      "expected_answer": "Explore how charitable responsibility can support others while protecting dignity.",
+      "prompt": "Design a dignity-centred plan for a voluntary school support collection. Include how the need will be confirmed, how consent and privacy will be protected, and how contributions will be recorded. (5 marks)",
+      "expected_answer": "Confirm the need through an authorised trusted contact; respect consent and confidentiality; communicate the purpose honestly; record contributions and expenditure with receipts or a ledger; report the outcome appropriately.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A learner suggests posting a recipient's name and personal circumstances online to encourage donations. Evaluate this proposal and give two safer alternatives. (5 marks)",
+      "expected_answer": "Reject disclosure without informed permission because it can humiliate or expose the recipient. Use an anonymised appeal, share only the verified need with consent, or coordinate through an authorised school/community contact.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "32e681fa4489a670846fcecb5ca184eabd54772d2f1750f7d4296463c2900d95"
+  "content_hash": "2e16cf89f97e576b4f05193be33bcb16065a0add7bd3a784aa34e9eb41056d60"
 }
