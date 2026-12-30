@@ -81,9 +81,15 @@
   "assessment_questions": [
     {
       "question_id": "g5-agriculture-preparing-and-caring-for-a-seedbed-a1",
-      "prompt": "State three steps in preparing and caring for a seedbed.",
-      "expected_answer": "Choose a suitable area, prepare soil safely, sow at recommended depth and spacing, water appropriately and observe growth.",
+      "prompt": "Eleza hatua tatu za kuandaa na kutunza kitalu cha mbegu. Jumuisha eneo linalofaa, upandaji na uangalizi wa miche. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuchagua eneo lenye mwanga na mifereji inayofaa; alama 1 kwa kuandaa udongo na kuondoa taka kwa njia salama; alama 1 kwa kupanda mbegu kwa kina na nafasi inayopendekezwa; alama 1 kwa kumwagilia kwa kiasi kinachofaa; alama 1 kwa kuweka lebo na kufuatilia ukuaji bila kukanyaga miche.",
       "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-agriculture-preparing-and-caring-for-a-seedbed-a2",
+      "prompt": "Miche miwili imepandwa karibu sana na mingine inakauka. Taja hatua mbili salama za kuchunguza tatizo na kueleza kwa nini ushauri wa mwalimu au mtaalamu unaweza kuhitajika. (Alama 3)",
+      "expected_answer": "Alama 1 kwa kuchunguza nafasi na hali ya unyevu bila kung'oa miche ovyo; alama 1 kwa kurekodi hali na kulinganisha na maelekezo ya mbegu; alama 1 kwa kueleza umuhimu wa kupata ushauri kabla ya kuhamisha au kutumia kemikali.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -101,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "8a015f4af922ed0f76bf5c56da35e4967d62c60a3e3f615a212902c27e5b44b1",
+  "content_hash": "6976f15350499616a54b64ad8677f74e6f5e950791db829fe1c9625e63f92584",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
