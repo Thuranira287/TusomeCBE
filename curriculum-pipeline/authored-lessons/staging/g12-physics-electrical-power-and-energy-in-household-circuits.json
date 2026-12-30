@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Tumia lebo za kubuniwa za vifaa viwili. Hesabu nguvu kwa P = V × I na nishati ya matumizi ya saa moja. Hakikisha vitengo vimeandikwa na usichanganye W na kW."
+      "body": "Tumia mfano wa kubuni wa kifaa chenye nguvu ya 750 W kinachotumika kwa saa 4 na ushuru wa KES 28 kwa kWh. Badilisha wati kuwa kilowati, hesabu nishati inayotumika kwa kWh na ukadirie gharama. Tumia taarifa za lebo ya kifaa pekee; usifungue soketi au nyaya za mains."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-p1",
-      "prompt": "Kifaa cha 12 V kinavuta 2 A. Nguvu yake ni ipi?",
-      "expected_answer": "24 W.",
-      "explanation": "P = V × I = 12 × 2 = 24 W.",
+      "prompt": "Kifaa cha 12 V kinavuta mkondo wa 2 A. Hesabu nguvu yake.",
+      "expected_answer": "P = V × I = 12 × 2 = 24 W.",
+      "explanation": "Tumia volteji kwa volti na mkondo kwa ampea; jibu ni wati.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-p2",
-      "prompt": "100 W ikitumika kwa saa 3 hutumia nishati kiasi gani?",
-      "expected_answer": "300 Wh au 0.3 kWh.",
-      "explanation": "E = P × t; 100 × 3 = 300 Wh.",
+      "prompt": "Kifaa cha 100 W kinatumika kwa saa 3. Hesabu nishati inayotumika kwa Wh na kWh.",
+      "expected_answer": "E = 100 W × 3 h = 300 Wh = 0.3 kWh.",
+      "explanation": "Gawanya Wh kwa 1,000 ili kupata kWh.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-p3",
-      "prompt": "Kwa nini wanafunzi wasifungue soketi za mains kwa jaribio?",
-      "expected_answer": "Kwa sababu volteji ya mains inaweza kusababisha mshtuko mkali, moto au kifo.",
-      "explanation": "Tumia mifano ya karatasi na usimamizi wa mtaalamu kwa shughuli za umeme.",
+      "prompt": "Kifaa cha 800 W kinatumika kwa saa 2.5. Ikiwa ushuru wa mfano ni KES 30 kwa kWh, kadiria gharama ya nishati.",
+      "expected_answer": "800 W = 0.8 kW; E = 0.8 × 2.5 = 2 kWh; gharama = 2 × 30 = KES 60.",
+      "explanation": "Huu ni mfano wa hesabu tu; tumia ushuru uliotolewa kwenye swali, si bei ya sasa ya umeme.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-a1",
-      "prompt": "Kifaa cha 12 V kinavuta 2 A. Nguvu yake ni ipi?",
-      "expected_answer": "24 W.",
-      "mark_allocation": 4
+      "prompt": "Kifaa chenye nguvu ya 750 W kinatumika kwa saa 4. Kwa ushuru wa mfano wa KES 28 kwa kWh, hesabu nishati inayotumika kwa kWh na gharama yake. (6 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa kubadilisha 750 W kuwa 0.75 kW; 2 alama kwa E = 0.75 × 4 = 3 kWh; 2 alama kwa gharama = 3 × 28 = KES 84; 1 alama kwa kuonyesha vitengo na hatua za hesabu kwa usahihi. Ushuru ni wa kubuni.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-physics-electrical-power-and-energy-in-household-circuits-a2",
-      "prompt": "Kwa nini wanafunzi wasifungue soketi za mains kwa jaribio?",
-      "expected_answer": "Kwa sababu volteji ya mains inaweza kusababisha mshtuko mkali, moto au kifo.",
-      "mark_allocation": 6
+      "prompt": "Eleza tofauti kati ya nguvu na nishati, kisha taja tahadhari mbili za usalama kwa shughuli ya kujifunza kuhusu matumizi ya umeme nyumbani. (4 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa kueleza nguvu ni kiwango cha matumizi/uhamishaji wa nishati (W); 1 alama kwa kueleza nishati ni jumla inayotumika kwa muda (Wh au kWh); 1 alama kwa tahadhari kama kutumia lebo za vifaa au mifano ya karatasi badala ya kufungua soketi/nyaya; 1 alama kwa kutaja usimamizi wa mwalimu/mtaalamu na kutogusa sehemu za mains.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "59b066b60bf431388e24e5251587eb5450e917ebd4a3d291091008874e8387cd"
+  "content_hash": "0173bd5f4e74aeaf717018809b3e9529effa105cbd29f38695b1ed8ce3f5d359"
 }
