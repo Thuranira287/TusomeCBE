@@ -8,53 +8,67 @@
   "language": "en",
   "estimated_minutes": 45,
   "learning_intentions": [
-    "Understand and apply purpose, audience, subject, greeting and closing in classroom examples and activities."
+    "Identify the purpose and audience of a formal email.",
+    "Organise a formal email using a subject line, greeting, clear message and polite closing.",
+    "Revise an informal message for a school-related audience."
   ],
   "success_criteria": [
-    "I can explain purpose, audience, subject, greeting and closing in my own words.",
-    "I can apply the concept to a new example.",
-    "I can justify my method or answer."
+    "I can select a subject line that matches the purpose.",
+    "I can write a clear, polite email with a greeting, organised message and closing.",
+    "I can explain how audience affects word choice and tone."
   ],
   "key_vocabulary": [
     {
-      "term": "Purpose",
-      "meaning": "A formal email communicates respectfully with a person or organisation. It should have a relevant subject line, suitable greeting, clear purpose, organised details and a polite closing. Avoid slang and unnecessary abbreviations."
+      "term": "purpose",
+      "meaning": "The reason for writing an email; it tells the reader what the writer wants to communicate or request."
     },
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or answer."
+      "term": "audience",
+      "meaning": "The person or group who will receive and read the email."
+    },
+    {
+      "term": "subject line",
+      "meaning": "A short heading that tells the recipient what the email is about."
+    },
+    {
+      "term": "greeting",
+      "meaning": "A polite opening used to address the recipient."
+    },
+    {
+      "term": "closing",
+      "meaning": "A courteous ending followed by the sender's name."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
       "heading": "Introduction",
-      "body": "Writing a clear formal email. A formal email communicates respectfully with a person or organisation. It should have a relevant subject line, suitable greeting, clear purpose, organised details and a polite closing. Avoid slang and unnecessary abbreviations."
+      "body": "Imagine you need to ask the school librarian how to borrow a book. What information should the librarian see first? Discuss why a message to a school staff member may need a more formal tone than a message to a close friend."
     },
     {
       "section_type": "explanation",
       "heading": "Explanation",
-      "body": "Purpose, audience, subject, greeting and closing. A formal email communicates respectfully with a person or organisation. It should have a relevant subject line, suitable greeting, clear purpose, organised details and a polite closing. Avoid slang and unnecessary abbreviations. Use the key terms accurately and make sure each conclusion is supported by an appropriate observation, method or example."
+      "body": "A formal email has a subject line, greeting, brief introduction, clearly organised message, polite closing and the sender's name. The subject should describe the purpose. Use respectful language, complete sentences and accurate punctuation. Ask only questions relevant to the purpose and do not include private contact details or another person's information in a classroom example."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "Write to a school librarian asking about borrowing arrangements. Include a clear subject, greeting, purpose, two relevant questions and a polite closing. Proofread for respectful tone, spelling and punctuation."
+      "body": "To: School Librarian\nSubject: Enquiry about borrowing books\n\nDear School Librarian,\n\nI am writing to ask about the school library's borrowing arrangements. Could you please tell me how many books a learner may borrow and how long a book may be kept?\n\nThank you for your assistance.\n\nYours sincerely,\nA learner\n\nThe subject identifies the topic, the greeting addresses the recipient, the message makes two clear requests and the closing is courteous."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided practice",
-      "body": "Work in pairs. One learner explains the method or reasoning while the partner checks whether the key concept has been used correctly. Swap roles and discuss any differences."
+      "body": "Work in pairs. The first learner drafts a subject line and greeting for an email asking a teacher about joining a school club. The partner checks whether the subject matches the purpose and whether the greeting is suitable. Swap roles, then add two clear questions and a polite closing."
     },
     {
       "section_type": "independent_practice",
       "heading": "Independent practice",
-      "body": "Write a formal email requesting information about joining a school club. Write your response in an organised way and include the reasoning that supports it."
+      "body": "Write a formal email to the teacher in charge of a school club asking how to join. Include a subject line, greeting, short introduction, two relevant questions and a polite closing. Proofread capital letters, sentence punctuation and respectful word choice."
     },
     {
       "section_type": "reflection",
       "heading": "Reflection",
-      "body": "State one idea you have learned and one step you would improve. Check that you can explain why your answer or method is sound."
+      "body": "Identify one informal expression you replaced with a more suitable formal expression. Explain how the change helps the intended recipient understand your request."
     }
   ],
   "practice_questions": [
@@ -107,7 +121,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "950ddcf643528442baf5a64ad191bb8b1592f6dd2318bb3ce2655cf11074d516",
+  "content_hash": "f99a5db9730882efbc58b8af8c157c241b2359fa1bbe70b9b74215f3bb883915",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
