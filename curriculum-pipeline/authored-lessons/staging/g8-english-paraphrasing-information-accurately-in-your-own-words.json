@@ -87,15 +87,15 @@
   "assessment_questions": [
     {
       "question_id": "g8en-a1",
-      "prompt": "Paraphrase a teacher-provided paragraph and identify its source.",
-      "expected_answer": "Clear restatement, preserved facts and source acknowledgement.",
+      "prompt": "Read: “The school garden uses collected rainwater to care for seedlings. Learners check the soil before watering so that plants are not given more water than they need.” Paraphrase the information in two sentences using your own wording. Keep the meaning accurate and acknowledge the source as the class passage. (6 marks)",
+      "expected_answer": "1 mark for preserving the idea of using collected rainwater; 1 mark for preserving the care of seedlings; 1 mark for retaining the soil-checking step; 1 mark for retaining the reason for checking before watering; 1 mark for substantially different wording rather than changing only a few words; 1 mark for acknowledging the class passage as the source.",
       "mark_allocation": 6
     },
     {
       "question_id": "g8en-a2",
-      "prompt": "Give one difference between paraphrasing and quoting.",
-      "expected_answer": "Paraphrasing restates an idea, while quoting reproduces exact words and marks them as a quotation.",
-      "mark_allocation": 2
+      "prompt": "Explain one difference between paraphrasing and quoting, then identify one check you would use to make sure a paraphrase has not changed the original meaning. (4 marks)",
+      "expected_answer": "1 mark for explaining that paraphrasing restates meaning in new wording; 1 mark for explaining that quoting reproduces exact words and marks them as a quotation; 1 mark for comparing key facts with the source; 1 mark for checking that no unsupported idea has been added or important qualification removed.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "e83d78b5b74a65f51688256753e5c5c621e468d53c7ab1c8a974b0ad9c695704",
+  "content_hash": "427577dbf1c98ea9eeeb48fe982ca5ecc938cc0576cbf03542b01db715c1ab51",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
