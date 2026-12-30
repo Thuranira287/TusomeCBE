@@ -85,9 +85,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-a1",
-      "prompt": "Prepare a balanced fictional budget and show the remaining balance.",
-      "expected_answer": "The totals must be calculated correctly and planned expenses must not exceed fictional income.",
-      "mark_allocation": 6
+      "prompt": "A learner receives a fictional monthly allowance of KSh 2,000. Planned expenses are transport KSh 600, learning materials KSh 450, meals KSh 500, savings KSh 200 and optional spending KSh 300. Calculate total planned use and the remaining balance. State whether the plan is balanced. (5 marks)",
+      "expected_answer": "1 mark for adding the expenses correctly; 1 mark for total KSh 2,050; 1 mark for calculating the balance as −KSh 50; 1 mark for explaining that planned use exceeds available income; 1 mark for identifying that the budget needs adjustment.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-a2",
+      "prompt": "An unexpected KSh 150 expense arises. Suggest two changes to the fictional budget that would bring planned spending within KSh 2,000 while protecting essential needs. Explain one trade-off. (5 marks)",
+      "expected_answer": "1 mark for recognising the new total would be KSh 2,200 before adjustment; 1 mark for identifying optional spending as a first area to review; 1 mark for proposing a second realistic adjustment such as delaying a non-essential purchase or revising a savings target transparently; 1 mark for keeping essential transport/learning needs in view; 1 mark for explaining the trade-off and recalculating to a balanced total.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -105,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "30cc8b091fb52284ccc904c2a8024885aeeda035efe3a027514ddbee4ab336a1",
+  "content_hash": "9b12c4ce891b657394f59c3a3c6cd149eabd504bb6abcd6171ac45fbbf56358b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
