@@ -87,14 +87,14 @@
     {
       "question_id": "g12-literature-in-english-narrative-perspective-reliability-a1",
       "prompt": "Read this fictional account: “Everyone agreed to leave at noon,” writes the narrator. Later, another character says, “I asked to stay, but nobody listened.” Identify the contradiction and explain how it affects the reader's judgement of the narrator's reliability. (5 marks)",
-      "expected_answer": "The claim that everyone agreed conflicts with the character's statement that they asked to stay. The contradiction gives reason to question the narrator's accuracy or completeness; it does not by itself prove deliberate lying.",
-      "mark_allocation": 4
+      "expected_answer": "1 mark for identifying the contradiction between “everyone agreed” and the character's objection; 1 mark for explaining that the narrator's account may be incomplete or inaccurate; 1 mark for distinguishing possible limited knowledge from deliberate deception; 1 mark for citing the relevant details; 1 mark for a balanced judgement.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-literature-in-english-narrative-perspective-reliability-a2",
-      "prompt": "Explain one difference between a first-person and a third-person account of the same event. State two questions a reader should ask before deciding whether either narrator is reliable. (5 marks)",
-      "expected_answer": "A first-person narrator reports personal experience and limited knowledge; a third-person narrator may offer a wider or character-limited view. Ask what the narrator could know, what evidence supports the account, whether details are consistent and what may be omitted.",
-      "mark_allocation": 6
+      "prompt": "Explain one difference between a first-person and a third-person account of the same event. Give two questions a reader should ask before deciding whether either narrator is reliable. (5 marks)",
+      "expected_answer": "1 mark for explaining first-person viewpoint; 1 mark for explaining third-person viewpoint; 1 mark each for two relevant reliability questions (what the narrator could know, what evidence supports the account, whether details are consistent or what is omitted); 1 mark for explaining why viewpoint alone does not prove reliability.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a977a73cee2e5d8164c437cf8dc9427bca76c14e4f8a3d26e9261b21f4985593"
+  "content_hash": "96888358652814ac7c7adb87b4e0770aabefca4b66780872234c217b24bbc54e"
 }
