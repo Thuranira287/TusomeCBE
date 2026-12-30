@@ -77,8 +77,8 @@
     },
     {
       "question_id": "g12-building-construction-materials-and-quantity-estimation-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A fictional rectangular floor is 4 m long and 3 m wide. Each tile pack covers 0.75 m². Calculate the floor area and estimate the number of packs needed when a 10% allowance is added for cuts and waste. (5 marks)",
+      "expected_answer": "Area = 4 × 3 = 12 m². Packs before allowance = 12 ÷ 0.75 = 16. Ten per cent allowance = 1.6 packs, so round up to 18 packs. Show units and explain why the estimate is rounded up.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8b51ec66ec7ad71672e1ca93111ef4965fdd04086be08efb332533491bf1b2f8"
+  "content_hash": "d0b117a7fa9e6212b926b9f218a66cea3da52898d3d326042ad3493d69a013ba"
 }
