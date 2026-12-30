@@ -29,32 +29,32 @@
     {
       "section_type": "introduction",
       "heading": "Utangulizi",
-      "body": "Kutumia alama za uakifishaji katika sentensi. Alama za uakifishaji husaidia msomaji kuelewa sentensi. Nukta humaliza kauli, alama ya kuuliza huonyesha swali, na alama ya mshangao huonyesha hisia au msisitizo. Koma inaweza kutenganisha vitu katika orodha au kuonyesha pumziko fupi."
+      "body": "Soma sentensi hizi kwa sauti: “Asha anasoma.” na “Asha anasoma?” Je, zote zina maana na sauti sawa? Alama za uakifishaji humsaidia msomaji kuelewa aina ya sentensi."
     },
     {
       "section_type": "explanation",
       "heading": "Maelezo ya dhana",
-      "body": "Nukta, koma, alama ya kuuliza na alama ya mshangao. Alama za uakifishaji husaidia msomaji kuelewa sentensi. Nukta humaliza kauli, alama ya kuuliza huonyesha swali, na alama ya mshangao huonyesha hisia au msisitizo. Koma inaweza kutenganisha vitu katika orodha au kuonyesha pumziko fupi. Tumia msamiati sahihi na uhakikishe kuwa kila wazo linaeleweka."
+      "body": "Nukta (.) humaliza sentensi ya taarifa. Alama ya kuuliza (?) huwekwa mwishoni mwa swali. Alama ya mshangao (!) huonyesha hisia au msisitizo. Koma (,) hutenganisha vitu katika orodha au kuonyesha pumziko fupi. Chagua alama kulingana na maana ya sentensi."
     },
     {
       "section_type": "worked_example",
       "heading": "Mfano ulioelezwa",
-      "body": "Soma sentensi hizi: 'Asha anasoma.' 'Unaenda wapi?' 'Lo, mvua kubwa!' Kila alama inaonyesha jinsi sentensi inavyopaswa kusomwa. Katika orodha, koma inaweza kutumika hivi: 'Nimenunua kalamu, daftari na rula.'"
+      "body": "Soma mifano: “Juma anacheza.” (taarifa); “Unaenda wapi?” (swali); “Lo, mvua imenyesha!” (mshangao); “Nimenunua kalamu, daftari na rula.” (orodha). Angalia jinsi alama zinavyosaidia kuelewa sentensi."
     },
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Fanyeni kazi kwa jozi. Mwanafunzi mmoja aeleze jibu au hatua, na mwenzake atoe mrejesho kuhusu usahihi na mpangilio. Mwalimu asaidie pale inapohitajika."
+      "body": "Ongeza alama zinazofaa katika sentensi hizi: (1) Mama anapika (2) Umeona kitabu changu (3) Lo mvua imenyesha (4) Nimenunua ndizi machungwa na maembe. Linganisha majibu na mwenzako na eleza sababu ya kutumia alama hizo."
     },
     {
       "section_type": "independent_practice",
       "heading": "Mazoezi binafsi",
-      "body": "Andika sentensi nne: kauli, swali, mshangao na sentensi yenye orodha ya vitu. Onyesha hatua zako na utoe sababu zinazofaa."
+      "body": "Andika sentensi nne zako mwenyewe: taarifa moja, swali moja, mshangao mmoja na sentensi yenye orodha ya vitu vitatu. Tumia nukta, alama ya kuuliza, alama ya mshangao na koma mahali panapofaa."
     },
     {
       "section_type": "reflection",
       "heading": "Tafakari",
-      "body": "Taja jambo moja ulilojifunza, changamoto moja uliyokutana nayo na jinsi utakavyotumia maarifa haya katika hali nyingine."
+      "body": "Chagua sentensi moja uliyoiandika. Eleza jinsi alama ya uakifishaji uliochagua inavyomsaidia msomaji kuelewa maana."
     }
   ],
   "practice_questions": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "2e966821b525e5987cdf0da537ab3408a29aaedb9cf076a2f8b02c322b2514cf",
+  "content_hash": "953e351603b4c73fde731009cd4da3593c5d3b36bc0d416338efaccf3d423e1a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
