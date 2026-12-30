@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-geography-urban-growth-service-access-a1",
-      "prompt": "Use this fictional data: Area A is 1.5 km from a clinic, has a bus every 60 minutes and a fare of KES 40; Area B is 4 km away, has a bus every 15 minutes and a fare of KES 20. Compare access in the two areas using at least two indicators and explain why no single measure is sufficient. (5 marks)",
-      "expected_answer": "Area A is closer, but its bus is less frequent and fare higher; Area B is farther but has more frequent and cheaper transport. Access depends on distance, frequency, cost, travel time, personal needs and clinic capacity.",
-      "mark_allocation": 4
+      "prompt": "Use this fictional data: Area A is 1.5 km from a clinic, has a bus every 60 minutes and a fare of KES 40; Area B is 4 km away, has a bus every 15 minutes and a fare of KES 20. Compare access in the two areas using distance, transport frequency and cost. Explain why the nearest clinic is not automatically the most accessible. (5 marks)",
+      "expected_answer": "1 mark for identifying Area A as closer; 1 mark for noting Area A's less frequent bus service; 1 mark for noting Area B's lower fare; 1 mark for explaining the trade-off between distance, frequency and cost; 1 mark for recognising that access also depends on travel time, user needs and service capacity.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-geography-urban-growth-service-access-a2",
-      "prompt": "Propose two indicators for monitoring access to a public service during urban growth. State one limitation of each and explain why the data must be dated. (5 marks)",
-      "expected_answer": "Suitable indicators include travel time, transport frequency, cost, distance, capacity or population served. Explain limitations such as incomplete route data or unequal user needs; dated data reflects changing urban conditions.",
-      "mark_allocation": 6
+      "prompt": "Recommend two indicators for monitoring access to a public clinic as a town grows. For each, state one limitation and explain why the data collection date matters. (5 marks)",
+      "expected_answer": "1 mark each for two suitable indicators such as travel time, transport frequency, fare, distance, clinic capacity or population served; 1 mark for one limitation for each indicator; 1 mark for explaining that dated data is needed because routes, population, prices and service capacity change over time.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "523f924b301963c857a1d74d4556e4e8f3bc0b703bb01fbc33495436ed20e706"
+  "content_hash": "89e6d1d29980cae10092ae8ba8fbe9dfcad1ac29da1e3f819b99918f13e7ca14"
 }
