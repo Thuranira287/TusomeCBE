@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g10-mandarin-chinese-greetings-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Hello",
+      "prompt": "Translate 你好 (nǐ hǎo) into English and state when it can be used.",
+      "expected_answer": "“Hello.” It is a common greeting.",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-mandarin-chinese-greetings-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Translate 我叫阿米娜 (Wǒ jiào Āmǐnà) and 很高兴认识你 (Hěn gāoxìng rènshi nǐ).",
+      "expected_answer": "“My name is Amina” and “Pleased to meet you.”",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-mandarin-chinese-greetings-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write a short Mandarin introduction using a greeting, your name and a polite question from the lesson.",
+      "expected_answer": "A suitable response uses 你好, 我叫… and 你好吗？ accurately, with understandable pronunciation or pinyin.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-mandarin-chinese-greetings-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Hello",
-      "mark_allocation": 4
+      "prompt": "Translate 你好 and 你好吗？ into English. Explain the difference between the two expressions. (5 marks)",
+      "expected_answer": "你好 means “Hello”; 你好吗？ means “How are you?” One is a greeting and the other asks about someone's well-being.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-mandarin-chinese-greetings-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write a four-line Mandarin introduction using characters and pinyin. Include a greeting, a name, a polite question and an appropriate response. (5 marks)",
+      "expected_answer": "A suitable exchange uses the taught phrases accurately, has a logical conversational order and includes readable pinyin.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "4a701b17bd66c1d74737c8dcdc0be62ae0bc051ad9212bbbe27bb05a432b6d5d"
+  "content_hash": "dac8923154cf0951e438b757409c63f36301b4a93a868903e03fe97d8141bdca"
 }
