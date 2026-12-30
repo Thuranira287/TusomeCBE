@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "soil pollution",
+      "meaning": "Contamination of soil by harmful substances or waste that can affect soil quality, organisms and the suitability of land for growing plants."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "contaminant",
+      "meaning": "A substance or material that enters soil and may harm living organisms, change soil conditions or make the soil unsuitable for some uses."
+    },
+    {
+      "term": "waste segregation",
+      "meaning": "Separating different types of waste, such as ordinary recyclable material, organic waste and hazardous items, so each can be handled through an appropriate collection process."
+    },
+    {
+      "term": "hazard reporting",
+      "meaning": "Informing a teacher or responsible adult about an unknown chemical, battery, sharp object or other dangerous material without touching, opening or moving it."
     }
   ],
   "sections": [
@@ -111,7 +119,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "b98ae5c001386567ce5fcd056d88d3e0818f4780cf07027ff082803f7c7a464f",
+  "content_hash": "b625801f0fb379e0bace299a95ea180f973869c68c79c6cf59db65661dcfb605",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
