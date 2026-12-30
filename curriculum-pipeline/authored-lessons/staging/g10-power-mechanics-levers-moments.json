@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "pivot",
-      "meaning": "A key concept used when studying power mechanics."
+      "meaning": "The fixed point or axis about which a lever turns."
     },
     {
       "term": "moment",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "The turning effect of a force about a pivot, equal to force multiplied by perpendicular distance from the pivot to the force's line of action."
     },
     {
       "term": "lever arm",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "The perpendicular distance from the pivot to the line of action of a force."
     },
     {
       "term": "equilibrium",
-      "meaning": "A concept supporting safe and responsible application."
+      "meaning": "A state in which the resultant force and resultant moment are zero, so there is no linear or angular acceleration."
     }
   ],
   "sections": [
@@ -73,22 +73,22 @@
   "practice_questions": [
     {
       "question_id": "g10-power-mechanics-levers-moments-p1",
-      "prompt": "State two important principles involved in levers, moments and mechanical advantage.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "prompt": "A 20 N force acts perpendicular to a lever at a distance of 0.5 m from the pivot. Calculate its moment.",
+      "expected_answer": "Moment = force × perpendicular distance = 20 × 0.5 = 10 N m.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-power-mechanics-levers-moments-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "prompt": "A 10 N load acts 1 m from a pivot. What opposing force at 0.5 m would balance it in an ideal lever?",
+      "expected_answer": "Clockwise moment = 10 × 1 = 10 N m. Required opposing force = 10 ÷ 0.5 = 20 N.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-power-mechanics-levers-moments-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "prompt": "Why must the distance used in a moment calculation be perpendicular to the force?",
+      "expected_answer": "The turning effect depends on the perpendicular distance from the pivot to the force's line of action; using another distance gives an incorrect moment.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
       "difficulty": "PROFICIENT"
     }
@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-power-mechanics-levers-moments-a1",
-      "prompt": "Explain the key principles of levers, moments and mechanical advantage and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "A 30 N force acts perpendicular to a lever 0.4 m from its pivot. Calculate the moment. A second force acts 0.6 m on the opposite side. Calculate the force needed for ideal balance. (5 marks)",
+      "expected_answer": "First moment = 30 × 0.4 = 12 N m. For balance, F × 0.6 = 12, so F = 20 N. Include units and the balance condition.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-power-mechanics-levers-moments-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "A learner says that doubling the distance from a pivot always doubles the mechanical advantage of any real machine. Explain why this statement is incomplete, referring to ideal lever assumptions and real-system limitations. (5 marks)",
+      "expected_answer": "For an ideal lever, mechanical advantage depends on the ratio of effort arm to load arm. The result depends on both distances and arrangement; friction, deformation, component strength and safety limits affect real systems. Calculations do not authorise improvised lifting.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "31e1dbe98d6530994c24f31fc9760cb6c1c9c01d5a2d76146f22739f0c042337"
+  "content_hash": "c56418bd3974a9ec1dbdf658d5e995e0fab58ff37f60449408d3c2addbeabd40"
 }
