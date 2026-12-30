@@ -82,15 +82,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-a1",
-      "prompt": "Tengeneza mpango wa siku tatu kwa mtu wa kubuniwa anayeanza kutembea kwa ajili ya kuboresha uvumilivu. Onyesha maandalizi, shughuli kuu, kupunguza kasi na siku ya mapumziko. (5 marks)",
-      "expected_answer": "Mpango una shughuli zinazofaa uwezo wa anayeanza, ongezeko dogo au muda unaofaa, maandalizi, shughuli kuu, kupunguza kasi na mapumziko; unazingatia mazingira salama.",
-      "mark_allocation": 4
+      "prompt": "Tengeneza mpango wa siku tatu kwa mtu wa kubuniwa anayeanza kutembea ili kuboresha uvumilivu. Onyesha maandalizi, shughuli kuu, kupunguza kasi, maendeleo ya taratibu na siku ya mapumziko. (Alama 5)",
+      "expected_answer": "Alama 1 kwa maandalizi yanayofaa; alama 1 kwa shughuli kuu inayolingana na anayeanza; alama 1 kwa kupunguza kasi; alama 1 kwa kuongeza muda au kiwango taratibu bila kuruka hatua; alama 1 kwa kupanga mapumziko na kuzingatia hali ya mtu.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-sports-recreation-planning-progressive-and-safe-training-a2",
-      "prompt": "Eleza dalili mbili zinazopaswa kumfanya mwanafunzi asimamishe mazoezi na kutafuta msaada, kisha eleza kwa nini mpango wa mazoezi unapaswa kurekebishwa kulingana na mwitikio wa mwili. (5 marks)",
-      "expected_answer": "Dalili ni pamoja na maumivu makali, kizunguzungu au shida ya kupumua. Kusimama na kutafuta msaada huzuia madhara; kurekebisha mpango huzingatia uwezo, uchovu, maendeleo na usalama.",
-      "mark_allocation": 6
+      "prompt": "Eleza dalili mbili zinazopaswa kumfanya mwanafunzi asimamishe mazoezi na kutafuta msaada. Eleza pia kwa nini mpango wa mazoezi unapaswa kurekebishwa kulingana na mwitikio wa mwili. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kila dalili inayofaa kama maumivu makali, kizunguzungu au shida ya kupumua; alama 1 kwa kusimamisha shughuli na kumjulisha mwalimu/mkufunzi; alama 1 kwa kueleza kuwa marekebisho huzingatia uwezo, uchovu na maendeleo; alama 1 kwa kutaja usalama na mwongozo unaofaa. Usitoe utambuzi wa kitabibu.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -114,5 +114,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "6ff0ec903b118f5b52e648854c6f5403b291a1581ca57af6152a4f2a16eef35f"
+  "content_hash": "c14085b11a5599b6d17091308788ea9a024e15dfe5c0d476f418f9a0fbbce229"
 }
