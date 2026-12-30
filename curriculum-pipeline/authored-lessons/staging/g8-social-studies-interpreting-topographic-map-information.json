@@ -11,8 +11,9 @@
     "Use map marginal information and scale to interpret mapped places and estimate real-world distances."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can use a map title, key, direction indicator and grid references to identify relevant map information.",
+    "I can interpret contour patterns to describe relative slope and calculate a simple ground distance using the map scale with units shown.",
+    "I can explain why a straight-line map distance may differ from an actual journey and identify one limitation of the map evidence."
   ],
   "key_vocabulary": [
     {
@@ -111,7 +112,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "9a61c3299dbc3e9b69a58dff1d4f5d25a6fd27c27154376e9904051373ef4c45",
+  "content_hash": "378bb75583c3c6e2f23a9d3b5c311a10b2d74af75948453f65fe4b2ea7d53dba",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
