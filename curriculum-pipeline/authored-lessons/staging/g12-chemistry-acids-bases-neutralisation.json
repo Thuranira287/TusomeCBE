@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g12-chemistry-acids-bases-neutralisation-p1",
-      "prompt": "Explain one key principle in acid–base neutralisation.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "Compare solutions of pH 3 and pH 5. How many times greater is the hydrogen-ion concentration in the pH 3 solution?",
+      "expected_answer": "The pH 3 solution has 100 times the hydrogen-ion concentration because the pH difference is 2 and each pH unit represents a factor of 10.",
+      "explanation": "Use the logarithmic pH scale: a difference of two units corresponds to 10² = 100, not a difference of two times.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-chemistry-acids-bases-neutralisation-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Write a balanced symbol equation for hydrochloric acid reacting with sodium hydroxide, and give the net ionic equation for neutralisation.",
+      "expected_answer": "HCl + NaOH → NaCl + H₂O. Net ionic equation: H⁺ + OH⁻ → H₂O.",
+      "explanation": "Check that each element and total charge are balanced. The net ionic equation shows the reacting hydrogen and hydroxide ions.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-chemistry-acids-bases-neutralisation-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Explain how an indicator can help identify an acid or base, and state two safe practices when handling laboratory acids and alkalis.",
+      "expected_answer": "An indicator changes colour over a pH range and provides an estimate/classification, not necessarily an exact pH. Wear eye protection, use small labelled quantities, follow teacher instructions and never mix unknown cleaners.",
+      "explanation": "Indicators have transition ranges. Unknown household chemicals must not be mixed because hazardous gases, heat or splashes may result.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-chemistry-acids-bases-neutralisation-a1",
-      "prompt": "Describe the main ideas in acid–base neutralisation and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Hydrochloric acid reacts with sodium hydroxide. Write the balanced symbol equation and net ionic equation, identify the salt formed, and explain what neutralisation means in terms of ions. (6 marks)",
+      "expected_answer": "Balanced equation HCl + NaOH → NaCl + H₂O (2). Net ionic equation H⁺ + OH⁻ → H₂O (2). Salt is sodium chloride (1). Neutralisation removes H⁺ and OH⁻ ions to form water (1).",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-chemistry-acids-bases-neutralisation-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "A learner has two labelled solutions with pH 2 and pH 11. State which is acidic and which is alkaline, compare the pH meaning, and give two safety precautions for testing them. (4 marks)",
+      "expected_answer": "pH 2 is acidic and pH 11 alkaline (1). Explain that pH indicates hydrogen-ion activity/concentration on a logarithmic scale and lower pH is more acidic (1). Two precautions such as goggles, small samples, labelled containers, teacher supervision and no tasting/direct contact (2).",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "9b439f0c52ddf234aadb3ddf3655361914381e7e0b7eee60bc90c9dc389bc1c2"
+  "content_hash": "1ab121ade3324596f29bbb6f0589712bd038e6d85275c026e9e2559b562f536a"
 }
