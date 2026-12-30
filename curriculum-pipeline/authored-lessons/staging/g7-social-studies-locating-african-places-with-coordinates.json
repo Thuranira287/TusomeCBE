@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-social-studies-locating-african-places-with-coordinates-practice-3",
-      "prompt": "Explain one important idea from \"Locating places in Africa using latitude and longitude\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of locating places in africa using latitude and longitude accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "Point A is at 3° north, 30° east and Point B is at 5° south, 18° east. State the hemispheres of each point and explain how the coordinate order helps locate them.",
+      "expected_answer": "Point A is north of the Equator and east of the Prime Meridian. Point B is south of the Equator and east of the Prime Meridian. Latitude is stated first, followed by longitude.",
+      "explanation": "Use the Equator for north/south and the Prime Meridian for east/west. The points are fictional grid locations, not named towns.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g7-social-studies-locating-african-places-with-coordinates-assessment-1",
       "prompt": "Explain the difference between latitude and longitude and identify their reference lines.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for latitude as angular distance north or south of the Equator, naming the Equator; 2 marks for longitude as angular distance east or west of the Prime Meridian, naming the Prime Meridian.",
       "mark_allocation": 4
     },
     {
       "question_id": "g7-social-studies-locating-african-places-with-coordinates-assessment-2",
       "prompt": "Interpret two coordinates from a supplied grid and describe each point.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for Point A (north of Equator, east of Prime Meridian); 2 marks for Point B (south of Equator, west of Prime Meridian); 1 mark for correctly comparing their hemispheres; 1 mark for retaining latitude-first coordinate order and interpreting directions accurately.",
       "mark_allocation": 6
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "6dd7fa54847d94bd5f6c669344791b30b52b526bde1d92af383687ca7b9a0fc2",
+  "content_hash": "b56a1263dfc7b3bbd1db13c25b80fa2a536f747830a374cd810d4517a5d8f4d2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
