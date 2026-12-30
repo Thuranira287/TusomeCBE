@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-fasihi-ya-kiswahili-uhakiki-fasihi-a1",
-      "prompt": "What is one key idea in kuandika uhakiki wa kazi ya fasihi?",
-      "expected_answer": "Kuandika uhakiki mfupi unaounganisha mada, mbinu za kisanaa na ushahidi kutoka kazi asilia.",
-      "mark_allocation": 4
+      "prompt": "Soma dondoo hili asilia: “Mzee alifunga mlango wa duka, akatazama barabara tupu, kisha akaweka ufunguo mkononi mwa binti yake.” Tambua dhamira moja inayoweza kujitokeza na uunge mkono hoja yako kwa ushahidi wa maneno mawili au matendo mawili katika dondoo. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutaja dhamira inayokubalika (kwa mfano urithi, matumaini, mabadiliko au kukabidhi wajibu); alama 1 kwa ushahidi wa kufunga duka; alama 1 kwa ushahidi wa kumkabidhi binti ufunguo; alama 1 kwa kueleza uhusiano wa ushahidi na dhamira; alama 1 kwa hoja iliyo wazi inayotambua kuwa tafsiri nyingine zinaweza kukubalika.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-fasihi-ya-kiswahili-uhakiki-fasihi-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "mark_allocation": 6
+      "prompt": "Eleza jinsi mbinu moja ya kisanaa (taswira, ishara, mazungumzo au muundo) inavyosaidia kujenga maana katika dondoo. Toa tafsiri mbadala moja na uonyeshe ushahidi unaoiunga mkono au kuipinga. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua mbinu sahihi; alama 1 kwa kutaja ushahidi mahususi; alama 1 kwa kueleza athari yake katika kujenga maana; alama 1 kwa kutoa tafsiri mbadala inayowezekana; alama 1 kwa kulinganisha tafsiri hizo kwa kutumia ushahidi.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "63d004f775ab387a73dc69be0a79b6ebee32d985a7bef687b1a9c9433892e7da"
+  "content_hash": "7c8c1d1947cc81375622646d4d8e277907beb3f7df7f2029cbc7d1ad85219cb3"
 }
