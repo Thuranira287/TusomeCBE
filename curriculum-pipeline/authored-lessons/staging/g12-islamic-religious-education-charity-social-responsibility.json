@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-a1",
-      "prompt": "Design a dignity-centred plan for a voluntary school support collection. Include how the need will be confirmed, how consent and privacy will be protected, and how contributions will be recorded. (5 marks)",
-      "expected_answer": "Confirm the need through an authorised trusted contact; respect consent and confidentiality; communicate the purpose honestly; record contributions and expenditure with receipts or a ledger; report the outcome appropriately.",
-      "mark_allocation": 4
+      "prompt": "Design a dignity-centred plan for a voluntary school support collection. Explain how the need will be confirmed, how consent and privacy will be protected, and how contributions will be recorded. (5 marks)",
+      "expected_answer": "1 mark for confirming the need through an authorised trusted contact; 1 mark for respecting consent and confidentiality; 1 mark for communicating the purpose honestly; 1 mark for recording contributions and expenditure accurately; 1 mark for reporting the outcome appropriately.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-islamic-religious-education-charity-social-responsibility-a2",
-      "prompt": "A learner suggests posting a recipient's name and personal circumstances online to encourage donations. Evaluate this proposal and give two safer alternatives. (5 marks)",
-      "expected_answer": "Reject disclosure without informed permission because it can humiliate or expose the recipient. Use an anonymised appeal, share only the verified need with consent, or coordinate through an authorised school/community contact.",
-      "mark_allocation": 6
+      "prompt": "A learner suggests posting a recipient's name and personal circumstances online to encourage donations. Evaluate the proposal and give two safer alternatives that protect dignity. (5 marks)",
+      "expected_answer": "1 mark for identifying the privacy/dignity risk; 1 mark for explaining why disclosure without permission is inappropriate; 1 mark for suggesting an anonymised appeal; 1 mark for suggesting coordination through an authorised school/community contact or sharing only approved details; 1 mark for explaining how consent and recipient choice should be respected.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2e16cf89f97e576b4f05193be33bcb16065a0add7bd3a784aa34e9eb41056d60"
+  "content_hash": "ba9e0b6fd1b1bc370f6c9cb8cef168a02a86854d52dbd314dcfa1a4dc137674b"
 }
