@@ -11,8 +11,9 @@
     "Classify common production waste and propose safe reduction, reuse or disposal choices for a simple school project."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can distinguish materials suitable for supervised reuse from materials requiring adult management.",
+    "I can explain how planning dimensions and cutting reduces avoidable offcuts.",
+    "I can prepare a low-waste material plan that follows school safety and sorting procedures."
   ],
   "key_vocabulary": [
     {
@@ -33,27 +34,27 @@
     {
       "section_type": "explanation",
       "heading": "Understand the key ideas",
-      "body": "Waste materials should be assessed before reuse. Clean, intact cardboard or suitable containers may be reused for a model, while sharp, contaminated, chemical or unidentified waste must be handled by authorised adults. Reducing waste begins with planning dimensions and materials before production. Reuse is appropriate only when it does not create hygiene, structural or safety risks. Waste should be sorted according to school procedures and local collection arrangements. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+      "body": "Assess waste materials before considering reuse. Clean, intact cardboard or suitable containers may be reused when they fit the intended product. Sharp, contaminated, chemical or unidentified waste must not be handled by learners; report it to an authorised adult. Reduce waste by planning dimensions and material use before cutting. Reuse is appropriate only when it does not create hygiene, structural or safety risks. Sort materials according to school procedures and local collection arrangements."
     },
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "A group plans a display model and identifies clean cardboard offcuts that can be used for backing. It rejects a container that previously held an unknown chemical and asks the teacher how it should be managed. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+      "body": "A group plans a display model and measures its backing before cutting clean cardboard offcuts to size. The pieces are suitable because they are dry, intact and large enough for the task. The group finds a bottle with unknown residue and a sharp rusty metal strip. Learners do not open, move or reuse these items; they keep clear and ask the teacher to arrange safe handling."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise collaboratively",
-      "body": "Use a set of safe, clean sample materials supplied by the teacher. Sort them into possible reuse, recycling or adult-managed disposal categories. Explain the reason for each decision and record any uncertainty rather than guessing. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+      "body": "Using only clean, safe sample materials supplied by the teacher, sort each item into possible reuse, recycling or adult-managed disposal. For every item, record the visible condition and explain why it is or is not suitable for the intended task. If an item is unidentified, sharp or possibly contaminated, do not handle it; mark it for adult assessment."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply the learning",
-      "body": "Prepare a material-use plan for a small classroom product. Include a way to reduce offcuts, one safe reuse option and a method for dealing with unsuitable waste. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+      "body": "Prepare a material-use plan for a small classroom model. Include a labelled sketch with dimensions, a cutting plan that reduces offcuts, one clean and suitable reuse option, and the school-approved method for sorting remaining waste. State which materials must be left for adult management."
     },
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+      "body": "Review your material plan. Identify one decision that reduces waste and one decision that protects health or safety. Explain why an unknown or contaminated item cannot be treated as reusable simply because it might be useful."
     }
   ],
   "practice_questions": [
@@ -111,7 +112,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "e43dd79820e46435633c09194c7f0b6d90fc36ac30c0557ffefb0a08d3f53b30",
+  "content_hash": "156044b131a476ed7bbb4cfbbde59c1f07436450f41de0a89291151fc931bbec",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
