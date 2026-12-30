@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-power-mechanics-transmission-ratio-and-efficiency-a1",
-      "prompt": "A 20-tooth gear drives a 40-tooth gear. What is the driven gear speed relative to the driver?",
-      "expected_answer": "Half the driver's rotational speed.",
+      "prompt": "A 20-tooth driving gear turns at 600 rpm and drives an external 40-tooth gear. Calculate the driven gear speed and state its direction relative to the driver. Show the ratio used. (5 marks)",
+      "expected_answer": "1 mark for using driven speed = driver speed × driver teeth ÷ driven teeth; 1 mark for substituting 600 × 20 ÷ 40; 1 mark for the result 300 rpm; 1 mark for stating that the external driven gear rotates in the opposite direction; 1 mark for including units and a clear ratio.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-power-mechanics-transmission-ratio-and-efficiency-a2",
-      "prompt": "Calculate efficiency when input power is 600 W and useful output power is 510 W.",
-      "expected_answer": "85 percent.",
+      "prompt": "A transmission receives 600 W of input power and delivers 510 W of useful output power. Calculate its efficiency and power loss, then explain one reason the real system is not perfectly efficient. (5 marks)",
+      "expected_answer": "1 mark for efficiency = useful output ÷ input × 100%; 1 mark for 510 ÷ 600 × 100%; 1 mark for 85%; 1 mark for power loss = 600 − 510 = 90 W; 1 mark for a relevant loss such as friction, heat, sound or vibration.",
       "mark_allocation": 5
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7f3b75a4c3dbd96fe3f0d46126947155f8f0a35b804d4ecb0ac8f1e1aebd3b9a"
+  "content_hash": "fee8d65bbe0f459f1c96587f88750e9539149dc5f4ce53fa27bd08016a59f1c6"
 }
