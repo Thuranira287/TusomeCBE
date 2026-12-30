@@ -124,8 +124,25 @@ The ten verified files are:
 - G9 Creative Arts and Sports — `g9-creative-arts-and-sports-elements-of-a-play`
 - G8 Creative Arts and Sports — `g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture`
 
-The original search-led list in section D therefore contained false positives. The twelve other section-D lessons with boilerplate practice prompts were revised in PR #65, which is now merged. The eight lessons in section A were revised in PR #64, also merged. Their source changes improve supplementary lesson quality but do not constitute independent subject-specialist approval.
+The original search-led list in section D therefore contained false positives. The twelve section-D lessons with boilerplate practice prompts were revised in merged PR #65. The eight lessons in section A were revised in merged PR #64. Their source changes improve supplementary lesson quality but do not constitute independent subject-specialist approval.
 
-Follow-up vocabulary checks also confirmed that phrase searches need field-level inspection. PR #64 replaced placeholder glossary definitions in the Home Science, Agriculture and Media Technology lessons listed in section A. Four further Science glossary/assessment revisions are proposed separately in PR #66; that PR remains subject to its own CI and review.
+Follow-up vocabulary checks also confirmed that phrase searches need field-level inspection. PR #64 replaced placeholder glossary definitions in the Home Science, Agriculture and Media Technology lessons listed in section A. Four further Science glossary/assessment revisions were merged in PR #66. Seven remaining Senior School Science assessment revisions were merged in PR #68.
 
 This addendum does not certify KICD alignment or clear any lesson for publication. All affected authored lesson records remain `PENDING_REVIEW` until independently reviewed and approved through the authorised workflow.
+
+## G. Additional Grade 4–6 assessment screen
+
+A further source-level screen of nine Grade 4–6 files returned by the generic-answer search found that their third practice questions were already topic-specific. However, their second assessment questions still used the repeated prompt “Explain one important idea from the lesson and give an example showing how it is used,” with a generic expected answer. These nine second assessment items were replaced with concrete age-appropriate tasks in PR #69 (pending CI at the time of this addendum).
+
+The affected lessons are:
+- G5 Mathematics — `g5-mathematics-finding-fractions-of-quantities`
+- G6 English — `g6-english-comparing-information-across-two-texts`
+- G5 English — `g5-english-writing-clear-step-by-step-instructions`
+- G4 Science and Technology — `g4-science-and-technology-sound-produced-by-vibrations`
+- G4 Mathematics — `g4-mathematics-reading-and-recording-time-to-the-minute`
+- G6 Mathematics — `g6-mathematics-finding-perimeter-and-area-of-rectangles`
+- G6 Science and Technology — `g6-science-and-technology-nutrients-and-balanced-meals`
+- G4 English — `g4-english-punctuating-statements-questions-and-exclamations`
+- G5 Science and Technology — `g5-science-and-technology-building-a-simple-low-voltage-circuit`
+
+This screen remains a targeted review of identified templates, not a full audit of every Grade 1–12 authored lesson. All content changes remain pending authorised academic review and approval.
