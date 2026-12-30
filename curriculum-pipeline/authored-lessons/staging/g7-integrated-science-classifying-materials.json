@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-integrated-science-classifying-materials-a1",
-      "prompt": "Classify four safe materials using two properties and justify one material choice.",
-      "expected_answer": "Accurate observations, clear sorting criteria and a reason linking a property to a use.",
+      "prompt": "A learner examines four safe classroom materials: a clear plastic sheet, a rubber band, a metal spoon and a piece of cardboard. Choose two observable properties to classify them and record one accurate observation for each material. (5 marks)",
+      "expected_answer": "1 mark for choosing two relevant observable properties such as transparency, flexibility, hardness or water absorption; 1 mark each for two accurate material observations; 1 mark for classifying the four items consistently; 1 mark for distinguishing observation from an assumption about unseen properties.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-integrated-science-classifying-materials-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to observable properties, sorting and material selection.",
-      "mark_allocation": 3
+      "prompt": "Choose the most suitable material from the four items for (a) a transparent cover, (b) a flexible fastening and (c) a rigid spoon. Justify each choice using an observed property. (5 marks)",
+      "expected_answer": "1 mark for selecting the clear plastic sheet for a transparent cover; 1 mark for selecting the rubber band for flexible fastening; 1 mark for selecting the metal spoon for a rigid utensil; 1 mark for linking each choice to a relevant property; 1 mark for explaining that material selection depends on the intended use.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "aec2789ae300764b0769b6eddf2995c7edd818afaf2596e9297b04163164d321",
+  "content_hash": "fe21577c07bfffdf57ebcc4e61961b8adb143bae26d4108b0a63b721761918f4",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
