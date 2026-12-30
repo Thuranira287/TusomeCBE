@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "distance",
-      "meaning": "A key term for explaining measuring motion with distance–time data accurately."
+      "meaning": "The length of the path travelled by an object; it is a scalar quantity measured in metres (m)."
     },
     {
       "term": "time",
-      "meaning": "A key term for explaining measuring motion with distance–time data accurately."
+      "meaning": "The duration of an event or motion, measured in seconds (s) in SI units."
     },
     {
       "term": "speed",
-      "meaning": "A key term for explaining measuring motion with distance–time data accurately."
+      "meaning": "The distance travelled per unit time, calculated as speed = distance ÷ time and measured in metres per second (m/s)."
     },
     {
       "term": "gradient",
-      "meaning": "A key term for explaining measuring motion with distance–time data accurately."
+      "meaning": "The change in the vertical quantity divided by the change in the horizontal quantity; on a distance–time graph it represents speed."
     }
   ],
   "sections": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0fc0b5f5095ccee51cff782e4b095e8c0e2d20bcd8e39787ac77a369d36ef70c"
+  "content_hash": "09ecf080bf02cce2b453c586f1163c8c01c0ea8a129588cc1d2b0c000ed1d8af"
 }
