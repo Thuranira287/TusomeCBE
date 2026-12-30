@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "habitat",
-      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+      "meaning": "The natural environment in which an organism lives and obtains the conditions and resources it needs."
     },
     {
       "term": "salinity",
-      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+      "meaning": "The concentration of dissolved salts in water."
     },
     {
       "term": "dissolved oxygen",
-      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+      "meaning": "Oxygen gas present in water and available to aquatic organisms."
     },
     {
       "term": "field record",
-      "meaning": "A key term for explaining observing aquatic habitats and recording field evidence accurately."
+      "meaning": "A structured record of observations that includes relevant details such as date, location, method and conditions."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine a second example of observing aquatic habitats and recording field evidence. Identify the information supplied, choose a method, record the steps and check whether the result is reasonable. Use a diagram, dataset or simulation where practical work would introduce risk."
+      "body": "Study a fictional observation sheet. Site A: shaded pond edge, slow-moving water, emergent plants and visible litter; no instrument readings were taken. Site B: open stream edge, faster-moving water, no visible litter and a measured salinity reading from an approved meter. Separate direct observations from interpretations and identify what additional measurement would be needed before making claims about dissolved oxygen."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g10-marine-fisheries-aquatic-habitat-observation-p1",
-      "prompt": "Explain one key principle in observing aquatic habitats and recording field evidence.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "From the fictional observation sheet, list three direct observations at Site A and one conclusion that cannot be justified from those observations alone.",
+      "expected_answer": "Direct observations include shade, slow-moving water, emergent plants and visible litter. The observations alone cannot establish dissolved-oxygen concentration, water safety or the full species present.",
+      "explanation": "Separate what was seen from an inference that would require measurement.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-marine-fisheries-aquatic-habitat-observation-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Explain why visible water clarity or the presence of plants cannot by itself establish dissolved-oxygen concentration or overall water quality.",
+      "expected_answer": "Dissolved oxygen is not directly visible and may vary with temperature, flow, biological activity and time. A suitable calibrated instrument or approved test method is needed for a measurement; other water-quality factors may also require testing.",
+      "explanation": "Do not infer a numeric or safe value from appearance alone.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-marine-fisheries-aquatic-habitat-observation-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Recommend one low-impact action for reducing litter near an aquatic habitat and explain one precaution for collecting evidence.",
+      "expected_answer": "Use an approved clean-up or reporting activity that does not disturb the habitat. Observe from a safe permitted location, follow supervision and avoid entering unsafe water or collecting organisms without permission.",
+      "explanation": "The action should avoid harm to people and organisms and respect access/permission requirements.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-marine-fisheries-aquatic-habitat-observation-a1",
-      "prompt": "Describe the main ideas in observing aquatic habitats and recording field evidence and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Compare Site A and Site B using the fictional observation sheet. Identify two observations, one cautious interpretation and two additional measurements or records that would improve the comparison. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for two accurate observations attributed to the correct site; 1 mark for a cautious interpretation that does not claim unmeasured oxygen or safety; 2 marks for two relevant further measurements/records (for example dissolved oxygen using an approved meter, temperature, pH, repeat salinity where relevant, date/time and flow conditions); 1 mark for explaining why repeated or method-consistent records improve comparison.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-marine-fisheries-aquatic-habitat-observation-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Write a safe, low-impact plan for a short habitat observation. Include permission/supervision, a safe observation position and one action that avoids disturbing organisms. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark for permission and competent supervision; 1 mark for remaining at a safe approved observation point and not entering unsafe water; 1 mark for avoiding collection or disturbance of organisms/habitat; 1 mark for recording date, location context and method accurately.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "bba6ce251300a99379f859f3465fa3d991aef7780b77b725db3ab6b39d58bac8"
+  "content_hash": "c1c0be544d94fe05f7afc067da979f8e44efc65a335c3e82dc1c4df779a3e5fa"
 }
