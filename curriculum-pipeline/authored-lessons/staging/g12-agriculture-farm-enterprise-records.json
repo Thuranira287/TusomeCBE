@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "gross income",
-      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+      "meaning": "The total money earned from sales by an enterprise before deducting its costs."
     },
     {
       "term": "variable cost",
-      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+      "meaning": "A cost that changes with the level of production, such as feed, seed, packaging or some transport costs."
     },
     {
       "term": "gross margin",
-      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+      "meaning": "Gross income minus variable costs for a clearly defined enterprise and accounting period."
     },
     {
       "term": "ledger",
-      "meaning": "A key term for explaining using farm records to evaluate an enterprise accurately."
+      "meaning": "A record in which financial transactions are entered and organised under suitable accounts or categories."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine another example of using farm records to evaluate an enterprise. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "body": "A fictional poultry enterprise sells 35 trays of eggs at KES 450 per tray. Its variable costs for the same period are feed KES 4,800, veterinary supplies KES 900, packaging KES 650 and transport KES 1,250. Calculate gross income, total variable costs and gross margin. Identify one cost that may still be excluded."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g12-agriculture-farm-enterprise-records-p1",
-      "prompt": "Explain one key principle in using farm records to evaluate an enterprise.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "An enterprise sells 30 bags of produce at KES 800 per bag. Calculate its gross income before costs.",
+      "expected_answer": "Gross income = 30 × 800 = KES 24,000.",
+      "explanation": "Gross income is sales revenue before costs are deducted.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-agriculture-farm-enterprise-records-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "An enterprise has gross income of KES 18,000 and variable costs of KES 11,500. Calculate its gross margin.",
+      "expected_answer": "Gross margin = 18,000 − 11,500 = KES 6,500.",
+      "explanation": "Subtract the variable costs from gross income and retain the KES unit.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-agriculture-farm-enterprise-records-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Name three details that should appear in a reliable farm transaction record and explain why records should use consistent categories.",
+      "expected_answer": "Examples include date, item or transaction description, quantity, unit price, total amount, buyer/supplier and payment status. Consistent categories allow costs and income to be checked and compared over time.",
+      "explanation": "Award credit for three useful details and a reason linked to accuracy or comparison.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-agriculture-farm-enterprise-records-a1",
-      "prompt": "Describe the main ideas in using farm records to evaluate an enterprise and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Use the guided poultry-enterprise figures to calculate gross income, total variable costs and gross margin. Show each step and include KES. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for gross income 35 × 450 = KES 15,750; 2 marks for variable costs 4,800 + 900 + 650 + 1,250 = KES 7,600; 2 marks for gross margin 15,750 − 7,600 = KES 8,150.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-agriculture-farm-enterprise-records-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "The poultry enterprise has a gross margin of KES 8,150. Explain why this figure alone does not prove that the whole farm made a net profit, and identify two records that would improve the decision. (4 marks)",
+      "expected_answer": "Marking guide: 2 marks for explaining that fixed costs/overheads and other enterprise or farm expenses may remain excluded; 1 mark for one useful record such as equipment depreciation, rent, wages, loan interest or a complete cash-flow record; 1 mark for a second relevant record or a clear explanation of how complete records support the decision.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2299235756dfbe80d33e345c56cafac049e7d1b9f18441d96bad8d41a81376de"
+  "content_hash": "8f59467062898aaab81c4a7168d453d021ef96ef9c37686ed6d79679efcbeb89"
 }

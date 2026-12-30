@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "irrigation",
-      "meaning": "A key term for explaining scheduling crop water accurately."
+      "meaning": "The artificial application of water to soil or crops when rainfall and stored soil moisture are insufficient."
     },
     {
       "term": "root zone",
-      "meaning": "A key term for explaining scheduling crop water accurately."
+      "meaning": "The part of the soil occupied by a crop's roots, from which the plant takes up water and nutrients."
     },
     {
       "term": "soil texture",
-      "meaning": "A key term for explaining scheduling crop water accurately."
+      "meaning": "The relative proportions of sand, silt and clay particles in a soil."
     },
     {
       "term": "waterlogging",
-      "meaning": "A key term for explaining scheduling crop water accurately."
+      "meaning": "A condition in which soil remains saturated and air spaces are filled with water, limiting oxygen available to roots."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine another example of scheduling crop water. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "body": "Compare two fictional plots. Plot A has sandy soil, young seedlings, 4 mm recent rainfall and a dry root zone. Plot B has clay-rich soil, a flowering crop, 18 mm recent rainfall and a moist root zone. The forecast is dry for the next two days. Identify which plot needs closer attention first and what additional field check is needed before watering."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g11-agriculture-crop-water-scheduling-p1",
-      "prompt": "Explain one key principle in scheduling crop water.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "Explain why irrigation decisions should consider the crop's growth stage and the moisture in its root zone rather than follow one fixed weekly schedule.",
+      "expected_answer": "Water demand changes with crop species and growth stage, while soil moisture indicates whether water is currently available to roots. A fixed interval can overwater one plot and leave another stressed.",
+      "explanation": "Credit both factors and the reason a fixed schedule may be unsuitable.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-agriculture-crop-water-scheduling-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Rainfall of 12 mm is recorded over a level plot of 25 m². Using 1 mm of rainfall over 1 m² = 1 litre, calculate the gross rainfall volume over the plot.",
+      "expected_answer": "12 × 25 = 300 litres of gross rainfall.",
+      "explanation": "Show the conversion and state that actual effective rainfall may be lower because of runoff, interception, drainage or evaporation.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-agriculture-crop-water-scheduling-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Using the two fictional plots in the guided task, identify which should be checked first and name two observations to make before deciding to irrigate.",
+      "expected_answer": "Plot A should be checked first because its root zone is reported dry, it has sandy soil and the crop is at an early stage. Check root-zone moisture at more than one point and inspect crop condition; also consider the local forecast.",
+      "explanation": "The answer is a priority for inspection, not an automatic instruction to irrigate. Conditions must be checked on site.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-agriculture-crop-water-scheduling-a1",
-      "prompt": "Describe the main ideas in scheduling crop water and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Use the two fictional plots in the guided task to recommend a monitoring and watering decision for each. Explain how soil texture, crop stage, recent rainfall and root-zone moisture affect your decision. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for prioritising Plot A for an immediate moisture check; 1 mark for recognising that sandy soil generally drains faster than clay-rich soil; 1 mark for considering the different crop stages; 1 mark for using rainfall and observed root-zone moisture rather than rainfall alone; 1 mark for a conditional decision based on a field check and forecast.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-agriculture-crop-water-scheduling-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Give two consequences of overwatering and describe one responsible way to reduce water waste when irrigating. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two consequences such as waterlogging, root oxygen shortage, nutrient leaching or wasted water; 1 mark for a practical control such as checking root-zone moisture, repairing leaks, applying water near the root zone or irrigating at a locally suitable time; 1 mark for explaining how it reduces waste.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "90a30e21fb2554c1a8f8b858b247fc9dd87e8b83d267dc99c4f49ddc265a8ec3"
+  "content_hash": "0598edf17a235426557aa50a1b3dac5cbd05bde06e9872e6f06d0c117d681f9b"
 }

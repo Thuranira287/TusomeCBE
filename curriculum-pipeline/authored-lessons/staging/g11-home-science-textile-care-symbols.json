@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "fibre",
-      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+      "meaning": "A fine strand from which yarn and textile materials are made; fibres may be natural or manufactured."
     },
     {
       "term": "care label",
-      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+      "meaning": "A garment label that gives instructions for washing, bleaching, drying, ironing or professional cleaning."
     },
     {
       "term": "shrinkage",
-      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+      "meaning": "A reduction in a textile's dimensions, which can occur when fibres or fabric construction respond to heat, moisture or agitation."
     },
     {
       "term": "detergent",
-      "meaning": "A key term for explaining interpreting textile-care labels accurately."
+      "meaning": "A cleaning substance formulated to help remove soil and oils from fabrics during washing."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine another example of interpreting textile-care labels. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "body": "Compare three fictional garment instructions: cotton shirt—normal wash at 40°C, do not bleach, line dry; wool sweater—hand wash cold, do not wring, dry flat; synthetic trousers—wash at 30°C, low-temperature iron. Sort the garments into suitable care groups and explain why one hot wash is not appropriate for all three."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g11-home-science-textile-care-symbols-p1",
-      "prompt": "Explain one key principle in interpreting textile-care labels.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A label says 'wash at 30°C, do not bleach, line dry'. State what each instruction requires and give one reason to follow it.",
+      "expected_answer": "Use a cool 30°C wash; do not use bleach; hang to dry. Following the label reduces the risk of colour or fibre damage and avoids unsuitable heat treatment.",
+      "explanation": "Interpret each instruction separately. Do not assume that all fabrics tolerate the same temperature or chemicals.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-home-science-textile-care-symbols-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Using the fictional cotton, wool and synthetic garment instructions in the guided task, explain how you would sort the garments before washing.",
+      "expected_answer": "Keep the wool garment separate for its cold hand wash and flat drying. Wash the cotton shirt at its stated 40°C setting and the synthetic trousers at 30°C, following each label. Separate colours where needed.",
+      "explanation": "The answer must follow the stated care instructions rather than assume a single cycle suits every fabric.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-home-science-textile-care-symbols-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Explain how excessive heat or rough handling may damage a wool garment, and state a suitable drying method from its label.",
+      "expected_answer": "Heat and agitation can cause wool fibres and fabric structure to shrink or distort. Hand wash cold, avoid wringing and dry flat as instructed.",
+      "explanation": "Accept a clear link between the care instruction and prevention of shrinkage or distortion.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-home-science-textile-care-symbols-a1",
-      "prompt": "Describe the main ideas in interpreting textile-care labels and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "A laundry basket contains the cotton shirt, wool sweater and synthetic trousers described in the fictional label set. Prepare a care plan that identifies the wash method and drying/ironing treatment for each garment, with reasons. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for the wool hand-wash/cold/no-wring/flat-dry plan; 2 marks for following the cotton 40°C/no-bleach/line-dry instructions; 2 marks for following the synthetic 30°C/low-iron instructions. Award reasons within the relevant two-mark groups.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-home-science-textile-care-symbols-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "State two ways to reduce unnecessary water, energy or detergent use without ignoring garment-care instructions. Explain one limitation of relying only on a care label. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two practical resource-saving measures (for example wash full suitable loads, measure detergent, avoid unnecessary hot cycles); 1 mark for a valid limitation such as stains, damaged labels or special finishes needing additional fabric-specific advice; 1 mark for explaining it.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "b1eeaac4846a27c0c17605ba3091ba6a29255fd414d9f28e58a07b366467afc4"
+  "content_hash": "a45d17a13114ebdd8c5e489891bfc708838d2ebf910c3c6c5620dfb5c0bedef6"
 }
