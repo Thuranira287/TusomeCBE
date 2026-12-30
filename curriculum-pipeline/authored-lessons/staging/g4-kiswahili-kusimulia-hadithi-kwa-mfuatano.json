@@ -33,32 +33,32 @@
     {
       "section_type": "introduction",
       "heading": "Utangulizi",
-      "body": "Kusimulia hadithi kwa kufuata mfuatano. Hadithi huwa na matukio yanayofuatana. Msikilizaji huelewa vizuri matukio yanaposimuliwa kwa mpangilio wa mwanzo, kati na mwisho. Maneno kama kwanza, baadaye, kisha na mwishowe husaidia kuonyesha mfuatano."
+      "body": "Fikiria jinsi unavyomweleza rafiki jambo lililotokea shuleni. Ukianza na mwisho kabla ya kueleza mwanzo, rafiki anaweza kuchanganyikiwa. Hadithi huwa rahisi kueleweka matukio yanaposimuliwa kwa mpangilio."
     },
     {
       "section_type": "explanation",
       "heading": "Maelezo",
-      "body": "Mwanzo, kati, mwisho na viunganishi vya wakati. Hadithi huwa na matukio yanayofuatana. Msikilizaji huelewa vizuri matukio yanaposimuliwa kwa mpangilio wa mwanzo, kati na mwisho. Maneno kama kwanza, baadaye, kisha na mwishowe husaidia kuonyesha mfuatano. Zingatia matumizi ya lugha na mifano inayofaa."
+      "body": "Hadithi fupi huwa na mwanzo, kati na mwisho. Mwanzo hutambulisha wahusika au hali; sehemu ya kati hueleza matukio muhimu; mwisho huonyesha kilichotokea baadaye au jinsi jambo lilivyomalizika. Viunganishi kama kwanza, baadaye, kisha na mwishowe humsaidia msikilizaji kufuatilia matukio."
     },
     {
       "section_type": "worked_example",
       "heading": "Mfano",
-      "body": "Sikiliza hadithi fupi kutoka kwa mwalimu. Taja tukio la kwanza, linalofuata na la mwisho. Simulia tena kwa kutumia maneno ya kuonyesha wakati bila kubadilisha matukio muhimu."
+      "body": "Soma mfano huu: “Jumamosi, Amina alipanda mbegu ya maharagwe kwenye kopo lenye udongo. Kwanza, alimwagilia kwa kiasi. Baada ya siku kadhaa, chipukizi lilitokea. Kisha, aliliweka kopo mahali penye mwanga. Mwishowe, alimwonyesha mwalimu mmea wake.” Mwanzo ni kupanda mbegu; kati ni kumwagilia na kuota kwa chipukizi; mwisho ni kumwonyesha mwalimu."
     },
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Fanyeni shughuli kwa jozi. Mwanafunzi mmoja aeleze hatua au jibu, na mwenzake ahakikishe kuwa maelezo yanafuata dhana ya somo."
+      "body": "Kwa jozi, panga matukio haya: (1) Amina alionyesha mmea wake darasani; (2) Amina alipanda mbegu kwenye kopo; (3) chipukizi lilitokea baada ya siku kadhaa. Yapangeni kwa mfuatano sahihi, kisha simulia kwa kutumia kwanza, baadaye na mwishowe."
     },
     {
       "section_type": "independent_practice",
       "heading": "Mazoezi binafsi",
-      "body": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho. Andika jibu lako kwa mpangilio na utoe sababu."
+      "body": "Simulia hadithi fupi ya tukio uliloliona au uliloshiriki. Tumia angalau sentensi nne: moja ya mwanzo, mbili za kati na moja ya mwisho. Tumia angalau viunganishi viwili vya wakati na hakikisha matukio yanafuatana."
     },
     {
       "section_type": "reflection",
       "heading": "Tathmini binafsi",
-      "body": "Taja jambo moja ulilojifunza na ueleze jinsi utakavyolitumia katika hali nyingine."
+      "body": "Ni kiunganishi gani cha wakati ulichotumia? Eleza jinsi kilivyomsaidia msikilizaji kufuatilia hadithi yako."
     }
   ],
   "practice_questions": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1bb30d2df6f10437a9be94aa8f068f7cba780f37e341232d9adb63c10801ac37",
+  "content_hash": "60204def1a6125c4377eeed9ce4be3b5623921bfbea8508efb13b7dbd9d6b76f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
