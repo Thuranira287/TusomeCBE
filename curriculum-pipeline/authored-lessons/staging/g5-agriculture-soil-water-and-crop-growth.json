@@ -11,7 +11,9 @@
     "Describe how soil and water support plant growth and identify soil-conservation practices."
   ],
   "success_criteria": [
-    "Describe how soil and water support plant growth and identify soil-conservation practices."
+    "I can explain how soil anchors roots and supplies or stores water and mineral nutrients.",
+    "I can compare how two clean soil samples hold and drain water using a teacher-supervised observation.",
+    "I can explain why both dry soil and waterlogged soil may affect plant growth and suggest one suitable soil-protection practice."
   ],
   "key_vocabulary": [
     {
@@ -38,6 +40,21 @@
       "section_type": "worked_example",
       "heading": "Protect a garden bed",
       "body": "Suitable ground cover and mulch can reduce the direct impact of raindrops on a garden bed. Local agricultural guidance should inform site-specific practices."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Compare soil and water observations",
+      "body": "With the teacher, compare two small samples of clean soil in separate labelled containers. Add the same small measured amount of water to each and observe how quickly water enters or drains. Do not taste soil, inhale dust or handle contaminated samples. Record the observations and explain why different soils may provide different conditions for roots."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Plan care for a garden bed",
+      "body": "Choose a familiar crop from a teacher-approved example. Make a simple table showing what you would observe about soil moisture, plant condition and ground cover. Suggest one action for a bed that is too dry and one for a bed that remains waterlogged. State when local agricultural advice is needed."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Use evidence to explain plant needs",
+      "body": "Write two sentences explaining how soil and water support plant growth. Refer to one observation from the comparison activity and identify one limitation, such as the small sample not representing every field condition."
     }
   ],
   "practice_questions": [
@@ -91,7 +108,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "9d60e6167b49ad54e044822811a2ae0cbc07761727e85e5d1a659dff21ba3372",
+  "content_hash": "4eee1283871de0529b1e334c34cd0248bc9b0532c9800de92d1f89810e89049c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
