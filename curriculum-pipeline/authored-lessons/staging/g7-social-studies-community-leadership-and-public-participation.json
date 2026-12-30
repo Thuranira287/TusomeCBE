@@ -87,14 +87,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-social-studies-community-leadership-and-public-participation-a1",
-      "prompt": "A class is choosing a learner to coordinate a school clean-up project. Describe three fair steps the class should use to select the coordinator and explain how the chosen learner should report progress to classmates. (5 marks)",
-      "expected_answer": "1 mark for agreeing clear role requirements; 1 mark for allowing all eligible learners a fair opportunity to contribute or stand; 1 mark for a transparent selection method; 1 mark for listening to different views respectfully; 1 mark for explaining how the coordinator will report decisions/progress and remain accountable.",
+      "prompt": "Darasa linachagua mwanafunzi wa kuratibu mradi wa usafi shuleni. Eleza hatua tatu za haki zinazoweza kutumiwa kumchagua mratibu na jinsi mratibu atakavyowasilisha taarifa ya maendeleo kwa wanafunzi wenzake. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kukubaliana mahitaji ya jukumu; alama 1 kwa kuwapa wanafunzi wote wanaostahili nafasi sawa ya kujitokeza au kuchangia; alama 1 kwa kutumia njia ya wazi ya uchaguzi; alama 1 kwa kusikiliza maoni tofauti kwa heshima; alama 1 kwa kueleza jinsi mratibu atakavyotoa taarifa na kuwajibika.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-social-studies-community-leadership-and-public-participation-a2",
-      "prompt": "Learners want to raise a concern about an unsafe crossing near school. Identify two appropriate ways they can participate in community decision-making and explain what evidence or follow-up would make their contribution useful. (5 marks)",
-      "expected_answer": "1 mark for a suitable participation method such as a supervised school council discussion or written submission through an approved public channel; 1 mark for a second appropriate method; 1 mark for identifying relevant evidence such as observations recorded safely or a map of the crossing; 1 mark for explaining how to present the concern respectfully; 1 mark for identifying a safe follow-up through a responsible adult or authorised office.",
+      "prompt": "Wanafunzi wanataka kuwasilisha malalamiko kuhusu kivuko kisicho salama karibu na shule. Taja njia mbili zinazofaa za kushiriki katika maamuzi ya jamii na ueleze ushahidi au ufuatiliaji utakaofanya mchango wao uwe na manufaa. (Alama 5)",
+      "expected_answer": "Alama 1 kwa njia inayofaa kama kujadili suala hilo chini ya usimamizi katika baraza la wanafunzi au kuwasilisha maoni kupitia njia rasmi iliyoidhinishwa; alama 1 kwa njia ya pili inayofaa; alama 1 kwa kutaja ushahidi kama uchunguzi uliofanywa kwa usalama au ramani ya kivuko; alama 1 kwa kueleza jinsi ya kuwasilisha hoja kwa heshima; alama 1 kwa kutaja ufuatiliaji salama kupitia mtu mzima anayewajibika au ofisi iliyoidhinishwa.",
       "mark_allocation": 5
     }
   ],
@@ -119,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1c0a61d2fd3d4ab5586168255f80337162b0fa0eb21c134be4fdeb6092427640"
+  "content_hash": "6786d894eec477c3615c48d149a478c12837193ea9f1e2f78499f66990454dff"
 }
