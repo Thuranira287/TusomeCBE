@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-core-mathematics-using-probability-to-assess-risk-a1",
-      "prompt": "Mfuko una vitu 4 vya kijani na 6 vya njano. Uwezekano wa kijani ni upi?",
-      "expected_answer": "4/10 au 2/5.",
+      "prompt": "A bag contains 4 green and 6 yellow counters. One counter is selected at random. Calculate the probability of selecting green and express it as a fraction, decimal and percentage. (5 marks)",
+      "expected_answer": "P(green) = 4/10 = 2/5 = 0.4 = 40%, assuming each counter is equally likely to be selected.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-core-mathematics-using-probability-to-assess-risk-a2",
-      "prompt": "Kwa nini athari ni muhimu katika tathmini ya hatari?",
-      "expected_answer": "Kwa sababu tukio lenye uwezekano mdogo linaweza kuwa na athari kubwa.",
+      "prompt": "A school estimates a 1/5 chance of a minor equipment fault during a term. Explain why this does not mean exactly one fault must occur in every five terms, and identify one reason the probability model may not match actual risk. (5 marks)",
+      "expected_answer": "Probability describes likelihood under the model, not a fixed schedule. Conditions may change, events may not be independent, and the estimate may rely on limited or outdated data. Risk assessment should also consider impact.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1f40ed5f42749054edac1e1b0e48bf7034f0cac48e435565f44eb729b219abeb"
+  "content_hash": "d5130df8f6ce618d3741a7e3938ba223264eeba049e65675f50200d05fef6d79"
 }
