@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "dimension",
-      "meaning": "A key term for explaining estimating material quantities accurately."
+      "meaning": "A measured length, width, height or depth used to describe the size of a component or space."
     },
     {
       "term": "area",
-      "meaning": "A key term for explaining estimating material quantities accurately."
+      "meaning": "The amount of surface within a two-dimensional boundary, commonly calculated in square units."
     },
     {
       "term": "coverage",
-      "meaning": "A key term for explaining estimating material quantities accurately."
+      "meaning": "The area or quantity that a stated amount of a material is expected to cover under specified conditions."
     },
     {
       "term": "wastage",
-      "meaning": "A key term for explaining estimating material quantities accurately."
+      "meaning": "Material allowance for cutting, breakage, spillage or other unavoidable losses during a task."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine another example of estimating material quantities. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "body": "A classroom floor measures 6 m by 4 m. Tiles are 0.3 m by 0.3 m and the estimate includes a 10% allowance for cuts and breakage. Calculate the floor area, area covered by one tile, theoretical tile requirement and final rounded purchase quantity. State the assumptions."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g11-building-construction-material-quantity-estimates-p1",
-      "prompt": "Explain one key principle in estimating material quantities.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A rectangular floor is 6 m long and 4 m wide. Calculate its area and state the correct unit.",
+      "expected_answer": "Area = length × width = 6 × 4 = 24 m².",
+      "explanation": "Area uses square units. Do not report the answer in metres or cubic metres.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-building-construction-material-quantity-estimates-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "A tile measures 0.3 m by 0.3 m. Calculate its area and the theoretical number needed to cover a 24 m² floor before allowing for cuts.",
+      "expected_answer": "Tile area = 0.3 × 0.3 = 0.09 m². Theoretical number = 24 ÷ 0.09 = 266.67, so at least 267 whole tiles are needed before a wastage allowance.",
+      "explanation": "Keep units consistent and round a purchase quantity up to a whole tile.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-building-construction-material-quantity-estimates-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Why should a material estimate state its dimensions, coverage rate and wastage allowance? Give one limitation of a classroom estimate.",
+      "expected_answer": "These details make the estimate traceable and show the assumptions used. A classroom estimate may omit uneven surfaces, openings, site conditions, breakage variation or supplier pack sizes; it is not a professional bill of quantities.",
+      "explanation": "Accept one relevant limitation and explain why a site check may change the final order.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-building-construction-material-quantity-estimates-a1",
-      "prompt": "Describe the main ideas in estimating material quantities and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "A rectangular floor measures 6.2 m by 4.5 m. Square tiles measure 0.3 m by 0.3 m. Calculate the floor area, the area of one tile and the number of tiles to order if a 5% allowance is added for cuts and breakage. Show working and round up to a whole tile. (6 marks)",
+      "expected_answer": "Marking guide: 2 marks for 6.2 × 4.5 = 27.9 m²; 1 mark for 0.3 × 0.3 = 0.09 m²; 1 mark for 27.9 ÷ 0.09 = 310 tiles; 1 mark for adding 5% = 325.5; 1 mark for rounding up to 326 tiles. This is a classroom estimate based on the supplied dimensions.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-building-construction-material-quantity-estimates-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "State two assumptions in the estimate and explain why a site measurement or competent construction check is still required before ordering materials. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two valid assumptions (for example a rectangular level floor, exact tile dimensions, no openings or damaged substrate, stated waste rate); 1 mark for recognising actual site dimensions/conditions may differ; 1 mark for explaining that the estimate is not a professional design or final bill of quantities.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "cc87d672f2f6c1f7bc12602e5652fb6fa075cbf08a63919e6847ff75b9c94096"
+  "content_hash": "0e4141583a4963981fe7c419186848fa35105ad7c6639ec6428a9ab1eceb4612"
 }
