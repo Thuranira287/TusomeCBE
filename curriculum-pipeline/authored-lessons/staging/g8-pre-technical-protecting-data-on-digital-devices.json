@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-pre-technical-protecting-data-on-digital-devices-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "To prevent another person from accessing the learner's account or files. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "A learner uses a shared school computer to prepare a report, then receives an unexpected attachment claiming to contain the teacher's marks. Describe the safe steps the learner should take before leaving the computer and explain how to respond to the attachment. (5 marks)",
+      "expected_answer": "1 mark for saving work to the school-approved location; 1 mark for signing out/locking the session; 1 mark for not sharing passwords; 1 mark for not opening the unexpected attachment and reporting it to the teacher/authorised support person; 1 mark for explaining that the attachment may be unsafe and should be checked through an approved channel.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-pre-technical-protecting-data-on-digital-devices-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "A weak password, unknown attachment or unauthorised access. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Create a five-point data-safety checklist for using a shared school device. Include password privacy, session security, safe downloads or attachments, approved storage and what to do if a security warning appears. (5 marks)",
+      "expected_answer": "1 mark for keeping passwords private and following approved password rules; 1 mark for locking/signing out after use; 1 mark for avoiding unknown downloads/attachments; 1 mark for saving work in an approved location; 1 mark for stopping and reporting unexpected warnings or unusual behaviour.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "2c46ee803a08ba95ceb2be507e0a8d76006a3d8693527587d374e4a3dedfc0b7",
+  "content_hash": "c698e0bfdd4495248fb2a8e27957183905ec2598e08a39427c3da4da19d885d7",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
