@@ -17,47 +17,47 @@
   "key_vocabulary": [
     {
       "term": "portfolio",
-      "meaning": "Selected collection showing process and development"
+      "meaning": "A deliberately selected collection of artworks and supporting process evidence that communicates an artist’s ideas, development and choices."
     },
     {
       "term": "curation",
-      "meaning": "Purposeful selection and arrangement"
+      "meaning": "The purposeful selection, ordering and presentation of artworks for a particular audience or theme."
     },
     {
       "term": "artist statement",
-      "meaning": "Short explanation of artwork ideas and methods"
+      "meaning": "A concise first-person explanation of an artwork or portfolio’s central idea, materials, process and significant artistic decisions; it guides viewers without prescribing a single interpretation."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
       "heading": "Connect to a real situation",
-      "body": "Introduce curating an art portfolio and writing an artist statement through a familiar school, home or community situation. Ask learners what they already know and what evidence would help answer the question."
+      "body": "A learner has kept sketches, material experiments and finished artworks from one project. Discuss how a viewer might understand the development of an idea from this evidence. Explain why a portfolio should be selected for a purpose rather than assembled as an unfiltered collection."
     },
     {
       "section_type": "explanation",
       "heading": "Understand the key idea",
-      "body": "A portfolio is more than finished pieces. Selection should show intention, development and relevant decisions. A coherent sequence helps viewers understand relationships. An artist statement identifies the idea, materials, process and choices without dictating every interpretation. Credit collaborators and present only work you may share."
+      "body": "A portfolio is more than finished pieces. Select work that demonstrates intention, development and relevant decisions. Arrange pieces so that viewers can follow relationships between observation, experimentation, revision and outcome. An artist statement identifies the central idea, materials, process and significant choices without dictating every interpretation. Credit collaborators, identify your own contribution and present only work you have permission to share."
     },
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A learner selects three original drawings showing observation, experimentation and a final composition. The sequence shows how early studies informed later choices."
+      "body": "A learner selects four original works from a project about a local market: an observational drawing of a stall, a tonal study of its forms, colour experiments using different media, and a revised final composition informed by those experiments. The sequence shows how observation and testing informed the final decisions. An unrelated landscape is excluded because it does not support the portfolio’s stated theme."
     },
     {
       "section_type": "guided_practice",
       "heading": "Guided practice",
-      "body": "Review five fictional artworks. Select three, order them and explain the connection."
+      "body": "Examine five fictional portfolio items: (1) an observational drawing of a market stall; (2) a tonal study of the same stall; (3) two colour experiments using different media; (4) a revised final composition using one tested colour approach; and (5) an unrelated landscape drawing. Select four items, order them for a viewer, and explain how each selected item contributes to the theme and development. Identify one item to exclude and justify the decision."
     },
     {
       "section_type": "independent_practice",
       "heading": "Independent practice",
-      "body": "Curate a four-piece portfolio and write a 100–150 word statement describing theme, materials, process and one revised decision."
+      "body": "Curate a four-piece portfolio from your own original work or a teacher-approved set. Arrange the pieces to show observation, experimentation, revision and outcome where relevant. Write a 100–150 word artist statement naming the central idea, materials, process, one revised decision and any collaborator’s contribution. Add a short caption to each piece explaining its role in the sequence."
     },
     {
       "section_type": "reflection",
       "heading": "Reflect and check",
-      "body": "Explain curating an art portfolio and writing an artist statement in your own words. Identify supporting evidence, one possible error or limitation and how you would check it."
+      "body": "Review your portfolio as if you were an unfamiliar viewer. Identify the strongest evidence of development, one selection or sequencing decision you would change, and how your artist statement helps viewers understand your intention without telling them what they must think."
     }
   ],
   "practice_questions": [
@@ -86,7 +86,7 @@
   "assessment_questions": [
     {
       "question_id": "g12-fine-arts-curating-portfolio-artist-statement-a1",
-      "prompt": "You have five original artworks from one project: an early observational study, two experiments with materials, a revised composition and a final piece. Select four and arrange them as a portfolio that communicates the development of one idea. Explain the order and one work you chose to leave out. (5 marks)",
+      "prompt": "You have five original works from one project: an observational drawing of a market stall, a tonal study of the same stall, two colour experiments, a revised final composition informed by those experiments, and an unrelated landscape. Select four and arrange them as a portfolio that communicates the development of one idea. Explain the order and one work you chose to leave out. (5 marks)",
       "expected_answer": "1 mark for selecting four relevant original works; 1 mark for a logical sequence; 1 mark for explaining how the sequence shows development; 1 mark for explaining a purposeful exclusion; 1 mark for a clear connection to the intended idea/theme.",
       "mark_allocation": 5
     },
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f09723da4d2911dd0f0861b19cca1aefb8c4fa2d602f636828916a8349e73882"
+  "content_hash": "ddd97f8aa869621b6deb66e2e874243ca91d93e4c031b70f8886967bd634eb83"
 }
