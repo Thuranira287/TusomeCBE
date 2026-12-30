@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-hre-scriptures-guidance-peace-harmony-assessment-1",
-      "prompt": "Explain how a selected scriptural teaching may guide daily conduct and promote harmony.",
-      "expected_answer": "Identify a value from an approved HRE source and connect it to a practical action that supports peaceful relationships.",
-      "mark_allocation": 4
+      "prompt": "Choose one teaching from an approved HRE scripture or learning resource studied in class. Identify its tradition and explain one value it communicates and one practical action that could promote peace or harmony at school. (5 marks)",
+      "expected_answer": "1 mark for accurately identifying the teaching/source and tradition; 1 mark for naming a relevant value; 1 mark for explaining the value in context; 1 mark for a realistic school action; 1 mark for showing how the action may promote peace or harmony.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-hre-scriptures-guidance-peace-harmony-assessment-2",
-      "prompt": "Prepare two statements for a personal code of conduct and explain the values behind them.",
-      "expected_answer": "Statements should be practical, respectful and linked to values discussed in class, with source context identified where appropriate.",
+      "prompt": "Prepare two statements for a personal code of conduct based on two teachings studied in the lesson. For each statement, identify the value and explain how you would apply it while respecting people from other traditions. (5 marks)",
+      "expected_answer": "1 mark for first practical statement; 1 mark for linking it to a relevant value/source; 1 mark for second practical statement; 1 mark for linking it to a relevant value/source; 1 mark for explaining respectful conduct across different traditions without treating them as identical.",
       "mark_allocation": 5
     }
   ],
@@ -121,7 +121,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "295cef463a26b650fc3fecc7df21daa728642c8a105dadafcdf7866af101f147",
+  "content_hash": "510852c2ec18f2d284720b02cc8eb1234edfe29f8a274d5d676025670bc1fe23",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
