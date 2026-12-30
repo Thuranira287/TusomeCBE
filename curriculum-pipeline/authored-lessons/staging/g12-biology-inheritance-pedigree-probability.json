@@ -64,37 +64,37 @@
   "practice_questions": [
     {
       "question_id": "g12-biology-inheritance-pedigree-probability-p1",
-      "prompt": "State the central principle used in this lesson and define one key term.",
-      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
-      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "prompt": "For a recessive condition, two carrier parents have genotypes Aa and Aa. What proportion of offspring is predicted to have genotype aa?",
+      "expected_answer": "The cross gives AA, Aa, Aa and aa. One of four outcomes is aa, so the predicted probability is 25%.",
+      "explanation": "Use a Punnett square or list the equally likely allele combinations. The probability applies to each conception under the model.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-biology-inheritance-pedigree-probability-p2",
-      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
-      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
-      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "prompt": "A carrier (Aa) and a non-carrier (AA) have children. Give the expected genotype proportions and state whether any child is expected to have the recessive condition.",
+      "expected_answer": "50% AA and 50% Aa; 0% aa under this simple model. No child is predicted to have the recessive condition, although half are expected to be carriers.",
+      "explanation": "Each parent contributes one allele. A recessive phenotype requires two recessive alleles in this model.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-biology-inheritance-pedigree-probability-p3",
-      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
-      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
-      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "prompt": "Explain why a 25% probability does not mean exactly one affected child in every four births, and identify one assumption of a simple pedigree model.",
+      "expected_answer": "Each conception is an independent probability event, so a family may have more or fewer affected children than the expected proportion. The model assumes the stated inheritance pattern and accurate family information.",
+      "explanation": "Expected proportions describe long-run probability, not a guaranteed sequence. Real pedigrees may be affected by incomplete records, new variants or more complex inheritance.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-biology-inheritance-pedigree-probability-a1",
-      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
-      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "prompt": "A recessive condition is represented by allele a. Both parents are carriers (Aa × Aa). Draw or describe the possible offspring genotypes, calculate the probability of an affected child, and calculate the probability of a carrier child. (6 marks)",
+      "expected_answer": "Show parental gametes A and a from each parent (1). List AA, Aa, Aa and aa (2). Affected aa = 1/4 = 25% (1). Carriers Aa = 2/4 = 50% (1). State that each conception has the same modelled probabilities (1).",
       "mark_allocation": 6
     },
     {
       "question_id": "g12-biology-inheritance-pedigree-probability-a2",
-      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
-      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "prompt": "In a pedigree, two unaffected parents have an affected child. Explain why this may support recessive inheritance and give two cautions when interpreting the pedigree. (4 marks)",
+      "expected_answer": "Both parents may be unaffected carriers and pass allele a to the child (1). Child receives two recessive alleles (1). Cautions include incomplete/incorrect family data, small family size, a different inheritance pattern or a new genetic change; any two (2).",
       "mark_allocation": 4
     }
   ],
@@ -120,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "28e8d071d87b8b9998f65bf5c241df1d4155cf14f99f3a44bddb7a374be1d337"
+  "content_hash": "393c0f1626625355b1b3078c01c63a7bf2d26fc5bdff399048f2ddc65eff47c6"
 }
