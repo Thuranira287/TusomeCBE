@@ -37,17 +37,17 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano",
-      "body": "Kifungu kikieleza jinsi wanafunzi walivyopanda miti shuleni, wazo kuu linaweza kuwa utunzaji wa mazingira. Majina ya wanafunzi na aina za miti ni maelezo yanayosaidia."
+      "body": "Soma kifungu hiki cha kubuni:\n\nJuma na dada yake walipanda miche miwili ya mti karibu na shule. Kwanza, walichimba mashimo madogo kwa msaada wa mwalimu. Kisha waliweka miche na kufunika mizizi kwa udongo. Waliimwagilia maji kidogo. Kila Ijumaa waliangalia miche na kuondoa magugu. Baada ya wiki kadhaa, majani mapya yalitokea.\n\nWazo kuu ni utunzaji wa miche ya miti karibu na shule. Wahusika ni Juma, dada yake na mwalimu. Maelezo yanayounga mkono wazo kuu ni kupanda miche miwili, kuimwagilia na kuondoa magugu kila Ijumaa."
     },
     {
       "section_type": "guided_practice",
       "heading": "Soma kwa makini",
-      "body": "Soma kifungu kifupi kilichoandaliwa na mwalimu. Piga mstari chini ya sentensi inayobeba wazo kuu na duara majina ya wahusika."
+      "body": "Soma tena kifungu cha Juma na dada yake. Pigia mstari sentensi inayoonyesha wazo kuu. Zungushia majina ya wahusika. Kisha taja matendo mawili yaliyosaidia miche kukua."
     },
     {
       "section_type": "independent_practice",
       "heading": "Jibu kwa sentensi",
-      "body": "Andika sentensi moja kueleza wazo kuu na sentensi nyingine kutaja taarifa mbili muhimu kutoka kifunguni."
+      "body": "Soma kifungu cha kubuni ulichopewa na mwalimu. Andika sentensi moja kueleza wazo kuu na sentensi nyingine kutaja maelezo mawili muhimu. Tumia maneno au matukio yaliyomo kwenye kifungu kuthibitisha majibu yako."
     },
     {
       "section_type": "reflection",
@@ -81,8 +81,8 @@
   "assessment_questions": [
     {
       "question_id": "g4-kiswahili-kusoma-na-kuelewa-kifungu-a1",
-      "prompt": "Soma kifungu kifupi na uandike wazo kuu pamoja na maelezo mawili.",
-      "expected_answer": "Jibu hutegemea kifungu; wazo kuu liwe sahihi na maelezo yawe yametajwa kwenye kifungu.",
+      "prompt": "Soma kifungu hiki: Juma na dada yake walipanda miche miwili ya mti karibu na shule. Kwanza, walichimba mashimo madogo kwa msaada wa mwalimu. Kisha waliweka miche na kufunika mizizi kwa udongo. Waliimwagilia maji kidogo. Kila Ijumaa waliangalia miche na kuondoa magugu. Baada ya wiki kadhaa, majani mapya yalitokea. Kisha andika wazo kuu na maelezo mawili yanayounga mkono wazo hilo. (alama 5)",
+      "expected_answer": "Wazo kuu: Juma na dada yake wanatunza miche ya miti karibu na shule. Alama 2 kwa wazo kuu sahihi; alama 1 kwa kila maelezo mawili sahihi kutoka kifunguni, kama kupanda miche, kumwagilia au kuondoa magugu.",
       "mark_allocation": 5
     }
   ],
@@ -100,7 +100,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "8cd78423295e43a92b569b6e34f74308bb2cfd58049f8658a81b2b1cdc2f1963",
+  "content_hash": "05e78f14f2f4f4357790a51683bca300347897d29f622a2987c666120d104527",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
