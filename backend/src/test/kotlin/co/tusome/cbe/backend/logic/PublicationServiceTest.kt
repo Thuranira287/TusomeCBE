@@ -141,6 +141,35 @@ class PublicationServiceTest {
         assertTrue(result.isFailure, "Mismatched hash must fail publication")
     }
     @Test
+    fun contentReviewerMustBeIndependentFromSourceApprover() {
+        val root = Json.parseToJsonElement(publicationJson).jsonObject.toMutableMap()
+        val review = root.getValue("review_status").jsonObject.toMutableMap()
+        review["reviewed_by"] = JsonPrimitive(sourceReviewerAccount.email)
+        root["review_status"] = JsonObject(review)
+
+        val draft = JsonObject(root).toString()
+        val hash = CurriculumVerifier.sha256Hex(CurriculumVerifier.canonicalJson(draft))
+        root["content_hash"] = JsonPrimitive(hash)
+        review["content_hash"] = JsonPrimitive(hash)
+        root["review_status"] = JsonObject(review)
+        val independentlyInvalidatedReview = JsonObject(root).toString()
+
+        val result = PublicationService().publishUnit(
+            "g4-math-1.6-fractions",
+            hash,
+            "v1",
+            independentlyInvalidatedReview,
+            adminAccount
+        )
+
+        assertTrue(result.isFailure)
+        assertEquals(
+            "Curriculum content reviewer must be a different administrator from the source approver",
+            result.exceptionOrNull()?.message
+        )
+    }
+
+    @Test
     fun sourceRegistrationRejectsNonstandardHttpsPorts() {
         val service = PublicationService()
         val source = CurriculumSourceRegistration(
