@@ -70,21 +70,21 @@
       "question_id": "g9-creative-arts-and-sports-elements-of-a-play-p1",
       "prompt": "What is the theme of a play?",
       "expected_answer": "The central idea or message explored through the play.",
-      "explanation": "Theme helps an audience understand what the creative work is about.",
+      "explanation": "A theme is the central idea explored through the characters and events; it is not simply the title or a list of events.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g9-creative-arts-and-sports-elements-of-a-play-p2",
       "prompt": "What is the difference between conflict and resolution?",
       "expected_answer": "Conflict is the problem or struggle in the play; resolution is how that problem is addressed or settled.",
-      "explanation": "Both elements help organise the plot and give the scene direction.",
+      "explanation": "Conflict is the problem or struggle that drives the action, while resolution shows how that problem is settled or deliberately left open.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g9-creative-arts-and-sports-elements-of-a-play-p3",
       "prompt": "How can setting influence a play?",
       "expected_answer": "Setting establishes where and when events happen and can affect characters, actions, props and the audience’s understanding.",
-      "explanation": "A clear setting helps make the performance coherent.",
+      "explanation": "Setting establishes when and where the play occurs and can influence characters' choices, mood and the actions that are possible.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -120,7 +120,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "a8de760e7e18677f09e8fa29df95ade52451e0bc602c32fa9b1967086201c97a",
+  "content_hash": "ce4de159cbefc4994f665d46dfc27c3e09860074384fd9aafe58d4b42a83786e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

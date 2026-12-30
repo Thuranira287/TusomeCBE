@@ -61,21 +61,21 @@
       "question_id": "g9-cas-careers-p1",
       "prompt": "Name two careers connected to Creative Arts and Sports.",
       "expected_answer": "Examples include photographer, coach, designer, performer, event organiser or sports official.",
-      "explanation": "The learning area supports a wide range of creative and sport-related roles.",
+      "explanation": "Creative Arts and Sports include roles in making, performing, coaching, design, photography, officiating and organising events.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g9-cas-careers-p2",
       "prompt": "Why is consent important in event photography?",
       "expected_answer": "People should have a say in whether their image is captured or shared.",
-      "explanation": "Ethical practice respects privacy and dignity.",
+      "explanation": "Consent means people can make an informed choice about whether their image is captured, stored or shared, and for what purpose.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g9-cas-careers-p3",
       "prompt": "Name two factors to consider when planning a small creative enterprise.",
       "expected_answer": "Costs, audience, quality, safety, fair payment or rights to use materials.",
-      "explanation": "A responsible plan considers both practical and ethical requirements.",
+      "explanation": "A responsible enterprise plan estimates costs, identifies its audience, sets a fair price and considers safety, consent, payment and rights to use materials.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "292cd985590011a2c38a090eb8bf3e44c480642fa166a68716b88523fbfcfc0f",
+  "content_hash": "2906826a469643747b0fed7131a22e9bdf49f19f215cbe92ec3ac0e4ad0b58d9",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

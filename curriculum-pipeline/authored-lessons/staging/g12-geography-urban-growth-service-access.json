@@ -65,21 +65,21 @@
       "question_id": "g12-geography-urban-growth-service-access-p1",
       "prompt": "A fictional neighbourhood is 1.5 km from a clinic but has an infrequent bus service. Explain why distance alone may not describe residents' access.",
       "expected_answer": "Travel time, transport frequency, cost, mobility needs, opening hours and clinic capacity also affect access.",
-      "explanation": "Accessibility has several dimensions.",
+      "explanation": "Distance is only one part of accessibility; travel time, service frequency, cost, opening hours, mobility needs and service capacity also matter.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-geography-urban-growth-service-access-p2",
       "prompt": "A service-access indicator records the number of households within 2 km of a clinic. State one strength and one limitation of this indicator.",
       "expected_answer": "It is measurable and allows comparison, but it does not show travel time, cost, barriers, clinic capacity or whether the route is safe.",
-      "explanation": "Clear definitions support comparison.",
+      "explanation": "A distance indicator is easy to measure and compare, but it cannot show route safety, affordability, waiting time or whether the service can meet demand.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-geography-urban-growth-service-access-p3",
       "prompt": "Why should a service-access dataset include the date and method of collection?",
       "expected_answer": "Services, routes, population and capacity change; dates and methods help judge whether comparisons are current and reliable.",
-      "explanation": "Old information may not describe current access.",
+      "explanation": "Collection dates and methods help users judge whether a dataset is current and comparable, because routes, prices, population and service capacity can change.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "89e6d1d29980cae10092ae8ba8fbe9dfcad1ac29da1e3f819b99918f13e7ca14"
+  "content_hash": "01c53fb063156721cd9562c432f6d80b78a827354a7bd3c3e13d81a99390fc92"
 }

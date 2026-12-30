@@ -61,21 +61,21 @@
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-practice-1",
       "prompt": "Name two factors to consider when exploring a career.",
       "expected_answer": "Interests, abilities, required skills, learning routes or working conditions.",
-      "explanation": "A balanced choice uses several kinds of information rather than a single assumption.",
+      "explanation": "Compare interests with abilities, skills, learning routes and working conditions; a suitable pathway should not be selected from one factor alone.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-practice-2",
       "prompt": "Why should career information be checked using reliable sources?",
       "expected_answer": "To reduce the risk of making choices based on outdated or inaccurate claims.",
-      "explanation": "Reliable information supports informed learning and career decisions.",
+      "explanation": "Course entry rules, costs and accreditation can change. Check current information from an official regulator, recognised provider or trusted career adviser.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-practice-3",
       "prompt": "Does choosing an area of interest mean a learner can never change direction? Explain.",
       "expected_answer": "No. Interests and plans can develop as a learner gains knowledge and experience.",
-      "explanation": "Career development is an ongoing process, not a one-time irreversible decision.",
+      "explanation": "Interests and abilities can develop with experience, new learning and changing opportunities, so career exploration is an ongoing process.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "2c9fb38f84129f37b6b995f6c2d09b02a384ac706ef372af715c8bfbdc19d7d4",
+  "content_hash": "c1ea519bd71dae2f804e9e61d892b6ee61222b82ae4519fe48e605f97a76bd34",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

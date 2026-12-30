@@ -17,15 +17,15 @@
   "key_vocabulary": [
     {
       "term": "simple machine",
-      "meaning": "A basic device changing force or motion"
+      "meaning": "A basic mechanical device that changes the size or direction of a force or the distance over which it acts."
     },
     {
       "term": "mechanical advantage",
-      "meaning": "Ratio of output force to input force"
+      "meaning": "The ratio of output force to input force. It describes force multiplication and does not mean that a machine creates energy."
     },
     {
       "term": "fulcrum",
-      "meaning": "Pivot point of a lever"
+      "meaning": "The fixed pivot or support point about which a lever rotates."
     }
   ],
   "sections": [
@@ -65,21 +65,21 @@
       "question_id": "g12-power-mechanics-mechanical-advantage-simple-machines-p1",
       "prompt": "A machine applies an input force of 40 N and produces an output force of 120 N. Calculate its mechanical advantage.",
       "expected_answer": "Mechanical advantage = output force ÷ input force = 120 ÷ 40 = 3.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "explanation": "Mechanical advantage = output force ÷ input force = 120 N ÷ 40 N = 3. The output force is three times the input force in the stated model.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-power-mechanics-mechanical-advantage-simple-machines-p2",
       "prompt": "A machine receives 200 J of work and transfers 150 J as useful output. Calculate its efficiency as a percentage.",
       "expected_answer": "Efficiency = (useful output ÷ input) × 100 = (150 ÷ 200) × 100 = 75%.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "explanation": "Efficiency = useful output work ÷ input work × 100% = 150 ÷ 200 × 100% = 75%.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-power-mechanics-mechanical-advantage-simple-machines-p3",
       "prompt": "Why does friction reduce the efficiency of a real simple machine?",
       "expected_answer": "Some input energy is transferred to heating, sound or other non-useful forms, so useful output work is less than input work.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "explanation": "Friction converts some useful mechanical energy into heat and sound, so less input work is transferred as useful output.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "17fa006f00b98d64a4c83491b0665d141f87c489b90f84aea9d0c7f954fe5435"
+  "content_hash": "4e46d51464da17f03338564b46d975a243623d0dcf4289ef81fed696c8e0d73d"
 }

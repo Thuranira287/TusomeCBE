@@ -70,21 +70,21 @@
       "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-p1",
       "prompt": "What is a character in a verse?",
       "expected_answer": "A person, animal or imagined figure presented in the verse.",
-      "explanation": "Identifying the character helps a reader understand who or what the verse focuses on.",
+      "explanation": "A character is the person, animal or imagined figure presented in the verse; use words from the verse to identify it.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-p2",
       "prompt": "How can a reader identify the setting?",
       "expected_answer": "Look for details that indicate where and when the events or description take place.",
-      "explanation": "Setting details may be stated directly or suggested through words in the verse.",
+      "explanation": "Look for place, time, weather or other details that show where and when the verse occurs.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-p3",
       "prompt": "Why should a learner use evidence from the verse when describing its theme?",
       "expected_answer": "Evidence connects the interpretation to the actual words and details rather than an unsupported guess.",
-      "explanation": "A theme is an interpretation that should be justified from the creative work.",
+      "explanation": "A theme is an interpretation of the central idea; support it with a word, image or event from the verse rather than guessing.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -120,7 +120,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "6c5ba05bcc09f082a0adf7db2a1efb8ea7da2b4874d989d949ada7752a3080c2",
+  "content_hash": "5e04ef6e5ab530012c28d140e6a9afae0e9440837e0b0a66a46cc61700ac99e2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
