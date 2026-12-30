@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "soil erosion",
+      "meaning": "The removal or movement of topsoil by agents such as running water or wind."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "run-off",
+      "meaning": "Water that flows over the ground surface instead of soaking into the soil."
+    },
+    {
+      "term": "contour barrier",
+      "meaning": "A barrier placed along a contour line to slow water flow and reduce soil movement on a slope."
+    },
+    {
+      "term": "grass strip",
+      "meaning": "A planted strip of grass that can slow surface run-off and help trap moving soil."
     }
   ],
   "sections": [
@@ -111,7 +119,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "9f3a2baa37ebffb82cf390497d0da1f31a5af0ff2dafadafabf658df246a68ff",
+  "content_hash": "945f8fe18c4dbf2a44ce68385dfb067855200e81a61c5af15b817417fae5129d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
