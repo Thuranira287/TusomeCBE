@@ -17,15 +17,15 @@
   "key_vocabulary": [
     {
       "term": "perspective",
-      "meaning": "Representing space on a flat surface"
+      "meaning": "A way of representing three-dimensional space on a two-dimensional surface from a particular viewpoint. Linear perspective uses a horizon line and vanishing point; overlap and relative size also help suggest depth."
     },
     {
       "term": "proportion",
-      "meaning": "Relative size of parts"
+      "meaning": "The relative size of one part compared with another part or the whole artwork. Consistent proportion helps forms look coherent and believable."
     },
     {
       "term": "overlap",
-      "meaning": "One form placed partly in front of another"
+      "meaning": "A depth cue in which one form partly covers another; the covered form is read as farther away, while the covering form appears nearer."
     }
   ],
   "sections": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "59fd602f343681e3dda013ba146c0047f18d8ad0729637e013eeb973bd7bf6b0"
+  "content_hash": "1504d2ade62da5ed3ae672a0999242d3d1e5aa8f220f563cc6ce0a0772c5ed62"
 }
