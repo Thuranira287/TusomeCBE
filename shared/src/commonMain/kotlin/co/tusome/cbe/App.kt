@@ -258,6 +258,7 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
                 is Screen.AdminDashboard -> AdminDashboardScreen(
+                    apiClient = apiClient,
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
                     onLogout = {
                         syncScope.launch {
