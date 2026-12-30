@@ -16,16 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "concept",
-      "meaning": "The main idea being studied."
+      "term": "variable",
+      "meaning": "A letter or symbol representing a number whose value may be unknown or may change."
     },
     {
-      "term": "method",
-      "meaning": "An ordered way of solving a problem."
+      "term": "coefficient",
+      "meaning": "The numerical factor multiplying a variable, for example 5 in 5x."
     },
     {
-      "term": "verify",
-      "meaning": "To check that a result or statement is correct."
+      "term": "constant",
+      "meaning": "A fixed number without a variable, such as 3 in 4a + 3."
+    },
+    {
+      "term": "like terms",
+      "meaning": "Terms with the same variable part raised to the same power, so their coefficients can be combined."
     }
   ],
   "sections": [
@@ -86,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-assessment-1",
-      "prompt": "Simplify 4a + 2a + 3.",
-      "expected_answer": "6a + 3.",
-      "mark_allocation": 4
+      "prompt": "Rahisisha 5x + 3 − 2x + 4. Onyesha jinsi unavyotambua na kuunganisha vipashio vinavyofanana, kisha andika jibu kwa mpangilio. (5 marks)",
+      "expected_answer": "1 mark for identifying 5x and −2x as like terms; 1 mark for combining coefficients 5 − 2; 1 mark for keeping constants separate; 1 mark for combining 3 + 4; 1 mark for the correct result 3x + 7.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-mathematics-algebraic-expressions-and-like-terms-assessment-2",
-      "prompt": "Write an expression for five more than twice n.",
-      "expected_answer": "2n + 5.",
-      "mark_allocation": 4
+      "prompt": "Andika usemi wa “tano zaidi ya mara mbili ya n”, kisha hesabu thamani yake ikiwa n = 4. Eleza kwa nini 5 haiunganishwi na 2n. (5 marks)",
+      "expected_answer": "1 mark for writing 2n + 5; 1 mark for substituting n = 4; 1 mark for calculating 2 × 4; 1 mark for the result 13; 1 mark for explaining that 2n and 5 are unlike terms.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +115,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "b02f83bb76b1541f26cf5bdb43674689b17b6c1634b46604d3d9431564cc9c44",
+  "content_hash": "645d6d7719b3a44cba311b3b5f02c56a56506e761b331403ef3791d4be884c77",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
