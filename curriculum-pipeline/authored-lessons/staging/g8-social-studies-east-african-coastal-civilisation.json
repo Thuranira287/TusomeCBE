@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g8-social-studies-east-african-coastal-civilisation-practice-3",
-      "prompt": "Explain one important idea from \"Early visitors and the growth of East African coastal civilisation\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of early visitors and the growth of east african coastal civilisation accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "Explain how seasonal monsoon winds could encourage contact between East Africa and other Indian Ocean communities, and name one kind of evidence historians could examine.",
+      "expected_answer": "Seasonal wind patterns made some sailing journeys more predictable at particular times of year, supporting travel and exchange. Evidence may include port remains, artefacts, written accounts, languages, architecture or trade goods, interpreted with context.",
+      "explanation": "Avoid treating one artefact or account as proof of every visitor's identity or the full history of a settlement.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g8-social-studies-east-african-coastal-civilisation-assessment-1",
       "prompt": "Explain three factors that encouraged interaction along the East African coast.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for each of three explained factors. Relevant factors include the coastline and natural harbours, seasonal monsoon winds, sailing knowledge, port settlements, demand for goods, fishing/agriculture and links between coastal and inland trade routes. Each factor must be linked to increased contact or exchange.",
       "mark_allocation": 6
     },
     {
       "question_id": "g8-social-studies-east-african-coastal-civilisation-assessment-2",
       "prompt": "Describe two effects of cultural or commercial exchange with examples.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for each effect: 1 for identifying a specific effect (for example exchange of goods, language, food, artistic practices, technologies or ideas) and 1 for a relevant example or explanation. Recognise adaptation and local agency; avoid presenting coastal communities as passive or culturally uniform.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "5bf6bfee03d28bff1859f38f6067bf4ed3006ac056017cb6731d973eadd12327",
+  "content_hash": "d77d1c203f3989a0eed7f70140b990927c902a04d4cb8f0092f7a48d124af835",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
