@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-mandarin-chinese-directions-a1",
-      "prompt": "Translate 请问，图书馆在哪里？ and 一直走 into English. Explain which phrase is the polite question and which gives a direction. (5 marks)",
-      "expected_answer": "The first means “Excuse me, where is the library?” and is a polite question. The second means “Go straight ahead” and is an instruction.",
-      "mark_allocation": 4
+      "prompt": "Ramani ya kubuni inaonyesha maktaba iko kushoto mwa benki. Tafsiri 请问，图书馆在哪里？ na 一直走, kisha eleza ni kauli ipi ni swali la heshima na ipi ni maelekezo. (5 marks)",
+      "expected_answer": "2 marks for accurate translations: “Excuse me, where is the library?” and “Go straight ahead”; 1 mark for identifying the first as a polite question; 1 mark for identifying the second as an instruction; 1 mark for explaining that the map/context helps interpret the location rather than adding unsupported route details.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-mandarin-chinese-directions-a2",
-      "prompt": "Write a short two-line Mandarin directions dialogue using characters and pinyin. Include a polite question and one direction, then provide the English meaning. (5 marks)",
-      "expected_answer": "A suitable answer includes a polite question such as 请问，图书馆在哪里？ and a direction such as 一直走 or 向左转, with accurate pinyin and English gloss.",
-      "mark_allocation": 6
+      "prompt": "Andika mazungumzo mafupi ya mistari minne kwa Mandarin yanayouliza mahali pa maktaba na kutoa mwelekeo mmoja. Jumuisha herufi za Kichina, pinyin na maana ya Kiingereza. (5 marks)",
+      "expected_answer": "1 mark for a polite question in Chinese characters; 1 mark for suitable pinyin; 1 mark for a correct direction such as 一直走 or 向左转; 1 mark for a matching English meaning; 1 mark for a coherent and polite exchange.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f47a5b5e740ab40482e1eadd0ecaec429734135394ff60c9aa26424d59e4294c"
+  "content_hash": "0ff8fd39401ed42167392f078405a4366d56a8cddd0da09ef8fcc90230d25da6"
 }
