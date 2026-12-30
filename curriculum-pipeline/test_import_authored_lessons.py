@@ -115,7 +115,11 @@ class AuthoredLessonImportTests(unittest.TestCase):
     @patch.object(importer, "validate_lesson", return_value=[])
     def test_apply_posts_exact_content_and_hash(self, _validator):
         loaded = importer.load_pending_lessons(self.directory)
-        session = FakeSession()
+        session = FakeSession(response=FakeResponse(payload={
+            "lessonId": self.lesson["lesson_id"],
+            "contentHash": self.lesson["content_hash"],
+            "status": "PENDING_REVIEW",
+        }))
         importer.import_lessons(loaded, session, "https://api.example.org", True)
         self.assertEqual(1, len(session.calls))
         url, kwargs = session.calls[0]
