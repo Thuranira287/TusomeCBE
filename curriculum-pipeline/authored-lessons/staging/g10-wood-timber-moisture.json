@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "grain direction",
-      "meaning": "A key concept used when studying wood technology."
+      "meaning": "The direction in which wood fibres and growth features run within a piece of timber."
     },
     {
       "term": "moisture content",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "The mass of water in timber expressed as a percentage of its oven-dry mass."
     },
     {
       "term": "shrinkage",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "A reduction in timber dimensions as its moisture content decreases below the fibre-saturation region."
     },
     {
       "term": "swelling",
-      "meaning": "A concept supporting safe and responsible application."
+      "meaning": "An increase in timber dimensions as it absorbs moisture below the fibre-saturation region."
     }
   ],
   "sections": [
@@ -73,22 +73,22 @@
   "practice_questions": [
     {
       "question_id": "g10-wood-timber-moisture-p1",
-      "prompt": "State two important principles involved in timber grain, moisture and dimensional change.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "prompt": "Explain why timber can shrink or swell when its moisture content changes.",
+      "expected_answer": "Timber exchanges moisture with its surroundings. As moisture content changes, its dimensions can change; movement differs along and across the grain.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-wood-timber-moisture-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "prompt": "A supplied board record shows moisture content falling from 20% to 12%. State one reason this change matters before fitting the board indoors.",
+      "expected_answer": "The board may shrink as it dries, so dimensions and fit may change. The timber should be assessed and allowed to reach suitable service conditions before installation.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-wood-timber-moisture-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "prompt": "Why should two timber boards not automatically be assumed to move by the same amount when their moisture content changes?",
+      "expected_answer": "Species, grain orientation, defects, initial moisture content, dimensions and drying conditions can differ, affecting movement.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
       "difficulty": "PROFICIENT"
     }
@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-wood-timber-moisture-a1",
-      "prompt": "Explain the key principles of timber grain, moisture and dimensional change and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "A timber panel is installed while wetter than the indoor environment. Predict one likely dimensional change as it dries and explain how grain direction affects the movement. (5 marks)",
+      "expected_answer": "The panel is likely to shrink as moisture content falls. Movement is generally greater tangentially than radially and much smaller longitudinally; accept accurate explanation that movement varies with grain direction.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-wood-timber-moisture-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "A learner proposes sealing a timber board to guarantee that it will never change size. Evaluate the claim and recommend two responsible design or maintenance considerations. (5 marks)",
+      "expected_answer": "A finish may slow moisture exchange but does not eliminate it or guarantee zero movement. Allow for movement in design, use appropriately seasoned/acclimatised timber, protect from moisture extremes and inspect/maintain the product. Avoid dusty cutting without workshop controls.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2906939aa5d9d4ebb0608e0cb69b26e7f9c33ab234bdd2b22899e48cefbf1233"
+  "content_hash": "29e3bd889f551781e12521fc837fa7a4bf99d29e86d1e21aadc2f463d361d5df"
 }
