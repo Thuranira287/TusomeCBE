@@ -81,9 +81,15 @@
   "assessment_questions": [
     {
       "question_id": "g5-science-technology-reversible-and-irreversible-changes-a1",
-      "prompt": "Give one reversible and one irreversible change, with a reason for each.",
-      "expected_answer": "Example: melting ice is reversible because water can freeze; tearing paper is not easily reversible because the original sheet cannot be restored exactly.",
-      "mark_allocation": 4
+      "prompt": "Panga mabadiliko haya katika makundi ya yanayoweza kurudishwa na yasiyoweza kurudishwa kwa urahisi: barafu kuyeyuka, maji kuganda, karatasi kuraruliwa na yai kupikwa. Toa sababu kwa makundi yote mawili. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuweka kuyeyuka kwa barafu kama mabadiliko yanayoweza kurudishwa; alama 1 kwa kuweka kuganda kwa maji katika kundi hilo; alama 1 kwa kuweka kurarua karatasi kama lisilorudishwa kwa urahisi; alama 1 kwa kuweka kupika yai katika kundi hilo; alama 1 kwa kueleza sababu kwa kutumia ushahidi wa mabadiliko ya hali/umbo au sifa.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-science-technology-reversible-and-irreversible-changes-a2",
+      "prompt": "Chagua mfano mmoja wa kila kundi na ueleze ushahidi unaokuonyesha kama nyenzo inaweza kurudi katika hali yake ya awali. (Alama 3)",
+      "expected_answer": "Alama 1 kwa mfano unaofaa wa mabadiliko yanayoweza kurudishwa; alama 1 kwa mfano wa lisilorudishwa kwa urahisi; alama 1 kwa kueleza ushahidi unaofaa bila kudai kuwa kila mabadiliko yanaweza kurekebishwa.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -101,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1cea752b614b944c6fd6c82419f21126a1df0c3fdfd3419083364f92ef344a3f",
+  "content_hash": "9c97959ac0b30493b4bba73c973c66d92767665133d44c3cd3b167205098c295",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

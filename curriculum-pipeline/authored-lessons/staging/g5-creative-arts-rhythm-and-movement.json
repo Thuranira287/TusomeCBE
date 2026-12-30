@@ -66,9 +66,15 @@
   "assessment_questions": [
     {
       "question_id": "g5-creative-arts-rhythm-and-movement-a1",
-      "prompt": "Define rhythm and tempo.",
-      "expected_answer": "Rhythm is a pattern of sounds and silences; tempo is the speed of performance.",
-      "mark_allocation": 4
+      "prompt": "Buni mfuatano wa midundo minne kwa kutumia makofi, kugonga magoti au mapumziko. Andika mpangilio wake, rudia mara mbili na ueleze tempo utakayotumia. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuunda mfuatano wa midundo minne; alama 1 kwa kutumia sauti na/au mapumziko kwa mpangilio; alama 1 kwa kuonyesha marudio mawili; alama 1 kwa kutaja tempo inayofaa; alama 1 kwa kueleza jinsi tempo inavyobadilisha hisia au mwendo.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-creative-arts-rhythm-and-movement-a2",
+      "prompt": "Ongeza hatua mbili rahisi za mwendo kwenye mfuatano wako. Eleza jinsi utakavyopanga nafasi ili washiriki wasigongane. (Alama 3)",
+      "expected_answer": "Alama 1 kwa hatua mbili zinazofaa; alama 1 kwa kueleza nafasi salama kati ya washiriki; alama 1 kwa kuunganisha mwendo na mdundo bila kukimbia au kufanya hatua hatarishi.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -85,7 +91,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "ddfac62223fddf919bcbe2a116f7a3caaa4e9a0a8a8801745065fdbe607c8f0b",
+  "content_hash": "a78b8b34fe1eeacef819756eebc2c160499465b93f15373d716edf90a9ad4ee3",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -81,9 +81,15 @@
   "assessment_questions": [
     {
       "question_id": "g5-creative-arts-collage-shape-texture-and-colour-a1",
-      "prompt": "Describe how shape, texture and colour can communicate a theme in a collage.",
-      "expected_answer": "The response should explain at least two design choices linked to the chosen theme.",
-      "mark_allocation": 4
+      "prompt": "Tengeneza mpango wa kolagi yenye mada “Bustani ya shule”. Eleza maumbo mawili, rangi mbili na angalau aina moja ya umbile utakayotumia, kisha ueleze jinsi uchaguzi huo utakavyowasilisha mada. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuchagua maumbo yanayohusiana na mada; alama 1 kwa kuchagua rangi zinazofaa; alama 1 kwa kueleza umbile la nyenzo; alama 1 kwa kupanga vipengele kwa uwiano au msisitizo; alama 1 kwa kuunganisha uchaguzi wa usanifu na mada.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-creative-arts-collage-shape-texture-and-colour-a2",
+      "prompt": "Una mipangilio miwili ya kolagi kabla ya kutumia gundi. Taja jambo moja linalofanya mpangilio wa kwanza uwe wazi zaidi na mabadiliko moja unaloweza kufanya kwa mpangilio wa pili. (Alama 3)",
+      "expected_answer": "Alama 1 kwa kutambua tofauti halisi ya mpangilio; alama 1 kwa kueleza jinsi tofauti hiyo inavyoathiri uwazi au usawaziko; alama 1 kwa kupendekeza mabadiliko yanayofaa kabla ya kubandika.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -101,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "c353feca4c3eb88987d97fb87e8b1f75eda07506cf391095b10a4dd385402f50",
+  "content_hash": "10ce947cdae4021f9c702ab50da3c83fc649c7050cae3aa594613dca4ee4e71c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
