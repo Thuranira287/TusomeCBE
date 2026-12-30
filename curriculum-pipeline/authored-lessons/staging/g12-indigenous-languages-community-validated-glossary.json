@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-p1",
-      "prompt": "What is one key idea in building a community-validated glossary?",
-      "expected_answer": "Design a multilingual glossary with community validation and transparent spelling choices.",
+      "prompt": "A contributor gives two forms of the same word used in different settings. How should a glossary record this without treating one form as automatically incorrect?",
+      "expected_answer": "Record both forms with their language variety, context, contributor-approved explanation and validation status; note differences rather than imposing one form.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "List four fields that make a glossary entry useful and traceable.",
+      "expected_answer": "Term/form, language variety, meaning or explanation, example/context, contributor or approved attribution, date and validation status are suitable fields.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Why should uncertain spelling or meaning be marked for review rather than silently standardised?",
+      "expected_answer": "Silent changes can erase variation or introduce errors. Marking uncertainty preserves evidence and allows competent speakers or community reviewers to validate the entry.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-a1",
-      "prompt": "What is one key idea in building a community-validated glossary?",
-      "expected_answer": "Design a multilingual glossary with community validation and transparent spelling choices.",
+      "prompt": "Using fictional contributor data, prepare two glossary entries for the same concept where the forms differ by language variety. Include the form, variety, meaning, context and validation status. (5 marks)",
+      "expected_answer": "Entries should preserve both forms, clearly identify their varieties, explain meaning/context and show whether each has been checked by an appropriate contributor.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-indigenous-languages-community-validated-glossary-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A learner wants to publish a community glossary online. Identify three checks required before publication and explain why contributor permission and review matter. (5 marks)",
+      "expected_answer": "Confirm permission and allowed audience/use, verify spelling/meaning with competent speakers, agree attribution/anonymity, review sensitive material and correct uncertainty. Permission for classroom use does not automatically allow online publication.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f2e14f1ed60273599d07d27c1e3cedfa535047e708e9043ebcd5524f0e891b2a"
+  "content_hash": "7e9fbc2af9bd2bd3bf69274a2fd7d44f7ed3f4960d9614dc9861fafbc4a22140"
 }
