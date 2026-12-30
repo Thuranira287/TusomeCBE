@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g10-fasihi-ya-kiswahili-taswira-shairi-p1",
-      "prompt": "What is one key idea in kuchambua taswira katika shairi?",
-      "expected_answer": "Kuchambua taswira na hisia katika shairi fupi asilia kwa kutumia ushahidi wa maneno.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "prompt": "Soma mistari hii asilia: “Jua limechora dhahabu / juu ya paa za kijiji; / upepo umebeba harufu ya mvua / mashamba yanatabasamu.” Taja maneno mawili yanayounda taswira na ueleze picha inayojengwa.",
+      "expected_answer": "Maneno yanayokubalika ni “limechora dhahabu”, “harufu ya mvua” na “mashamba yanatabasamu”. Mwanafunzi aeleze picha ya mwanga wa jua, harufu inayotangulia mvua au mashamba yanayoonyeshwa kana kwamba yana uhai.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-fasihi-ya-kiswahili-taswira-shairi-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "prompt": "Kutokana na beti hiyo, eleza hisia mbili ambazo msomaji anaweza kupata. Tumia maneno mahususi kutoka kwenye beti kuunga mkono kila hisia.",
+      "expected_answer": "Hisia zinazokubalika ni furaha, matumaini, utulivu au matarajio ya mvua. Kila hisia iunganishwe na ushahidi kama “dhahabu”, “harufu ya mvua” au “mashamba yanatabasamu”.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-fasihi-ya-kiswahili-taswira-shairi-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "prompt": "Badilisha taswira “mashamba yanatabasamu” kwa tamathali nyingine inayofaa, kisha eleza jinsi mabadiliko hayo yanavyoweza kubadili hisia ya beti.",
+      "expected_answer": "Jibu linaweza kutumia tashbihi au sitiari inayofaa, kisha kueleza athari yake. Kubali tafsiri tofauti zenye uhusiano na muktadha na ushahidi.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-fasihi-ya-kiswahili-taswira-shairi-a1",
-      "prompt": "What is one key idea in kuchambua taswira katika shairi?",
-      "expected_answer": "Kuchambua taswira na hisia katika shairi fupi asilia kwa kutumia ushahidi wa maneno.",
-      "mark_allocation": 4
+      "prompt": "Soma beti: “Jua limechora dhahabu juu ya paa za kijiji; upepo umebeba harufu ya mvua na mashamba yanatabasamu.” Tambua taswira mbili na ueleze picha au hisia inayojengwa na kila moja. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua taswira ya “jua limechora dhahabu”; alama 1 kwa kueleza picha ya mwanga wa jua; alama 1 kwa kutambua taswira nyingine kama “mashamba yanatabasamu” au “harufu ya mvua”; alama 1 kwa kueleza picha/hisia yake; alama 1 kwa maelezo yaliyounganishwa na muktadha.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-fasihi-ya-kiswahili-taswira-shairi-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "mark_allocation": 6
+      "prompt": "Chagua taswira moja katika beti na ueleze athari yake kwa msomaji. Toa tafsiri mbadala inayowezekana na uonyeshe neno linalounga mkono tafsiri hiyo. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuchagua taswira; alama 1 kwa kueleza athari; alama 1 kwa kutoa tafsiri mbadala inayowezekana; alama 1 kwa kutaja ushahidi wa neno au fungu la maneno; alama 1 kwa kueleza uhusiano kati ya ushahidi na tafsiri.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "4be86d74b76134e80b28f9635aa97c81b56ba49513352a1adcce697bd9352c83"
+  "content_hash": "7e44469e573ba498ec71551ed77974dc9ff5a46daf8fe4d867651b7758800536"
 }
