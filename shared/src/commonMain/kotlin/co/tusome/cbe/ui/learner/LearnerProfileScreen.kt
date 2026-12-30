@@ -23,10 +23,12 @@ import co.tusome.cbe.ui.theme.TusomeSpacing
 @Composable
 fun LearnerProfileScreen(
     ctx: LearnerContext,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onLogout: () -> Unit = {}
 ) {
     val clipboardManager: ClipboardManager = LocalClipboardManager.current
     var copiedNotice by remember { mutableStateOf(false) }
+    var showLogoutConfirmation by remember { mutableStateOf(false) }
 
     Scaffold(
         topBar = {
@@ -128,6 +130,30 @@ fun LearnerProfileScreen(
                 Text("Leaderboard Privacy: Public nickname displayed", style = MaterialTheme.typography.bodyMedium)
                 Text("Backend Authorization: Enforced server-side", style = MaterialTheme.typography.bodyMedium)
             }
+
+            OutlinedButton(
+                onClick = { showLogoutConfirmation = true },
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text("Sign out")
+            }
         }
+    }
+
+    if (showLogoutConfirmation) {
+        AlertDialog(
+            onDismissRequest = { showLogoutConfirmation = false },
+            title = { Text("Sign out of Tusome?") },
+            text = { Text("Your learning progress is saved to your account. You will need to sign in again to continue.") },
+            confirmButton = {
+                TextButton(onClick = {
+                    showLogoutConfirmation = false
+                    onLogout()
+                }) { Text("Sign out") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showLogoutConfirmation = false }) { Text("Cancel") }
+            }
+        )
     }
 }
