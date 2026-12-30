@@ -69,14 +69,14 @@
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p1",
       "prompt": "Bei ya kuuza ni KSh 150 na gharama inayobadilika ni KSh 100 kwa bidhaa. Hesabu mchango kwa bidhaa.",
       "expected_answer": "Mchango = 150 − 100 = KSh 50 kwa bidhaa.",
-      "explanation": "Mchango = 120 − 75 = 45.",
+      "explanation": "Mchango kwa bidhaa = bei ya kuuza − gharama inayobadilika kwa bidhaa. Kwa mfano huu: KSh 150 − KSh 100 = KSh 50 kwa bidhaa.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p2",
       "prompt": "Gharama zisizobadilika ni KSh 7,500 na mchango ni KSh 50 kwa bidhaa. Hesabu kiwango cha kutopata faida wala hasara.",
       "expected_answer": "7,500 ÷ 50 = bidhaa 150.",
-      "explanation": "9,000 ÷ 30 = 300.",
+      "explanation": "Kiwango cha kutopata faida wala hasara = gharama zisizobadilika ÷ mchango kwa bidhaa. Kwa mfano huu: KSh 7,500 ÷ KSh 50 = bidhaa 150.",
       "difficulty": "DEVELOPING"
     },
     {
@@ -91,14 +91,14 @@
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-a1",
       "prompt": "Biashara ina gharama zisizobadilika za KSh 7,500, bei ya kuuza ya KSh 150 na gharama inayobadilika ya KSh 100 kwa bidhaa. Hesabu mchango kwa bidhaa na kiwango cha kutopata faida wala hasara. (5 marks)",
-      "expected_answer": "Mchango = 150 − 100 = KSh 50. Kiwango = 7,500 ÷ 50 = bidhaa 150. Onyesha hatua na vitengo.",
-      "mark_allocation": 4
+      "expected_answer": "Mchango = KSh 150 − KSh 100 = KSh 50 kwa bidhaa (2). Kiwango cha kutopata faida wala hasara = KSh 7,500 ÷ KSh 50 = bidhaa 150 (2). Onyesha kuwa jibu ni idadi ya bidhaa na si KSh (1).",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-a2",
       "prompt": "Biashara hiyo ikiweza kuuza bidhaa 180, hesabu margin of safety kwa idadi ya bidhaa na faida ya ziada chini ya modeli rahisi. Taja dhana moja inayohitajika. (5 marks)",
-      "expected_answer": "Margin of safety = 180 − 150 = bidhaa 30. Faida ya ziada = 30 × KSh 50 = KSh 1,500. Dhana: bei na gharama kwa bidhaa hubaki thabiti na hakuna gharama nyingine isiyojumuishwa.",
-      "mark_allocation": 6
+      "expected_answer": "Margin of safety = 180 − 150 = bidhaa 30 (2). Faida ya ziada chini ya modeli = 30 × KSh 50 = KSh 1,500 (2). Dhana moja: bei na gharama kwa bidhaa hubaki thabiti, bidhaa zote zinazozalishwa zinauzwa au hakuna gharama nyingine zilizoongezwa (1).",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e85946382a513a8401d4b2138f0b309fe3a3e619ffddf7ece4e01789ea842aed"
+  "content_hash": "0e644f4ec19cf17c855f46096684dce776f00582c18c52daf10f6a5da40ee9ca"
 }
