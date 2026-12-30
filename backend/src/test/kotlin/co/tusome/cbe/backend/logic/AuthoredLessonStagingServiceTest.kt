@@ -2,6 +2,8 @@ package co.tusome.cbe.backend.logic
 
 import co.tusome.cbe.backend.db.DatabaseFactory
 import co.tusome.cbe.backend.db.UsersTable
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.jsonObject
 import org.jetbrains.exposed.sql.insert
 import org.jetbrains.exposed.sql.transactions.transaction
@@ -49,9 +51,27 @@ class AuthoredLessonStagingServiceTest {
         val staged = service.stage(json, "g4-math-test-place-value", hash, admin).getOrThrow()
         assertEquals("PENDING_REVIEW", staged.status)
         assertTrue(service.reviewQueue(admin).getOrThrow().any { it.lessonId == staged.lessonId })
+        assertFalse(service.published(admin).getOrThrow().any { it.lessonId == staged.lessonId })
         val approved = service.approve(staged.lessonId, hash, "Reviewed for learner accuracy.", admin).getOrThrow()
         assertEquals("APPROVED", approved.status)
         assertTrue(service.published(admin).getOrThrow().any { it.lessonId == staged.lessonId })
+
+        val revisedRoot = kotlinx.serialization.json.Json.parseToJsonElement(json).jsonObject.toMutableMap()
+        revisedRoot["topic"] = JsonPrimitive("Place value revised")
+        val revisedHash = AuthoredLessonVerifier.sha256(
+            AuthoredLessonVerifier.canonicalContent(JsonObject(revisedRoot))
+        )
+        revisedRoot["content_hash"] = JsonPrimitive(revisedHash)
+        val revisedJson = JsonObject(revisedRoot).toString()
+        assertEquals("PENDING_REVIEW", service.stage(
+            revisedJson, staged.lessonId, revisedHash, admin
+        ).getOrThrow().status)
+        assertEquals(1, service.published(admin).getOrThrow().count { it.lessonId == staged.lessonId })
+        service.approve(staged.lessonId, revisedHash, "Reviewed updated revision.", admin).getOrThrow()
+        val publishedRevisions = service.published(admin).getOrThrow().filter { it.lessonId == staged.lessonId }
+        assertEquals(1, publishedRevisions.size)
+        assertEquals(revisedHash, publishedRevisions.single().contentHash)
+
         val duplicate = service.stage(json, staged.lessonId, hash, admin).getOrThrow()
         assertEquals("APPROVED", duplicate.status)
     }
