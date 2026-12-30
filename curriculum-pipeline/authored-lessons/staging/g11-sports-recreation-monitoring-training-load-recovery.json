@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-sports-recreation-monitoring-training-load-recovery-a1",
-      "prompt": "Explain the key concepts in monitoring training load and planning recovery and apply them to a new example.",
-      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "prompt": "A fictional training log records three sessions: Monday 30 minutes at effort 4/10; Wednesday 25 minutes at effort 6/10; Friday 20 minutes at effort 7/10. Calculate the duration × effort estimate for each session and identify the highest value. (5 marks)",
+      "expected_answer": "1 mark for Monday: 120 arbitrary units; 1 mark for Wednesday: 150; 1 mark for Friday: 140; 1 mark for identifying Wednesday as highest; 1 mark for showing or explaining the multiplication method. These are comparison estimates, not medical thresholds.",
       "mark_allocation": 5
     },
     {
       "question_id": "g11-sports-recreation-monitoring-training-load-recovery-a2",
-      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
-      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "prompt": "The learner reports unusual fatigue and sharp knee pain after Friday's session. Explain the safe immediate response and identify two pieces of information a responsible coach or teacher should review before planning further activity. (5 marks)",
+      "expected_answer": "1 mark for stopping activity; 1 mark for informing the responsible teacher/coach and seeking appropriate adult/health professional assessment; 1 mark for not training through sharp pain; 1 mark for reviewing recent load, recovery, sleep or symptom history; 1 mark for adjusting future activity only with appropriate guidance. Do not diagnose the cause.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d12d3dd93c14ba9ce9bed020fc85c3652afed52bb466c95c753e2fd21377652d"
+  "content_hash": "f7c7982a905c3d263dbe914687de4466199a8ee1cfdb6eb727fb57b116ff285e"
 }
