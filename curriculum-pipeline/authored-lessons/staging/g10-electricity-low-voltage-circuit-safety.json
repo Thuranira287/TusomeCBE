@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-p1",
-      "prompt": "What is one key idea in understanding simple low-voltage circuits safely?",
-      "expected_answer": "Identify parts of a low-voltage circuit and explain basic electrical safety.",
+      "prompt": "Name the four main parts in the classroom low-voltage lamp circuit and state the role of the switch.",
+      "expected_answer": "The cell/battery supplies energy, wires provide a conducting path, the lamp uses electrical energy to produce light, and the switch opens or closes the path.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Predict what happens to the lamp when the switch is open and when it is closed. Explain using the idea of a complete circuit.",
+      "expected_answer": "Open switch: the path is broken, so the lamp does not light. Closed switch: the path is complete and current can flow, so the lamp may light if the components and connections work.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A learner finds a damaged wire on a classroom circuit kit. State the safe response and one action that must never be taken.",
+      "expected_answer": "Stop using the kit, do not touch exposed conductors, and tell the teacher so the equipment can be isolated and checked by an authorised competent person. Never connect a learner-built circuit to mains electricity.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-a1",
-      "prompt": "What is one key idea in understanding simple low-voltage circuits safely?",
-      "expected_answer": "Identify parts of a low-voltage circuit and explain basic electrical safety.",
+      "prompt": "Draw or describe a simple low-voltage circuit containing a battery, switch and lamp. Show the switch open, then explain why the lamp is off. (4 marks)",
+      "expected_answer": "The response shows a complete series path with a gap at the open switch; the broken path prevents current flow, so the lamp is off.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-electricity-low-voltage-circuit-safety-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A lamp does not light in a teacher-approved low-voltage kit. Give two possible causes and describe two safe checks that should be made by the teacher before the kit is used again. (6 marks)",
+      "expected_answer": "Possible causes include a flat cell, open switch, loose connection, failed lamp or damaged wire. Safe checks include disconnecting the kit, visual inspection without touching exposed conductors, checking component condition and using only approved low-voltage equipment under teacher supervision. Never use mains electricity.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "ab1e46bbb476b23d196d636a3ea36d10d800b1be6138e709a0b109ef4bc94b48"
+  "content_hash": "921d28e8997c0315cabc03ef54b4f685ad405ebb43a3448041c932a38bdc0cd3"
 }

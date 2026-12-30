@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g10-building-construction-site-plans-and-scale-p1",
-      "prompt": "What is one key idea in reading a simple site plan and scale?",
-      "expected_answer": "Interpret a simple site plan using scale, symbols and orientation.",
+      "prompt": "A site plan is drawn at 1:100. A path measures 6.5 cm on the plan. Calculate its represented ground length in metres.",
+      "expected_answer": "At 1:100, 1 cm represents 100 cm = 1 m. Therefore 6.5 cm represents 6.5 m, assuming the drawing is printed or displayed at its stated scale.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-building-construction-site-plans-and-scale-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "A plan uses a north arrow and a legend. Explain what each helps a reader establish.",
+      "expected_answer": "The north arrow establishes orientation and helps identify directions. The legend explains the meaning of symbols used for features such as paths, entrances or buildings.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-building-construction-site-plans-and-scale-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A 3 cm line on a 1:200 plan is compared with a 4 cm line on a 1:100 plan. Calculate both ground lengths and identify the longer one.",
+      "expected_answer": "3 cm × 200 = 600 cm = 6 m. 4 cm × 100 = 400 cm = 4 m. The first represented length is longer by 2 m.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-building-construction-site-plans-and-scale-a1",
-      "prompt": "What is one key idea in reading a simple site plan and scale?",
-      "expected_answer": "Interpret a simple site plan using scale, symbols and orientation.",
+      "prompt": "A site plan at 1:100 shows a 4.2 cm path and a 2.5 cm building setback. Calculate both ground lengths in metres and show the scale conversion. (4 marks)",
+      "expected_answer": "4.2 cm × 100 = 420 cm = 4.2 m. 2.5 cm × 100 = 250 cm = 2.5 m. Working and units are required.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-building-construction-site-plans-and-scale-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "On a fictional site plan, identify the purpose of the north arrow and legend, then state two reasons a measured plan distance must be checked against current approved site information before construction. (6 marks)",
+      "expected_answer": "The north arrow gives orientation; the legend decodes symbols. Printed/display scaling may be altered, the plan may be outdated or revised, and a plan view omits some site conditions. Qualified personnel must verify current approved drawings and actual site measurements.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "b96debfffa6532dee19dce6b96f991348b2ad76c941b999d22766e7a59ac5dc6"
+  "content_hash": "b043b2ca131a03f4530fddd8f43c8da37dec8d9038e74a6d205f0538510c2a58"
 }

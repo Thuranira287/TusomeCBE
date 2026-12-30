@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g10-christian-religious-education-ethical-choices-p1",
-      "prompt": "What is one key idea in ethical choices, conscience and care for others?",
-      "expected_answer": "Explain how conscience, compassion and responsibility can guide an ethical decision.",
+      "prompt": "A learner finds a labelled exercise book in the school field. Identify two people affected by the decision and explain an honest action the learner could take.",
+      "expected_answer": "The owner and the learner (and possibly the teacher/class) are affected. The learner can hand it to a responsible teacher or lost-property point and avoid keeping or searching private contents unnecessarily.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-christian-religious-education-ethical-choices-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Two group members disagree about who should present a project they both completed. Suggest a fair way to share credit and explain which values it demonstrates.",
+      "expected_answer": "The group can acknowledge both contributions and agree on roles transparently. This demonstrates honesty, fairness, respect and responsibility; answers should be supported by reasons.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-christian-religious-education-ethical-choices-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Why might the same ethical response not fit every dilemma? Give one example of context that should be considered.",
+      "expected_answer": "People affected, safety, ownership, prior commitments and likely consequences may differ. A response should consider context rather than apply a slogan without judgement.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-christian-religious-education-ethical-choices-a1",
-      "prompt": "What is one key idea in ethical choices, conscience and care for others?",
-      "expected_answer": "Explain how conscience, compassion and responsibility can guide an ethical decision.",
+      "prompt": "A learner discovers that a classmate has been blamed for damaging shared equipment, but the learner saw that the damage happened accidentally during a group activity. Describe a compassionate and honest response, including who should be informed and why. (4 marks)",
+      "expected_answer": "The learner should avoid spreading blame, share the relevant first-hand facts with an appropriate teacher, distinguish observation from assumption and support a fair response that considers the affected people.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-christian-religious-education-ethical-choices-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A group project is submitted with only one learner named even though four learners contributed. Analyse the issue using honesty, fairness and responsibility, and propose two practical steps to address it. (6 marks)",
+      "expected_answer": "Identify inaccurate attribution and its effect; acknowledge contributions accurately; discuss the issue respectfully with the group/teacher; agree transparent roles or corrections. Explain how each step reflects the stated values.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0bea3b87c8b97a7179a48877df5d424e991810f0910c8ccde612e07d20ae2280"
+  "content_hash": "686b8469b69f83091a3c7dcebb7852a63e534034269396b2400bbabf568ffa95"
 }
