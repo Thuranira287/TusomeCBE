@@ -2,6 +2,7 @@ package co.tusome.cbe.backend.logic
 
 import co.tusome.cbe.backend.db.DatabaseFactory
 import co.tusome.cbe.backend.db.UsersTable
+import kotlinx.serialization.json.jsonObject
 import org.jetbrains.exposed.sql.insert
 import org.jetbrains.exposed.sql.transactions.transaction
 import java.util.UUID
