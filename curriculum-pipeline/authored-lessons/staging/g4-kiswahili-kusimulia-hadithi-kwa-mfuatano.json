@@ -8,21 +8,25 @@
   "language": "sw",
   "estimated_minutes": 40,
   "learning_intentions": [
-    "Kuelewa na kutumia mwanzo, kati, mwisho na viunganishi vya wakati katika shughuli za darasani."
+    "Kusimulia hadithi fupi kwa mpangilio wa mwanzo, kati na mwisho kwa kutumia viunganishi vya wakati."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu.",
-    "Ninaweza kutumia dhana katika mfano mpya.",
-    "Ninaweza kutoa sababu za jibu langu."
+    "Ninaweza kutambua matukio ya mwanzo, kati na mwisho.",
+    "Ninaweza kutumia viunganishi vya wakati kama kwanza, baadaye, kisha na mwishowe.",
+    "Ninaweza kusimulia hadithi yenye mfuatano unaoeleweka."
   ],
   "key_vocabulary": [
     {
-      "term": "Mwanzo",
-      "meaning": "Hadithi huwa na matukio yanayofuatana. Msikilizaji huelewa vizuri matukio yanaposimuliwa kwa mpangilio wa mwanzo, kati na mwisho. Maneno kama kwanza, baadaye, kisha na mwishowe husaidia kuonyesha mfuatano."
+      "term": "mwanzo",
+      "meaning": "Sehemu ya kwanza ya hadithi inayotambulisha wahusika au hali."
     },
     {
       "term": "mfuatano",
-      "meaning": "Mpangilio ambao matukio au hatua hufuata."
+      "meaning": "Mpangilio ambao matukio hufuata."
+    },
+    {
+      "term": "kiunganishi cha wakati",
+      "meaning": "Neno linaloonyesha wakati au mpangilio wa tukio, kama kwanza, baadaye, kisha na mwishowe."
     }
   ],
   "sections": [
@@ -60,37 +64,37 @@
   "practice_questions": [
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-p1",
-      "prompt": "Kwa nini ni muhimu kusimulia matukio kwa mpangilio?",
-      "expected_answer": "Ili msikilizaji aelewe jinsi matukio yalivyotokea.",
-      "explanation": "Tumia mfano wa somo kuunga mkono jibu lako.",
+      "prompt": "Taja sehemu tatu kuu za hadithi fupi.",
+      "expected_answer": "Mwanzo, kati na mwisho.",
+      "explanation": "Sehemu hizi husaidia kupanga matukio ya hadithi.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-p2",
-      "prompt": "Taja maneno mawili yanayoweza kuonyesha mfuatano wa matukio.",
+      "prompt": "Taja viunganishi viwili vinavyoweza kuonyesha mfuatano wa matukio.",
       "expected_answer": "Kwanza, baadaye, kisha au mwishowe.",
-      "explanation": "Eleza uhusiano kati ya dhana na jibu lako.",
+      "explanation": "Viunganishi vya wakati humsaidia msikilizaji kufuatilia matukio.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-p3",
-      "prompt": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho.",
-      "expected_answer": "Hadithi iwe na mfuatano unaoeleweka na matukio muhimu.",
-      "explanation": "Jibu kwa mpangilio na utoe sababu zinazofaa.",
+      "prompt": "Kwa nini ni muhimu kusimulia matukio kwa mpangilio?",
+      "expected_answer": "Ili msikilizaji aelewe jinsi matukio yalivyotokea na uhusiano wake.",
+      "explanation": "Mfuatano unaoeleweka hufanya hadithi iwe rahisi kufuatilia.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-a1",
-      "prompt": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho.",
-      "expected_answer": "Hadithi iwe na mfuatano unaoeleweka na matukio muhimu.",
+      "prompt": "Simulia hadithi ya kupanda mbegu kwa kutumia matukio haya: kupanda mbegu kwenye kopo; kumwagilia; chipukizi kutokea; kuonyesha mmea darasani. Tumia mwanzo, kati, mwisho na angalau viunganishi viwili vya wakati. (alama 5)",
+      "expected_answer": "Alama 1 kwa mwanzo unaofaa; alama 2 kwa kupanga matukio ya kati kwa usahihi; alama 1 kwa mwisho unaofaa; alama 1 kwa kutumia viunganishi viwili vya wakati kwa usahihi.",
       "mark_allocation": 5
     },
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-a2",
-      "prompt": "Eleza hatua moja muhimu ya somo na sababu yake.",
-      "expected_answer": "Jibu linalofaa litaonyesha uelewa wa mwanzo, kati, mwisho na viunganishi vya wakati.",
+      "prompt": "Taja viunganishi viwili vya wakati na ueleze jinsi kimoja kinavyosaidia kuonyesha mpangilio. (alama 3)",
+      "expected_answer": "Alama 1 kwa kila kiunganishi sahihi; alama 1 kwa kueleza kuwa kinaonyesha wakati au mpangilio wa tukio.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "50880dec036047c7f114a652000b86230873343ae91627658379ee6ba89d0146",
+  "content_hash": "1bb30d2df6f10437a9be94aa8f068f7cba780f37e341232d9adb63c10801ac37",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
