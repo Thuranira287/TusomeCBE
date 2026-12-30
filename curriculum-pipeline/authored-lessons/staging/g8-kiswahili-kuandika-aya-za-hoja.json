@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-kiswahili-kuandika-aya-za-hoja-a1",
-      "prompt": "Andika aya kuhusu matumizi bora ya maji shuleni ukiwa na hoja na sababu mbili.",
-      "expected_answer": "Aya iwe na hoja wazi, sababu zinazofaa na mtiririko mzuri.",
+      "prompt": "Andika aya ya hoja kuhusu matumizi bora ya maji shuleni. Jumuisha dai lililo wazi, sababu mbili, mfano mmoja unaohusiana na mada na hitimisho. (Alama 5)",
+      "expected_answer": "Alama 1 kwa dai lililo wazi; alama 1 kwa sababu ya kwanza; alama 1 kwa sababu ya pili; alama 1 kwa mfano unaounga mkono dai; alama 1 kwa hitimisho na mtiririko wa mawazo.",
       "mark_allocation": 5
     },
     {
       "question_id": "g8-kiswahili-kuandika-aya-za-hoja-a2",
-      "prompt": "Eleza hatua moja muhimu katika somo hili na kwa nini inafaa.",
-      "expected_answer": "Jibu sahihi litaeleza hatua na sababu inayohusiana na hoja, sababu, mifano na viunganishi.",
-      "mark_allocation": 3
+      "prompt": "Soma kauli: “Shule inapaswa kukagua mabomba kila wiki.” “Ukaguzi husaidia kugundua uvujaji mapema.” “Kwa mfano, bomba linalovuja linaweza kupoteza maji hata wakati hakuna mtu anayelitumia.” Tambua dai, sababu na mfano, kisha eleza jinsi vinavyohusiana. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua dai; alama 1 kwa kutambua sababu; alama 1 kwa kutambua mfano; alama 1 kwa kueleza jinsi sababu inavyounga mkono dai; alama 1 kwa kueleza jinsi mfano unavyofafanua sababu.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "3c35247ed5805cf3363e0d815d169cb3657a4639256dd5d5c8b3a7f6ba11b76b",
+  "content_hash": "0da03628b69bf86f7182825132ec3852b8abc93b758c9e6f62aea52555f05385",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-mathematics-linear-equations-in-one-unknown-assessment-1",
-      "prompt": "A club charges a fixed KES 50 registration fee plus KES 20 for each session attended. A learner pays KES 170 in total. Form and solve an equation to find the number of sessions. (4 marks)",
-      "expected_answer": "Let n be the number of sessions. 50 + 20n = 170; 20n = 120; n = 6 sessions.",
-      "mark_allocation": 4
+      "prompt": "Klabu hutoza ada ya usajili ya KSh 50 pamoja na KSh 20 kwa kila kipindi kinachohudhuriwa. Mwanafunzi amelipa KSh 170. Tengeneza mlinganyo na utatue ili kupata idadi ya vipindi. Onyesha hatua zako. (5 marks)",
+      "expected_answer": "1 mark for defining n as the number of sessions; 1 mark for forming 50 + 20n = 170; 1 mark for subtracting 50 to obtain 20n = 120; 1 mark for dividing to get n = 6; 1 mark for checking 50 + 20(6) = 170.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-mathematics-linear-equations-in-one-unknown-assessment-2",
-      "prompt": "Solve 5a − 6 = 29 and verify the answer by substituting it into the original equation. (4 marks)",
-      "expected_answer": "Add 6: 5a = 35. Divide by 5: a = 7. Check: 5(7) − 6 = 35 − 6 = 29.",
-      "mark_allocation": 4
+      "prompt": "Solve 5a − 6 = 29. Show the inverse operation on both sides and verify the solution by substitution. (5 marks)",
+      "expected_answer": "1 mark for adding 6 to both sides; 1 mark for obtaining 5a = 35; 1 mark for dividing both sides by 5; 1 mark for a = 7; 1 mark for checking 5(7) − 6 = 29.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "7d7c2b8095de3116a08e8742c4a9ced8ba64d358f04fd8e76ae06adc732a7aba",
+  "content_hash": "fc7d9ffc2b26fb8c1e6f156882443feddd8320bd09dee515e3c2ea29a27c31d1",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

@@ -87,15 +87,15 @@
   "assessment_questions": [
     {
       "question_id": "g8is-a1",
-      "prompt": "Describe a safe demonstration of chemical change and two observations.",
-      "expected_answer": "Teacher-supervised demonstration with accurate observations.",
+      "prompt": "Mwalimu anaonyesha katika chombo wazi kiasi kidogo cha siki na unga wa kuokea ulioidhinishwa kwa shughuli ya darasani. Taja uchunguzi mbili unaoweza kurekodiwa na eleza kwa nini viputo pekee havithibitishi utambulisho wa gesi. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutaja kuonekana kwa viputo; alama 1 kwa kutaja uchunguzi mwingine unaoweza kurekodiwa kwa usalama kama mabadiliko ya joto au hali ya mchanganyiko; alama 1 kwa kutofautisha uchunguzi na hitimisho; alama 1 kwa kueleza kuwa viputo vinaweza kutokana na gesi tofauti; alama 1 kwa kusema utambulisho wa gesi unahitaji ushahidi/utaratibu unaofaa wa kitaalamu. Shughuli ifanywe na mwalimu kwa kiasi kidogo, bila kufunga chombo, kuonja au kuchanganya visafishaji.",
       "mark_allocation": 5
     },
     {
       "question_id": "g8is-a2",
-      "prompt": "Give three safety rules.",
-      "expected_answer": "Teacher supervision, approved small quantities, and never taste, seal or mix cleaners/unknown chemicals.",
-      "mark_allocation": 3
+      "prompt": "Tofautisha mabadiliko ya kikemikali na ya kiumbo kwa kutoa mfano mmoja wa kila aina. Eleza ushahidi unaoweza kusaidia kutofautisha aina hizo bila kudai kuwa ishara moja pekee huthibitisha mabadiliko ya kikemikali. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kueleza mabadiliko ya kikemikali huhusisha kutengenezwa kwa dutu mpya; alama 1 kwa mfano unaofaa; alama 1 kwa kueleza mabadiliko ya kiumbo hayaundi dutu mpya; alama 1 kwa mfano unaofaa; alama 1 kwa kutaja ushahidi kama mabadiliko ya kudumu au kutengenezwa kwa gesi/precipitate na umuhimu wa muktadha.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "8048d8bc561f513496d903f110783676f883366e32c99636b2f661f679c7f0bd",
+  "content_hash": "6806020c8c4efc371ab9a4c349e3a5cad830b08be1e32d5c26bf4cfac2df61fd",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

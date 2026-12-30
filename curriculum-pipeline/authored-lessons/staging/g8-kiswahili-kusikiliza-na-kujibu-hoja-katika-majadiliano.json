@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-a1",
-      "prompt": "Kwa nini urudie hoja ya mzungumzaji kabla ya kujibu?",
-      "expected_answer": "Ili kuthibitisha kuwa umeielewa hoja yake kwa usahihi.",
-      "mark_allocation": 4
+      "prompt": "Katika majadiliano kuhusu muda wa kufungua maktaba, mzungumzaji anasema: “Maktaba ifunguliwe wakati wa mapumziko kwa sababu wanafunzi wengi huhitaji nafasi tulivu ya kusoma.” Andika dondoo mbili muhimu na urudie hoja kuu kwa maneno yako mwenyewe kabla ya kujibu. (Alama 5)",
+      "expected_answer": "Alama 1 kwa dondoo ya muda unaopendekezwa; alama 1 kwa dondoo ya hitaji la nafasi tulivu; alama 1 kwa kurudia hoja kuu kwa usahihi; alama 1 kwa kutenganisha hoja na maoni binafsi; alama 1 kwa jibu linaloonyesha kuwa mzungumzaji ameeleweka.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-kiswahili-kusikiliza-na-kujibu-hoja-katika-majadiliano-a2",
-      "prompt": "Taja njia ya kutokubaliana kwa heshima.",
-      "expected_answer": "Kueleza hoja uliyoelewa, kutoa sababu na kutumia lugha isiyodhalilisha.",
-      "mark_allocation": 6
+      "prompt": "Toa jibu la heshima linalokubaliana au kutokubaliana na hoja hiyo. Jumuisha sababu moja, mfano unaofaa na sentensi ya kuuliza ufafanuzi bila kumdhalilisha mzungumzaji. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuonyesha msimamo wazi; alama 1 kwa sababu inayohusiana; alama 1 kwa mfano unaofaa; alama 1 kwa lugha ya heshima; alama 1 kwa swali la ufafanuzi linalolenga hoja badala ya kumshambulia mtu.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a852fbc254632cfe5bde9860958e7fd8ae42a9a37775499698bcf6e61e701e38"
+  "content_hash": "f0ba1d2e37507d1ee662b58c21879ba2b366ce3103869b1eb82ca1268143eef0"
 }

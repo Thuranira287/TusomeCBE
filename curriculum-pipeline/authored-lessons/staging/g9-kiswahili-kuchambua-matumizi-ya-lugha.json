@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-a1",
-      "prompt": "Chambua matumizi mawili ya lugha katika kifungu utakachopewa na mwalimu.",
-      "expected_answer": "Jibu litambue matumizi sahihi, litumie ushahidi na lieleze athari ya kila matumizi.",
+      "prompt": "Soma dondoo asilia: “Maji ni uhai. Bila maji, bustani hunyamaza na mimea hunyong'onyea. Je, tunaweza kupuuza tone moja la maji linalopotea?” Tambua matumizi mawili ya lugha na ueleze athari ya kila moja kwa msomaji. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua sitiari “Maji ni uhai” au taswira ya bustani kunyamaza; alama 1 kwa kutambua swali la balagha; alama 1 kwa kueleza athari ya matumizi ya kwanza; alama 1 kwa kueleza athari ya swali kwa hadhira; alama 1 kwa kutumia ushahidi wa maneno kutoka dondoo.",
       "mark_allocation": 5
     },
     {
       "question_id": "g9-kiswahili-kuchambua-matumizi-ya-lugha-a2",
-      "prompt": "Eleza hatua moja muhimu katika somo hili na kwa nini inafaa.",
-      "expected_answer": "Jibu sahihi litaeleza hatua na sababu inayohusiana na muktadha, maana ya kimafumbo na tamathali za usemi.",
-      "mark_allocation": 3
+      "prompt": "Andika upya ujumbe huo kama tangazo rasmi la shule linalohimiza kutunza maji. Hifadhi ujumbe mkuu lakini tumia lugha ya moja kwa moja na inayofaa hadhira. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuhifadhi ujumbe wa kutunza maji; alama 1 kwa kutumia lugha rasmi; alama 1 kwa kutoa hatua ya vitendo; alama 1 kwa kuzingatia hadhira ya shule; alama 1 kwa mpangilio na ufasaha wa tangazo.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "681df990d9ce7527b4f554a38760b8f17206abc29fbbe43e104f51a687284273",
+  "content_hash": "846ca9d5543c1b0a209234662a43cea061e0d3e5e8fa0cd802e83fcbeb0b755e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
