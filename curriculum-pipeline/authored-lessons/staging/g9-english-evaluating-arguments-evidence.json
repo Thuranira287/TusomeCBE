@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-english-evaluating-arguments-evidence-a1",
-      "prompt": "Evaluate one claim and two pieces of evidence in a teacher-provided persuasive text.",
-      "expected_answer": "Identifies the claim, evaluates relevance and gives a reasoned judgement about support.",
+      "prompt": "A school newsletter claims: “The new reading period has improved reading across the whole school.” It gives two pieces of evidence: one learner finished a book, and library records show borrowing increased from 40 to 52 books in one month. Identify the claim and evaluate how strongly each piece of evidence supports it. (5 marks)",
+      "expected_answer": "1 mark for identifying the school-wide claim; 1 mark for recognising the learner's story as relevant but limited; 1 mark for calculating or describing the library increase as 12 books; 1 mark for explaining that one month of borrowing records do not prove improved reading across the whole school; 1 mark for a balanced judgement about further evidence needed.",
       "mark_allocation": 5
     },
     {
       "question_id": "g9-english-evaluating-arguments-evidence-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to claims, reasons, evidence and relevance.",
-      "mark_allocation": 3
+      "prompt": "Rewrite the claim as a more cautious statement and name two additional sources of evidence that would help test it fairly. Explain why each source would help. (5 marks)",
+      "expected_answer": "1 mark for a cautious claim that matches the available evidence; 1 mark each for two suitable sources such as reading logs from a representative learner sample, repeated library records over several months or a well-designed survey; 1 mark for explaining relevance of one source; 1 mark for explaining the other source or noting the need to compare before/after data.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "37bce64034941b0a9770d22640d582ecdac139f0a9e1d713286d2eea311521d1",
+  "content_hash": "ae44846f792ab4336031e2566f560671b17b65149e9277f3e7656ea4c3d3fe32",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
