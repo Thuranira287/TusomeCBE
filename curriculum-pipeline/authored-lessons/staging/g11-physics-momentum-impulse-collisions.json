@@ -64,37 +64,37 @@
   "practice_questions": [
     {
       "question_id": "g11-physics-momentum-impulse-collisions-p1",
-      "prompt": "State the central principle used in this lesson and define one key term.",
-      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
-      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "prompt": "A 0.40 kg trolley moves at +2.0 m/s. Calculate its momentum, taking the direction of motion as positive.",
+      "expected_answer": "Momentum p = mv = 0.40 × (+2.0) = +0.80 kg m/s.",
+      "explanation": "Momentum is a vector. Include the sign to show direction and the unit kg m/s.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-physics-momentum-impulse-collisions-p2",
-      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
-      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
-      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "prompt": "A 0.15 kg ball changes velocity from +10 m/s to −6 m/s. Calculate its change in momentum and impulse.",
+      "expected_answer": "Δp = m(v − u) = 0.15(−6 − 10) = −2.4 kg m/s. Impulse = Δp = −2.4 N s.",
+      "explanation": "Choose one positive direction and keep signs consistent. A reversal of direction makes the velocity change larger than either speed alone.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-physics-momentum-impulse-collisions-p3",
-      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
-      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
-      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "prompt": "A 0.30 kg trolley moving at +2.0 m/s sticks to a stationary 0.20 kg trolley. Calculate their shared velocity after collision, assuming negligible external impulse.",
+      "expected_answer": "Initial momentum = 0.30×2.0 = +0.60 kg m/s. Combined mass = 0.50 kg. Shared velocity = 0.60/0.50 = +1.2 m/s.",
+      "explanation": "Conserve total momentum for the two-trolley system when external impulse is negligible. The positive sign shows motion in the original direction.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-physics-momentum-impulse-collisions-a1",
-      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
-      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "prompt": "A 0.25 kg ball moves at +12 m/s and rebounds at −8 m/s. Contact lasts 0.050 s. Calculate (a) change in momentum, (b) impulse and (c) average force on the ball. Explain the sign. (6 marks)",
+      "expected_answer": "Δp = 0.25(−8 − 12) = −5.0 kg m/s (2). Impulse = −5.0 N s (1). Average force = Δp/Δt = −5.0/0.050 = −100 N (2). Negative sign means force is opposite the chosen positive direction (1).",
       "mark_allocation": 6
     },
     {
       "question_id": "g11-physics-momentum-impulse-collisions-a2",
-      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
-      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "prompt": "State the condition needed to apply momentum conservation to a collision system. Give two reasons a measured result might differ from the ideal prediction and explain one improvement. (4 marks)",
+      "expected_answer": "Net external impulse on the chosen system is negligible (1). Relevant reasons include friction, an external push, measurement uncertainty or objects not moving together as assumed (2). Reduce external forces or improve mass/velocity/time measurements and repeat trials (1).",
       "mark_allocation": 4
     }
   ],
@@ -120,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8c2137113966a79732ed11e35f0862402bbf5072ec4bf7f617a100fe378577c8"
+  "content_hash": "592c400d962d9962cd3ff6b80f2ab4aa5c877a969d5e878af37ef693691a8944"
 }
