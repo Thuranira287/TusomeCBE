@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-p1",
-      "prompt": "What is cross-contamination?",
-      "expected_answer": "Transfer of harmful microorganisms from one food, surface or utensil to another.",
+      "prompt": "A learner uses the same unwashed chopping board for raw chicken and ready-to-eat fruit. Identify the hazard and state two safer actions.",
+      "expected_answer": "This risks cross-contamination. Use separate clean boards/utensils for raw and ready-to-eat foods and wash hands and surfaces thoroughly between tasks.",
       "explanation": "Separate raw and ready-to-eat foods.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-p2",
-      "prompt": "Why store perishable foods properly?",
-      "expected_answer": "Unsuitable temperatures allow microorganisms to multiply and food to spoil.",
+      "prompt": "A household wants to keep cooked beans for a later meal. Explain why suitable storage conditions and time limits matter.",
+      "expected_answer": "Cooked food can support harmful microbial growth if held at unsafe temperatures for too long. Follow current food-safety guidance and refrigerate or otherwise store it safely.",
       "explanation": "Follow current food-safety guidance.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-p3",
-      "prompt": "What does meal planning consider?",
-      "expected_answer": "Variety, nutrition, affordability, dietary needs and safe preparation.",
+      "prompt": "Name three factors to consider when planning a one-day menu for a household.",
+      "expected_answer": "Nutritional variety, affordability, household preferences/cultural needs, dietary requirements, available foods and safe preparation/storage.",
       "explanation": "A practical plan balances several needs.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-a1",
-      "prompt": "What is cross-contamination?",
-      "expected_answer": "Transfer of harmful microorganisms from one food, surface or utensil to another.",
+      "prompt": "A meal includes raw chicken, cooked beans, fresh fruit and vegetables. Describe a safe preparation sequence that reduces cross-contamination and includes suitable handling of the cooked food. (5 marks)",
+      "expected_answer": "Keep raw chicken separate from ready-to-eat foods; wash hands and clean utensils/surfaces; use separate boards; cook thoroughly using safe guidance; protect and store cooked food at a safe temperature.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-home-science-food-hygiene-preservation-meal-planning-a2",
-      "prompt": "What does meal planning consider?",
-      "expected_answer": "Variety, nutrition, affordability, dietary needs and safe preparation.",
+      "prompt": "Plan a balanced lunch for a household using at least three food groups. Explain how cost, dietary needs and safe storage affect your choices. (5 marks)",
+      "expected_answer": "A suitable menu combines varied food groups, fits the stated budget and needs, and identifies safe preparation/storage for perishable items. Accept a range of locally available foods with justified choices.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "99b7789a5d8db245fc3f2ebdf0f2e10101149956c42004d7a371777c98a0fa52"
+  "content_hash": "69f084d2d0580dfdc3144ad8a5e2d12abc51d5bbabd1db2c592c181b26b5bfa4"
 }
