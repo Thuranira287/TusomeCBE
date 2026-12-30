@@ -92,7 +92,7 @@
     {
       "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-a2",
       "prompt": "An unexpected KSh 150 expense arises. Suggest two changes to the fictional budget that would bring planned spending within KSh 2,000 while protecting essential needs. Explain one trade-off. (5 marks)",
-      "expected_answer": "1 mark for recognising the new total would be KSh 2,200 before adjustment; 1 mark for identifying optional spending as a first area to review; 1 mark for proposing a second realistic adjustment such as delaying a non-essential purchase or revising a savings target transparently; 1 mark for keeping essential transport/learning needs in view; 1 mark for explaining the trade-off and recalculating to a balanced total.",
+      "expected_answer": "1 mark for calculating the new planned total as KSh 2,200 (KSh 2,050 plus KSh 150); 1 mark for identifying optional spending as a first area to reduce; 1 mark for proposing a second realistic adjustment, such as transparently reducing the planned savings allocation; 1 mark for protecting essential transport, learning materials and meals; 1 mark for explaining the trade-off and showing a revised total within KSh 2,000. For example, reduce optional spending from KSh 300 to KSh 100 and savings from KSh 200 to KSh 150: revised spending is KSh 1,950, leaving KSh 50.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "9b12c4ce891b657394f59c3a3c6cd149eabd504bb6abcd6171ac45fbbf56358b",
+  "content_hash": "152f422b22f197ec2ea069ec9ee82167d91650b12758b45c1b1535d2316963cc",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
