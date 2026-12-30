@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g9-social-studies-community-poverty-reduction-practice-3",
-      "prompt": "Explain one important idea from \"Community strategies for reducing poverty sustainably\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of community strategies for reducing poverty sustainably accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A farming community loses produce because it spoils before reaching buyers. Propose one practical community response and name an indicator that could show whether it is helping.",
+      "expected_answer": "A response could be shared storage, improved handling, coordinated transport or access to market information. An indicator could be the proportion of produce lost, quantity sold, transport cost or average sale value over a stated period.",
+      "explanation": "The indicator should be measurable and connected to the proposed response; do not assume one solution suits every community.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g9-social-studies-community-poverty-reduction-assessment-1",
       "prompt": "Explain four factors that may contribute to poverty and identify two possible responses.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark each for four distinct, explained factors (for example limited access to education/skills, unemployment, poor infrastructure, ill health, unequal opportunity, conflict, climate shocks or limited market access); 1 mark each for two responses linked to identified factors (for example skills training, infrastructure, social protection, improved storage or market access). Avoid blaming affected communities.",
       "mark_allocation": 6
     },
     {
       "question_id": "g9-social-studies-community-poverty-reduction-assessment-2",
       "prompt": "Propose a sustainable community initiative and justify how its progress could be assessed.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for a clearly described initiative linked to an identified need; 1 mark for identifying intended participants/beneficiaries; 1 mark for a measurable indicator and a time period; 1 mark for considering sustainability, inclusion, cost or a limitation.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "e0181964c5c8d3d10e23d639da0f69ba75993c6285d40138fac2ceda1cedc51f",
+  "content_hash": "851b5228ec4b681a8f4ece333fd37b58aa3c4395ea2ab5c4cda559135c010a59",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

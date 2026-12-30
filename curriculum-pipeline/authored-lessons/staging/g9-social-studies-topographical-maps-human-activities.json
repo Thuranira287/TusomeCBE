@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g9-social-studies-topographical-maps-human-activities-practice-3",
-      "prompt": "Explain one important idea from \"Reading topographical maps to interpret human activities\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of reading topographical maps to interpret human activities accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A fictional map extract shows closely spaced contours on a hillside, widely spaced contours near a valley, a road beside a settlement and cultivated plots on gently sloping land. Identify two map observations and explain one cautious inference about human activity.",
+      "expected_answer": "Observations include close contours on the hillside, wider contours near the valley, a road beside the settlement and cultivated plots on gently sloping land. A cautious inference is that access and gentler slopes may support settlement or cultivation, but the map alone does not prove why people chose the site.",
+      "explanation": "Distinguish symbols/contour evidence from explanations about people's decisions.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g9-social-studies-topographical-maps-human-activities-assessment-1",
       "prompt": "Explain how a topographical map can identify and describe human activities.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for identifying relevant map symbols (such as settlement, road, bridge, cultivated land or market); 1 mark for accurately describing the activity represented; 1 mark for using the map key; 1 mark for using location/relief evidence; 1 mark for avoiding claims not supported by the map.",
       "mark_allocation": 5
     },
     {
       "question_id": "g9-social-studies-topographical-maps-human-activities-assessment-2",
       "prompt": "Interpret one relationship between relief and land use from a supplied map extract, using evidence.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for correctly interpreting the contour spacing/relief; 1 mark for identifying the cultivated-land or settlement evidence; 1 mark for a cautious link between terrain/access and land use; 1 mark for a limitation such as map scale, date, omitted local factors or the need for field verification.",
       "mark_allocation": 5
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "daef67b61a222b9d1c62846a96afdf84e3eceeaf7ef86330c14fe439230b6783",
+  "content_hash": "b384a3005b4dcfcdcb6185998cef0c970f7040b30ecac2e0defda60f4c12714a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

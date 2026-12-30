@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g8-social-studies-population-growth-and-migration-practice-3",
-      "prompt": "Explain one important idea from \"Population growth, migration and their effects in Africa\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of population growth, migration and their effects in africa accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A fictional town's population rises from 10,000 to 12,000 over a stated period. Calculate the numerical increase and percentage increase using the original population as the base.",
+      "expected_answer": "Increase = 12,000 − 10,000 = 2,000 people. Percentage increase = (2,000 ÷ 10,000) × 100 = 20%.",
+      "explanation": "Show the subtraction and use the original population as the percentage base. These figures are fictional classroom data.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g8-social-studies-population-growth-and-migration-assessment-1",
       "prompt": "Explain three factors that influence population change and give examples.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: award 2 marks for each of three factors: 1 for correctly identifying a component (births, deaths or migration) and 1 for explaining how it changes population with a relevant example. Other relevant demographic factors may be credited when clearly linked to one of the three components.",
       "mark_allocation": 6
     },
     {
       "question_id": "g8-social-studies-population-growth-and-migration-assessment-2",
       "prompt": "Discuss two possible effects of migration on a sending or receiving community.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for each valid effect and 1 mark for explaining each effect in context. Accept balanced positive or negative examples, such as remittances/skills exchange, labour availability, pressure on housing/services or separation of families. Do not award full credit for unsupported stereotypes.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "708b887912ded8164c804e52a43f24e8567f3af595c92c40de103abc4b7065a0",
+  "content_hash": "4402a1a79bd4ac1c248b5c12b3c7b8c7469f7142d38ae4aa195e6c5907b4b84f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

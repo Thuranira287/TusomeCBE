@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g9-social-studies-indigenous-knowledge-systems-practice-3",
-      "prompt": "Explain one important idea from \"Indigenous knowledge systems and sustainable community life\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of indigenous knowledge systems and sustainable community life accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A learner wants to record a community practice for a school project. State the steps needed to seek permission and represent the knowledge respectfully.",
+      "expected_answer": "Explain the purpose of the project, seek informed permission from the appropriate knowledge holders, respect any limits on what may be shared, record context accurately, acknowledge contributors as agreed and avoid publishing restricted information.",
+      "explanation": "Community knowledge is not automatically public. Follow school guidance and community protocols.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g9-social-studies-indigenous-knowledge-systems-assessment-1",
       "prompt": "Describe three forms of indigenous knowledge and explain one contribution to sustainability.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark each for three accurate forms (for example seasonal weather observation, seed selection, soil/water conservation, food preservation, craft or ecological knowledge); 2 marks for explaining a relevant contribution to sustainable resource use; 1 mark for recognising that knowledge varies by community and should be evaluated in context alongside other evidence.",
       "mark_allocation": 6
     },
     {
       "question_id": "g9-social-studies-indigenous-knowledge-systems-assessment-2",
       "prompt": "Explain two principles for researching community knowledge respectfully and responsibly.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for each principle, with one mark for naming it and one for explaining its application. Accept informed consent, attribution, confidentiality, respect for restricted knowledge, community control over sharing, accurate context and fair benefit/feedback.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "5c72bd1c3f885a16fcfb29930a1cf28ae27ac11c66fc668be0b00490c4f806a2",
+  "content_hash": "dcded376edb6e16985ef9a19e7fa1cd1d5a4863cbd8a4b4618d2f0ec576aa7a4",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

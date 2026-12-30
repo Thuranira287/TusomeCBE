@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-practice-3",
-      "prompt": "Explain one important idea from \"Identifying metallic materials and relating properties to uses\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of identifying metallic materials and relating properties to uses accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A learner is choosing a material for (a) an electrical wire and (b) a light outdoor container. Select a suitable metal for each use and explain one property that supports each choice.",
+      "expected_answer": "Copper is suitable for the wire because it conducts electricity well and can be drawn into wire. Aluminium may suit a light container because it has low density and forms a protective oxide layer. The final choice also depends on design, cost and required performance.",
+      "explanation": "Link each material choice to a relevant property; accept other defensible choices with accurate reasoning.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-assessment-1",
       "prompt": "Compare steel, aluminium and copper using one property and one suitable use for each.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for steel (one accurate property and a suitable use); 2 marks for aluminium (one accurate property and a suitable use); 2 marks for copper (one accurate property and a suitable use). Examples: steel is strong and used in structures/tools; aluminium has low density and is used in light containers/frames; copper conducts electricity and is used in wiring.",
       "mark_allocation": 6
     },
     {
       "question_id": "g7-pre-technical-metallic-materials-properties-and-uses-assessment-2",
       "prompt": "Explain why colour alone is not reliable evidence for identifying a metallic material.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for stating that surface colour/appearance varies with alloy, coating, tarnish or finish; 1 mark for noting that different metals can have similar appearances; 1 mark for naming a more reliable check such as a labelled sample, verified specification or appropriate property test; 1 mark for explaining that a single test (for example magnetism) does not identify every metal.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "bb236c02a392a02ab77854c284620b0d93c4387a3c02161f9038584bbad0c3e7",
+  "content_hash": "cd50552b233b4a6c9b9e23c67dc50748ced3c41eeda2726cc1f934820521495e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

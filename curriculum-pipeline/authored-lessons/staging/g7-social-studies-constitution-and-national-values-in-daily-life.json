@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-practice-3",
-      "prompt": "Explain one important idea from \"The Constitution of Kenya and national values in daily life\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of the constitution of kenya and national values in daily life accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A class is sharing limited learning materials. Suggest a fair way to decide who uses them first and identify two national values demonstrated by the process.",
+      "expected_answer": "The class can agree on a transparent rotation or timetable, apply it consistently and allow learners to raise concerns. Values may include inclusiveness, equity, equality, participation, integrity or accountability.",
+      "explanation": "Explain how the action demonstrates the value; a classroom agreement is an illustration, not a substitute for constitutional law.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-assessment-1",
       "prompt": "Explain three reasons a country needs a constitution.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for each reason: 1 for accurately identifying a purpose (for example establishing institutions, defining powers, protecting rights, setting limits on public authority or providing a framework for law); 1 for explaining why that purpose matters to governance or citizens.",
       "mark_allocation": 6
     },
     {
       "question_id": "g7-social-studies-constitution-and-national-values-in-daily-life-assessment-2",
       "prompt": "Describe two actions that uphold national values and explain the value shown in each.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark for each realistic action; 1 mark for correctly naming and explaining the value demonstrated. Accept actions showing fairness/equity, respect for human dignity, inclusion, integrity, transparency, accountability or participation.",
       "mark_allocation": 4
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "e8336a8c7e96a10af8ee8598b4bb4d6c0036d3895b6e0d45435673b9160b33e6",
+  "content_hash": "09f700b0f6bcb167201f479663b0b665743889bb40830dbb47f9fecc9709e92e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
