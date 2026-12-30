@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-pre-technical-computer-concepts-in-daily-life-a1",
-      "prompt": "Describe four basic functions involved when a computer completes a task.",
-      "expected_answer": "A suitable response explains input, processing, output and storage with a simple example.",
-      "mark_allocation": 4
+      "prompt": "A learner types a report, saves it, then opens it the next day. Identify the input, processing, output and storage actions in this example. (5 marks)",
+      "expected_answer": "1 mark for input (typing with keyboard); 1 mark for processing (computer handles the text); 1 mark for output (displaying or printing the report); 1 mark for storage (saving the file); 1 mark for explaining that the saved file can be retrieved later.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-pre-technical-computer-concepts-in-daily-life-a2",
-      "prompt": "Choose a suitable computer device for preparing a report and for recording observations while moving around a school. Justify both choices.",
-      "expected_answer": "A desktop or laptop may suit report preparation; a laptop or tablet may suit mobile recording. Justifications should refer to keyboard/input needs, portability, software and available resources.",
+      "prompt": "Choose a suitable device for (a) preparing a long report and (b) recording observations while moving between classrooms. Justify each choice using input method, portability and task requirements. (5 marks)",
+      "expected_answer": "2 marks for a suitable report device such as desktop or laptop with keyboard and suitable software; 2 marks for a portable laptop or tablet for mobile observations; 1 mark for explaining choices using task requirements, input method and portability. Accept other suitable devices with sound justification.",
       "mark_allocation": 5
     }
   ],
@@ -120,7 +120,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "0bbf26e501523f4f9744d4c7026119014f3d76b2a986b15d02a83205c8152fdd",
+  "content_hash": "1e6041ef29359fc44f3f42f578fecbbd1fa9868b8119a397342f1e71da3086f6",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
