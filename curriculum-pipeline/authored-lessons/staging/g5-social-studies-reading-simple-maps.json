@@ -3,12 +3,12 @@
   "lesson_id": "g5-social-studies-reading-simple-maps",
   "grade": "5",
   "learning_area": "Social Studies",
-  "topic": "Reading simple maps and map symbols",
+  "topic": "Using map titles, directions and privacy-safe location information",
   "sequence": 1,
   "language": "en",
   "estimated_minutes": 35,
   "learning_intentions": [
-    "Use a map title, key and direction indicator to interpret information about places."
+    "Use a map title and direction indicator to interpret a simple area map and protect private location information."
   ],
   "success_criteria": [
     "Use a map title, key and direction indicator to interpret information about places."
@@ -66,9 +66,15 @@
   "assessment_questions": [
     {
       "question_id": "g5-social-studies-reading-simple-maps-a1",
-      "prompt": "Name three useful parts of a simple map.",
-      "expected_answer": "Title, key and direction indicator.",
+      "prompt": "A simple map has the title “School Compound Map” and a north arrow pointing to the top of the page. Explain what the title tells the reader and how the north arrow helps the reader describe direction. (3 marks)",
+      "expected_answer": "1 mark for explaining that the title identifies the area or purpose shown; 1 mark for explaining that the north arrow shows north; 1 mark for using it to describe directions consistently.",
       "mark_allocation": 3
+    },
+    {
+      "question_id": "g5-social-studies-reading-simple-maps-a2",
+      "prompt": "Why should a classroom map avoid showing learners' private home addresses? Give one safer alternative for showing where learners come from. (2 marks)",
+      "expected_answer": "1 mark for identifying privacy or personal-safety risk; 1 mark for a safer alternative such as using general neighbourhood names, approved public landmarks or fictional sample locations.",
+      "mark_allocation": 2
     }
   ],
   "teacher_notes": [
@@ -85,7 +91,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "eb752efdbb7805ae477f56387137944f0f726d8253bc5340a31a45c6bbfc6b08",
+  "content_hash": "98ce1378d21d9e69474d0ff45a5a56de13c8d3f4f95ddcf01baa1482bed6da4d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
