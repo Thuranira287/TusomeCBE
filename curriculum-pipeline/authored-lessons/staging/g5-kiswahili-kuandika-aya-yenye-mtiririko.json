@@ -84,6 +84,12 @@
       "prompt": "Andika aya ya sentensi nne kuhusu shughuli unayoifahamu.",
       "expected_answer": "Aya iwe na wazo kuu, sentensi zinazohusiana na mpangilio unaoeleweka.",
       "mark_allocation": 5
+    },
+    {
+      "question_id": "g5-kiswahili-kuandika-aya-yenye-mtiririko-a2",
+      "prompt": "Soma sentensi hizi: “Tulipanda miche ya miti shuleni. Kwanza tulichimba mashimo. Kisha tuliweka miche kwenye mashimo. Mchezo wa mpira ulianza alasiri.” Tambua sentensi isiyohusiana na upandaji miti na eleza kwa nini haifai kubaki katika aya hiyo. (Alama 3)",
+      "expected_answer": "Alama 1 kwa kutambua sentensi kuhusu mchezo wa mpira; alama 2 kwa kueleza kuwa haiendelezi wazo kuu la kupanda miti na kuvunja mtiririko wa aya.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -100,7 +106,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "644a5f92fc841fb36a905051b30d74b3f0a95ea65b221931c850ff6cd739005e",
+  "content_hash": "92ce7f6cb8723300f8fc13b812adee5c09f44bda5d3c2117a867ab769628d2b2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
