@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g12-german-directions-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
+      "prompt": "Translate “Entschuldigung, wo ist die Bibliothek?” into English and identify the polite opening.",
+      "expected_answer": "“Excuse me, where is the library?” “Entschuldigung” is the polite opening.",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-german-directions-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Translate “Gehen Sie geradeaus” and “Biegen Sie links ab”.",
+      "expected_answer": "“Go straight ahead” and “Turn left”.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-german-directions-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write a two-line exchange asking where the library is and giving one direction from the lesson.",
+      "expected_answer": "Example: “Entschuldigung, wo ist die Bibliothek?” “Gehen Sie geradeaus.” Accept another accurate exchange using the taught phrases.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-german-directions-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
-      "mark_allocation": 4
+      "prompt": "Translate “Entschuldigung, wo ist die Bibliothek?” and “Sie ist neben der Bank.” Explain which asks a question and which describes a location. (5 marks)",
+      "expected_answer": "The first means “Excuse me, where is the library?” and is a polite question. The second means “It is next to the bank” and describes location.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-german-directions-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write a short two-line German dialogue asking for the library and giving one direction. Include an English translation. (5 marks)",
+      "expected_answer": "A correct response uses a polite question and a direction such as “Gehen Sie geradeaus” or “Biegen Sie links ab”, with an accurate English translation.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "89da604849cb08e0ae3f6cab3372cd7c977225fc6fa82133a5e2ea5ea8e84c3e"
+  "content_hash": "621217fa843323a8e7903eba5a9c069d7791b867722104cfe57e5599c8ed4937"
 }
