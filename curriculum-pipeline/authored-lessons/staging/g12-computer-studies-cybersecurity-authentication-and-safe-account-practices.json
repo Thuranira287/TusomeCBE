@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-cyber-a1",
-      "prompt": "A user signs in successfully but is blocked from an administrator page. Which control is involved?",
-      "expected_answer": "Authorisation.",
+      "prompt": "A staff member receives an urgent message asking them to enter their password and one-time code on a linked page. Identify two phishing warning signs and describe the safe response. (5 marks)",
+      "expected_answer": "Urgency/threats and a request for credentials or one-time code are warning signs. Do not open the link or share the code; verify through the official app/address and report the message through the approved process.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-cyber-a2",
-      "prompt": "Name two different factor types that can be used in multi-factor authentication.",
-      "expected_answer": "Something you know and something you have; for example, a password and a registered security key or device.",
+      "prompt": "Explain the difference between authentication and authorisation using an example of a learner who signs in successfully but cannot open an administrator page. Then name one suitable multi-factor combination. (5 marks)",
+      "expected_answer": "Authentication verifies the learner's identity; authorisation prevents access to a function not permitted for that account. Example factors: a password (something known) and a registered security key/device (something possessed).",
       "mark_allocation": 4
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "7d8bc9efdb6fd739e72d5552d99bf00264f96456794a8c91a847bd89ba099f33",
+  "content_hash": "816e6d8c4f10c14c0a56c16f31b748e776b235786a0556bf8deb8a3c2b43c039",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
