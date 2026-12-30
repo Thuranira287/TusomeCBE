@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-core-mathematics-modelling-linear-relationships-a1",
-      "prompt": "Katika C = 50 + 20n, 50 inawakilisha nini?",
-      "expected_answer": "Gharama ya kuanzia isiyotegemea idadi ya vitengo.",
+      "prompt": "A delivery service charges a fixed KES 50 booking fee plus KES 20 for each parcel. Use C = 50 + 20n to calculate the cost of 4 parcels and 7 parcels. Explain what the fixed term and rate represent. (5 marks)",
+      "expected_answer": "For 4 parcels, C = 50 + 20(4) = KES 130. For 7, C = 50 + 20(7) = KES 190. 50 is the fixed booking fee; 20 is the charge per parcel.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-core-mathematics-modelling-linear-relationships-a2",
-      "prompt": "Ni kwa nini modeli inahitaji masharti yaliyo wazi?",
-      "expected_answer": "Kwa sababu ada, viwango au mazingira halisi yanaweza kubadilika.",
+      "prompt": "A second service advertises C = 80 + 15n. Compare the two models for 5 parcels and identify one assumption that must hold before recommending either service. (5 marks)",
+      "expected_answer": "First service: 50 + 20(5) = KES 150. Second: 80 + 15(5) = KES 155. The first is KES 5 cheaper for five parcels. Assumptions may include same service scope, no extra fees, unchanged rates and comparable delivery conditions.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "b88376fcb4cb49b18de67e272165aa441c51165f73d80c530e06b25efb71b3c6"
+  "content_hash": "60304aa0445132ae3573e3c7c2905dde5581c97d9309386fb5ac8a8189535393"
 }
