@@ -36,6 +36,12 @@ fun AdminDashboardScreen(
     suspend fun refreshDashboard() {
         isLoading = true
         loadError = null
+        // Never leave stale administrator records visible after a refresh starts or fails.
+        overview = null
+        users = emptyList()
+        corpus = emptyList()
+        payments = emptyList()
+        auditLogs = emptyList()
         try {
             // Each result is fetched from an ADMIN-protected backend route.
             overview = apiClient.getAdminOverview()
