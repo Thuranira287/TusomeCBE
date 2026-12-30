@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-creative-arts-and-sports-exploring-kenyan-folk-dance-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "Cultural identity, shared experiences, occasions and community values. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "Choose one publicly documented Kenyan folk dance from a source approved by the teacher. Identify the community context, one occasion or purpose and two movement or rhythm features. (5 marks)",
+      "expected_answer": "1 mark for naming a documented dance and community context; 1 mark for identifying a relevant occasion/purpose; 1 mark each for two movement/rhythm features accurately supported by the source; 1 mark for acknowledging the source and avoiding claims that one dance represents all Kenyan communities.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-creative-arts-and-sports-exploring-kenyan-folk-dance-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "To represent it accurately and respectfully and avoid unsupported generalisations. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Plan a short classroom movement sequence inspired by the research. Explain how the group will acknowledge the cultural source, obtain permission where required and make the activity safe and inclusive. (5 marks)",
+      "expected_answer": "1 mark for a clear sequence with a steady rhythm or formation; 1 mark for respectful acknowledgement of the community/source; 1 mark for avoiding sacred/restricted material and seeking permission where required; 1 mark for safe space, suitable movement and comfortable sound levels; 1 mark for an accessibility adaptation or meaningful role for all participants.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "138f2a025a356f96dc6e40bc806e611616b8ef93a0eae70084fcbf1dd6fc1774",
+  "content_hash": "f709cdd18975a085864fcc45dcfee6b623744e39ebedfa4f95a0c58893129482",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
