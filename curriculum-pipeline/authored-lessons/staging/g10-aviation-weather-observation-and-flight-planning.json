@@ -19,19 +19,19 @@
   "key_vocabulary": [
     {
       "term": "visibility",
-      "meaning": "A key concept used when reasoning about wind, visibility and observation time."
+      "meaning": "The greatest distance at which objects can be seen and identified under stated conditions."
     },
     {
       "term": "wind direction",
-      "meaning": "A recorded direction or feature that helps interpret wind, visibility and observation time."
+      "meaning": "The direction from which the wind is blowing, commonly reported in degrees."
     },
     {
       "term": "observation time",
-      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+      "meaning": "The recorded time at which weather conditions were observed or measured."
     },
     {
       "term": "cross-check",
-      "meaning": "A check that helps prevent unsupported conclusions about wind, visibility and observation time."
+      "meaning": "Comparing information with another reliable source or observation to identify inconsistencies."
     }
   ],
   "sections": [
@@ -69,22 +69,22 @@
   "practice_questions": [
     {
       "question_id": "g10-aviation-weather-observation-and-flight-planning-p1",
-      "prompt": "What is the main evidence needed to reason about wind, visibility and observation time?",
-      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
+      "prompt": "At 08:00 a fictional weather card records wind from 090° at 8 knots and visibility of 8 km. At 09:00 it records wind from 110° at 12 knots and visibility of 5 km. State the changes.",
+      "expected_answer": "Wind direction changes by 20°, wind speed increases by 4 knots and visibility decreases by 3 km.",
       "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-aviation-weather-observation-and-flight-planning-p2",
-      "prompt": "Why should missing information be recorded rather than guessed?",
-      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
+      "prompt": "Why must each weather observation include a time and units?",
+      "expected_answer": "Weather changes over time; timestamps and units make comparisons meaningful and prevent confusion about the values recorded.",
       "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-aviation-weather-observation-and-flight-planning-p3",
-      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
-      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
+      "prompt": "State three kinds of current authorised information a qualified pilot would need in addition to a classroom weather comparison before making a real flight decision.",
+      "expected_answer": "Current official weather products, approved charts/airspace information, aircraft performance, operational notices, terrain and fuel considerations are examples. A classroom exercise cannot authorise a flight.",
       "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
       "difficulty": "PROFICIENT"
     }
@@ -92,14 +92,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-aviation-weather-observation-and-flight-planning-a1",
-      "prompt": "Use the supplied fictional case to explain wind, visibility and observation time, citing at least two pieces of evidence.",
-      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
+      "prompt": "Use the two fictional weather cards: 08:00 wind 090° at 8 knots, visibility 8 km; 09:00 wind 110° at 12 knots, visibility 5 km. Calculate or describe each change and separate the observations from any conclusion about flight suitability. (7 marks)",
+      "expected_answer": "Wind direction changes 20°; speed increases 4 knots; visibility falls 3 km. These are observations from the supplied cards. They do not establish whether a flight is safe or permitted.",
       "mark_allocation": 7
     },
     {
       "question_id": "g10-aviation-weather-observation-and-flight-planning-a2",
-      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
-      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
+      "prompt": "Identify three limitations of the fictional weather cards and state the safe next step before any real aviation decision. (8 marks)",
+      "expected_answer": "The cards may omit cloud, precipitation, turbulence, route/airspace, forecast, terrain, aircraft performance and current official updates. Use current authorised aviation weather information and approved procedures; decisions belong to qualified aviation personnel. Never treat this classroom exercise as operational planning.",
       "mark_allocation": 8
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "856a2dbafa8ac9f2f0f3fdf2354fe112ab996c3be0d7c3a0b9e6b203c10062ed"
+  "content_hash": "de23480cfb560032c0427c688856178538145343f48916c4d761103e3fd58746"
 }

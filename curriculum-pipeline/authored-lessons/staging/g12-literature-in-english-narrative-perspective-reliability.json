@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-literature-in-english-narrative-perspective-reliability-a1",
-      "prompt": "What is narrative perspective?",
-      "expected_answer": "The viewpoint from which a story is told.",
+      "prompt": "Read this fictional account: “Everyone agreed to leave at noon,” writes the narrator. Later, another character says, “I asked to stay, but nobody listened.” Identify the contradiction and explain how it affects the reader's judgement of the narrator's reliability. (5 marks)",
+      "expected_answer": "The claim that everyone agreed conflicts with the character's statement that they asked to stay. The contradiction gives reason to question the narrator's accuracy or completeness; it does not by itself prove deliberate lying.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-literature-in-english-narrative-perspective-reliability-a2",
-      "prompt": "What can make a narrator unreliable?",
-      "expected_answer": "Contradictions, omissions, limited knowledge or claims conflicting with evidence.",
+      "prompt": "Explain one difference between a first-person and a third-person account of the same event. State two questions a reader should ask before deciding whether either narrator is reliable. (5 marks)",
+      "expected_answer": "A first-person narrator reports personal experience and limited knowledge; a third-person narrator may offer a wider or character-limited view. Ask what the narrator could know, what evidence supports the account, whether details are consistent and what may be omitted.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "add7e2439fc6c837d0c2a38d7920475b284ba3768d60acee59eec9a93c25c3be"
+  "content_hash": "a977a73cee2e5d8164c437cf8dc9427bca76c14e4f8a3d26e9261b21f4985593"
 }
