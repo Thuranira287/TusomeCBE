@@ -1,1 +1,122 @@
-{"schema_version":1,"lesson_id":"g10-cre-parable-interpretation-evidence","grade":"10","learning_area":"Christian Religious Education","topic":"Interpreting parables through context and evidence","sequence":2,"language":"en","estimated_minutes":50,"learning_intentions":["Interpret a parable by separating narrative detail, central message and a justified contemporary application."],"success_criteria":["Interpret a parable by separating narrative detail, central message and a justified contemporary application.","I can use subject-specific evidence or language accurately and explain my reasoning."],"key_vocabulary":[{"term":"parable","meaning":"A short illustrative story communicating a teaching."},{"term":"context","meaning":"Circumstances that help explain a text."},{"term":"interpretation","meaning":"A meaning explanation supported by textual details."}],"sections":[{"section_type":"introduction","heading":"Purpose and prior knowledge","body":"Introduce interpreting parables through context and evidence with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."},{"section_type":"explanation","heading":"Key concepts","body":"Identify characters, setting, turning point and response. Distinguish what a story states from what a reader infers. A proposed message must be supported by details, and present-day application should respect context."},{"section_type":"guided_practice","heading":"Collaborative subject task","body":"Groups annotate an original short story about a neighbour helping a traveller. Assign evidence-finder, sequence recorder and interpretation proposer roles. Cite two details and discuss one alternative interpretation."},{"section_type":"independent_practice","heading":"Individual application","body":"Write a paragraph with a claim, two narrative details, reasoning linking them to the claim and one careful contemporary application. Personal belief disclosure is not required."},{"section_type":"reflection","heading":"Review and self-check","body":"Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."}],"practice_questions":[{"question_id":"g10-cre-parable-interpretation-evidence-p1","prompt":"How does a story detail differ from an interpretation?","expected_answer":"A detail is stated in the story; an interpretation explains what details may mean.","explanation":"Show the reasoning that connects evidence to a proposed meaning.","difficulty":"FOUNDATION"},{"question_id":"g10-cre-parable-interpretation-evidence-p2","prompt":"Why cite evidence when explaining a parable?","expected_answer":"Evidence makes the interpretation traceable to the narrative and limits unsupported claims.","explanation":"Identify the exact action or statement supporting the interpretation.","difficulty":"DEVELOPING"},{"question_id":"g10-cre-parable-interpretation-evidence-p3","prompt":"Why can applications differ between readers?","expected_answer":"Contexts and noticed details may differ; applications still need textual support and care.","explanation":"Distinguish justified applications from unsupported opinion.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g10-cre-parable-interpretation-evidence-a1","prompt":"Write a 120–150 word interpretation using a claim, two details, reasoning and contextual application.","expected_answer":"Claim (3), two details (4), reasoning (4), context-aware application (4).","mark_allocation":15},{"question_id":"g10-cre-parable-interpretation-evidence-a2","prompt":"Explain why a parable should not be reduced to a slogan.","expected_answer":"Narrative context and evidence shape meaning; application requires judgement.","mark_allocation":5}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-28T20:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorized administrator approval; not available for learner publication."},"content_hash":"99a60af741954a20c9a7a46119ffa6e92a268caf6c0dfe083c961102a77ef670"}
+{
+  "schema_version": 1,
+  "lesson_id": "g10-cre-parable-interpretation-evidence",
+  "grade": "10",
+  "learning_area": "Christian Religious Education",
+  "topic": "Interpreting parables through context and evidence",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret a parable by separating narrative detail, central message and a justified contemporary application."
+  ],
+  "success_criteria": [
+    "Interpret a parable by separating narrative detail, central message and a justified contemporary application.",
+    "I can use subject-specific evidence or language accurately and explain my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "parable",
+      "meaning": "A short illustrative story communicating a teaching."
+    },
+    {
+      "term": "context",
+      "meaning": "Circumstances that help explain a text."
+    },
+    {
+      "term": "interpretation",
+      "meaning": "A meaning explanation supported by textual details."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and prior knowledge",
+      "body": "Introduce interpreting parables through context and evidence with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts",
+      "body": "Identify characters, setting, turning point and response. Distinguish what a story states from what a reader infers. A proposed message must be supported by details, and present-day application should respect context."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through a subject-specific example",
+      "body": "A teacher-created story describes a neighbour stopping to help a traveller who has lost the way. One narrative detail is that the neighbour pauses and asks what help is needed. A possible interpretation is that the neighbour acts with care for another person. The detail supports the interpretation, but it does not by itself prove every possible message a reader might suggest. A careful response states the claim, cites the detail, explains the link and then offers a context-aware application. Ask learners to identify which sentence is a narrative detail, which is an interpretation and what evidence connects them."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Collaborative subject task",
+      "body": "Groups annotate an original short story about a neighbour helping a traveller. Assign evidence-finder, sequence recorder and interpretation proposer roles. Cite two details and discuss one alternative interpretation."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Individual application",
+      "body": "Write a paragraph with a claim, two narrative details, reasoning linking them to the claim and one careful contemporary application. Personal belief disclosure is not required."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and self-check",
+      "body": "Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-cre-parable-interpretation-evidence-p1",
+      "prompt": "How does a story detail differ from an interpretation?",
+      "expected_answer": "A detail is stated in the story; an interpretation explains what details may mean.",
+      "explanation": "Show the reasoning that connects evidence to a proposed meaning.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-cre-parable-interpretation-evidence-p2",
+      "prompt": "Why cite evidence when explaining a parable?",
+      "expected_answer": "Evidence makes the interpretation traceable to the narrative and limits unsupported claims.",
+      "explanation": "Identify the exact action or statement supporting the interpretation.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-cre-parable-interpretation-evidence-p3",
+      "prompt": "Why can applications differ between readers?",
+      "expected_answer": "Contexts and noticed details may differ; applications still need textual support and care.",
+      "explanation": "Distinguish justified applications from unsupported opinion.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-cre-parable-interpretation-evidence-a1",
+      "prompt": "Write a 120–150 word interpretation using a claim, two details, reasoning and contextual application.",
+      "expected_answer": "Claim (3), two details (4), reasoning (4), context-aware application (4).",
+      "mark_allocation": 15
+    },
+    {
+      "question_id": "g10-cre-parable-interpretation-evidence-a2",
+      "prompt": "Explain why a parable should not be reduced to a slogan.",
+      "expected_answer": "Narrative context and evidence shape meaning; application requires judgement.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T20:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
+  },
+  "content_hash": "270dff8721a9e691992119b766cdf01798bb3da888045e3dfadf32bab40d906c"
+}
