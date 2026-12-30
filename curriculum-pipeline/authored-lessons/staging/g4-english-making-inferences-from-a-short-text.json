@@ -17,12 +17,16 @@
   ],
   "key_vocabulary": [
     {
-      "term": "Clues",
-      "meaning": "A reader sometimes works out information that is suggested but not stated directly. An inference combines clues from the text with what the reader already knows. A good inference can be explained using evidence from the "
+      "term": "clue",
+      "meaning": "A detail in a text that helps a reader work out information that is not stated directly."
     },
     {
       "term": "evidence",
-      "meaning": "A detail or observation that supports an answer or conclusion."
+      "meaning": "A detail or observation from the text that supports an answer or conclusion."
+    },
+    {
+      "term": "inference",
+      "meaning": "A reasonable conclusion made by combining clues in a text with what the reader already knows."
     }
   ],
   "sections": [
@@ -83,14 +87,14 @@
   "assessment_questions": [
     {
       "question_id": "g4-english-making-inferences-from-a-short-text-a1",
-      "prompt": "Read a short passage and write two inferences, each supported by a clue.",
-      "expected_answer": "Each inference is reasonable and includes a relevant clue from the passage.",
+      "prompt": "Read: “Ari looked at the clock, zipped his bag quickly and ran towards the gate as the bus engine started.” What might Ari be worried about? Give two clues from the text. (5 marks)",
+      "expected_answer": "Ari may be worried about missing the bus. Clues include looking at the clock, moving quickly and running towards the gate as the bus starts. Accept another reasonable inference supported by two clues.",
       "mark_allocation": 5
     },
     {
       "question_id": "g4-english-making-inferences-from-a-short-text-a2",
-      "prompt": "Explain one important step in the lesson and why it is useful.",
-      "expected_answer": "A suitable answer demonstrates understanding of clues, prior knowledge and supported conclusions.",
+      "prompt": "Read: “The lights were off, the chairs were stacked and the classroom door was locked.” What can you infer about the room? Give two details that support your answer. (3 marks)",
+      "expected_answer": "The room is probably closed or no longer in use at that time. Supporting clues include the lights being off, chairs stacked and door locked. Accept a reasonable inference supported by details.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "aa1268fd8a41d72d72e0d864e5303f08796a58a4942de8e1d1283d8508e777ce",
+  "content_hash": "a9b65fc7bf466b6ec36ccefb85151f15c9b367dfd45a81999042c2a2a5c003ed",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
