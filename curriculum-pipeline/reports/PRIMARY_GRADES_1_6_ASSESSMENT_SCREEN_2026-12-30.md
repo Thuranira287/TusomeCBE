@@ -39,7 +39,7 @@ Two further single-item assessment lessons were identified:
 - G5 Kiswahili — writing a coherent paragraph: a second item asks learners to identify an unrelated sentence and explain why it interrupts paragraph coherence.
 - G5 Social Studies — caring for shared community resources: a second item asks learners to respond safely to a leaking public tap by reporting it rather than attempting an unsafe repair.
 
-These changes are in PR #112. Curriculum and migration checks have passed; backend CI is still running. Do not treat PR #112 as merged until its backend check succeeds and the PR is confirmed merged.
+These changes are in PR #112, which merged after curriculum, migration and backend CI all passed.
 
 ## Checks that did not require changes
 
