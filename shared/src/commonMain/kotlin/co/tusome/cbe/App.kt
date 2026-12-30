@@ -257,9 +257,22 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     },
                     onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) }
                 )
-                is Screen.AdminDashboard -> AdminDashboardScreen {
-                    if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
-                }
+                is Screen.AdminDashboard -> AdminDashboardScreen(
+                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
+                    onLogout = {
+                        syncScope.launch {
+                            try {
+                                apiClient.logoutRemote()
+                            } finally {
+                                sessionStorage.clear()
+                                restoredLearnerContext = null
+                                lastLearnerContext = null
+                                backStack.clear()
+                                backStack.add(Screen.RoleSelect)
+                            }
+                        }
+                    }
+                )
                 is Screen.TeacherHome -> TeacherDashboardScreen(
                     onSchemeOfWork = { backStack.add(Screen.TeacherScheme) },
                     onModerateGrade = { grade -> backStack.add(Screen.TeacherModeration(grade)) }
