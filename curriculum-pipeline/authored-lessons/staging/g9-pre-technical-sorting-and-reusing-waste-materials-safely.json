@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g9-pre-technical-sorting-and-reusing-waste-materials-safely-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "To confirm that they are clean, suitable and safe for the intended purpose. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "A teacher provides clean cardboard, an intact empty plastic container, a rusty sharp metal piece and an unlabelled bottle with unknown residue. Classify which items may be considered for supervised reuse and which must be left for adult management. Explain each decision. (5 marks)",
+      "expected_answer": "1 mark for identifying clean cardboard as a possible reuse material; 1 mark for considering the clean intact container only if suitable for the intended purpose; 1 mark for not handling the sharp rusty metal; 1 mark for not handling the unknown bottle/residue and reporting it to the teacher; 1 mark for explaining that unknown, sharp or contaminated waste requires authorised adult management.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-pre-technical-sorting-and-reusing-waste-materials-safely-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Avoid handling it and report it to the teacher or authorised adult. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Prepare a low-waste plan for making a small classroom model. Include one way to reduce offcuts, one safe reuse option and one way to manage unsuitable waste. (5 marks)",
+      "expected_answer": "1 mark for planning dimensions/materials before cutting; 1 mark for a realistic offcut-reduction method; 1 mark for a clean, suitable reuse option; 1 mark for sorting/disposal according to school procedures; 1 mark for stating that hazardous or unidentified materials must not be handled by learners.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "53b0621775e85b59c39579fd6ae75ac7e141f301d5be6ee6d8db5105a6014e07",
+  "content_hash": "e43dd79820e46435633c09194c7f0b6d90fc36ac30c0557ffefb0a08d3f53b30",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
