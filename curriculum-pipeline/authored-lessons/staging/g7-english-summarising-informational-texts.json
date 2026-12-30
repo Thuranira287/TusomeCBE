@@ -74,8 +74,8 @@
     },
     {
       "question_id": "g7-english-summarising-informational-texts-p3",
-      "prompt": "Summarise a teacher-provided informational text in five sentences or fewer.",
-      "expected_answer": "Accurately states the central idea and key details in original wording.",
+      "prompt": "Read this paragraph: “Trees in the school compound provide shade. Their roots help hold soil in place. Learners water young trees during dry periods. The school holds assembly on Monday.” Summarise the main information in one or two sentences and identify one detail you would leave out.",
+      "expected_answer": "A suitable summary states that trees provide shade and help hold soil in place, and may mention that learners water young trees in dry periods. The Monday assembly detail is unrelated to the main idea and can be left out. Accept concise wording in the learner's own words.",
       "explanation": "Answer in clear steps and give relevant reasons.",
       "difficulty": "PROFICIENT"
     }
@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-english-summarising-informational-texts-a1",
-      "prompt": "Summarise a teacher-provided informational text in five sentences or fewer.",
-      "expected_answer": "Accurately states the central idea and key details in original wording.",
+      "prompt": "Read this short informational paragraph: “The school library has added a quiet reading corner. Learners may borrow books during break. A return box allows books to be returned without waiting at the desk. The football team practises on Friday.” Summarise the main information in two or three sentences using your own words. (5 marks)",
+      "expected_answer": "1 mark for identifying the central idea that the library has improved access to reading; 1 mark for mentioning the quiet reading corner; 1 mark for mentioning borrowing during break or the return box; 1 mark for using original wording rather than copying the paragraph; 1 mark for leaving out the unrelated football-practice detail and keeping the summary concise.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-english-summarising-informational-texts-a2",
-      "prompt": "A teacher provides this paragraph: “The school garden saves water. Learners collect rainwater in a tank. They water plants early in the morning to reduce evaporation. The garden uses collected rainwater. The football team practises on Friday.” Identify the central idea, two supporting details and one detail to leave out. Explain why you would leave it out.",
-      "expected_answer": "Central idea: the school garden conserves water. Supporting details: learners collect rainwater in a tank; they water plants early to reduce evaporation. Leave out “The football team practises on Friday” because it is unrelated, or identify the repeated rainwater statement as unnecessary repetition. Award credit for distinguishing relevant support from unrelated/repeated information.",
-      "mark_allocation": 3
+      "prompt": "A teacher provides this paragraph: “The school garden saves water. Learners collect rainwater in a tank. They water plants early in the morning to reduce evaporation. The garden uses collected rainwater. The football team practises on Friday.” Identify the central idea, two supporting details and one detail to leave out. Explain why you would leave it out. (5 marks)",
+      "expected_answer": "1 mark for identifying the central idea that the garden conserves water; 1 mark each for two relevant supporting details (rainwater collection and early watering to reduce evaporation); 1 mark for identifying the unrelated football-practice detail or unnecessary repetition; 1 mark for explaining why that detail does not support the central idea.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "9d188fe2367ce6f174f9e32f8a22997b7c6b68e9fdeca8c70eefbf2177038c42",
+  "content_hash": "d44153d3c1927bcacc46f91483987779bf28bf956e735ab4bddaa2835f53f874",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
