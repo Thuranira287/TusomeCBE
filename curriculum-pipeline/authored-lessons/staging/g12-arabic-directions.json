@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g12-arabic-directions-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
+      "prompt": "ترجم العبارة «عُذْرًا، أَيْنَ الْمَكْتَبَةُ؟» إلى الإنجليزية، ثم حدّد كلمة الاستئذان.",
+      "expected_answer": "“Excuse me, where is the library?” The word عُذْرًا is the polite expression used to get attention.",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-arabic-directions-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "ما معنى «سِرْ مُبَاشَرَةً» و«اِنْعَطِفْ يَسَارًا»؟",
+      "expected_answer": "سِرْ مُبَاشَرَةً تعني “Go straight ahead”، واِنْعَطِفْ يَسَارًا تعني “Turn left”.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-arabic-directions-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "اكتب سؤالاً مهذباً عن مكان المكتبة، ثم أضف توجيهاً واحداً باستعمال عبارة من الدرس.",
+      "expected_answer": "مثال: عُذْرًا، أَيْنَ الْمَكْتَبَةُ؟ سِرْ مُبَاشَرَةً. تُقبل إجابة صحيحة أخرى باستعمال عبارات الدرس.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-arabic-directions-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
-      "mark_allocation": 4
+      "prompt": "ترجم «عُذْرًا، أَيْنَ الْمَكْتَبَةُ؟» و«هِيَ بِجَانِبِ الْمَصْرِفِ» إلى الإنجليزية، واشرح وظيفة كل عبارة. (5 درجات)",
+      "expected_answer": "الأولى: “Excuse me, where is the library?” وهي سؤال مهذب. الثانية: “It is beside the bank” وهي وصف للموقع.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-arabic-directions-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "اكتب حواراً قصيراً من سطرين بالعربية للسؤال عن المكتبة وإعطاء اتجاه واحد. استخدم عبارتين من الدرس ثم اكتب المعنى بالإنجليزية. (5 درجات)",
+      "expected_answer": "يتضمن الحوار سؤالاً مهذباً مثل عُذْرًا، أَيْنَ الْمَكْتَبَةُ؟ وتوجيهاً صحيحاً مثل سِرْ مُبَاشَرَةً أو اِنْعَطِفْ يَسَارًا، مع معنى إنجليزي مناسب.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a841d6a9883357b65603e51a2bd1fb565f46f004a7040ae7cc73d83adbdf978a"
+  "content_hash": "3d625b5a42b20a9439f4f4230a169e8d5577aa3d2163ac3f5af57efb41273d5b"
 }
