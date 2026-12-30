@@ -17,12 +17,24 @@
   ],
   "key_vocabulary": [
     {
-      "term": "Filtration",
-      "meaning": "Mixtures contain substances physically combined. Filtration separates an insoluble solid from a liquid; sieving separates solids of different particle sizes; decanting pours off a liquid after settling; evaporation can recover a d"
+      "term": "filtration",
+      "meaning": "A method that separates an insoluble solid from a liquid by passing the mixture through a suitable filter."
     },
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or answer."
+      "term": "sieving",
+      "meaning": "A method that separates solid particles of different sizes using a mesh or sieve."
+    },
+    {
+      "term": "decanting",
+      "meaning": "Carefully pouring a liquid away from a settled solid or from another liquid layer."
+    },
+    {
+      "term": "evaporation",
+      "meaning": "The change of a liquid into vapour; it can be used in a suitable supervised process to recover a dissolved solid."
+    },
+    {
+      "term": "crystallisation",
+      "meaning": "A process in which a dissolved substance forms solid crystals from a solution under suitable conditions."
     }
   ],
   "sections": [
@@ -107,7 +119,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5879d856a90b57fefc1dc73479cb7db3abc516d932b459600a8e34ed81fea57b",
+  "content_hash": "b0daf8c3f0222fa5bc1b2964d75ecb18b204ac03b38f2f687c4492d67ecd8ac8",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
