@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-sports-and-recreation-inclusive-small-sided-games-a1",
-      "prompt": "Why adapt a game?",
-      "expected_answer": "To support safe participation while preserving the activity's purpose.",
+      "prompt": "Design three adaptations to make a small-sided passing game safe and inclusive for learners with different abilities. Explain how each adaptation supports participation without changing the main purpose of the game. (4 marks)",
+      "expected_answer": "Possible adaptations include a softer/larger ball, smaller playing area, slower pace, extra touches, rotating roles or a rule that every team member receives a pass. Explain the participation benefit.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-sports-and-recreation-inclusive-small-sided-games-a2",
-      "prompt": "Why evaluate rules with learners?",
-      "expected_answer": "Their feedback shows whether rules are safe, fair and practical.",
+      "prompt": "Describe how you would collect learner feedback after the game and use it to decide whether the rules were safe, fair and practical. (6 marks)",
+      "expected_answer": "Ask learners about access and comfort, observe participation, check injuries/near misses and note whether everyone had a meaningful role. Use the evidence to adjust rules/equipment and review the next session.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f45508d81dba97cb1abcaab3ccbd30b86f19c22d0af312335dd37d88eb6b1913"
+  "content_hash": "e5e0c4cfcd589f333f9800a9775080729dbbccda899c4ccb8b16def0b4539105"
 }

@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-wood-technology-measuring-marking-joint-selection-a1",
-      "prompt": "What is one key idea in measuring, marking and selecting wood joints?",
-      "expected_answer": "Explain accurate marking-out and compare common wood-joint purposes before supervised work.",
+      "prompt": "A drawing requires a 300 mm timber component with a square end. Describe how to mark the length accurately from a datum and check the right angle before supervised work. (4 marks)",
+      "expected_answer": "Use the stated datum/zero reference, measure 300 mm with a suitable rule, make a clear mark and use a suitable square to check the line is at 90 degrees. Confirm the drawing and units.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-wood-technology-measuring-marking-joint-selection-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A small frame needs two pieces to meet at a right angle. Explain two factors that influence joint choice and list three safety checks required before any cutting or fastening begins. (6 marks)",
+      "expected_answer": "Factors include load/purpose, timber dimensions/grain, appearance, service conditions and available tools. Safety checks include teacher/competent supervision, correct tool condition and guarding, stable workpiece, clear workspace, dust control and appropriate protective equipment.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "3abc884ea83dc1b5435aa6c4132498b80b1bbc07dbeff66fed66fa76a37867d9"
+  "content_hash": "cf3d933c88291db5b6574aa4366ea088ef87e040773cf6c7c622ee217a9481e1"
 }

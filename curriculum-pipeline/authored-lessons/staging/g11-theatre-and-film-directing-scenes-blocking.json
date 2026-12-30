@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-theatre-and-film-directing-scenes-blocking-a1",
-      "prompt": "What does blocking describe?",
-      "expected_answer": "Planned positions and movements of performers.",
+      "prompt": "For an original two-person scene, one performer begins at a doorway and the other at a table. Plan a movement to centre stage that directs attention to an important line. Explain the purpose of the movement and how the audience's view will be protected. (4 marks)",
+      "expected_answer": "A clear blocking sequence moves a performer to centre at the key line, supports dramatic focus and keeps important action visible. Accept another purposeful arrangement with clear sightlines.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-theatre-and-film-directing-scenes-blocking-a2",
-      "prompt": "What check precedes movement rehearsal?",
-      "expected_answer": "Space, floor, props, routes and performer safety.",
+      "prompt": "Before rehearsing the movement, list four checks the director and performers should complete to keep the scene safe and coordinated. (6 marks)",
+      "expected_answer": "Check floor condition, clear routes, props and set stability, entrances/exits, performer spacing, sightlines and sound/lighting cues. Rehearse slowly and agree signals before full movement.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "eb3f2756fdde7947bb328555882005fd92a3fe92248714c7690708db9af49210"
+  "content_hash": "153387ae7fe0d901ab9b886664a5a4021ddff8cfcea6658bd9cd79170ef25b5f"
 }

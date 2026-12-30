@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "It helps a person contribute effectively and identify areas for growth. A suitable response should explain the concept accurately and connect it to the example.",
+      "prompt": "A group project needs someone to organise materials and keep a record of tasks. A learner is careful and organised but is not confident speaking to the class. Identify one strength the learner can contribute and explain how the group can value it. (4 marks)",
+      "expected_answer": "The learner can organise materials or keep records. The group should recognise this contribution as valuable, agree the role with the learner and avoid ranking strengths or forcing an unsuitable role.",
       "mark_allocation": 4
     },
     {
       "question_id": "g7-social-studies-personal-strengths-and-social-responsibility-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Listening to others, sharing tasks fairly or completing an agreed duty. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "A group member needs more time to complete an agreed task. Describe two practical actions the group can take to support inclusion while keeping shared responsibilities fair. (5 marks)",
+      "expected_answer": "Agree a suitable role or adjusted deadline, provide respectful support, check progress and share remaining tasks fairly. Avoid embarrassment or excluding the learner.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "4f4edd4739a4119dff390f71d05731159b892a566e4d0396ec4ef220ba3db054",
+  "content_hash": "59fbfc99d054124aca0bb5d43829d109b5c43d63cb3da1e9db3a125113e9c26f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

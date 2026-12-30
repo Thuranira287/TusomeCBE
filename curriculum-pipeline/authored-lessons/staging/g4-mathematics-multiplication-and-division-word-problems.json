@@ -17,12 +17,12 @@
   ],
   "key_vocabulary": [
     {
-      "term": "Equal groups",
-      "meaning": "Multiplication can represent equal groups or rows with the same number of objects. Division shares a quantity equally or finds how many equal groups can be made. Multiplication and division are inverse operations and can"
+      "term": "equal groups",
+      "meaning": "Groups containing the same number of objects; multiplication can find the total in equal groups."
     },
     {
-      "term": "evidence",
-      "meaning": "A detail or observation that supports an answer or conclusion."
+      "term": "inverse operations",
+      "meaning": "Operations that can undo or check one another; multiplication and division are inverse operations."
     }
   ],
   "sections": [
@@ -83,14 +83,14 @@
   "assessment_questions": [
     {
       "question_id": "g4-mathematics-multiplication-and-division-word-problems-a1",
-      "prompt": "Solve a word problem involving equal groups and another involving equal sharing.",
-      "expected_answer": "Correct operation selected, working shown and answer labelled with the correct unit.",
+      "prompt": "There are 4 trays with 6 apples on each tray. Calculate the total number of apples and show how you used equal groups. (5 marks)",
+      "expected_answer": "4 × 6 = 24 apples. Show four equal groups of six or an equivalent array.",
       "mark_allocation": 5
     },
     {
       "question_id": "g4-mathematics-multiplication-and-division-word-problems-a2",
-      "prompt": "Explain one important step in the lesson and why it is useful.",
-      "expected_answer": "A suitable answer demonstrates understanding of equal groups, arrays and inverse operations.",
+      "prompt": "Twenty-four pencils are shared equally among 6 learners. Calculate how many each learner receives and check your answer using multiplication. (3 marks)",
+      "expected_answer": "24 ÷ 6 = 4 pencils each. Check: 6 × 4 = 24.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "b03c3c3753c1a3430a9bca16357928411b489a3ea582f061dc87cd7d1645f35a",
+  "content_hash": "97bd6003874392a55d834463db7a167880b588bee91a6d9472c3f9ecf7d9d68a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
