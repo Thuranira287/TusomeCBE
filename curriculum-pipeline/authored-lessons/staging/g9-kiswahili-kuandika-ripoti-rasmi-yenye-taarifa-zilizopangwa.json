@@ -87,15 +87,15 @@
   "assessment_questions": [
     {
       "question_id": "g9sw-a1",
-      "prompt": "Andika ripoti yenye madhumuni, mbinu, matokeo, hitimisho na mapendekezo.",
-      "expected_answer": "Muundo sahihi, lugha rasmi na taarifa zisizobuniwa.",
+      "prompt": "Kikundi kilikagua matumizi ya maji shuleni na kurekodi kuwa bomba moja kati ya nne lilikuwa linavuja, matangi mawili yalikuwa na mifuniko na eneo moja la kunawia lilikuwa na maji yaliyotuama. Andika ripoti rasmi yenye kichwa, madhumuni, mbinu, matokeo, hitimisho na mapendekezo. (Alama 6)",
+      "expected_answer": "Alama 1 kwa kichwa na madhumuni; alama 1 kwa kueleza mbinu ya uchunguzi bila kubuni; alama 1 kwa kurekodi kwa usahihi bomba 1 kati ya 4; alama 1 kwa kurekodi hali ya matangi na eneo la kunawia; alama 1 kwa hitimisho linalotokana na matokeo; alama 1 kwa mapendekezo yanayohusiana na ushahidi na usalama.",
       "mark_allocation": 6
     },
     {
       "question_id": "g9sw-a2",
-      "prompt": "Tofauti kati ya hitimisho na pendekezo ni ipi?",
-      "expected_answer": "Hitimisho hufupisha matokeo, huku pendekezo likitaja hatua inayofaa.",
-      "mark_allocation": 2
+      "prompt": "Eleza tofauti kati ya matokeo na mapendekezo katika ripoti hiyo. Taja taarifa moja ambayo haipaswi kuongezwa kwa sababu haikuchunguzwa. (Alama 4)",
+      "expected_answer": "Alama 1 kwa kueleza kuwa matokeo ni taarifa zilizorekodiwa; alama 1 kwa kueleza kuwa mapendekezo ni hatua zinazopendekezwa; alama 1 kwa kutaja hitimisho linalotokana na ushahidi; alama 1 kwa kutaja taarifa isiyochunguzwa kama chanzo cha uvujaji au ubora wa maji na kuepuka kuibuni.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "eb514d37ca21ca6125d7c2b08de9cfdb66c73ad56665716923562e4a32ed1804",
+  "content_hash": "ec619beb2c76ae5caee0f2cdd0f45e6e78188f9b0ece9e5bd746a986c44e8882",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
