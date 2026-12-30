@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-a1",
-      "prompt": "Explain the key concepts in evaluating evidence in a constitutional and civic debate and apply them to a new example.",
-      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "prompt": "A meeting record confirms that a motion was recorded. A resident says some people could not enter the meeting. A newspaper reports low attendance but gives no attendance register. State what each source can support and one limitation of each. (5 marks)",
+      "expected_answer": "Minutes support that the motion was recorded but may omit informal experiences; the resident's statement is evidence of that person's experience but may not represent everyone; the newspaper makes an attendance claim but without a register it needs corroboration.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-history-citizenship-evaluating-constitutional-evidence-a2",
-      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
-      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "prompt": "Identify two independent records that could help test the newspaper's attendance claim. Then explain how to distinguish a constitutional principle from an opinion about how it was applied in this case. (5 marks)",
+      "expected_answer": "Possible records include an attendance register, access log, additional independent participant accounts or contemporaneous reports. A constitutional principle is grounded in the relevant constitutional text; an opinion is an interpretation or judgement about its application and should be supported with reasons/evidence.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "70998a6329afa331438dc838a1544cbd2c18d2a83fc23aca67ed1cea2ea0452f"
+  "content_hash": "8ce529a420ee2aad71abbbefdc55490caab371d9070eb283b5bd602fa271f5df"
 }
