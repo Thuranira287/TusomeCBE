@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g11-french-routine-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I get up at seven",
+      "prompt": "Translate “D'abord, je me lève à sept heures.” into English.",
+      "expected_answer": "“First, I get up at seven o'clock.”",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-french-routine-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Put d'abord, ensuite and enfin in the order used to organise a routine. Explain their function.",
+      "expected_answer": "D'abord = first; ensuite = next; enfin = finally. They show sequence.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-french-routine-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write three connected sentences about a school morning using two time or sequence expressions.",
+      "expected_answer": "A suitable response gives a logical sequence, uses present-tense verbs and includes two accurate time/sequence expressions.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g11-french-routine-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I get up at seven",
-      "mark_allocation": 4
+      "prompt": "Translate “Je me lève à sept heures” and “Le soir, j'étudie”. Identify the time expressions. (5 marks)",
+      "expected_answer": "“I get up at seven” and “In the evening, I study.” À sept heures and le soir are time expressions.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-french-routine-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write five connected French sentences about a school day using at least two sequence or time expressions. Add an English meaning. (5 marks)",
+      "expected_answer": "A suitable response uses present tense, logical order, at least two accurate time expressions/sequence words and a coherent English meaning.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "af9de3012c4503d48abd9ab3fcfe8f19a5e699fe513774cff9258023c6ac8033"
+  "content_hash": "ff5d64f667c3069ff4680d1dda1444757ea8608f1ce8ba8dba11b78095d8292a"
 }
