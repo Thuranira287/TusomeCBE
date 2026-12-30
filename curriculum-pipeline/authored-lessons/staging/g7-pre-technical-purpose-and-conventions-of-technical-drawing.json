@@ -73,9 +73,9 @@
     },
     {
       "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-practice-3",
-      "prompt": "Explain one important idea from \"Purpose and basic conventions of technical drawing\" and support it with a relevant example.",
-      "expected_answer": "The learner should explain the central idea of purpose and basic conventions of technical drawing accurately and support the explanation with a relevant example from the lesson or a familiar context.",
-      "explanation": "A strong response demonstrates understanding, applies the concept and supports the explanation with relevant evidence or an example.",
+      "prompt": "A simple object drawing has no title, one dimension has no unit, and a label points to the wrong part. Identify the three problems and state how to correct each.",
+      "expected_answer": "Add a clear title; add the correct unit to the dimension (using the specified measurement system); move the label leader to the correct part. The drawing should communicate information without ambiguity.",
+      "explanation": "Each correction should address the specific communication problem.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -83,13 +83,13 @@
     {
       "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-assessment-1",
       "prompt": "State four features that make a simple technical drawing clear and useful.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 1 mark each for four valid features: clear title/view, neat visible outlines, correct dimensions with units, accurate labels, consistent line conventions, suitable scale where stated, or readable layout.",
       "mark_allocation": 4
     },
     {
       "question_id": "g7-pre-technical-purpose-and-conventions-of-technical-drawing-assessment-2",
       "prompt": "Produce a labelled drawing of a familiar object with two correctly written dimensions.",
-      "expected_answer": "A strong response should be accurate, use relevant examples or evidence, explain the reasoning and acknowledge any important limitation.",
+      "expected_answer": "Marking guide: 2 marks for a recognisable, proportionate outline; 1 mark for two appropriate dimensions placed clearly; 1 mark for units written consistently; 1 mark for a title and accurate labels. Assess communication and conventions, not artistic decoration.",
       "mark_allocation": 6
     }
   ],
@@ -112,7 +112,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "9965683bbaa55c794638a1dfd4f32acac10cb29b05e7fd9e12341c5aa8521ffa",
+  "content_hash": "6f5400f1955754cdd08cb67e67142ad77d61fe751b42a46fed887ca516238938",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
