@@ -73,22 +73,22 @@
   "practice_questions": [
     {
       "question_id": "g11-electricity-protection-isolation-p1",
-      "prompt": "State two important principles involved in electrical protection and safe isolation.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "prompt": "A fictional appliance fault causes current to rise above the safe design level. Explain the role of a correctly selected fuse or circuit breaker.",
+      "expected_answer": "The protective device interrupts the circuit when current exceeds its specified operating condition, helping reduce risk of overheating, fire or equipment damage.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-electricity-protection-isolation-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "prompt": "Explain the difference between a protective earth path and a fuse or circuit breaker.",
+      "expected_answer": "Earthing provides a designed low-resistance path for fault current in an appropriate installation; a fuse or breaker disconnects the circuit when its operating condition is met. They perform different protective roles.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-electricity-protection-isolation-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "prompt": "Why must a learner never open a live distribution board or attempt to perform electrical isolation independently?",
+      "expected_answer": "Live electrical systems can cause fatal shock, burns or fire. Isolation is a formal procedure for competent persons using approved equipment; learners should use diagrams or simulations only.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
       "difficulty": "PROFICIENT"
     }
@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-electricity-protection-isolation-a1",
-      "prompt": "Explain the key principles of electrical protection and safe isolation and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "A fictional appliance develops a fault that causes excessive current. Explain how a correctly rated fuse or circuit breaker can reduce risk and why it does not make damaged equipment safe to handle. (5 marks)",
+      "expected_answer": "It interrupts the supply under its specified overcurrent condition, reducing overheating/fire risk. It does not remove every hazard or authorise handling; damaged equipment must be taken out of use and referred to competent personnel.",
       "mark_allocation": 5
     },
     {
       "question_id": "g11-electricity-protection-isolation-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "Distinguish the purpose of earthing from overcurrent protection, then state three safe boundaries for a learner studying electrical protection. (5 marks)",
+      "expected_answer": "Earthing provides a designed fault-current path; fuse/breaker interrupts excessive current. Learner boundaries: use diagrams/simulations, never open live boards, never attempt isolation/repair, and refer real installations to qualified electricians.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f93f97f0094b7d6811194a617d1f85267324d3fdf518f1a27f6fd1acbe22022e"
+  "content_hash": "22e9751e17b2a537698c27642eeee4299ece90a5e83ec947762c9dcdaaed6e54"
 }

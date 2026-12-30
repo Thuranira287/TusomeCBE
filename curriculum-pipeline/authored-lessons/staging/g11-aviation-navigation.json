@@ -73,22 +73,22 @@
   "practice_questions": [
     {
       "question_id": "g11-aviation-navigation-p1",
-      "prompt": "State two important principles involved in navigation coordinates and route-planning basics.",
-      "expected_answer": "Two relevant principles are identified and accurately explained using the lesson example.",
+      "prompt": "On a classroom grid, waypoint A is at (1, 2) and waypoint B is at (4, 6). Find the horizontal and vertical coordinate changes and the straight-line grid distance.",
+      "expected_answer": "Horizontal change = 3 units; vertical change = 4 units. Straight-line distance = √(3² + 4²) = 5 grid units.",
       "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-aviation-navigation-p2",
-      "prompt": "What evidence would you collect before recommending an action in the example?",
-      "expected_answer": "Relevant observations or measurements, the method used, units where appropriate and any limitations.",
+      "prompt": "A map scale is 1 cm to 2 km. A classroom route measures 3.5 cm. Calculate the represented straight-line distance.",
+      "expected_answer": "3.5 × 2 = 7 km, assuming the drawing is measured accurately and the stated scale applies.",
       "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-aviation-navigation-p3",
-      "prompt": "Identify one safety or sustainability consideration and justify it.",
-      "expected_answer": "A context-appropriate precaution or resource consideration is explained and linked to a realistic risk.",
+      "prompt": "Give three reasons why a straight line on a classroom grid is not automatically a safe or authorised aircraft route.",
+      "expected_answer": "Real routes must consider current approved charts, airspace restrictions, weather, terrain, aircraft performance, fuel, navigation procedures and qualified pilot judgement.",
       "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
       "difficulty": "PROFICIENT"
     }
@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-aviation-navigation-a1",
-      "prompt": "Explain the key principles of navigation coordinates and route-planning basics and use the worked example to illustrate them.",
-      "expected_answer": "A clear explanation with accurate terminology and a relevant application supported by evidence.",
+      "prompt": "A fictional classroom chart uses a scale of 1 cm to 3 km. A line between two waypoints measures 4.2 cm. Calculate the straight-line distance and state one limitation of this estimate. (5 marks)",
+      "expected_answer": "Distance = 4.2 × 3 = 12.6 km. It is a simplified straight-line estimate and does not account for route constraints, airspace, weather or operational procedures.",
       "mark_allocation": 5
     },
     {
       "question_id": "g11-aviation-navigation-a2",
-      "prompt": "Evaluate a possible decision by discussing evidence, limitations and safety or sustainability.",
-      "expected_answer": "A reasoned recommendation that distinguishes evidence from assumptions and identifies a relevant limitation and precaution.",
+      "prompt": "Identify four items of current authorised information a qualified pilot would need before planning a real route, and explain why a classroom exercise cannot authorise a flight. (5 marks)",
+      "expected_answer": "Accept current approved charts/waypoints, airspace and restrictions, weather, terrain/obstacles, aircraft performance, fuel requirements and operational notices. Only qualified personnel using approved procedures can prepare and authorise an operational flight plan.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "809853439e03166b6e88b680ceead0ff18631dccac5d9845e8620335130ecb2a"
+  "content_hash": "aca351ba7d563318fe430d86bdb764a66a390237b1a864245a0fd15e52250f24"
 }

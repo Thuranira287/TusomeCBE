@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-p1",
-      "prompt": "What is one key idea in ahimsa and peaceful conflict resolution?",
-      "expected_answer": "Explore ahimsa as non-harm and apply it to respectful conflict resolution.",
+      "prompt": "Two groups disagree about the use of a shared classroom space. Describe one respectful opening statement that focuses on the problem rather than attacking a person.",
+      "expected_answer": "Example: “We need to agree on a timetable because both groups use this room.” It identifies the issue without insult or blame.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Explain why ahimsa does not require a learner to remain silent when someone is being harmed or threatened.",
+      "expected_answer": "Non-harm includes protecting people from harm. A learner should seek help from a trusted adult or appropriate authority rather than ignore danger or attempt unsafe confrontation.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Give two steps a mediator can use to help groups reach a voluntary agreement.",
+      "expected_answer": "Listen to each group without humiliation, clarify the shared issue, identify needs, suggest fair options and confirm an agreed safe next step.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-a1",
-      "prompt": "What is one key idea in ahimsa and peaceful conflict resolution?",
-      "expected_answer": "Explore ahimsa as non-harm and apply it to respectful conflict resolution.",
+      "prompt": "A disagreement about a shared study area has become heated. Propose a four-step response guided by ahimsa, respectful dialogue and fairness. (5 marks)",
+      "expected_answer": "De-escalate safely, allow each group to explain without insults, identify shared needs, agree a fair schedule or seek a responsible mediator, and review the agreement.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A learner is being threatened during a disagreement. Explain why a simple peer mediation may be inappropriate and identify two safe actions consistent with non-harm. (5 marks)",
+      "expected_answer": "Threats or danger require safeguarding rather than a routine mediation. Move to safety, alert a trusted teacher/adult or appropriate authority, and do not pressure the affected learner to confront the aggressor.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f894f4ae1e77ea19964be7447c759cea7f4c07d48f418c130c2f6f46897450df"
+  "content_hash": "f2876d139cad217b5ca36c0fc84d5dc9cac4371db8cda9baef92d919b5cdae9c"
 }

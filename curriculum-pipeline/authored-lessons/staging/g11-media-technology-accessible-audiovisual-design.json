@@ -19,19 +19,19 @@
   "key_vocabulary": [
     {
       "term": "caption",
-      "meaning": "A key concept used when reasoning about captioning and inclusive message design."
+      "meaning": "On-screen text that represents spoken words and relevant non-speech audio information in a video."
     },
     {
       "term": "contrast",
-      "meaning": "A recorded direction or feature that helps interpret captioning and inclusive message design."
+      "meaning": "The difference in visual properties, especially brightness or colour, between text or an object and its background."
     },
     {
       "term": "audio description",
-      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+      "meaning": "Narration that communicates important visual information for people who cannot see it clearly."
     },
     {
       "term": "accessibility",
-      "meaning": "A check that helps prevent unsupported conclusions about captioning and inclusive message design."
+      "meaning": "Designing a product so people with different abilities and access needs can use its information and functions."
     }
   ],
   "sections": [
@@ -69,22 +69,22 @@
   "practice_questions": [
     {
       "question_id": "g11-media-technology-accessible-audiovisual-design-p1",
-      "prompt": "What is the main evidence needed to reason about captioning and inclusive message design?",
-      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
+      "prompt": "A school information clip uses pale yellow text on a white background. Identify the accessibility problem and suggest two improvements.",
+      "expected_answer": "The contrast is too low. Use a high-contrast text/background combination, larger readable text and do not rely on colour alone to convey meaning.",
       "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-media-technology-accessible-audiovisual-design-p2",
-      "prompt": "Why should missing information be recorded rather than guessed?",
-      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
+      "prompt": "A clip contains spoken instructions but no captions. Explain how accurate captions improve access and name one quality check.",
+      "expected_answer": "Captions provide a text equivalent for spoken content and support people who are deaf or hard of hearing and viewers in noisy or muted settings. Check synchronisation, wording, speaker changes and meaningful sound cues.",
       "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-media-technology-accessible-audiovisual-design-p3",
-      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
-      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
+      "prompt": "An image communicates a key route change but the narration does not mention it. What could audio description add?",
+      "expected_answer": "A concise description can explain the important visual change so listeners who cannot see the image receive the same essential information.",
       "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
       "difficulty": "PROFICIENT"
     }
@@ -92,14 +92,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-media-technology-accessible-audiovisual-design-a1",
-      "prompt": "Use the supplied fictional case to explain captioning and inclusive message design, citing at least two pieces of evidence.",
-      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
+      "prompt": "Evaluate a draft school announcement clip with low-contrast labels, no captions and a route map that is not described in the narration. Identify one problem for each feature and propose an improvement. (7 marks)",
+      "expected_answer": "Identify low contrast and propose accessible contrast/legible labels; missing captions and propose accurate synchronised captions; undescribed route information and propose concise audio description or equivalent narration. Explain how each improves access.",
       "mark_allocation": 7
     },
     {
       "question_id": "g11-media-technology-accessible-audiovisual-design-a2",
-      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
-      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
+      "prompt": "Propose four quality checks for an accessible audio-visual clip and explain why obtaining permission for identifiable people and media assets remains necessary. (8 marks)",
+      "expected_answer": "Checks may include caption accuracy/synchronisation, contrast/readability, audio clarity, audio description, keyboard/player accessibility and playback on representative devices. Technical quality does not grant rights; obtain informed consent and verify licences/attribution before use.",
       "mark_allocation": 8
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "5e18bcf21393ec248f3c64a4980b6b192f11c3a3c69891e6f42c6aa23c68cb43"
+  "content_hash": "541bae7ba41741e1609c27d6bf88b4d43257654fa162748a2f05cee4b7c26167"
 }

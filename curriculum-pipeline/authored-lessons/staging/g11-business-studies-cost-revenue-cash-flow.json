@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g11-business-studies-cost-revenue-cash-flow-p1",
-      "prompt": "How is revenue different from profit?",
-      "expected_answer": "Revenue is sales income; profit remains after costs are subtracted.",
+      "prompt": "A stall sells 40 items at KES 30 each. Calculate sales revenue before deducting costs.",
+      "expected_answer": "Revenue = 40 × 30 = KES 1,200.",
       "explanation": "Costs must be considered.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-business-studies-cost-revenue-cash-flow-p2",
-      "prompt": "Give an example of a fixed cost.",
-      "expected_answer": "A fixed stall fee for the stated period if it does not vary with sales.",
+      "prompt": "The stall's ingredients cost KES 600 and its fixed stall fee is KES 200 for the period. Calculate the surplus before any other costs.",
+      "expected_answer": "Surplus = 1,200 − 600 − 200 = KES 400, before any other costs.",
       "explanation": "Fixed costs are stable over a defined period.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-business-studies-cost-revenue-cash-flow-p3",
-      "prompt": "Can a profitable business face a cash shortage?",
-      "expected_answer": "Yes, if payments fall due before customers pay.",
+      "prompt": "Why can a business report a surplus but still lack enough cash to pay a bill due today?",
+      "expected_answer": "Some sales may be on credit or cash may arrive later, while expenses are payable now. Profit and cash timing are different.",
       "explanation": "Cash timing differs from accounting profit.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-business-studies-cost-revenue-cash-flow-a1",
-      "prompt": "How is revenue different from profit?",
-      "expected_answer": "Revenue is sales income; profit remains after costs are subtracted.",
+      "prompt": "A stall sells 40 items at KES 30 each. Ingredients cost KES 600 and a fixed fee is KES 200. Calculate revenue and the surplus before other costs. (5 marks)",
+      "expected_answer": "Revenue = KES 1,200. Surplus = 1,200 − 600 − 200 = KES 400. Show calculations and label amounts.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-business-studies-cost-revenue-cash-flow-a2",
-      "prompt": "Can a profitable business face a cash shortage?",
-      "expected_answer": "Yes, if payments fall due before customers pay.",
+      "prompt": "Of the KES 1,200 sales, KES 300 is still owed by customers. The stall has KES 250 opening cash and pays KES 600 for ingredients and KES 200 for the fee. Calculate closing cash and explain why it differs from the surplus. (5 marks)",
+      "expected_answer": "Cash received = 1,200 − 300 = KES 900. Closing cash = 250 + 900 − 600 − 200 = KES 350. The KES 300 receivable is not yet cash received; the surplus calculation and cash balance measure different things.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e461b3bcaf98ceb0cf6f0dfeabfeb8a8e1f6891e7bc7986f4961498ec85b4b44"
+  "content_hash": "f8df0c03b79015cd84a1a659afbd53711ececad110c5718b49a2b40194769147"
 }

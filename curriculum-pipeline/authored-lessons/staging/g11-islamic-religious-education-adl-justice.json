@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g11-islamic-religious-education-adl-justice-p1",
-      "prompt": "What is one key idea in adl, justice and fairness?",
-      "expected_answer": "Examine how adl can guide fair decisions and treatment of others.",
+      "prompt": "A class has ten revision booklets but twenty learners. Suggest two fair criteria for allocating them and explain why the criteria should be shared in advance.",
+      "expected_answer": "Criteria could prioritise learners who need a copy for a scheduled task or use a transparent rotation/loan system. Sharing criteria in advance promotes consistency and accountability.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-islamic-religious-education-adl-justice-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Explain why giving every learner exactly the same support is not always the fairest response.",
+      "expected_answer": "Learners may have different needs or barriers. Fairness may require reasonable adjustments while using clear, respectful and consistent criteria.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-islamic-religious-education-adl-justice-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A committee receives new information showing that its first allocation decision disadvantaged one group. What should it do?",
+      "expected_answer": "Review the evidence and criteria, consult affected learners, correct an unfair decision where appropriate and explain the change transparently.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-islamic-religious-education-adl-justice-a1",
-      "prompt": "What is one key idea in adl, justice and fairness?",
-      "expected_answer": "Examine how adl can guide fair decisions and treatment of others.",
+      "prompt": "A class committee must allocate a limited number of revision booklets. Propose three fair criteria and explain how consultation can improve the decision. (4 marks)",
+      "expected_answer": "Criteria should be relevant, transparent and consistently applied; consultation can reveal needs, access barriers and practical concerns not initially considered.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-islamic-religious-education-adl-justice-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A learner says fairness means every person must always receive identical treatment. Evaluate the statement using an example where different needs may justify a reasonable adjustment. (6 marks)",
+      "expected_answer": "Explain that identical treatment can preserve disadvantage; give a relevant example of an adjustment, show that criteria remain fair and transparent, and connect the reasoning to adl without claiming one simple formula fits every case.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "5be52f0a772f17b67e2f76b5847d4af9bedc159bac2272ce56c7e8217d4acb16"
+  "content_hash": "8c4f3e00ac3007630c7cc380944afb9c2a51f03dfe0bc6c5a12852625eddc4fa"
 }
