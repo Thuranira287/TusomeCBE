@@ -11,49 +11,58 @@
     "Identify a range of careers and small enterprise opportunities in creative arts and sports and relate them to skills and ethical practice."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can describe the tasks and skills involved in one Creative Arts or Sports occupation.",
+    "I can identify a realistic learning experience that helps explore the occupation.",
+    "I can outline basic costs and ethical responsibilities for a small creative or sports enterprise."
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "occupation",
+      "meaning": "A type of work that a person may do using particular knowledge and skills."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "enterprise",
+      "meaning": "An organised activity that provides a product or service and requires planning and responsible use of resources."
+    },
+    {
+      "term": "portfolio",
+      "meaning": "A selected collection of work that shows a person's skills, practice and development."
+    },
+    {
+      "term": "consent",
+      "meaning": "Permission given freely after a person understands what is being requested, such as permission to take or share a photograph."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
       "heading": "Connect with a familiar situation",
-      "body": "A school club is planning a showcase and wants to understand the different roles needed to prepare and present it. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+      "body": "A school club is planning an arts and sports showcase. The event needs performers, designers, photographers, coaches, organisers and people who manage equipment. Discuss which roles interest you and what a person would need to learn before taking responsibility for one of them."
     },
     {
       "section_type": "explanation",
       "heading": "Understand the key ideas",
-      "body": "Creative Arts and Sports involve many forms of work beyond performing or competing. Examples include design, photography, coaching, event organisation, technical production, craft, music support and facility management. Each role requires different skills, practice and ethical responsibilities. Enterprise planning also involves understanding an audience, costs, quality, safety, fair payment and respect for intellectual and cultural rights. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+      "body": "Creative Arts and Sports offer roles beyond performing or competing. A photographer plans images and handles equipment responsibly; a coach helps participants practise safely; a designer prepares visual materials; an event organiser coordinates people, time and resources. Each role requires skills that can be developed through practice, feedback and supervised school activities. A small enterprise also needs an audience, a clear service, realistic costs, fair pricing, safety and respect for intellectual and cultural rights. Obtain consent before photographing people or sharing their images."
     },
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "A learner interested in photography considers event photography as one possible area. The learner identifies skills such as composition, communication, safe equipment handling and consent before photographing people, then lists possible learning experiences and basic costs. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+      "body": "A learner interested in photography considers helping with a school showcase. The learner identifies composition and communication as skills to practise, lists transport and printing as possible costs, and agrees to ask permission before taking or sharing identifiable photographs. The learner also considers a supervised poster-design role as an alternative."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise collaboratively",
-      "body": "Choose one role in Creative Arts or Sports. Create a career profile describing its tasks, skills, tools, ethical responsibilities and one possible small enterprise opportunity. Compare profiles in groups. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+      "body": "Choose one role: photographer, coach, designer, performer or event organiser. Create a profile with four headings: typical tasks, skills to develop, a supervised learning experience, and ethical or safety responsibilities. Add one small enterprise service related to the role and identify two possible costs. Compare profiles respectfully in groups."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply the learning",
-      "body": "Prepare a simple proposal for a low-cost school arts or sports activity. Identify roles, materials, safety needs, expected costs and how participants will be treated fairly. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+      "body": "Prepare a one-page proposal for a low-cost school arts or sports activity. Identify the intended audience, service or activity, roles, materials, two likely costs, a fair way to set a price, safety arrangements and how participants' consent, privacy and contributions will be respected. State one assumption that needs checking."
     },
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+      "body": "Which skill would you most need to practise before taking on the role? Identify one person or reliable source that could help you check the training or safety requirements."
     }
   ],
   "practice_questions": [
@@ -111,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "292cd985590011a2c38a090eb8bf3e44c480642fa166a68716b88523fbfcfc0f",
+  "content_hash": "6047f69d4a36f1cd3a6d0705a2266e0b5180e18163ab8d6855a2347d3dcc7a8b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
