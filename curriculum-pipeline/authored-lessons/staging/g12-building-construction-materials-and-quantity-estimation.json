@@ -63,23 +63,23 @@
   "practice_questions": [
     {
       "question_id": "g12-building-construction-materials-and-quantity-estimation-p1",
-      "prompt": "What is one key idea in selecting building materials and estimating simple quantities?",
-      "expected_answer": "Compare common building materials and estimate quantities from a simple rectangular layout.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "prompt": "Chumba cha kubuni kina sakafu ya mita 4 kwa mita 3. Kila pakiti ya vigae hufunika mita za mraba 0.75. Hesabu eneo la sakafu na idadi ya pakiti kabla ya kuongeza posho ya upotevu.",
+      "expected_answer": "Eneo = 4 × 3 = 12 m². Pakiti = 12 ÷ 0.75 = 16. Onyesha vipimo na vitengo.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-building-construction-materials-and-quantity-estimation-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "prompt": "Ikiwa posho ya kukata na kuvunjika ni 10%, hesabu pakiti zinazohitajika kwa chumba hicho na eleza kwa nini jibu linapaswa kuzungushwa kwenda nambari nzima inayofuata.",
+      "expected_answer": "10% ya pakiti 16 ni 1.6; jumla ni 17.6, hivyo pakiti 18 zinahitajika. Pakiti haziwezi kununuliwa kama sehemu ya pakiti katika mfano huu.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-building-construction-materials-and-quantity-estimation-p3",
-      "prompt": "A fictional rectangular floor is 4 m long and 3 m wide. Each tile pack covers 0.75 m². Calculate the floor area and estimate the number of packs needed when a 10% allowance is added for cuts and waste. (5 marks)",
-      "expected_answer": "Area = 4 × 3 = 12 m². Packs before allowance = 12 ÷ 0.75 = 16. Ten per cent allowance = 1.6 packs, so round up to 18 packs. Show units and explain why the estimate is rounded up.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "prompt": "Chagua kati ya vifaa viwili vya kubuni kwa kumalizia sakafu: A ni nafuu lakini huhitaji matengenezo ya mara kwa mara; B ni ghali zaidi lakini hudumu muda mrefu. Taja taarifa mbili za ziada utakazohitaji kabla ya kupendekeza kifaa.",
+      "expected_answer": "Taarifa zinaweza kujumuisha gharama ya maisha yote, upatikanaji, kiwango cha kufunika, uimara, usalama wa kuteleza, mahitaji ya usafi na hali ya sehemu ya kuwekwa. Eleza kwa nini taarifa hizo ni muhimu.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d0b117a7fa9e6212b926b9f218a66cea3da52898d3d326042ad3493d69a013ba"
+  "content_hash": "5f56a2232251fa558035870777f7c13b5e2668a08129fa34f012f577329593ae"
 }

@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g11-fasihi-ya-kiswahili-msimulizi-mtazamo-p1",
-      "prompt": "What is one key idea in kuchunguza msimulizi na mtazamo katika hadithi?",
-      "expected_answer": "Kutathmini jinsi msimulizi na mtazamo unavyoathiri uelewa wa msomaji.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "prompt": "Soma sentensi hizi mbili kuhusu tukio moja: “Niliona taa ikizimika, lakini sikujua kilichotokea nje.” na “Asha aliona taa ikizimika huku mlinzi akifunga lango.” Tofautisha mtazamo wa wasimulizi.",
+      "expected_answer": "Sentensi ya kwanza inatumia nafsi ya kwanza na maarifa ya mhusika anayesimulia; ya pili inatumia nafsi ya tatu na inaweza kutoa taarifa kuhusu wahusika wengine. Jibu litaje ushahidi wa viwakilishi au majina.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-fasihi-ya-kiswahili-msimulizi-mtazamo-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "prompt": "Msimulizi anasema “kila mtu alikubali kuondoka”, lakini baadaye mhusika mwingine anasema “nilipinga uamuzi huo”. Eleza kwa nini tofauti hii inaweza kufanya msomaji atilie shaka usahihi wa msimulizi.",
+      "expected_answer": "Kauli hizo zinapingana. Msimulizi anaweza kuwa na taarifa pungufu, kukumbuka vibaya au kuwasilisha tukio kwa upendeleo; ushahidi zaidi unahitajika kabla ya kuhitimisha kuwa alidanganya.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-fasihi-ya-kiswahili-msimulizi-mtazamo-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "prompt": "Simulia upya tukio la darasani kutoka mtazamo wa mwanafunzi aliyekuwa kimya badala ya mwalimu. Taja taarifa moja ambayo msimulizi mpya anaweza kujua na moja ambayo hawezi kuthibitisha.",
+      "expected_answer": "Jibu lionyeshe mabadiliko ya nafsi/mtazamo, litaje uzoefu unaoweza kujulikana na litofautishe dhana na taarifa inayoweza kuthibitishwa.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-fasihi-ya-kiswahili-msimulizi-mtazamo-a1",
-      "prompt": "What is one key idea in kuchunguza msimulizi na mtazamo katika hadithi?",
-      "expected_answer": "Kutathmini jinsi msimulizi na mtazamo unavyoathiri uelewa wa msomaji.",
-      "mark_allocation": 4
+      "prompt": "Soma dondoo asilia: “Nilifika uwanjani baada ya kengele. Niliona viti vikiwa vimepangwa, lakini sikujua nani aliyepanga. Nilidhani wote walikuwa wamekubaliana.” Tambua nafsi ya msimulizi, taja taarifa moja anayojua na moja asiyoweza kuthibitisha, kisha eleza athari yake kwa uaminifu wa simulizi. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua nafsi ya kwanza; alama 1 kwa kutaja ushahidi wa “nilifika/niliona”; alama 1 kwa kutambua kuwa hajui aliyepanga viti; alama 1 kwa kueleza kuwa makubaliano ni dhana yake; alama 1 kwa hitimisho la tahadhari kuhusu uaminifu.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-fasihi-ya-kiswahili-msimulizi-mtazamo-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "mark_allocation": 6
+      "prompt": "Andika upya tukio hilo kwa nafsi ya tatu ukitumia taarifa zilezile pekee. Eleza jambo moja ambalo toleo jipya bado haliwezi kuthibitisha. (Alama 5)",
+      "expected_answer": "Alama 2 kwa simulizi sahihi la nafsi ya tatu bila kuongeza ukweli usiokuwapo; alama 1 kwa kuhifadhi tukio kuu; alama 1 kwa kutambua taarifa isiyojulikana (aliyepanga viti au makubaliano); alama 1 kwa kueleza tofauti ya mtazamo na uhakika wa ushahidi.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "69e863f27049b11122a32c53afdde1db159b2f69befc4a79651bbc1bba77a79a"
+  "content_hash": "70cfb7b6f165295a21b42fd029495474ebf3f73e48b380bbb88420c33821a303"
 }

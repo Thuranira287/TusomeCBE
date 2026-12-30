@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "fuse",
-      "meaning": "A key concept used when studying electricity."
+      "meaning": "An overcurrent protective device containing an element that melts and interrupts the circuit when its specified operating conditions are exceeded."
     },
     {
       "term": "circuit breaker",
-      "meaning": "A term describing a process or property relevant to the topic."
+      "meaning": "A protective switching device designed to open a circuit automatically under specified fault or overcurrent conditions and which may be reset after the cause is assessed."
     },
     {
       "term": "earthing",
-      "meaning": "A word that helps communicate observations and evidence precisely."
+      "meaning": "Connecting exposed conductive parts to a protective earthing system so that a fault-current path can support operation of protective devices."
     },
     {
       "term": "isolation",
-      "meaning": "A concept supporting safe and responsible application."
+      "meaning": "A controlled process of separating equipment from its energy source and securing it against reconnection before work by a competent person."
     }
   ],
   "sections": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "22e9751e17b2a537698c27642eeee4299ece90a5e83ec947762c9dcdaaed6e54"
+  "content_hash": "7c49d0ba05cebafa9a5ac78a6ebe32d2c73f833380a47205cb2c15dabe123b0f"
 }
