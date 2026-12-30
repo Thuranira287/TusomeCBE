@@ -113,6 +113,14 @@ class AuthoredLessonStagingService {
                 )
                 AuthoredCurriculumLessonsTable.update({
                     (AuthoredCurriculumLessonsTable.lessonId eq lessonId) and
+                        (AuthoredCurriculumLessonsTable.contentHash neq contentHash) and
+                        (AuthoredCurriculumLessonsTable.isPublished eq true)
+                }) {
+                    it[isPublished] = false
+                }
+
+                AuthoredCurriculumLessonsTable.update({
+                    (AuthoredCurriculumLessonsTable.lessonId eq lessonId) and
                         (AuthoredCurriculumLessonsTable.contentHash eq contentHash) and
                         (AuthoredCurriculumLessonsTable.status eq "PENDING_REVIEW")
                 }) {
@@ -123,14 +131,6 @@ class AuthoredLessonStagingService {
                     it[reviewedAt] = now
                     it[reviewNotes] = notes.trim()
                 }.also { require(it == 1) { "Lesson review state changed concurrently" } }
-
-                AuthoredCurriculumLessonsTable.update({
-                    (AuthoredCurriculumLessonsTable.lessonId eq lessonId) and
-                        (AuthoredCurriculumLessonsTable.contentHash neq contentHash) and
-                        (AuthoredCurriculumLessonsTable.isPublished eq true)
-                }) {
-                    it[isPublished] = false
-                }
                 insertAudit(adminId, "AUTHORED_LESSON_APPROVED", lessonId, now)
                 AuthoredLessonStageResult(lessonId, contentHash, "APPROVED")
             }
@@ -141,18 +141,24 @@ class AuthoredLessonStagingService {
         if (activeAdminId(admin) == null) return Result.failure(IllegalAccessException("Active administrator account required"))
         return runCatching {
             transaction {
-                val activeAdminIds = UsersTable.selectAll().where { UsersTable.role eq "ADMIN" }
-                    .map { it[UsersTable.id] }.toSet()
+                val activeAdmins = UsersTable.selectAll().where { UsersTable.role eq "ADMIN" }.toList()
+                val activeAdminEmails = activeAdmins.associate {
+                    it[UsersTable.id] to it[UsersTable.email].orEmpty().lowercase()
+                }
                 AuthoredCurriculumLessonsTable.selectAll()
                     .where { AuthoredCurriculumLessonsTable.isPublished eq true }
                     .mapNotNull { row ->
                         val reviewer = row[AuthoredCurriculumLessonsTable.reviewedBy] ?: return@mapNotNull null
-                        if (reviewer !in activeAdminIds || row[AuthoredCurriculumLessonsTable.status] != "APPROVED") return@mapNotNull null
+                        if (reviewer !in activeAdminEmails || row[AuthoredCurriculumLessonsTable.status] != "APPROVED") return@mapNotNull null
                         val validated = AuthoredLessonVerifier.validateApproved(
                             row[AuthoredCurriculumLessonsTable.contentJson],
                             row[AuthoredCurriculumLessonsTable.lessonId],
                             row[AuthoredCurriculumLessonsTable.contentHash]
                         ) ?: return@mapNotNull null
+                        val review = validated["review_status"] as? JsonObject ?: return@mapNotNull null
+                        val reviewerEmail = (review["reviewed_by"] as? kotlinx.serialization.json.JsonPrimitive)?.contentOrNull
+                            ?: return@mapNotNull null
+                        if (reviewerEmail != activeAdminEmails[reviewer]) return@mapNotNull null
                         AuthoredLessonQueueItem(
                             row[AuthoredCurriculumLessonsTable.lessonId],
                             row[AuthoredCurriculumLessonsTable.contentHash],
