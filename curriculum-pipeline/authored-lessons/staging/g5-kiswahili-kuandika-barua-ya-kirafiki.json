@@ -83,14 +83,14 @@
   "assessment_questions": [
     {
       "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-a1",
-      "prompt": "Andika barua ya kirafiki ya aya mbili kuhusu jambo ulilojifunza shuleni.",
-      "expected_answer": "Barua ina anwani, tarehe, salamu, ujumbe uliopangwa, hitimisho na jina la mwandishi.",
+      "prompt": "Andika barua ya kirafiki ya aya mbili kuhusu jambo ulilojifunza shuleni. Jumuisha anwani, tarehe, salamu, ujumbe wenye mtiririko, hitimisho na jina lako. (Alama 5)",
+      "expected_answer": "Alama 1 kwa anwani na tarehe; alama 1 kwa salamu inayofaa; alama 1 kwa aya mbili zenye mawazo yanayohusiana; alama 1 kwa lugha ya kirafiki na yenye heshima; alama 1 kwa hitimisho na jina la mwandishi.",
       "mark_allocation": 5
     },
     {
       "question_id": "g5-kiswahili-kuandika-barua-ya-kirafiki-a2",
-      "prompt": "Eleza dhana moja muhimu ya somo na utoe mfano unaoonyesha matumizi yake.",
-      "expected_answer": "Jibu linaonyesha uelewa wa anwani, tarehe, salamu, ujumbe na hitimisho na linatoa mfano unaofaa.",
+      "prompt": "Soma rasimu hii: “rafiki yangu jana tulisoma kuhusu mimea ilikuwa somo zuri”. Tumia herufi kubwa, alama za uandishi na mpangilio wa maneno kurekebisha rasimu iwe sentensi mbili zilizo wazi. (Alama 3)",
+      "expected_answer": "Alama 1 kwa herufi kubwa na uakifishaji sahihi; alama 1 kwa kugawa ujumbe katika sentensi mbili zenye maana; alama 1 kwa kuhifadhi ujumbe na kutumia lugha inayoeleweka.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "cc7fb1d9f9f3887dc0bc67414237443a965778be970d1916aad8e88e7dccc45c",
+  "content_hash": "3b8dcba58a6d41d696d3c57605f819279f3cc1c21c7fddd9b1151ec815ddb865",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
