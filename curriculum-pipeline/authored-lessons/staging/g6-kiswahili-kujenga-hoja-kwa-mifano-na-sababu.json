@@ -83,14 +83,14 @@
   "assessment_questions": [
     {
       "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-a1",
-      "prompt": "Andika aya ya hoja kuhusu umuhimu wa kutunza maji shuleni.",
-      "expected_answer": "Aya ina dai, sababu zinazohusiana na mfano au ushahidi unaounga mkono msimamo.",
+      "prompt": "Andika aya ya hoja kuhusu umuhimu wa kutunza maji shuleni. Jumuisha dai lililo wazi, sababu mbili na mfano mmoja unaoonyesha kwa nini hoja hiyo ni muhimu. (Alama 5)",
+      "expected_answer": "Alama 1 kwa dai lililo wazi; alama 1 kwa sababu ya kwanza; alama 1 kwa sababu ya pili; alama 1 kwa mfano unaohusiana na mada; alama 1 kwa mtiririko na lugha inayoeleweka.",
       "mark_allocation": 5
     },
     {
       "question_id": "g6-kiswahili-kujenga-hoja-kwa-mifano-na-sababu-a2",
-      "prompt": "Eleza dhana moja muhimu ya somo na utoe mfano unaoonyesha matumizi yake.",
-      "expected_answer": "Jibu linaonyesha uelewa wa dai, sababu, ushahidi na mfano na linatoa mfano unaofaa.",
+      "prompt": "Soma kauli hizi: “Shule inapaswa kufunga bomba baada ya matumizi.” “Hii hupunguza upotevu wa maji.” “Kwa mfano, bomba lililoachwa wazi linaweza kumwaga maji bila sababu.” Tambua dai, sababu na mfano. (Alama 3)",
+      "expected_answer": "Alama 1 kwa kutambua dai; alama 1 kwa kutambua sababu; alama 1 kwa kutambua mfano unaounga mkono hoja.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "e7c2ea7dcfe1030a26bc0aa217f972187e885fb2b13618e0947cee60bd427b43",
+  "content_hash": "7261a4348fcfd17d53a0ecfde8b3502de9d013770787e4aea7fa32b6aa78d1e2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

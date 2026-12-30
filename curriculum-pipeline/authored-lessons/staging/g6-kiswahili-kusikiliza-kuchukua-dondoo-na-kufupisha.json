@@ -81,9 +81,15 @@
   "assessment_questions": [
     {
       "question_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha-a1",
-      "prompt": "Sikiliza maelezo mafupi, andika dondoo tatu na utunge muhtasari.",
-      "expected_answer": "Dondoo zitaje hoja muhimu; muhtasari uunganishe hoja hizo bila kubadilisha maana.",
+      "prompt": "Mwalimu asome mara mbili kifungu hiki: “Darasa la sita litapanda miti miwili karibu na maktaba siku ya Ijumaa. Wanafunzi watakutana saa mbili asubuhi. Kila kikundi kitaleta chupa ya maji na lebo ya mti. Mwalimu atakagua eneo kabla ya kupanda.” Andika dondoo nne muhimu kuhusu shughuli, mahali, muda na maandalizi. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutaja kupanda miti miwili; alama 1 kwa kutaja eneo karibu na maktaba; alama 1 kwa kutaja Ijumaa saa mbili asubuhi; alama 1 kwa kutaja chupa ya maji au lebo ya mti; alama 1 kwa dondoo zilizo wazi na zinazotokana na kifungu.",
       "mark_allocation": 5
+    },
+    {
+      "question_id": "g6-kiswahili-kusikiliza-kuchukua-dondoo-na-kufupisha-a2",
+      "prompt": "Tumia dondoo zako kuandika muhtasari wa sentensi mbili kwa maneno yako mwenyewe. Usiongeze maoni au taarifa ambayo haikutajwa. (Alama 3)",
+      "expected_answer": "Alama 1 kwa kuhifadhi shughuli kuu; alama 1 kwa kujumuisha taarifa muhimu za maandalizi au muda; alama 1 kwa kutumia maneno yake mwenyewe bila kubadilisha maana.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -100,7 +106,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "0cef436df92ac7d0b3e1418670d76fcb64e06bc13c7d1f43002b7729abea8545",
+  "content_hash": "da4afe7e6a16da582f21519882d04bf4757164c13481e0415f9149d74a6205c4",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

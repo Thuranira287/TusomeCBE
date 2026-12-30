@@ -18,7 +18,7 @@
   "key_vocabulary": [
     {
       "term": "Imperative verbs",
-      "meaning": "Instructions explain how to complete a task. Good instructions use clear action verbs, short sentences and a logical order. Sequence words such as first, next, then and finally help the reader follow the steps. Safety information should be "
+      "meaning": "Verbs used to give instructions or commands, such as place, wash, close and arrange. They tell the reader what action to take."
     },
     {
       "term": "evidence",
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "32dc7cab00f43de140c7e84d21c7ef6c8e613ae9880921ec35b746227d85275e",
+  "content_hash": "ab3bbcc85b5a12331974c740145d68753e653fc20e2840f731f10c532dbe74af",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

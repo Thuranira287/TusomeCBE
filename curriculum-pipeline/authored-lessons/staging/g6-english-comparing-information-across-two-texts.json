@@ -18,11 +18,11 @@
   "key_vocabulary": [
     {
       "term": "Similarities",
-      "meaning": "Two texts may discuss the same topic but present different details, purposes or viewpoints. Compare them by identifying what they share and how their information differs. Support each comparison with a detail from the relevant text. Conside"
+      "meaning": "Features or ideas shared by two texts. Identify the shared point and support it with a relevant detail from each text."
     },
     {
       "term": "evidence",
-      "meaning": "A detail or observation that supports an explanation or conclusion."
+      "meaning": "A detail or observation from a text that supports a comparison or conclusion."
     }
   ],
   "sections": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "fa3485aaff9f7432e75db08450afd813f7daeb1c2cfa69a2d4c902dba1a789ed",
+  "content_hash": "4b3cc8db2d6a818326979aeaa97aa94f4b0321ea2742241f7d3dc695da026132",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
