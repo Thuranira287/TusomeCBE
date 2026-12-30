@@ -66,9 +66,15 @@
   "assessment_questions": [
     {
       "question_id": "g5-agriculture-soil-water-and-crop-growth-a1",
-      "prompt": "State two ways soil supports plant growth.",
-      "expected_answer": "It anchors roots and provides water or mineral nutrients.",
-      "mark_allocation": 2
+      "prompt": "Eleza njia mbili ambazo udongo husaidia mimea kukua. Kwa kila njia, toa mfano mmoja. (Alama 4)",
+      "expected_answer": "Alama 1 kwa kutaja udongo hufunga mizizi ardhini; alama 1 kwa kueleza jinsi mizizi inavyoshikilia mmea; alama 1 kwa kutaja udongo unaweza kuhifadhi/kutoa maji au madini; alama 1 kwa mfano unaofaa.",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g5-agriculture-soil-water-and-crop-growth-a2",
+      "prompt": "Mwanafunzi anamwagilia bustani kwa maji mengi kiasi kwamba udongo unabaki umejaa maji. Eleza kwa nini hali hii inaweza kudhuru mizizi na taja hatua mbili salama za kutunza udongo na mimea. (Alama 4)",
+      "expected_answer": "Alama 1 kwa kueleza kuwa udongo uliojaa maji unaweza kupunguza hewa inayofika kwenye mizizi; alama 1 kwa kutaja hatua kama kurekebisha umwagiliaji kulingana na hali ya udongo; alama 1 kwa kutumia matandazo/kuweka kifuniko cha udongo kinachofaa; alama 1 kwa kupendekeza ushauri wa mwalimu au mtaalamu wa kilimo kabla ya mabadiliko makubwa.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -85,7 +91,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "581ac1a061f5e6e17198a60e480f1c9232e33e617cb8a6d75765946ea2d000ec",
+  "content_hash": "9d60e6167b49ad54e044822811a2ae0cbc07761727e85e5d1a659dff21ba3372",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
