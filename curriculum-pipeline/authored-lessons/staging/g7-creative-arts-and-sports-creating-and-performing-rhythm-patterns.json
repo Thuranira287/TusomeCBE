@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-creative-arts-and-sports-creating-and-performing-rhythm-patterns-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "A regular underlying beat that performers can follow. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "Create a four-beat rhythm pattern using claps, taps and one rest. Write or draw the pattern and explain how a steady pulse helps the group perform it together. (5 marks)",
+      "expected_answer": "1 mark for a four-beat pattern; 1 mark for using at least two different sounds/actions; 1 mark for including a rest or silence; 1 mark for explaining the steady pulse; 1 mark for a clear notation or description that another learner can follow.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-creative-arts-and-sports-creating-and-performing-rhythm-patterns-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Listen carefully, count a steady pulse and follow an agreed cue. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "Describe how a group should agree on a starting cue, practise and finish together. Give two respectful feedback points that could improve timing without discouraging a performer. (5 marks)",
+      "expected_answer": "1 mark for an agreed start cue/count-in; 1 mark for practising slowly and maintaining pulse; 1 mark for an agreed ending cue; 1 mark for one specific constructive feedback point about timing/coordination; 1 mark for a second respectful feedback point or an accessibility adaptation.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "8d76f8383d9f6582a84ba88396c497f00c42c31c0ec41f3e7e9d2493d54d1469",
+  "content_hash": "20f5956f42c8a24976c3588cb60ae8d2e0f71e5ce5c5474d93bc13b82559e066",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
