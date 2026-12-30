@@ -4,11 +4,11 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
-import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import co.tusome.cbe.data.remote.AdminAuthoredLessonDto
 import co.tusome.cbe.data.remote.AdminCurriculumSourceDto
 import co.tusome.cbe.data.remote.AdminOverviewDto
