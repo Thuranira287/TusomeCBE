@@ -64,37 +64,37 @@
   "practice_questions": [
     {
       "question_id": "g12-physics-wave-superposition-interference-p1",
-      "prompt": "State the central principle used in this lesson and define one key term.",
-      "expected_answer": "A scientifically accurate statement using the lesson's defined model and vocabulary.",
-      "explanation": "A strong response defines the concept and connects it to the conditions in the example.",
+      "prompt": "Two coherent sources produce waves of wavelength 0.30 m. A point has path difference 0.60 m. Predict whether constructive or destructive interference is expected and show the ratio.",
+      "expected_answer": "0.60/0.30 = 2λ. This is an integer multiple of wavelength, so constructive interference is expected.",
+      "explanation": "Constructive interference occurs for path difference nλ, where n is an integer, for coherent sources.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-physics-wave-superposition-interference-p2",
-      "prompt": "Use the numerical or model evidence in the worked example to show one calculation or prediction, including units where relevant.",
-      "expected_answer": "A correct calculation or prediction with working and appropriate units, consistent with the worked example.",
-      "explanation": "Show the relationship used, substitute supplied values and interpret the sign, ratio or direction.",
+      "prompt": "For wavelength 0.30 m, classify a point with path difference 0.75 m and explain the phase relationship.",
+      "expected_answer": "0.75/0.30 = 2.5λ = (2 + 1/2)λ, so destructive interference is expected; the waves arrive in opposite phase.",
+      "explanation": "Destructive interference occurs for path difference (n + 1/2)λ. Show the ratio to wavelength before classifying.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-physics-wave-superposition-interference-p3",
-      "prompt": "Identify one assumption or limitation that could change the conclusion and explain why.",
-      "expected_answer": "A relevant limitation such as measurement uncertainty, model assumptions, uncontrolled variables or limited sampling, with its effect explained.",
-      "explanation": "Evidence-based reasoning separates what was measured from what is inferred.",
+      "prompt": "Why might a measured destructive-interference minimum not be zero? State two conditions needed for a stable clear interference pattern.",
+      "expected_answer": "The amplitudes may differ, sources may not remain coherent, reflections or background noise may contribute. A stable pattern needs coherent sources of the same frequency and a stable phase relationship.",
+      "explanation": "Complete cancellation requires equal amplitudes and opposite phase. The ideal model has assumptions that real measurements may not meet.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-physics-wave-superposition-interference-a1",
-      "prompt": "Apply the lesson model to the supplied data or scenario. Show the reasoning, calculation or prediction and interpret the result with correct units or direction. (6 marks)",
-      "expected_answer": "Award marks for selecting the correct relationship/model (1), accurate setup (1), correct calculation/prediction (2), interpretation (1), and appropriate units/direction (1).",
+      "prompt": "Two coherent sources have wavelength 0.40 m. Classify points with path differences 1.20 m and 1.00 m. Show each ratio in wavelengths and explain the interference condition. (6 marks)",
+      "expected_answer": "1.20/0.40 = 3λ (1), constructive (1), because path difference is nλ (1). 1.00/0.40 = 2.5λ (1), destructive (1), because path difference is (n+1/2)λ (1).",
       "mark_allocation": 6
     },
     {
       "question_id": "g12-physics-wave-superposition-interference-a2",
-      "prompt": "Evaluate the strength of the conclusion. State two controls, assumptions or limitations and explain one further piece of evidence that would improve confidence. (4 marks)",
-      "expected_answer": "Award marks for two relevant controls/limitations (2), explaining how one affects validity or reliability (1), and proposing a relevant additional measurement or comparison (1).",
+      "prompt": "State two conditions for a clear stable interference pattern and explain why destructive interference does not mean energy is destroyed. Give one reason a measured minimum may not be zero. (4 marks)",
+      "expected_answer": "Coherent sources with same frequency/stable phase relationship (2). Superposition redistributes the resultant intensity; energy is not destroyed (1). Unequal amplitudes, noise or imperfect coherence can prevent a zero minimum (1).",
       "mark_allocation": 4
     }
   ],
@@ -120,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent subject-specialist review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "90131e8bbec0fa52cba16e565b8dfdbf45b177e49b8c7ee2f9c2fbf2a485fc1b"
+  "content_hash": "32dd726dfa3b4567f43bb4269c432c928ce9f4c69f44d6a588af6d8077024ed6"
 }
