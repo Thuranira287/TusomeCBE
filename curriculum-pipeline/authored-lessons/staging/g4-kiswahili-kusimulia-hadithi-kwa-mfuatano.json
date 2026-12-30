@@ -84,13 +84,13 @@
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-a1",
       "prompt": "Simulia hadithi fupi kwa kutumia mwanzo, kati na mwisho.",
-      "expected_answer": "Hadithi iwe na mfuatano unaoeleweka na matukio muhimu.",
+      "expected_answer": "1 mark for a clear beginning, 2 marks for events arranged in a sensible order, 1 mark for a suitable ending and 1 mark for using sequence words such as kwanza, baadaye, kisha or mwishowe.",
       "mark_allocation": 5
     },
     {
       "question_id": "g4-kiswahili-kusimulia-hadithi-kwa-mfuatano-a2",
-      "prompt": "Eleza hatua moja muhimu ya somo na sababu yake.",
-      "expected_answer": "Jibu linalofaa litaonyesha uelewa wa mwanzo, kati, mwisho na viunganishi vya wakati.",
+      "prompt": "Soma sentensi hizi: “Asha alipanda mbegu. Kisha akaimwagilia maji. Baadaye mbegu iliota. Mwishowe aliweka mmea penye mwanga.” Andika matukio kwa mpangilio ukitumia maneno kwanza, kisha, baadaye na mwishowe. (alama 3)",
+      "expected_answer": "Alama 1 kwa kuanza na Asha kupanda mbegu; alama 1 kwa kufuata hatua za kumwagilia na mbegu kuota; alama 1 kwa kuhitimisha kwa kuweka mmea penye mwanga na kutumia viunganishi vya wakati kwa mpangilio.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "50880dec036047c7f114a652000b86230873343ae91627658379ee6ba89d0146",
+  "content_hash": "cc3a9cda2b165e1b8362cbd66ccbf0a28f2d9e0e0b6dc9df9b84fcb20b46cd2f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
