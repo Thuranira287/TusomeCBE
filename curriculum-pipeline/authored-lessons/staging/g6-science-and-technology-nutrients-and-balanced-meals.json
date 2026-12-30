@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g6-science-and-technology-nutrients-and-balanced-meals-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of carbohydrates, proteins, fats, vitamins, minerals and water and gives a relevant example.",
+      "prompt": "Compare a meal of ugali alone with a meal of ugali, beans, sukuma wiki and an orange. Identify at least three food-group or nutrient contributions in the second meal and explain why it is more varied.",
+      "expected_answer": "Ugali provides a starchy energy source; beans provide protein and other nutrients; sukuma wiki and orange provide vitamins, minerals and fibre. The second meal combines different food groups; no single food supplies every nutrient. Accept other accurate examples and avoid claiming one meal is perfect for every person.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "23e9c5faae76bc4eb55a6b8a8103c8509b03d7fe3f011954241dcad781dd64bb",
+  "content_hash": "3a29f90023ed968d526dcd6880d476e1f5d2e99adb9828368eaae3572d41b0b8",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
