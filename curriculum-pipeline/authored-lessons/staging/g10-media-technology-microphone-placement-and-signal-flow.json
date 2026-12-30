@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-media-technology-microphone-placement-and-signal-flow-a1",
-      "prompt": "What is clipping in an audio recording?",
-      "expected_answer": "Distortion that occurs when the signal exceeds the system's available level.",
+      "prompt": "A one-person interview is recorded in a quiet room. Draw or describe the signal path from the speaker's voice to a saved audio file. Label the microphone, audio interface or preamplifier, recording software and file storage, and identify where input gain is checked. (5 marks)",
+      "expected_answer": "1 mark for microphone capture; 1 mark for audio interface/preamplifier; 1 mark for recording software; 1 mark for saved file/storage; 1 mark for correctly identifying input gain/level check at the input stage before recording.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-media-technology-microphone-placement-and-signal-flow-a2",
-      "prompt": "Name two stages in a simple audio signal path.",
-      "expected_answer": "Microphone and audio interface; recording software and file storage are also valid stages.",
+      "prompt": "The first test recording contains room noise and clipped peaks. Recommend a microphone position and two adjustments to improve the next test. Explain why playback is needed before the interview begins. (5 marks)",
+      "expected_answer": "1 mark for suitable microphone placement close enough to the speaker and away from avoidable noise; 1 mark for reducing input gain to prevent clipping; 1 mark for reducing room noise or choosing a quieter/softer room; 1 mark for recording another test at a consistent speaking distance; 1 mark for explaining that playback checks clarity, noise and distortion before the main recording. Obtain consent before recording.",
       "mark_allocation": 5
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "6a53ba2c70a3c91010a39e3258b82e685fefe53b8a0070d415fce34c7908cf3b"
+  "content_hash": "0c01536d700e871a8e424ab1abded6b2e11d1f040609b98710f1981ac6de23e2"
 }
