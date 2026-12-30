@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g9-agriculture-planning-a-small-integrated-farm-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "Combining compatible farm enterprises and managing their resources and outputs together. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "A fictional small farm plans to grow vegetables and keep poultry. Propose how the two enterprises could complement one another. Identify two resources or outputs that may be shared or reused safely and two hygiene or animal-welfare controls needed in the plan. (5 marks)",
+      "expected_answer": "1 mark for a coherent vegetable-and-poultry plan; 1 mark for one suitable resource flow (for example crop residues as feed only when safe and suitable); 1 mark for a second suitable flow (for example properly managed manure composted by responsible adults); 1 mark for a hygiene control preventing contamination of crops/water; 1 mark for an animal-welfare or secure-feed/water control. Do not assume all residues or manure are safe for direct use.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-agriculture-planning-a-small-integrated-farm-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Suitable crop residues may be used as feed, or properly managed manure may be composted for crops. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "The farm has limited water during a dry period. Explain two changes to the plan that could reduce water demand and identify one risk that must still be managed before implementation. (5 marks)",
+      "expected_answer": "1 mark each for two suitable changes such as mulching, choosing locally suitable crops, efficient watering, rainwater storage where permitted or adjusting the scale of production; 1 mark for explaining how the changes reduce demand; 1 mark for identifying a risk such as water hygiene, animal welfare, food safety or unsuitable storage; 1 mark for explaining that local conditions and competent advice must be checked before implementation.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "0096ddd02ed4d6ca38863edc48a155c0452a0438cb7e9ef709829a8d5e419e38",
+  "content_hash": "e8e90ec4e2e43e99fa51d6171d9a7f3efbd74c4420b3a3d51acfed97ace2ccfb",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
