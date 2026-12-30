@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "gharama",
-      "meaning": "Thamani ya rasilimali zinazotumika katika shughuli."
+      "term": "gharama zisizobadilika",
+      "meaning": "Gharama ambazo jumla yake hubaki thabiti ndani ya kipindi fulani, bila kutegemea idadi inayozalishwa katika kiwango hicho."
+    },
+    {
+      "term": "gharama inayobadilika",
+      "meaning": "Gharama inayobadilika kulingana na idadi ya bidhaa au huduma zinazozalishwa."
     },
     {
       "term": "mchango",
-      "meaning": "Kiasi kinachobaki baada ya kuondoa gharama inayobadilika."
+      "meaning": "Bei ya kuuza kwa bidhaa ukiondoa gharama inayobadilika kwa bidhaa hiyo."
+    },
+    {
+      "term": "kiwango cha kutopata faida wala hasara",
+      "meaning": "Idadi ya bidhaa ambapo mapato yanalingana na gharama zote; hakuna faida wala hasara."
     }
   ],
   "sections": [
@@ -59,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p1",
-      "prompt": "Bei ni KSh 120 na gharama inayobadilika ni KSh 75. Mchango ni upi?",
-      "expected_answer": "KSh 45.",
+      "prompt": "Bei ya kuuza ni KSh 150 na gharama inayobadilika ni KSh 100 kwa bidhaa. Hesabu mchango kwa bidhaa.",
+      "expected_answer": "Mchango = 150 − 100 = KSh 50 kwa bidhaa.",
       "explanation": "Mchango = 120 − 75 = 45.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p2",
-      "prompt": "Gharama zisizobadilika ni KSh 9,000 na mchango ni KSh 30. Kiwango ni bidhaa ngapi?",
-      "expected_answer": "300.",
+      "prompt": "Gharama zisizobadilika ni KSh 7,500 na mchango ni KSh 50 kwa bidhaa. Hesabu kiwango cha kutopata faida wala hasara.",
+      "expected_answer": "7,500 ÷ 50 = bidhaa 150.",
       "explanation": "9,000 ÷ 30 = 300.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-p3",
-      "prompt": "Taja dhana moja ya modeli au mpango uliotumia na eleza kwa nini ni muhimu.",
-      "expected_answer": "Jibu linaloeleza dhana inayotumika na athari yake kwa matokeo.",
+      "prompt": "Kwa nini biashara inapaswa kueleza dhana za modeli ya kiwango cha kutopata faida wala hasara?",
+      "expected_answer": "Kwa sababu bei, gharama na kiwango cha uzalishaji vinaweza kubadilika; modeli ni sahihi tu chini ya dhana zilizowekwa.",
       "explanation": "Kutambua dhana husaidia kuelewa mipaka ya modeli au mpango.",
       "difficulty": "PROFICIENT"
     }
@@ -82,14 +90,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-a1",
-      "prompt": "Bei ni KSh 120 na gharama inayobadilika ni KSh 75. Mchango ni upi?",
-      "expected_answer": "KSh 45.",
+      "prompt": "Biashara ina gharama zisizobadilika za KSh 7,500, bei ya kuuza ya KSh 150 na gharama inayobadilika ya KSh 100 kwa bidhaa. Hesabu mchango kwa bidhaa na kiwango cha kutopata faida wala hasara. (5 marks)",
+      "expected_answer": "Mchango = 150 − 100 = KSh 50. Kiwango = 7,500 ÷ 50 = bidhaa 150. Onyesha hatua na vitengo.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-business-studies-break-even-analysis-for-small-enterprises-a2",
-      "prompt": "Gharama zisizobadilika ni KSh 9,000 na mchango ni KSh 30. Kiwango ni bidhaa ngapi?",
-      "expected_answer": "300.",
+      "prompt": "Biashara hiyo ikiweza kuuza bidhaa 180, hesabu margin of safety kwa idadi ya bidhaa na faida ya ziada chini ya modeli rahisi. Taja dhana moja inayohitajika. (5 marks)",
+      "expected_answer": "Margin of safety = 180 − 150 = bidhaa 30. Faida ya ziada = 30 × KSh 50 = KSh 1,500. Dhana: bei na gharama kwa bidhaa hubaki thabiti na hakuna gharama nyingine isiyojumuishwa.",
       "mark_allocation": 6
     }
   ],
@@ -114,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7b0cf57b33fcd73fc54cac62bfb598ebb31da4dd93967a61aa4d2ca671e055cd"
+  "content_hash": "e85946382a513a8401d4b2138f0b309fe3a3e619ffddf7ece4e01789ea842aed"
 }
