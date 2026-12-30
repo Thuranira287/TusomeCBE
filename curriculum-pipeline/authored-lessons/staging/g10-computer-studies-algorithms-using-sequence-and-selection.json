@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-1",
-      "prompt": "A programme should display “Pass” when a score is at least 50. What condition should it test?",
-      "expected_answer": "score >= 50.",
+      "prompt": "Trace this algorithm for scores 50 and 49: INPUT score; IF score >= 50 THEN OUTPUT “Meets threshold” ELSE OUTPUT “Below threshold”. Record the output for each score and explain why 50 follows the true branch. (4 marks)",
+      "expected_answer": "For 50, the condition 50 >= 50 is true and “Meets threshold” is displayed. For 49, the condition is false and “Below threshold” is displayed. “At least 50” includes 50.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-2",
-      "prompt": "List the main stages for calculating the total cost of three items.",
-      "expected_answer": "Read three prices, add them, display the total.",
+      "prompt": "Write ordered pseudocode to read three item prices, calculate their total and display “Large purchase” when the total is at least KES 1,000; otherwise display “Within limit”. Identify the inputs, processing and outputs. (4 marks)",
+      "expected_answer": "INPUT price1, price2, price3; total ← price1 + price2 + price3; IF total >= 1000 THEN OUTPUT “Large purchase” ELSE OUTPUT “Within limit”. Inputs are the three prices; processing is addition and comparison; outputs are total and the label.",
       "mark_allocation": 4
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "89445d0e2d3ff7c717c0cd02bb526cf13246c575afd121eeb19bcd5dac73b922",
+  "content_hash": "413df685911335e695234602cd9f933a230aac9d98f19daf92d854a96283d15c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
