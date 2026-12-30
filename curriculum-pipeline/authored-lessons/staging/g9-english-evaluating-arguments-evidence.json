@@ -18,11 +18,11 @@
   "key_vocabulary": [
     {
       "term": "Claims",
-      "meaning": "An argument presents a claim and reasons. Evidence may include verifiable facts, data, examples or expert information. An opinion expresses a belief or judgement. Evidence must be relevant and sufficiently reliable to support a cl"
+      "meaning": "A claim is a statement an author wants readers to accept. Reasons explain why the claim should be accepted; evidence provides verifiable support. Evaluate whether each piece of evidence is relevant, reliable and sufficient."
     },
     {
       "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or answer."
+      "meaning": "Information, data or an example used to support a claim. Strong evidence is relevant, reliable and sufficient for the conclusion being made."
     }
   ],
   "sections": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "ae44846f792ab4336031e2566f560671b17b65149e9277f3e7656ea4c3d3fe32",
+  "content_hash": "af6f8828e712e4b665165de07689a057dd54ac817cfa516574dc0260c69482c3",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
