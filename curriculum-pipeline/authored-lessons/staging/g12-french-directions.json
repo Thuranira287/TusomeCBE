@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g12-french-directions-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
+      "prompt": "Translate “Excusez-moi, où se trouve la bibliothèque ?” into English and identify the polite opening.",
+      "expected_answer": "“Excuse me, where is the library?” “Excusez-moi” is the polite opening.",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-french-directions-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Translate “Allez tout droit” and “Tournez à gauche”.",
+      "expected_answer": "“Go straight ahead” and “Turn left”.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-french-directions-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write a two-line exchange asking where the library is and giving one direction from the lesson.",
+      "expected_answer": "Example: “Excusez-moi, où se trouve la bibliothèque ?” “Allez tout droit.” Accept another accurate exchange using the taught phrases.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-french-directions-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Excuse me, where is the library?",
-      "mark_allocation": 4
+      "prompt": "Translate “Excusez-moi, où se trouve la bibliothèque ?” and “C'est près de la banque.” Explain which asks a question and which describes a location. (5 marks)",
+      "expected_answer": "The first means “Excuse me, where is the library?” and is a polite question. The second means “It is near the bank” and describes location.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-french-directions-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write a short two-line French dialogue asking for the library and giving one direction. Include an English translation. (5 marks)",
+      "expected_answer": "A correct response uses a polite question and a direction such as “Allez tout droit” or “Tournez à gauche”, with an accurate English translation.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a411659442a62c15d66096ce2c8ae3f84db7959d6f7490fbbf57477cc773fb46"
+  "content_hash": "23622897feaa93b8ab241f728da35751c564188277aba4fa7d3362f702bad05c"
 }
