@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-integrated-science-separating-mixtures-a1",
-      "prompt": "Describe how to separate sand from water and salt from salt solution.",
-      "expected_answer": "Use filtration for sand and water; evaporate salt solution to leave salt behind.",
+      "prompt": "A dry mixture contains gravel, sand and salt. Describe a suitable sequence to separate and recover each component, naming the physical property used at each stage. (5 marks)",
+      "expected_answer": "1 mark for sieving to separate larger gravel by particle size; 1 mark for adding water so salt dissolves while sand does not; 1 mark for filtration to retain sand; 1 mark for evaporation of the filtrate to recover salt; 1 mark for a logical sequence and correct explanation of the properties used.",
       "mark_allocation": 5
     },
     {
       "question_id": "g8-integrated-science-separating-mixtures-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to filtration, sieving, decanting and evaporation.",
-      "mark_allocation": 3
+      "prompt": "A learner tries to filter salt solution and expects the salt to remain on the filter paper. Explain why this does not work and recommend a suitable method to recover the salt safely. (5 marks)",
+      "expected_answer": "1 mark for stating dissolved salt passes through the filter with water; 1 mark for explaining filtration separates insoluble particles; 1 mark for selecting evaporation/crystallisation; 1 mark for explaining water leaves while salt remains; 1 mark for noting that heating must use a teacher-approved method and supervision.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "fb121361c463fddaf67541a43dc0acdd8397ef014b536e9bc9328d2d1e1a8d0d",
+  "content_hash": "5879d856a90b57fefc1dc73479cb7db3abc516d932b459600a8e34ed81fea57b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

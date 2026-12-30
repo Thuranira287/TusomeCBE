@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-mathematics-percentage-increase-decrease-a1",
-      "prompt": "A KES 2,400 item increases by 12%. Find the increase and new price.",
-      "expected_answer": "Increase KES 288; new price KES 2,688.",
+      "prompt": "A school bag costs KES 2,400. Its price increases by 12%. Calculate the increase and the new price, showing your working. (5 marks)",
+      "expected_answer": "1 mark for converting 12% to 0.12 or 12/100; 1 mark for calculating 12% of 2,400 = KES 288; 1 mark for adding 288 to 2,400; 1 mark for the new price KES 2,688; 1 mark for clear working and correct currency units.",
       "mark_allocation": 5
     },
     {
       "question_id": "g8-mathematics-percentage-increase-decrease-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to percentage of a quantity and new values.",
-      "mark_allocation": 3
+      "prompt": "The same KES 2,400 bag is later discounted by 12% from its original price. Calculate the discount and sale price, then explain why the increase and decrease do not produce the same final price. (5 marks)",
+      "expected_answer": "1 mark for calculating 12% = KES 288; 1 mark for subtracting 288 from 2,400; 1 mark for sale price KES 2,112; 1 mark for explaining increase adds while decrease subtracts the same percentage of the original base; 1 mark for correctly comparing KES 2,688 and KES 2,112.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5073f2187209c124c8b9b2f533f80d6a1d715554345b482bae22d212292be3b9",
+  "content_hash": "c33927b9933dfa34fc552c728f5cb88c6d5db6eea65e491eb9aa0432c0073a2b",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
