@@ -11,8 +11,9 @@
     "Identify common risks to data on digital devices and demonstrate safe basic practices for protecting information."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can identify common risks to data on a shared school device.",
+    "I can choose protective actions for passwords, sessions, downloads and file storage.",
+    "I can respond safely to an unexpected attachment or security warning by stopping and reporting it through an approved channel."
   ],
   "key_vocabulary": [
     {
@@ -33,27 +34,27 @@
     {
       "section_type": "explanation",
       "heading": "Understand the key ideas",
-      "body": "Data on a device may be lost, changed or accessed by someone without permission. Risks include weak passwords, unsafe downloads, malicious software, unattended logged-in sessions and accidental deletion. Safe habits include using strong unique passwords where permitted, locking a device when leaving it, avoiding unknown attachments, keeping approved security software updated and saving important work in an approved location. Learners should follow school rules and ask for help when a device behaves unusually. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+      "body": "Data on a device may be lost, changed or accessed without permission. Risks include weak or reused passwords, unsafe downloads, malicious software, unattended logged-in sessions and accidental deletion. Use approved password practices, lock or sign out of a shared device, avoid unknown attachments, keep approved security software updated and save work in the school's approved location. If a warning appears or a device behaves unusually, stop and report it to the teacher or authorised support person; do not try unknown fixes or bypass school controls."
     },
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "Before leaving a shared computer, a learner saves work to the school-approved location, signs out of the account and checks that the session is closed. The learner does not share passwords with classmates. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+      "body": "A learner finishes a report on a shared school computer. The learner saves it to the school-approved location, checks that it has been saved, signs out and confirms that the account session is closed. An unexpected message then appears with an attachment claiming to contain examination marks. The learner does not open it, forward it or enter a password; the learner reports it to the teacher or authorised support person."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise collaboratively",
-      "body": "Review fictional device-use scenarios. In groups, classify each as safer or riskier, explain the possible threat and propose a protective action. Do not test malware or attempt to access another person's account. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+      "body": "For each fictional scenario, identify the risk and choose a protective action: a classmate asks for your password; an unfamiliar attachment arrives; a shared computer is left signed in; or a security warning appears during a download. Explain why the action protects the account or school information. Do not test malware or attempt to access another person's account."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply the learning",
-      "body": "Create a five-point data-safety checklist for a learner using a shared computer at school. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+      "body": "Prepare a five-point checklist for using a shared school device. Include password privacy, locking or signing out, checking downloads and attachments, saving work in an approved location, and reporting warnings or unusual behaviour. Add one sentence explaining why each point matters."
     },
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+      "body": "Use your checklist to review the worked example. Identify the action that protects the account, the action that protects the file and the action that prevents an unsafe attachment from being opened. Explain who should be contacted if a warning appears."
     }
   ],
   "practice_questions": [
@@ -111,7 +112,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "c698e0bfdd4495248fb2a8e27957183905ec2598e08a39427c3da4da19d885d7",
+  "content_hash": "6ade8d8216d529435533c45538ed3f9f6f1cc1ec9442183d9051a04135af8b55",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
