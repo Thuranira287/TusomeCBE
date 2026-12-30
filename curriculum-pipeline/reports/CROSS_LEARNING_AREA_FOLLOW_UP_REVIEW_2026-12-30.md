@@ -57,7 +57,9 @@ For all nine, canonical SHA-256 content hashes were recomputed and matched the s
 
 ### 5. Vocabulary search candidates
 
-Phrase-based repository searches produced a wider set of possible glossary-definition matches. These are not confirmed defects unless the actual `key_vocabulary` field contains a placeholder meaning. Body-text matches and useful contextual definitions must not be classified as glossary defects. Continue field-level inspection before making any further claims or edits.
+A phrase search for the suspected definition template returned 48 authored-lesson files (the search also returned the earlier report itself). The actual `key_vocabulary` fields in all 48 lesson files were inspected on current `main`. No placeholder definition matching the suspected template remains in those fields. The three earlier confirmed cases — G11 Agriculture crop-water scheduling, G12 Agriculture farm-enterprise records and G10 Media Technology audio-recording levels — now contain subject-specific definitions.
+
+The search also matched ordinary lesson-body text and legitimate contextual definitions. Those matches were not classified as glossary defects. Some concise definitions may still benefit from subject-specialist enrichment, but no remaining template placeholder was confirmed by this check.
 
 ## Content PRs merged during this follow-up
 
