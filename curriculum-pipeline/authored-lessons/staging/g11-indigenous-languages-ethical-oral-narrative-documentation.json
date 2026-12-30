@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g11-indigenous-languages-ethical-oral-narrative-documentation-p1",
-      "prompt": "What is one key idea in ethically documenting an oral narrative?",
-      "expected_answer": "Plan an ethical process for documenting an oral narrative with permission and attribution.",
+      "prompt": "Before recording a community contributor's story, list four points the learner must explain and agree.",
+      "expected_answer": "Explain purpose, intended audience, recording/storage arrangements, who may access it, attribution, permitted uses and the right to decline or withdraw.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-indigenous-languages-ethical-oral-narrative-documentation-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "A contributor permits a written classroom summary but refuses an audio recording. What may the learners prepare, and what must they not do?",
+      "expected_answer": "They may prepare only the agreed written summary, following the contributor's conditions and attribution choice. They must not record audio or use it elsewhere without separate permission.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-indigenous-languages-ethical-oral-narrative-documentation-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Why should a contributor be able to review the proposed transcript or summary?",
+      "expected_answer": "Review can identify errors in wording, meaning, names or cultural context and allow the contributor to correct or restrict material before use.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-indigenous-languages-ethical-oral-narrative-documentation-a1",
-      "prompt": "What is one key idea in ethically documenting an oral narrative?",
-      "expected_answer": "Plan an ethical process for documenting an oral narrative with permission and attribution.",
+      "prompt": "Prepare a consent checklist for documenting a community oral narrative. Include purpose, audience, storage, attribution and withdrawal arrangements. (5 marks)",
+      "expected_answer": "Checklist covers clear purpose and audience, voluntary permission, agreed attribution or anonymity, secure storage/access, allowed uses and a process for correction or withdrawal.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-indigenous-languages-ethical-oral-narrative-documentation-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A contributor later asks that a recording not be used in a public presentation. Explain the learner team's responsible response and identify two records that should be updated. (5 marks)",
+      "expected_answer": "Stop the proposed public use, respect the agreed withdrawal/restriction, inform the responsible teacher and remove or restrict access as agreed. Update the consent/use record and the asset or access log; retain only what is authorised and necessary.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d4de6eea8e3d4b850925cabaf731eb0b268280e4cb0f10c07d986f4f0972d130"
+  "content_hash": "6c9977229f2a47d992f7572708b59319ec911e23be351f14bf9bfd789fa5fb6c"
 }
