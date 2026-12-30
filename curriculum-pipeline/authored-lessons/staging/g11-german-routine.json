@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g11-german-routine-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I get up at seven",
+      "prompt": "Translate “Zuerst stehe ich um sieben Uhr auf.” into English.",
+      "expected_answer": "“First, I get up at seven o'clock.”",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-german-routine-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Explain why aufstehen appears as “stehe ... auf” in the example sentence.",
+      "expected_answer": "Aufstehen is a separable verb; in this main-clause sentence, the conjugated verb stehe is in second position and auf appears at the end.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-german-routine-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write three connected sentences about a school morning using zuerst and dann.",
+      "expected_answer": "A suitable response uses a logical sequence, present-tense verbs and the sequence words zuerst (first) and dann (then).",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g11-german-routine-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I get up at seven",
-      "mark_allocation": 4
+      "prompt": "Translate “Ich frühstücke” and “Am Abend lerne ich”. Identify the phrase that means “in the evening”. (5 marks)",
+      "expected_answer": "“I have breakfast” and “In the evening, I study.” Am Abend means “in the evening”.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-german-routine-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write four connected German sentences about a school day. Include two time expressions and use aufstehen correctly in a main clause. (5 marks)",
+      "expected_answer": "A suitable response uses present-tense routine verbs, two time expressions, logical sequence and the separable verb form, e.g. “Ich stehe um sieben Uhr auf.”",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "d17d4754989a3b7927fb3b43deae2ec2a651244bb3c48223c941716ca1fbd079"
+  "content_hash": "0acc337af8d3c4c3565d53cfaf5ee27cd0ea54d7443cb8120eae9646aa263531"
 }
