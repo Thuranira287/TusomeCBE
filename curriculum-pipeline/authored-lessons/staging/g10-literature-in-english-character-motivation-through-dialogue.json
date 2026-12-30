@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-literature-in-english-character-motivation-through-dialogue-a1",
-      "prompt": "What is character motivation?",
-      "expected_answer": "A reason that helps explain a character's choices or actions.",
-      "mark_allocation": 4
+      "prompt": "Read this original dialogue: “I said I would return the borrowed book,” Nia replied. She placed it on the table but kept one hand on its cover. “I only need it until tomorrow,” she added, looking at the empty shelf. Infer one possible motivation for Nia and support it with two clues from her words or actions. (5 marks)",
+      "expected_answer": "1 mark for a plausible motivation (for example reluctance to give up the book, attachment or unfinished use); 1 mark for the promise to return it; 1 mark for the hand remaining on the cover or glance at the shelf; 1 mark for explaining how a clue supports the inference; 1 mark for acknowledging that the clues permit more than one interpretation.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-literature-in-english-character-motivation-through-dialogue-a2",
-      "prompt": "What makes an inference convincing?",
-      "expected_answer": "Textual evidence, clear reasoning and awareness of alternatives.",
-      "mark_allocation": 6
+      "prompt": "Give an alternative explanation for Nia's behaviour. Identify one additional detail a writer could add to make that interpretation clearer, and explain why it would help the reader. (5 marks)",
+      "expected_answer": "1 mark for a plausible alternative motivation; 1 mark for a relevant textual clue; 1 mark for a suitable additional detail in dialogue/action/context; 1 mark for explaining how the detail supports the alternative; 1 mark for distinguishing evidence from unsupported assumption.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2b7a40cae52e2490917918e0d23d9007ae7ccbcdaa7795785c753899d415c045"
+  "content_hash": "5bae913ad51746bc4b0b7721c035ace660db48e943aad2dc9d55f7a09a267ec1"
 }
