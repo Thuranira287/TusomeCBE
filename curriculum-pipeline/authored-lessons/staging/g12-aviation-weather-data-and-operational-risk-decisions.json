@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-a1",
-      "prompt": "Name two weather elements that may affect aviation operations.",
-      "expected_answer": "Visibility and wind; cloud, precipitation and temperature are also valid.",
+      "prompt": "A fictional training report gives wind from 240° at 18 knots for a runway heading of 270°. Using the 30° difference, calculate the approximate headwind component (18 cos 30°) and crosswind component (18 sin 30°). State why these calculations alone cannot establish whether a real flight is safe. (5 marks)",
+      "expected_answer": "Headwind component = 18 × cos 30° ≈ 15.6 knots (2); crosswind component = 18 × sin 30° = 9 knots (1); recognise the values are components relative to the stated runway heading (1); state that current approved weather, runway/aircraft limits and qualified operational judgement are still required (1).",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-aviation-weather-data-and-operational-risk-decisions-a2",
-      "prompt": "Why is runway orientation relevant when interpreting wind?",
-      "expected_answer": "It helps determine the crosswind and headwind components.",
+      "prompt": "Two fictional observations are recorded: Report A has visibility 4 km, wind 240° at 18 knots and showers nearby; Report B has visibility 8 km, wind 250° at 12 knots and no showers recorded. Describe two changes, identify two further items of approved information needed and explain why a classroom comparison cannot issue a go/no-go decision. (5 marks)",
+      "expected_answer": "1 mark for noting visibility increased from 4 to 8 km; 1 mark for noting wind speed decreased from 18 to 12 knots and/or direction changed; 1 mark for identifying relevant further information such as current official forecast, cloud/base, runway condition or applicable limits; 1 mark for identifying another relevant operational factor; 1 mark for stating that only the responsible qualified authority using current approved information can make an operational decision.",
       "mark_allocation": 5
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "18dfc228682d25e60fafb308a7ec88344a2a0aafb17d3c86b778a43c5a02acff"
+  "content_hash": "b298a2836360487db5df0a448f49bfc9b864a7570abb63ed482c07c9ace75721"
 }
