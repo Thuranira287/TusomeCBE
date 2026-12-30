@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "conduction",
-      "meaning": "A key term for explaining heat transfer and insulation accurately."
+      "meaning": "Transfer of thermal energy through a material by particle interactions, without bulk movement of the material."
     },
     {
       "term": "convection",
-      "meaning": "A key term for explaining heat transfer and insulation accurately."
+      "meaning": "Transfer of thermal energy by the movement of a fluid such as a liquid or gas."
     },
     {
       "term": "radiation",
-      "meaning": "A key term for explaining heat transfer and insulation accurately."
+      "meaning": "Transfer of energy by electromagnetic waves; it does not require direct contact or a material medium."
     },
     {
       "term": "insulation",
-      "meaning": "A key term for explaining heat transfer and insulation accurately."
+      "meaning": "A material or design feature that reduces the rate of heat transfer between regions at different temperatures."
     }
   ],
   "sections": [
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g11-general-science-heat-transfer-insulation-p1",
-      "prompt": "Explain one key principle in heat transfer and insulation.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "Explain how conduction, convection and radiation differ, giving one everyday example of each.",
+      "expected_answer": "Conduction transfers thermal energy through material contact (for example a metal spoon warming in hot water); convection transfers energy through moving fluid (warm air rising); radiation transfers energy by electromagnetic waves (heat from the Sun).",
+      "explanation": "Describe the transfer mechanism and link each example to it.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-general-science-heat-transfer-insulation-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Two identical containers each hold warm water. Their temperatures fall from 80°C to 55°C and from 80°C to 68°C over 10 minutes. Calculate the average cooling rate for each container and identify which cooled more slowly.",
+      "expected_answer": "Container 1: (80 − 55) ÷ 10 = 2.5°C per minute. Container 2: (80 − 68) ÷ 10 = 1.2°C per minute. Container 2 cooled more slowly.",
+      "explanation": "Cooling rate is temperature decrease divided by elapsed time. The figures are fictional classroom data.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-general-science-heat-transfer-insulation-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Name two variables that should be kept the same when comparing insulation materials, and explain why.",
+      "expected_answer": "Examples include starting water temperature, water volume, container shape/material, lid condition, room location and measurement intervals. Keeping them constant makes the insulation material a more meaningful basis for comparison.",
+      "explanation": "Accept two controlled variables and a reason linked to a fair test.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-general-science-heat-transfer-insulation-a1",
-      "prompt": "Describe the main ideas in heat transfer and insulation and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Use this fictional cooling data for two identical containers, each starting at 80°C: Container A (no added insulation) is 55°C after 10 minutes; Container B (insulated) is 68°C after 10 minutes. Calculate each average cooling rate, compare the results and explain what they suggest about insulation. (6 marks)",
+      "expected_answer": "Marking guide: 1 mark for A's temperature drop of 25°C; 1 mark for A's rate of 2.5°C/min; 1 mark for B's temperature drop of 12°C; 1 mark for B's rate of 1.2°C/min; 1 mark for stating B cooled more slowly; 1 mark for explaining that the insulation reduced the rate of heat transfer under the test conditions.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-general-science-heat-transfer-insulation-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Identify two controls needed for a fair insulation comparison and state one limitation of this simple test. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two valid controls (water volume, starting temperature, container type, lid, room conditions or timing); 1 mark for a limitation such as thermometer uncertainty, uneven insulation, heat loss through the lid/base or too few trials; 1 mark for explaining how that limitation affects confidence.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a05c02b5eb68a4990557558f6e0c61309806a843d08d859bc2eb80633f1ecc89"
+  "content_hash": "79d13e56fb5b7e89c8dbb5d454da545bf79672d7784117fcb42a9374d5991736"
 }

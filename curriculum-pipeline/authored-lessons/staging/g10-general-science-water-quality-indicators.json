@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "turbidity",
-      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+      "meaning": "A measure of how cloudy water is because suspended particles scatter light; it does not identify every contaminant."
     },
     {
       "term": "pH",
-      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+      "meaning": "A logarithmic measure related to hydrogen-ion activity that indicates how acidic or alkaline a water sample is."
     },
     {
       "term": "indicator",
-      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+      "meaning": "A measurable property or test result used as evidence about a condition; one indicator alone may not establish overall water quality."
     },
     {
       "term": "potable",
-      "meaning": "A key term for explaining water quality indicators and evidence accurately."
+      "meaning": "Suitable for drinking because it meets relevant microbiological, chemical and physical safety requirements."
     }
   ],
   "sections": [
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g10-general-science-water-quality-indicators-p1",
-      "prompt": "Explain one key principle in water quality indicators and evidence.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "A water sample looks clear. Explain why appearance alone cannot establish that it is potable.",
+      "expected_answer": "Some disease-causing microorganisms and dissolved chemicals are invisible. Clear appearance is only a visual observation; appropriate microbiological and chemical testing is needed to assess drinking-water safety.",
+      "explanation": "Distinguish visual appearance from evidence about invisible hazards.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-general-science-water-quality-indicators-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "Two fictional sample cards show: Sample A pH 6.8 and turbidity 2 NTU; Sample B pH 8.4 and turbidity 18 NTU. Compare the recorded indicators without claiming either sample is safe to drink.",
+      "expected_answer": "Sample A has the lower turbidity reading and a pH closer to neutral; Sample B has higher turbidity and a more alkaline pH. These readings alone do not establish potability or identify contaminants.",
+      "explanation": "Use only the supplied readings. Do not infer microbial safety from pH or turbidity.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-general-science-water-quality-indicators-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "State two safe practices for a classroom water-quality investigation.",
+      "expected_answer": "Use teacher-approved samples and methods, wear appropriate protective equipment, label containers, avoid direct contact with unknown water, wash hands after the activity and never taste samples.",
+      "explanation": "No learner should taste or deliberately collect unsafe water; follow school risk assessment.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-general-science-water-quality-indicators-a1",
-      "prompt": "Describe the main ideas in water quality indicators and evidence and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "Use the fictional sample cards: A (pH 6.8; turbidity 2 NTU) and B (pH 8.4; turbidity 18 NTU). Compare the two indicators, state one conclusion supported by the data and explain why the data cannot prove that either sample is potable. (6 marks)",
+      "expected_answer": "Marking guide: 1 mark for noting A's lower turbidity; 1 mark for noting B's higher turbidity; 1 mark for comparing the pH values accurately; 1 mark for a cautious evidence-based conclusion about the recorded indicators; 1 mark for stating that microorganisms/dissolved chemicals may be undetected; 1 mark for identifying the need for appropriate approved microbiological and chemical tests.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-general-science-water-quality-indicators-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Describe two safe controls for testing a water sample and name one additional test that may be needed before a drinking-water decision. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two safe controls (teacher-approved method, gloves/eye protection where required, labelled samples, no tasting, handwashing, safe disposal); 1 mark for a relevant additional test such as microbiological testing or a suitable chemical analysis; 1 mark for explaining that simple visual/pH/turbidity checks are not a complete potability assessment.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0a39a0d46cde90e385a6db5d2c77f5484ceb5039cbeb5a101bc53abe10bc0598"
+  "content_hash": "6e49ca3276100cbb8375c1cef6a52622ab897730f56ce858de51be6fdd248355"
 }
