@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-marine-fisheries-aquaculture-water-quality-management-a1",
-      "prompt": "Name three water-quality indicators that may be monitored in aquaculture.",
-      "expected_answer": "Dissolved oxygen, temperature and pH; turbidity or ammonia are also valid.",
+      "prompt": "A fictional monitoring sheet records dissolved oxygen of 7.0, 6.2 and 5.4 mg/L over three consecutive mornings while water temperature rises from 25°C to 27°C. Calculate the overall dissolved-oxygen change and describe what the pattern suggests without claiming a cause. (5 marks)",
+      "expected_answer": "Dissolved oxygen decreases by 7.0 − 5.4 = 1.6 mg/L. The dataset shows a downward trend while temperature rises; this suggests a possible relationship but does not establish cause.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-marine-fisheries-aquaculture-water-quality-management-a2",
-      "prompt": "Why should measurements be recorded with units and sampling times?",
-      "expected_answer": "They make results comparable and help reveal trends or changes.",
+      "prompt": "Design a weekly monitoring record for a fictional aquaculture tank. Include four fields or indicators, sampling time, responsible trained person and a safe escalation step if a reading falls outside approved species guidance. (5 marks)",
+      "expected_answer": "Include date/time, location/tank, indicator and unit, method, result and observations; suitable indicators include dissolved oxygen, temperature, pH, turbidity or ammonia. Assign a trained responsible person and report abnormal readings through the approved system to a qualified aquaculture supervisor; do not prescribe chemical treatment from one reading.",
       "mark_allocation": 5
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7b99efa6ee4edd89817f764fcaaae5bf7241d7d6d3544f8ae259438cb030bcb6"
+  "content_hash": "234be2d05f39b926e6ac006264884b76ff7c385243804d315d017dcd9a89d40e"
 }

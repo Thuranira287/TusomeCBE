@@ -96,14 +96,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-marine-fisheries-estuary-salinity-zonation-a1",
-      "prompt": "Explain the key concepts in comparing salinity and habitat zones in an estuary and apply them to a new example.",
-      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
+      "prompt": "A fictional outgoing-tide dataset records salinity values of 4, 15 and 29 at upstream, middle and mouth stations. Describe the pattern, calculate the overall increase and explain why it should not be treated as a permanent estuary pattern. (5 marks)",
+      "expected_answer": "Salinity increases from upstream to mouth. Overall increase = 29 − 4 = 25 (in the dataset's stated salinity units). The pattern is one sample during one outgoing tide; tide, river flow, rainfall and season can change it.",
       "mark_allocation": 5
     },
     {
       "question_id": "g11-marine-fisheries-estuary-salinity-zonation-a2",
-      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
-      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
+      "prompt": "Name two additional variables to record alongside salinity and explain how station location, observation time and tidal state improve the comparison. (5 marks)",
+      "expected_answer": "Suitable variables include temperature, dissolved oxygen, turbidity, substrate or habitat observations. Recording location, time and tidal state makes results comparable and helps explain changes in seawater mixing and freshwater influence.",
       "mark_allocation": 5
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "87b93651e1f1043dce9721b0e944c47a8b32f709253237990a448307ad36c2e4"
+  "content_hash": "47e790dea74f53b87e8a7a9b8608b5d51d26e5fbdad6f569b19dc4b284906cb4"
 }
