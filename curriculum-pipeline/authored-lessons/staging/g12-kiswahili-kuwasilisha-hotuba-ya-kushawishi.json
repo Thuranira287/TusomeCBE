@@ -11,7 +11,10 @@
     "Kupanga na kuwasilisha hotuba yenye madai wazi, hoja zilizopangwa, mifano inayofaa na hitimisho lenye msisitizo."
   ],
   "success_criteria": [
-    "Kupanga na kuwasilisha hotuba yenye madai wazi, hoja zilizopangwa, mifano inayofaa na hitimisho lenye msisitizo."
+    "Ninaweza kutoa msimamo unaoeleweka na unaofaa hadhira.",
+    "Ninaweza kupanga hoja mbili au tatu na kuziunga mkono kwa mifano inayohusiana.",
+    "Ninaweza kutumia viunganishi na hitimisho lenye ujumbe wa mwisho au mwito wa hatua.",
+    "Ninaweza kurekebisha kasi, sauti, matamshi na msamiati kulingana na hadhira."
   ],
   "key_vocabulary": [
     {
@@ -37,12 +40,12 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano uliofafanuliwa",
-      "body": "Hotuba ya kushawishi hulenga kubadili au kuimarisha mtazamo wa hadhira. Utangulizi hutambulisha suala na kutoa msimamo. Kiini hupanga hoja mbili au tatu kwa mtiririko unaoeleweka na kuziunga mkono kwa sababu au mifano. Viunganishi kama kwanza, aidha, kwa sababu hiyo na hatimaye husaidia hadhira kufuatilia hoja. Hitimisho hurudia msimamo kwa ufupi na kuacha ujumbe wa mwisho unaokumbukwa. Chagua msamiati, sauti na kasi inayofaa hadhira."
+      "body": "Mada: “Shule ziongeze muda wa kusoma vitabu.” Mfano wa hotuba: “Mwalimu mkuu, walimu na wanafunzi wenzangu, hamjambo. Ninaunga mkono kuwekwa kwa muda maalumu wa kusoma vitabu mara mbili kwa wiki. Kwanza, muda huo utawapa wanafunzi nafasi ya kusoma kwa utulivu. Kwa mfano, kila mwanafunzi anaweza kuchagua kitabu kinacholingana na kiwango chake cha kusoma. Aidha, wanafunzi wanaweza kupendekeza vitabu kwa wenzao na kujadili walichojifunza. Kwa hiyo, naomba shule ijaribu mpango huu kwa mwezi mmoja na kukusanya maoni ya wanafunzi na walimu kabla ya kuamua kuendeleza. Asanteni.” Msimamo ni kuongeza muda maalumu wa kusoma. Hoja ni kupata nafasi ya kusoma kwa utulivu na kushirikishana mapendekezo ya vitabu. Viunganishi vinaonyesha mpangilio, na hitimisho linatoa hatua ya kujaribu mpango na kukusanya maoni. Mfano huu unaonyesha muundo; hauwasilishi matokeo yaliyopimwa."
     },
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Mada: “Shule ziongeze muda wa kusoma vitabu.” Anza kwa kueleza umuhimu wa usomaji, toa msimamo, jadili manufaa mawili na uunge mkono hoja kwa mifano, kisha malizia kwa pendekezo linalotekelezeka."
+      "body": "Kwa kutumia hotuba ya mfano, tambua utangulizi, msimamo, hoja mbili, mifano, viunganishi na hitimisho. Fanyeni mazoezi ya kuwasilisha hotuba hiyo kwa jozi. Mmoja azungumze huku mwingine akisikiliza kasi, sauti na uwazi wa hoja; kisha badilishaneni majukumu."
     },
     {
       "section_type": "independent_practice",
@@ -52,7 +55,7 @@
     {
       "section_type": "reflection",
       "heading": "Tafakari na ukague",
-      "body": "Eleza mada hii kwa maneno yako mwenyewe. Taja hatua moja inayoweza kusababisha kosa na ueleze jinsi utakavyokagua jibu lako."
+      "body": "Sikiliza rekodi yako au tumia mrejesho wa mwenzako. Kagua kama msimamo unaeleweka, hoja zinafuatana, mifano inahusiana na hoja, viunganishi vinasaidia hadhira kufuatilia na hitimisho linaacha ujumbe wa mwisho. Chagua kipengele kimoja cha sauti, kasi, matamshi au toni cha kuboresha katika jaribio lijalo."
     }
   ],
   "practice_questions": [
@@ -106,7 +109,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "60112b21a76fd13c5db47f33c720041bbca58c7eaf18d6294195787b2534c265",
+  "content_hash": "8179db67676ced7ecc6fcd1e86976e67a6611d58b4c446e92299e0f6129b3a49",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
