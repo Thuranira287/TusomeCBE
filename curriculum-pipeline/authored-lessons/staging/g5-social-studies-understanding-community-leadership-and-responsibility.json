@@ -12,8 +12,9 @@
     "Explain how responsible participation can help solve a local community problem."
   ],
   "success_criteria": [
-    "I can explain the key idea and demonstrate the skill accurately.",
-    "I can apply the learning to a new example and check my work."
+    "I can distinguish one responsibility of a community leader from one responsibility of a community member.",
+    "I can identify who should be informed about a shared-space problem and what useful evidence can be reported.",
+    "I can propose a safe, teacher-approved way learners can participate and explain how the group could check whether it helped."
   ],
   "key_vocabulary": [
     {
@@ -116,7 +117,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5b110306ab04f84c83f162f3a8159108bb96b7b7c1ae9f0302f7e635e79936f9",
+  "content_hash": "b750c470132daaf1be98063d4e406976f9cd80e3384ce74b04fd2dd1f0d257ae",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
