@@ -83,15 +83,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-integrated-science-ecosystem-interactions-a1",
-      "prompt": "Draw and explain a food chain with at least four organisms.",
-      "expected_answer": "Correct sequence and arrows, with producer and consumer roles identified.",
+      "prompt": "Construct a food chain with four organisms using grass, grasshopper, frog and snake. Add arrows in the correct direction and identify the producer and each consumer. (5 marks)",
+      "expected_answer": "1 mark for the sequence grass → grasshopper → frog → snake; 1 mark for arrows showing the direction of energy transfer; 1 mark for identifying grass as the producer; 1 mark for identifying the primary consumer; 1 mark for identifying the secondary and tertiary consumers correctly.",
       "mark_allocation": 5
     },
     {
       "question_id": "g9-integrated-science-ecosystem-interactions-a2",
-      "prompt": "Explain one important step in this lesson and why it is appropriate.",
-      "expected_answer": "A correct response explains the step and links the reason to producers, consumers, decomposers and food chains.",
-      "mark_allocation": 3
+      "prompt": "If the amount of grass in this habitat decreases sharply, explain two possible effects on organisms in the food chain and describe one role decomposers continue to perform. (5 marks)",
+      "expected_answer": "1 mark for explaining reduced food availability for grasshoppers; 1 mark for a plausible effect on frogs or snakes through reduced prey; 1 mark for noting that populations may change rather than assuming immediate extinction; 1 mark for explaining decomposers break down dead organic matter; 1 mark for linking decomposition to nutrient return to the environment.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5b835f080df631ec523c5930c6ab8ce2745d39750fd0c320f1691163c4339037",
+  "content_hash": "a9c857cb65538dda267b654c77609c919fc687dcc4c790cd29c90bed139f6c84",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
