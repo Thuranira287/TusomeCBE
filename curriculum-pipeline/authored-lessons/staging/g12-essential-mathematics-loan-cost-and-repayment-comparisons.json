@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-essential-mathematics-loan-cost-and-repayment-comparisons-a1",
-      "prompt": "Calculate simple interest on KSh 5,000 at 6% per year for 2 years.",
-      "expected_answer": "KSh 600.",
+      "prompt": "A fictional loan of KSh 5,000 charges simple interest at 6% per year for 2 years, with no additional fees. Calculate (a) the interest, (b) the total amount due and (c) the equal monthly amount if the total is repaid in 24 equal instalments. State one assumption. (5 marks)",
+      "expected_answer": "Interest = 5,000 × 0.06 × 2 = KSh 600 (2). Total = 5,000 + 600 = KSh 5,600 (1). Monthly instalment = 5,600 ÷ 24 ≈ KSh 233.33 (1). State an assumption such as no fees/penalties and equal instalments (1).",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-essential-mathematics-loan-cost-and-repayment-comparisons-a2",
-      "prompt": "Why can a flat rate not be compared directly with a reducing-balance rate?",
-      "expected_answer": "They apply interest to different bases over the repayment period.",
+      "prompt": "Compare two fictional offers for a KSh 12,000 loan. Offer A requires 12 monthly instalments of KSh 1,100 plus a KSh 300 fee. Offer B requires 12 monthly instalments of KSh 1,087.50 plus a KSh 500 fee. Calculate the total paid under each offer, identify the lower total cost and state one contract detail to verify before comparing real offers. (5 marks)",
+      "expected_answer": "Offer A: 12 × 1,100 + 300 = KSh 13,500 (2). Offer B: 12 × 1,087.50 + 500 = KSh 13,550 (2). Offer A is lower by KSh 50 under the stated assumptions (1). Accept a relevant check such as late fees, compulsory insurance, payment dates or whether all charges are included.",
       "mark_allocation": 5
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "35c3ab94cdbcf124655e1a532ee0c0f889499c3c39ae211d256c1901703941d5"
+  "content_hash": "c0f8f597843620b5d8bdf3a99b178417797ef54b619ef3ae17245028d54d9a9f"
 }
