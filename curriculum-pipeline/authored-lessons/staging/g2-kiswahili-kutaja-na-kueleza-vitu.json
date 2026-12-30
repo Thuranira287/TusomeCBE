@@ -69,6 +69,12 @@
       "prompt": "Taja kitu kimoja na ueleze sifa zake mbili.",
       "expected_answer": "Mfano: Mpira ni wa duara na unaweza kurushwa.",
       "mark_allocation": 3
+    },
+    {
+      "question_id": "g2-kiswahili-kutaja-na-kueleza-vitu-a2",
+      "prompt": "Chagua kikombe darasani. Andika sentensi mbili: moja itaje rangi au umbo lake, na nyingine ieleze matumizi yake. (alama 3)",
+      "expected_answer": "Alama 1 kwa kutaja kikombe kwa usahihi; alama 1 kwa kueleza sifa inayoonekana kama rangi au umbo; alama 1 kwa kueleza matumizi yake kwa sentensi inayoeleweka.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -86,7 +92,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "828120995a34fdeeea9304815135d395c3f28842f6317f7c53650e4deeead43e",
+  "content_hash": "fb0510447394862a4dda4438bd08ada11668d57a863544089175774ca03db108",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

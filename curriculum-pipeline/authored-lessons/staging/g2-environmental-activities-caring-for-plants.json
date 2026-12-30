@@ -69,6 +69,12 @@
       "prompt": "State two basic needs of many plants.",
       "expected_answer": "Suitable light and water, with air and space also important.",
       "mark_allocation": 2
+    },
+    {
+      "question_id": "g2-environmental-activities-caring-for-plants-a2",
+      "prompt": "A class bean seedling has dry soil. Describe one safe way to care for it and explain why the class should not give every plant the same amount of water. (3 marks)",
+      "expected_answer": "1 mark for suggesting gentle watering when the soil begins to dry; 1 mark for explaining that gentle watering avoids damaging the seedling or washing away soil; 1 mark for explaining that plants and conditions need different amounts of water.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -86,7 +92,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "5aa937ab0160e48aaa72909c3f647fe3fa0a45c28afc33a30069b9c79558df8a",
+  "content_hash": "523dd0ea26d57d6af0c4be76973e36569c64f8e759135e97e8a21019cc48efe9",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

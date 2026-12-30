@@ -69,6 +69,12 @@
       "prompt": "Name three weather conditions.",
       "expected_answer": "Sunny, cloudy and rainy; windy is also acceptable.",
       "mark_allocation": 3
+    },
+    {
+      "question_id": "g3-environmental-activities-observing-weather-a2",
+      "prompt": "A class records Monday—cloudy, Tuesday—sunny and Wednesday—rainy. State the weather on Tuesday and explain why this short record cannot tell us the weather for every day of the month. (3 marks)",
+      "expected_answer": "1 mark for stating that Tuesday was sunny; 1 mark for recognising that the record covers only three days; 1 mark for explaining that more dated observations are needed before describing a longer pattern.",
+      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -86,7 +92,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "53e58ce7f74869097243614ae413cad1965d562ca9f6453d589931be216e5d5a",
+  "content_hash": "d113c90c28908560f9afb8289672f28d9f656393b86df18e1982737c63b0bcee",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
