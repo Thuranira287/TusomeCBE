@@ -297,6 +297,9 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
 
     suspend fun listAdminAuditLogs(): List<AuditLogEntryDto> =
         client.get("$baseUrl/v1/admin/audit-logs").body()
+
+    suspend fun listAdminModerationMessages(status: String = "pending"): List<AdminModerationMessageDto> =
+        client.get("$baseUrl/v1/admin/moderation/messages") { parameter("status", status) }.body()
 }
 
 // ---- DTOs ----
@@ -481,4 +484,16 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
     val action: String,
     val targetId: String,
     val createdAt: Long
+)
+
+@Serializable data class AdminModerationMessageDto(
+    val messageId: String,
+    val threadId: String,
+    val grade: String,
+    val subject: String,
+    val threadTitle: String,
+    val authorHandle: String,
+    val text: String,
+    val postedAt: Long,
+    val moderationStatus: String
 )
