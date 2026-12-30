@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g10-german-greetings-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Good day",
+      "prompt": "Translate “Guten Tag” and “Ich heiße Amina” into English.",
+      "expected_answer": "“Good day” and “My name is Amina.”",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-german-greetings-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "What does “Freut mich” mean, and when is it used?",
+      "expected_answer": "“Pleased to meet you”; it is used when meeting someone.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-german-greetings-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write a short German introduction using a greeting, your name and a polite question.",
+      "expected_answer": "A suitable response uses Guten Tag, Ich heiße… and Wie geht es Ihnen? accurately.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-german-greetings-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Good day",
-      "mark_allocation": 4
+      "prompt": "Translate “Guten Tag” and “Wie geht es Ihnen?” into English. Identify which is a greeting and which asks how someone is. (5 marks)",
+      "expected_answer": "Guten Tag means “Good day”; Wie geht es Ihnen? means “How are you?” in formal address.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-german-greetings-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write a four-line formal German introduction using a greeting, name, polite question and response. (5 marks)",
+      "expected_answer": "A suitable exchange uses formal register and taught phrases such as Guten Tag, Ich heiße Amina, Wie geht es Ihnen? and a suitable response.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "15b2db31663583975967b8fe54bf40623cb19a0357d6fa336e404cfe79dc3cd6"
+  "content_hash": "817a0cf558b1091e296e6c428822abb9c0098ac9fa840e53967efb3dadfe74e6"
 }

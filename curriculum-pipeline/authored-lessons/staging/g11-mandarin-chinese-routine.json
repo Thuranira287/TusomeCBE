@@ -17,19 +17,19 @@
   "key_vocabulary": [
     {
       "term": "我七点起床 (Wǒ qī diǎn qǐchuáng)",
-      "meaning": "A common Mandarin greeting used to say hello politely."
+      "meaning": "I get up at seven."
     },
     {
       "term": "我吃早饭 (Wǒ chī zǎofàn)",
-      "meaning": "I eat breakfast"
+      "meaning": "I eat breakfast."
     },
     {
       "term": "我去学校 (Wǒ qù xuéxiào)",
-      "meaning": "I go to school"
+      "meaning": "I go to school."
     },
     {
       "term": "晚上我学习 (Wǎnshang wǒ xuéxí)",
-      "meaning": "I study in the evening"
+      "meaning": "I study in the evening."
     }
   ],
   "sections": [
@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g11-mandarin-chinese-routine-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I get up at seven",
+      "prompt": "Translate 我七点起床 (Wǒ qī diǎn qǐchuáng) into English.",
+      "expected_answer": "“I get up at seven.”",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-mandarin-chinese-routine-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "Translate 我吃早饭 (Wǒ chī zǎofàn) and 我去学校 (Wǒ qù xuéxiào).",
+      "expected_answer": "“I eat breakfast” and “I go to school.”",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-mandarin-chinese-routine-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Put these routine sentences in a sensible order: 我去学校, 我七点起床, 我吃早饭.",
+      "expected_answer": "我七点起床 → 我吃早饭 → 我去学校.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g11-mandarin-chinese-routine-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I get up at seven",
-      "mark_allocation": 4
+      "prompt": "Translate 我七点起床 and 晚上我学习 into English. Identify the time expression in each sentence. (5 marks)",
+      "expected_answer": "“I get up at seven” and “I study in the evening.” 七点 gives seven o'clock; 晚上 means evening.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-mandarin-chinese-routine-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write four connected Mandarin sentences about a school-day routine. Include at least one time expression, pinyin and an English meaning. (5 marks)",
+      "expected_answer": "A suitable response uses accurate taught routine phrases, logical sequence, pinyin and an English gloss. Accept the learner's own accurate routine.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1492694fd94d8d04018b1d036303635e3e7fdeddda3827e3a5b8077bb374b990"
+  "content_hash": "de9533b1ef6bfaf086f35ae974cbd0d2fe284fc54ddb4cb2eb8e41bf3e2ac2a3"
 }

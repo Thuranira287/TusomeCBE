@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g10-french-greetings-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Hello or good day",
+      "prompt": "Translate “Bonjour” and “Je m'appelle Amina” into English.",
+      "expected_answer": "“Hello/good day” and “My name is Amina.”",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-french-greetings-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "What does “Enchanté(e)” mean, and when is it used?",
+      "expected_answer": "“Pleased to meet you”; it is used when meeting someone.",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-french-greetings-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "Write a short French introduction using a greeting, your name and a polite question.",
+      "expected_answer": "A suitable response uses Bonjour, Je m'appelle… and Comment allez-vous ? accurately.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-french-greetings-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "Hello or good day",
-      "mark_allocation": 4
+      "prompt": "Translate “Bonjour” and “Comment allez-vous ?” into English. Identify which is a greeting and which asks how someone is. (5 marks)",
+      "expected_answer": "Bonjour means “Hello/good day”; Comment allez-vous ? means “How are you?”",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-french-greetings-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "Write a four-line formal French introduction using a greeting, name, polite question and response. (5 marks)",
+      "expected_answer": "A suitable exchange uses formal register and taught phrases such as Bonjour, Je m'appelle Amina, Comment allez-vous ? and a suitable response.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7a46440fa25a2291ff45dd0d5cf1cae5b0dd0583b40ae970df3b38352e7cdcca"
+  "content_hash": "e726f72577c3b57c0e9b449ba3ba3976211aee493c3e94990b5c53f5a242e634"
 }
