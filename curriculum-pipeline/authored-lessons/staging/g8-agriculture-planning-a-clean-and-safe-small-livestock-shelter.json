@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-a1",
-      "prompt": "Taja sababu moja ya uingizaji hewa mzuri.",
-      "expected_answer": "Hupunguza hewa chafu na unyevunyevu ndani ya makazi.",
-      "mark_allocation": 4
+      "prompt": "Mwanafunzi anapanga banda dogo la kuku katika eneo la shule. Eleza vipengele vitano vya mpango vinavyosaidia kuweka makazi safi na salama, ukizingatia hewa, unyevunyevu, maji, ulinzi na ushauri wa kitaalamu. (Alama 5)",
+      "expected_answer": "Alama 1 kwa uingizaji hewa unaofaa; alama 1 kwa sakafu/eneo kavu na mifereji inayofaa; alama 1 kwa maji safi na vyombo vinavyosafishwa; alama 1 kwa ulinzi dhidi ya wanyama wanaoweza kudhuru na usalama wa banda; alama 1 kwa kushauriana na afisa mifugo au mwongozo rasmi kuhusu nafasi na mahitaji ya aina husika badala ya kubuni msongamano.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-agriculture-planning-a-clean-and-safe-small-livestock-shelter-a2",
-      "prompt": "Nani anapaswa kushauriwa kuhusu msongamano unaofaa?",
-      "expected_answer": "Afisa mifugo au mwongozo rasmi wa ufugaji wa aina husika.",
-      "mark_allocation": 6
+      "prompt": "Baada ya mvua, maji yanasimama karibu na banda na harufu isiyo ya kawaida inaonekana. Eleza hatua mbili za haraka za usalama na hatua mbili za kuzuia tatizo lisijirudie. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuwaweka wanafunzi mbali na eneo lenye hatari; alama 1 kwa kumjulisha mwalimu/mhusika na kutafuta ushauri wa afisa mifugo inapohitajika; alama 1 kwa kukagua mifereji na mwelekeo wa maji kwa usimamizi; alama 1 kwa kuweka ratiba ya usafi na ukaguzi; alama 1 kwa kueleza umuhimu wa kudhibiti unyevunyevu bila kutumia kemikali au matibabu bila ushauri.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8de7083c86b9c2179b92e94e30d5fb89ff26cd512e4292a85af60578ea6c2ca6"
+  "content_hash": "126936d9fbb451f234e56abd0073865537ca2a31c5d064dbfc6632720b694588"
 }

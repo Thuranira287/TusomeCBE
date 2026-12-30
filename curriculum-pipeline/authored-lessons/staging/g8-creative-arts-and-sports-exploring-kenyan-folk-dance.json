@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "folk dance",
+      "meaning": "A dance associated with a community's cultural practices, history or social occasions."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "cultural context",
+      "meaning": "The community, history, occasion and meanings that help explain a cultural practice."
+    },
+    {
+      "term": "movement pattern",
+      "meaning": "An organised sequence of body movements used in a dance."
+    },
+    {
+      "term": "permission",
+      "meaning": "Agreement from the appropriate people or community before using, recording or adapting material where permission is required."
     }
   ],
   "sections": [
@@ -111,7 +119,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "f709cdd18975a085864fcc45dcfee6b623744e39ebedfa4f95a0c58893129482",
+  "content_hash": "2d4307f81d20748ec09c4f7ce6449a68589536e432051a173420966c18daa471",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

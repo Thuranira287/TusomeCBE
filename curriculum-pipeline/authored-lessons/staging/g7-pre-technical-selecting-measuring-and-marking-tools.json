@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "ruler or steel rule",
+      "meaning": "A straight graduated tool used to measure shorter lengths and draw or check straight lines."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "tape measure",
+      "meaning": "A flexible graduated strip used to measure longer lengths or dimensions around larger objects."
+    },
+    {
+      "term": "try square",
+      "meaning": "A tool with a stock and blade used to check or mark a right angle between two surfaces."
+    },
+    {
+      "term": "datum edge",
+      "meaning": "A chosen reference edge or surface from which measurements and marking-out positions are taken."
     }
   ],
   "sections": [
@@ -111,7 +119,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "cc2cecdc5da424f1d8e7750fa855687cd6857cab5a237310895bdcb265025067",
+  "content_hash": "2fef0afd5741e4a24f0dcdbd051ce326502d164b33fde0c8a2ca60e3aca3b95e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

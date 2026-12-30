@@ -16,12 +16,20 @@
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "personal strength",
+      "meaning": "An ability, quality or skill a person can use to contribute to learning, relationships or shared tasks."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "social responsibility",
+      "meaning": "The duty to act with care and consider how one's choices affect other people and the community."
+    },
+    {
+      "term": "inclusion",
+      "meaning": "Making sure people can participate meaningfully and are treated with dignity and fairness."
+    },
+    {
+      "term": "collaboration",
+      "meaning": "Working with others by sharing ideas, listening and contributing to a common task."
     }
   ],
   "sections": [
@@ -111,7 +119,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "59fbfc99d054124aca0bb5d43829d109b5c43d63cb3da1e9db3a125113e9c26f",
+  "content_hash": "6a334c79fc9d39a85d05908d55abfc58e974be1ec7a08b3812472ead122019e3",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

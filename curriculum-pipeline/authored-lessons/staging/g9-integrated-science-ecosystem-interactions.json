@@ -17,12 +17,24 @@
   ],
   "key_vocabulary": [
     {
-      "term": "Producers",
-      "meaning": "An ecosystem includes living organisms and non-living parts of their environment. Producers make food, consumers obtain food by eating organisms, and decomposers break down dead material and return nutrients to the environment."
+      "term": "producer",
+      "meaning": "An organism, such as a green plant, that makes its own food using an energy source such as sunlight."
     },
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or answer."
+      "term": "consumer",
+      "meaning": "An organism that obtains energy by feeding on plants or other organisms."
+    },
+    {
+      "term": "decomposer",
+      "meaning": "An organism, such as many fungi or bacteria, that breaks down dead organic material and returns nutrients to the environment."
+    },
+    {
+      "term": "food chain",
+      "meaning": "A simplified sequence showing how energy is transferred as one organism is eaten by another."
+    },
+    {
+      "term": "energy transfer",
+      "meaning": "The movement of energy from one organism to another through feeding; some energy is dissipated at each stage."
     }
   ],
   "sections": [
@@ -107,7 +119,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "a9c857cb65538dda267b654c77609c919fc687dcc4c790cd29c90bed139f6c84",
+  "content_hash": "ef5cfec33633ecc19dfc2520d6a9a4143eee40977aaf182281c3551de3ed0526",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

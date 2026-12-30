@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g7-social-studies-community-leadership-and-public-participation-a1",
-      "prompt": "Taja sifa mbili za uongozi unaowajibika.",
-      "expected_answer": "Uwazi na kusikiliza maoni; pia kueleza sababu na kuwajibika kwa maamuzi.",
-      "mark_allocation": 4
+      "prompt": "A class is choosing a learner to coordinate a school clean-up project. Describe three fair steps the class should use to select the coordinator and explain how the chosen learner should report progress to classmates. (5 marks)",
+      "expected_answer": "1 mark for agreeing clear role requirements; 1 mark for allowing all eligible learners a fair opportunity to contribute or stand; 1 mark for a transparent selection method; 1 mark for listening to different views respectfully; 1 mark for explaining how the coordinator will report decisions/progress and remain accountable.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-social-studies-community-leadership-and-public-participation-a2",
-      "prompt": "Taja njia moja ya ushiriki wa wananchi.",
-      "expected_answer": "Kuhudhuria mkutano wa wazi au kuwasilisha maoni kupitia njia rasmi.",
-      "mark_allocation": 6
+      "prompt": "Learners want to raise a concern about an unsafe crossing near school. Identify two appropriate ways they can participate in community decision-making and explain what evidence or follow-up would make their contribution useful. (5 marks)",
+      "expected_answer": "1 mark for a suitable participation method such as a supervised school council discussion or written submission through an approved public channel; 1 mark for a second appropriate method; 1 mark for identifying relevant evidence such as observations recorded safely or a map of the crossing; 1 mark for explaining how to present the concern respectfully; 1 mark for identifying a safe follow-up through a responsible adult or authorised office.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "218f0224256c6306aaeb35524e32d2d236fbdf21d8fa3afc59ab27955bcd19c3"
+  "content_hash": "e5967c49fb162f1ad1ab4de400b4162e1a60d5c39a9a522355a0adf4a3da7e10"
 }
