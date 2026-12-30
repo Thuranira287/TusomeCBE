@@ -171,7 +171,7 @@ fun Application.module(corpusDir: File, port: Int) {
     suspend fun ApplicationCall.requireAdmin(): UserAccount? {
         val account = callerAccount()
             ?: run { respond(HttpStatusCode.Unauthorized, mapOf("error" to "sign in required")); return null }
-        if (account.role != "ADMIN") {
+        if (!AdminAuthorization.isAdministrator(account)) {
             respond(HttpStatusCode.Forbidden, mapOf("error" to "administrator role required"))
             return null
         }
@@ -1486,7 +1486,7 @@ fun Application.module(corpusDir: File, port: Int) {
                             pendingModerationCount = messages.all().count { it.moderationStatus == "pending" },
                             completedPaymentsCount = completed.size,
                             totalRevenueKes = completed.sumOf { it.amountKes },
-                            systemHealth = "OK"
+                            systemHealth = "UNKNOWN"
                         )
                     )
                 }
