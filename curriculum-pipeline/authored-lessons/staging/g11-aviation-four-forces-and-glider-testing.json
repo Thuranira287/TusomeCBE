@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g11-aviation-four-forces-and-glider-testing-p1",
-      "prompt": "What is one key idea in principles of flight and safe model-glider testing?",
-      "expected_answer": "Describe lift, weight, thrust and drag and plan a safe classroom glider investigation.",
+      "prompt": "On a labelled aircraft diagram, show the general directions of lift, weight, thrust and drag. State which pair acts vertically and which pair acts along the direction of travel.",
+      "expected_answer": "Lift acts generally upward and weight downward. Thrust acts forward and drag opposes motion. These are simplified directions; actual forces depend on flight conditions.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-aviation-four-forces-and-glider-testing-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "A paper glider travels 6.2 m, 6.8 m and 6.5 m in three trials. Calculate the mean distance and explain why repeated trials are useful.",
+      "expected_answer": "Mean = (6.2 + 6.8 + 6.5) ÷ 3 = 6.5 m. Repeated trials help show variation and reduce reliance on one unusual result.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-aviation-four-forces-and-glider-testing-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A learner changes wing shape and launch height at the same time. Explain why this makes the test unfair and suggest a correction.",
+      "expected_answer": "Two variables changed, so the effect of wing shape cannot be isolated. Keep launch height, paper, mass, thrower and conditions as consistent as possible, changing only wing shape.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -90,14 +90,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-aviation-four-forces-and-glider-testing-a1",
-      "prompt": "What is one key idea in principles of flight and safe model-glider testing?",
-      "expected_answer": "Describe lift, weight, thrust and drag and plan a safe classroom glider investigation.",
+      "prompt": "Label the four forces acting on a glider and explain what happens to its motion when the forces are balanced in the simplified model. (5 marks)",
+      "expected_answer": "Correctly identify lift, weight, thrust and drag. Balanced forces mean zero resultant force and no acceleration; the glider may continue at constant velocity rather than stop.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-aviation-four-forces-and-glider-testing-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Plan a safe comparison of two paper-glider wing shapes. State the variable changed, three controls, how results will be recorded and one limitation. (5 marks)",
+      "expected_answer": "Change only wing shape; control paper, mass, launch position/height and launch method; conduct repeated trials and record distances in metres; note wind, throw consistency and that paper gliders do not represent powered aircraft.",
       "mark_allocation": 6
     }
   ],
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "25f11864ff8dc617dbce1b5bc9c38398c9d58b8702be3827ff5b40116b711fb7"
+  "content_hash": "c090001744ae851cc2a38407938d82b686fcbfb7a28b50d53b75099af30008ce"
 }
