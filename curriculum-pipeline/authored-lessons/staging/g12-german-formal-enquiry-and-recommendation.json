@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided analysis and rehearsal",
-      "body": "Read two fictional programme summaries with one missing detail each. Draft targeted questions that would resolve the gaps. Then build a comparison matrix using only stated information and mark any unknown as offen or not yet confirmed.\n\nASSESSMENT RUBRIC — 24 MARKS\nTask 1: formal enquiry (12): clear purpose (2), precise questions that address missing information (4), appropriate formal structure (3), accurate register and language (3).\nTask 2: evidence-based recommendation (12): relevant decision criteria (3), accurate comparison of supplied evidence (4), justified conclusion (3), explicit uncertainty or limitation (2).\nTeacher reads the script twice; no recording is implied. Qualified language reviewer must validate grammar, idiom, register and pronunciation before approval."
+      "body": "Read the two fictional programme profiles. Programm A: Kursgebühr KES 0; Geräte sind nur in begrenzter Zahl verfügbar; Dauer fünf Tage; Anmeldefrist der 15. des Monats; Fahrtkosten noch unbekannt. Programm B: Kursgebühr KES 1.500; ein Gerät wird jeder teilnehmenden Person garantiert; Dauer fünf Tage; Anmeldefrist der 20. des Monats; Fahrtkosten noch unbekannt. Draft precise formal questions to clarify device availability and transport costs before making a decision.\n\nFIKTIVE ANTWORTEN AUF DIE ANFRAGE\nProgramm A: Ein Gerät kann nicht garantiert werden. Die Fahrtkosten betragen KES 80 pro Tag.\nProgramm B: Ein Gerät ist garantiert. Die Fahrtkosten betragen KES 40 pro Tag.\n\nFIKTIVES LERNERPROFIL\nDie lernende Person besitzt kein eigenes Gerät, kann an allen fünf Tagen teilnehmen und hat ein Gesamtbudget von KES 2.000.\n\nASSESSMENT RUBRIC — 24 MARKS\nTask 1: formal enquiry (12): clear purpose (2), precise questions that address missing information (4), appropriate formal structure (3), accurate register and language (3).\nTask 2: evidence-based recommendation (12): relevant decision criteria (3), accurate comparison of supplied evidence and five-day costs (4), justified conclusion (3), explicit uncertainty or limitation (2).\nTeacher reads the script twice; no recording is implied. Qualified language reviewer must validate grammar, idiom, register and pronunciation before approval."
     },
     {
       "section_type": "independent_practice",
@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-german-formal-enquiry-and-recommendation-a1",
-      "prompt": "Compose a formal enquiry seeking missing programme information.",
+      "prompt": "Write a formal German enquiry to the two fictional programme organisers. Ask precise questions about whether a device can be guaranteed and the five-day transport costs. Use a courteous formal opening and closing. (12 marks)",
       "expected_answer": "Purpose (2), precise questions (4), formal structure (3), register and accuracy (3).",
       "mark_allocation": 12
     },
     {
       "question_id": "g12-german-formal-enquiry-and-recommendation-a2",
-      "prompt": "Write a recommendation using a fictional reply and comparison data.",
-      "expected_answer": "Criteria (3), evidence comparison (4), justified conclusion (3), uncertainty/limitation (2).",
+      "prompt": "Using the supplied programme profiles and replies, write a German recommendation for a learner who has no personal device and a total budget of KES 2,000. Compare the total five-day cost of each programme, consider device availability and identify one remaining information gap. (12 marks)",
+      "expected_answer": "Compare Programme A: KES 0 fee + (KES 80 × 5 days) = KES 400, but a device is not guaranteed; Programme B: KES 1,500 fee + (KES 40 × 5 days) = KES 1,700, with a device guaranteed. A justified recommendation may favour B because the learner has no device and the total remains within the KES 2,000 budget, while acknowledging the higher cost and one remaining information gap such as course content or teaching quality. Award for accurate criteria (3), comparison/calculation (4), justified conclusion (3) and explicit limitation (2).",
       "mark_allocation": 12
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "a0600914541c09de20b8a3033373ec2b0e33611eb6271f33cb4c89369fa7f17b"
+  "content_hash": "6498fff6083870d9c2f0f2c951522f3245779e706ada29e1a71b18ba4e91d7a8"
 }
