@@ -19,19 +19,19 @@
   "key_vocabulary": [
     {
       "term": "load",
-      "meaning": "A key concept used when reasoning about load transfer through connected structural elements."
+      "meaning": "A force or combination of forces acting on a structure or component, such as self-weight, occupancy or environmental loading."
     },
     {
       "term": "load path",
-      "meaning": "A recorded direction or feature that helps interpret load transfer through connected structural elements."
+      "meaning": "The continuous route through structural members and connections by which loads are transferred to the foundations and supporting ground."
     },
     {
       "term": "support",
-      "meaning": "A piece of evidence used to compare the case with its stated requirements."
+      "meaning": "A structural element or boundary condition that carries or restrains loads in a defined way."
     },
     {
       "term": "structural system",
-      "meaning": "A check that helps prevent unsupported conclusions about load transfer through connected structural elements."
+      "meaning": "An arrangement of connected members and supports that work together to resist and transfer applied loads."
     }
   ],
   "sections": [
@@ -69,22 +69,22 @@
   "practice_questions": [
     {
       "question_id": "g11-building-construction-load-paths-and-structural-observation-p1",
-      "prompt": "What is the main evidence needed to reason about load transfer through connected structural elements?",
-      "expected_answer": "The stated requirements and relevant supplied observations or measurements, including their units and context.",
+      "prompt": "In a simplified diagram, trace a vertical roof load through roof covering, truss, supporting wall and foundation. Put the elements in the order the load is transferred.",
+      "expected_answer": "Roof covering → truss → supporting wall/column → foundation → supporting ground, as represented in the supplied simplified diagram.",
       "explanation": "A conclusion is only as reliable as the evidence and conditions on which it is based.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-building-construction-load-paths-and-structural-observation-p2",
-      "prompt": "Why should missing information be recorded rather than guessed?",
-      "expected_answer": "Guessing can turn an uncertain interpretation into an unsupported conclusion.",
+      "prompt": "The diagram does not show how the truss is connected to the wall. Explain why this missing information matters.",
+      "expected_answer": "A load path depends on connections as well as members. Without connection details, the diagram cannot establish how the load is transferred or whether the connection is adequate.",
       "explanation": "Recording gaps makes the limits of the analysis visible and shows what should be checked next.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-building-construction-load-paths-and-structural-observation-p3",
-      "prompt": "Give one reason a classroom example may not be sufficient for a real-world decision.",
-      "expected_answer": "It may be fictional or incomplete and may omit site conditions, specialist checks or approved procedures.",
+      "prompt": "Give two reasons a classroom load-path diagram cannot be used to declare a real building structurally safe.",
+      "expected_answer": "It may omit connection design, bracing, material properties, loads, foundation conditions, deterioration, workmanship and code requirements. Real assessment requires qualified professionals and current site evidence.",
       "explanation": "A teaching model supports learning but does not replace real evidence or qualified judgement.",
       "difficulty": "PROFICIENT"
     }
@@ -92,14 +92,14 @@
   "assessment_questions": [
     {
       "question_id": "g11-building-construction-load-paths-and-structural-observation-a1",
-      "prompt": "Use the supplied fictional case to explain load transfer through connected structural elements, citing at least two pieces of evidence.",
-      "expected_answer": "A coherent explanation identifies the relevant evidence, uses correct terms and distinguishes observations from interpretation.",
+      "prompt": "Use the supplied fictional building diagram to trace the indicated roof load from the roof covering to the ground. Identify the function of each of the four labelled elements. (7 marks)",
+      "expected_answer": "Trace the path in the correct sequence and explain the roles of covering, truss, supporting wall/column and foundation. Accept wording consistent with the supplied diagram.",
       "mark_allocation": 7
     },
     {
       "question_id": "g11-building-construction-load-paths-and-structural-observation-a2",
-      "prompt": "Identify two limitations of the case and explain a safe or responsible next step.",
-      "expected_answer": "The learner identifies missing or simplified information and proposes further reliable evidence or qualified review without exceeding the exercise's safe scope.",
+      "prompt": "Identify three items of information missing from a simplified load-path diagram and explain why a learner must not test or alter real structural supports. (8 marks)",
+      "expected_answer": "Missing details may include connection design, bracing, material grade/condition, actual loads, foundation/site conditions and construction details. Altering supports can cause serious harm; actual assessment and intervention require qualified professionals and approved procedures.",
       "mark_allocation": 8
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "edb81649eeb3c4e363946271c5226ed6f73108547a8b28087f89949fdac75c20"
+  "content_hash": "70b3085dc710632931872f456aa7f64d65b4d9cba1c72c0862cdb9c1faa949fe"
 }
