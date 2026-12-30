@@ -67,22 +67,22 @@
   "practice_questions": [
     {
       "question_id": "g11-arabic-routine-p1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I wake up at seven",
+      "prompt": "ترجم «أَسْتَيْقِظُ فِي السَّاعَةِ السَّابِعَةِ» إلى الإنجليزية.",
+      "expected_answer": "“I wake up at seven o'clock.”",
       "explanation": "Use the phrase and its context to explain the meaning.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-arabic-routine-p2",
-      "prompt": "Why practise pronunciation as well as meaning?",
-      "expected_answer": "Clear pronunciation helps a listener understand the message.",
+      "prompt": "ما معنى «أَتَنَاوَلُ الْفَطُورَ» و«أَذْهَبُ إِلَى الْمَدْرَسَةِ»؟",
+      "expected_answer": "“I eat breakfast” and “I go to school.”",
       "explanation": "Listening and speaking support communication.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-arabic-routine-p3",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
+      "prompt": "اكتب ثلاث جمل مرتبة عن الروتين اليومي، واستعمل عبارة زمنية من الدرس.",
+      "expected_answer": "تُقبل إجابة صحيحة تستعمل أفعال الروتين وترتيباً منطقياً وعبارة زمنية مثل فِي السَّاعَةِ السَّابِعَةِ.",
       "explanation": "Context and feedback help prevent errors.",
       "difficulty": "PROFICIENT"
     }
@@ -90,15 +90,15 @@
   "assessment_questions": [
     {
       "question_id": "g11-arabic-routine-a1",
-      "prompt": "What does one of the key phrases mean?",
-      "expected_answer": "I wake up at seven",
-      "mark_allocation": 4
+      "prompt": "ترجم «أَسْتَيْقِظُ فِي السَّاعَةِ السَّابِعَةِ» و«أَدْرُسُ مَسَاءً» إلى الإنجليزية، وحدد التعبير الزمني في كل جملة. (5 درجات)",
+      "expected_answer": "“I wake up at seven” and “I study in the evening.” فِي السَّاعَةِ السَّابِعَةِ and مَسَاءً are time expressions.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-arabic-routine-a2",
-      "prompt": "What should a learner do when unsure about a phrase?",
-      "expected_answer": "Check a reliable language source or ask a fluent speaker.",
-      "mark_allocation": 6
+      "prompt": "اكتب أربع جمل عربية مترابطة عن يومك الدراسي. أضف النقل الصوتي والمعنى بالإنجليزية. (5 درجات)",
+      "expected_answer": "إجابة مناسبة تستخدم أفعال الروتين بترتيب منطقي وتعبيراً زمنياً، مع نقل صوتي ومعنى إنجليزي صحيح.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2f63507e4f405fd1bc1ef6e17a024838968cc4a1515d234b4e39c2b461cc89d4"
+  "content_hash": "fd6a21024a30a5d71aac07e1a70969454495b9cc230adf23bef0fa0a88507c2c"
 }
