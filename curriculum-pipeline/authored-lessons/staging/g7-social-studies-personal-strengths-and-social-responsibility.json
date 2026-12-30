@@ -11,8 +11,9 @@
     "Recognise personal strengths and explain how responsible choices support positive relationships in school and community life."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can identify one personal strength and give an example of how it may contribute to a shared task.",
+    "I can suggest a fair group role that respects a learner's interests, abilities and choice.",
+    "I can describe two actions that support inclusion and shared responsibility when a group member needs additional time or support."
   ],
   "key_vocabulary": [
     {
@@ -119,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "6a334c79fc9d39a85d05908d55abfc58e974be1ec7a08b3812472ead122019e3",
+  "content_hash": "17485f8a9c36654c8cf67742dddb0639560c45b602e114b6536ed24f0c90cd31",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
