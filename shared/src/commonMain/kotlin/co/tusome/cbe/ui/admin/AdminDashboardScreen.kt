@@ -1,27 +1,19 @@
 package co.tusome.cbe.ui.admin
 
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.unit.dp
-import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.TusomeCard
-import co.tusome.cbe.ui.components.TusomePrimaryButton
-import co.tusome.cbe.ui.components.TusomeSecondaryButton
 import co.tusome.cbe.ui.theme.TusomeSpacing
-import kotlinx.coroutines.launch
-import org.koin.compose.koinInject
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AdminDashboardScreen(onBack: () -> Unit) {
-    val apiClient: TusomeApiClient = koinInject()
-    val scope = rememberCoroutineScope()
-    var statusMessage by remember { mutableStateOf<String?>(null) }
-    var isLoading by remember { mutableStateOf(false) }
+fun AdminDashboardScreen(
+    onBack: () -> Unit,
+    onLogout: () -> Unit = {}
+) {
+    var showLogoutConfirmation by remember { mutableStateOf(false) }
 
     Scaffold(
         topBar = {
@@ -29,6 +21,11 @@ fun AdminDashboardScreen(onBack: () -> Unit) {
                 title = { Text("Tusome CBE Administration") },
                 navigationIcon = {
                     TextButton(onClick = onBack) { Text("Back") }
+                },
+                actions = {
+                    TextButton(onClick = { showLogoutConfirmation = true }) {
+                        Text("Sign out")
+                    }
                 }
             )
         }
@@ -42,67 +39,67 @@ fun AdminDashboardScreen(onBack: () -> Unit) {
         ) {
             Text("Platform Overview & Security Governance", style = MaterialTheme.typography.headlineSmall)
             Text(
-                "Authorized administrator portal. All actions are logged and authenticated server-side.",
+                "Administrative actions must be backed by authenticated server operations. " +
+                    "The sections below are shown as unavailable until their live data and APIs are connected.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
-            statusMessage?.let { msg ->
-                Card(
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Text(msg, modifier = Modifier.padding(12.dp), color = MaterialTheme.colorScheme.onPrimaryContainer)
-                }
-            }
+            AdminCapabilityCard(
+                title = "Curriculum corpus",
+                description = "Live corpus version, approval state, deployment status, and hash verification are not yet available in this dashboard.",
+                nextStep = "Connect to read-only curriculum publication and integrity endpoints."
+            )
 
-            TusomeCard(modifier = Modifier.fillMaxWidth()) {
-                Text("Corpus Status", style = MaterialTheme.typography.titleMedium)
-                Spacer(Modifier.height(8.dp))
-                Text("KICD Curriculum Corpus: v2.5 (Active)", style = MaterialTheme.typography.bodyMedium)
-                Text("Offline Hash Integrity: Verified SHA-256", style = MaterialTheme.typography.bodySmall)
-                Spacer(Modifier.height(12.dp))
-                TusomePrimaryButton(
-                    text = if (isLoading) "Syncing..." else "Sync Corpus with Server",
-                    isLoading = isLoading,
-                    onClick = {
-                        isLoading = true
-                        scope.launch {
-                            kotlinx.coroutines.delay(800)
-                            statusMessage = "Corpus synchronized successfully with KICD curriculum server."
-                            isLoading = false
-                        }
-                    }
-                )
-            }
+            AdminCapabilityCard(
+                title = "Subscriptions and payment reconciliation",
+                description = "Gateway health, pending webhook counts, and reconciliation results are not currently retrieved from payment providers.",
+                nextStep = "Connect authenticated provider-health and reconciliation APIs before displaying operational status or offering actions."
+            )
 
-            TusomeCard(modifier = Modifier.fillMaxWidth()) {
-                Text("Subscription & Payment Reconciliation", style = MaterialTheme.typography.titleMedium)
-                Spacer(Modifier.height(8.dp))
-                Text("Active M-Pesa / Airtel Gateway: Online", style = MaterialTheme.typography.bodyMedium)
-                Text("Pending Webhook Queue: 0 transactions", style = MaterialTheme.typography.bodySmall)
-                Spacer(Modifier.height(12.dp))
-                TusomeSecondaryButton(
-                    text = "Reconcile Payments",
-                    onClick = {
-                        statusMessage = "Payment reconciliation completed successfully: 0 pending discrepancies."
-                    }
-                )
-            }
-
-            TusomeCard(modifier = Modifier.fillMaxWidth()) {
-                Text("Moderation & Audit Logs", style = MaterialTheme.typography.titleMedium)
-                Spacer(Modifier.height(8.dp))
-                Text("Flagged Discussion Threads: 0", style = MaterialTheme.typography.bodyMedium)
-                Text("Security Audit Log: Immutable & Secured", style = MaterialTheme.typography.bodySmall)
-                Spacer(Modifier.height(12.dp))
-                TusomeSecondaryButton(
-                    text = "View Audit Trail",
-                    onClick = {
-                        statusMessage = "Audit trail verified: all administrative and payment actions are securely recorded."
-                    }
-                )
-            }
+            AdminCapabilityCard(
+                title = "Moderation and security audit",
+                description = "Flagged-content totals and audit events are not currently loaded from the backend.",
+                nextStep = "Connect role-protected moderation queues and append-only audit queries."
+            )
         }
+    }
+
+    if (showLogoutConfirmation) {
+        AlertDialog(
+            onDismissRequest = { showLogoutConfirmation = false },
+            title = { Text("Sign out of administration?") },
+            text = { Text("Your administrator session will be ended on this device.") },
+            confirmButton = {
+                TextButton(onClick = {
+                    showLogoutConfirmation = false
+                    onLogout()
+                }) { Text("Sign out") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showLogoutConfirmation = false }) { Text("Cancel") }
+            }
+        )
+    }
+}
+
+@Composable
+private fun AdminCapabilityCard(
+    title: String,
+    description: String,
+    nextStep: String
+) {
+    TusomeCard(modifier = Modifier.fillMaxWidth()) {
+        Text(title, style = MaterialTheme.typography.titleMedium)
+        Spacer(Modifier.height(TusomeSpacing.sm))
+        Text(
+            "Live integration unavailable",
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.error
+        )
+        Spacer(Modifier.height(TusomeSpacing.xs))
+        Text(description, style = MaterialTheme.typography.bodyMedium)
+        Spacer(Modifier.height(TusomeSpacing.sm))
+        Text(nextStep, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
