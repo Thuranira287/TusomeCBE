@@ -82,14 +82,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-agriculture-controlling-soil-pollution-assessment-1",
-      "prompt": "Explain the main concept in this lesson and give one relevant example.",
-      "expected_answer": "Plastic waste and used oil; other examples include batteries or discarded chemicals. A suitable response should explain the concept accurately and connect it to the example.",
-      "mark_allocation": 4
+      "prompt": "Name three possible sources of soil pollution from the lesson and explain one way each could affect soil or the growing environment. (5 marks)",
+      "expected_answer": "1 mark each for three valid sources such as plastic waste, used oil, batteries or discarded chemicals; 1 mark for explaining a plausible effect on soil quality, organisms or growing conditions; 1 mark for distinguishing visible litter from contamination that cannot be judged by appearance alone.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g7-agriculture-controlling-soil-pollution-assessment-2",
-      "prompt": "Describe one practical decision or action related to this topic and justify it using a reason.",
-      "expected_answer": "Keep away and report it to a teacher or responsible adult. The learner should give a relevant reason and identify any important safety, ethical or local condition.",
+      "prompt": "A learner finds an unknown bottle and a sharp discarded object near a vegetable bed. Describe the safe response and give two prevention actions the school can take to reduce soil pollution. (5 marks)",
+      "expected_answer": "1 mark for not touching or opening unknown/unsafe items; 1 mark for keeping others away and reporting to a teacher/responsible adult; 1 mark each for two prevention actions such as correct waste separation, approved collection, reducing plastic litter or safe storage of chemicals; 1 mark for explaining why burning or burying unknown waste is unsafe.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +111,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "cb64dd6e21aa44558c0e8d1aa2e069c3007434c283d8411c9a29da4a3bf14199",
+  "content_hash": "b98ae5c001386567ce5fcd056d88d3e0818f4780cf07027ff082803f7c7a464f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
