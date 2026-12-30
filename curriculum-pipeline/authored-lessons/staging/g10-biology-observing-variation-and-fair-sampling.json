@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Panga uchunguzi wa majani yaliyoanguka au picha za mimea. Fafanua kigezo kimoja, idadi ya sampuli na namna ya kuchagua sampuli bila kupendelea eneo moja."
+      "body": "Tumia data hii ya kubuni ya urefu wa mimea (cm). Sampuli A iliyochaguliwa karibu na njia: 12, 14, 15, 13, 16. Sampuli B iliyochaguliwa kwa nasibu: 9, 10, 11, 11, 12, 12, 13, 13, 14, 15. Hesabu wastani na masafa ya kila sampuli, kisha jadili kwa nini mbinu ya kuchagua inaweza kuathiri hitimisho."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g10-biology-observing-variation-and-fair-sampling-p1",
-      "prompt": "Kwa nini sampuli ya nasibu inaweza kusaidia?",
-      "expected_answer": "Hupunguza upendeleo wa kuchagua na inaweza kuwakilisha kundi vizuri zaidi.",
-      "explanation": "Uchaguzi wa nasibu hupunguza ushawishi wa upendeleo wa mtafiti.",
+      "prompt": "Kwa nini kuchagua mimea iliyo karibu na njia pekee kunaweza kuleta upendeleo katika sampuli?",
+      "expected_answer": "Mimea iliyo karibu na njia inaweza kuwa na hali tofauti na mimea ya maeneo mengine. Kuchagua sehemu hiyo pekee kunaweza kufanya sampuli isiwe wakilishi wa bustani nzima.",
+      "explanation": "Eleza jinsi eneo lililochaguliwa linavyoweza kutofautiana na maeneo mengine; sampuli ya nasibu hupunguza lakini haiondoi kila aina ya upendeleo.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-biology-observing-variation-and-fair-sampling-p2",
-      "prompt": "Tofauti ya kimaumbile ni nini?",
-      "expected_answer": "Sifa inayoonekana kutofautiana kati ya viumbe.",
-      "explanation": "Uchunguzi huanza kwa kutambua na kurekodi sifa.",
+      "prompt": "Kwa data ya Sampuli A (12, 14, 15, 13, 16 cm), hesabu wastani na masafa ya urefu.",
+      "expected_answer": "Jumla = 70 cm; wastani = 70 ÷ 5 = 14 cm. Masafa = 16 − 12 = 4 cm.",
+      "explanation": "Wastani ni jumla iliyogawanywa kwa idadi ya vipimo; masafa ni thamani kubwa zaidi kutoa ndogo zaidi.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-biology-observing-variation-and-fair-sampling-p3",
-      "prompt": "Je, uchunguzi wa eneo moja unaweza kueleza viumbe wote?",
-      "expected_answer": "Hapana; sampuli ndogo au eneo moja huweka mipaka kwa hitimisho.",
-      "explanation": "Hitimisho linapaswa kuendana na ukubwa na namna ya sampuli.",
+      "prompt": "Taja njia mbili za kufanya sampuli ya mimea iwe ya haki na eleza kwa nini ukubwa wa sampuli ni muhimu.",
+      "expected_answer": "Tumia nafasi zilizochaguliwa kwa nasibu, pima kwa rula ileile na utumie kigezo kilekile kwa mimea yote. Sampuli kubwa inayochaguliwa kwa haki inaweza kutoa makadirio thabiti zaidi, lakini bado lazima iwakilishe eneo linalochunguzwa.",
+      "explanation": "Kubali mbinu sahihi zinazopunguza upendeleo na kutaja mipaka ya sampuli.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-biology-observing-variation-and-fair-sampling-a1",
-      "prompt": "Kwa nini sampuli ya nasibu inaweza kusaidia?",
-      "expected_answer": "Hupunguza upendeleo wa kuchagua na inaweza kuwakilisha kundi vizuri zaidi.",
-      "mark_allocation": 4
+      "prompt": "Tumia data hii ya kubuni ya urefu wa mimea (cm). Sampuli A ya mimea iliyo karibu na njia: 12, 14, 15, 13, 16. Sampuli B iliyochaguliwa kwa nasibu: 9, 10, 11, 11, 12, 12, 13, 13, 14, 15. Hesabu wastani wa kila sampuli, linganisha matokeo na ueleze sababu moja inayoweza kufanya sampuli A isiwe wakilishi. (6 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa wastani wa A = 70 ÷ 5 = 14 cm; 1 alama kwa wastani wa B = 120 ÷ 10 = 12 cm; 1 alama kwa kulinganisha wastani kwa usahihi; 1 alama kwa kutambua kwamba A ilichukuliwa karibu na njia pekee; 1 alama kwa kueleza uwezekano wa upendeleo wa eneo/mazingira; 1 alama kwa kusema hitimisho linapaswa kuzingatia ukubwa na mbinu ya sampuli. Data ni ya kubuni kwa mazoezi.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g10-biology-observing-variation-and-fair-sampling-a2",
-      "prompt": "Je, uchunguzi wa eneo moja unaweza kueleza viumbe wote?",
-      "expected_answer": "Hapana; sampuli ndogo au eneo moja huweka mipaka kwa hitimisho.",
-      "mark_allocation": 6
+      "prompt": "Eleza mpango wa kuchagua sampuli ya mimea katika bustani nzima. Jumuisha namna ya kuchagua maeneo, kigezo cha kupima na sababu moja ya kurudia vipimo. (4 alama)",
+      "expected_answer": "Mwongozo wa alama: 1 alama kwa kuchagua maeneo kwa nasibu au kwa mpangilio wa kimfumo unaofunika bustani; 1 alama kwa kutumia kigezo kilichofafanuliwa kama urefu wa mmea; 1 alama kwa kutumia zana na utaratibu uleule; 1 alama kwa kueleza kuwa marudio husaidia kutambua tofauti na kuboresha uaminifu.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "2502248932743b31eb25c048872ce54d80b95acff949d5d78306e1d374b99348"
+  "content_hash": "e6bc77d99cd7e5f05a5c1041426896cd0babfe9d602c95601ac9a71d7772ed81"
 }
