@@ -7,6 +7,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import co.tusome.cbe.data.remote.AdminOverviewDto
+import co.tusome.cbe.data.remote.AdminModerationMessageDto
 import co.tusome.cbe.data.remote.AdminUserDto
 import co.tusome.cbe.data.remote.AdminCorpusItemDto
 import co.tusome.cbe.data.remote.AuditLogEntryDto
@@ -31,6 +32,10 @@ fun AdminDashboardScreen(
     var corpus by remember { mutableStateOf<List<AdminCorpusItemDto>>(emptyList()) }
     var payments by remember { mutableStateOf<List<PaymentHistoryItem>>(emptyList()) }
     var auditLogs by remember { mutableStateOf<List<AuditLogEntryDto>>(emptyList()) }
+    var moderationQueue by remember { mutableStateOf<List<AdminModerationMessageDto>>(emptyList()) }
+    var moderationError by remember { mutableStateOf<String?>(null) }
+    var moderationActionError by remember { mutableStateOf<String?>(null) }
+    var processingMessageId by remember { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
 
     suspend fun refreshDashboard() {
@@ -42,6 +47,9 @@ fun AdminDashboardScreen(
         corpus = emptyList()
         payments = emptyList()
         auditLogs = emptyList()
+        moderationQueue = emptyList()
+        moderationError = null
+        moderationActionError = null
         try {
             // Each result is fetched from an ADMIN-protected backend route.
             overview = apiClient.getAdminOverview()
@@ -49,6 +57,12 @@ fun AdminDashboardScreen(
             corpus = apiClient.listAdminCorpus()
             payments = apiClient.listAdminPayments()
             auditLogs = apiClient.listAdminAuditLogs()
+            try {
+                moderationQueue = apiClient.listAdminModerationMessages()
+            } catch (error: Exception) {
+                moderationError = error.message?.takeIf { it.isNotBlank() }
+                    ?: "The moderation queue could not be loaded."
+            }
         } catch (error: Exception) {
             loadError = error.message?.takeIf { it.isNotBlank() }
                 ?: "Administrator data could not be loaded. Check the connection and session."
@@ -162,6 +176,65 @@ fun AdminDashboardScreen(
                         HorizontalDivider()
                     }
                     if (users.size > 8) Text("Showing 8 of ${users.size} records.")
+                }
+
+                AdminSection("Discussion moderation queue · ${moderationQueue.size} pending") {
+                    moderationActionError?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+                    moderationError?.let { error ->
+                        Text("Moderation queue unavailable: $error", color = MaterialTheme.colorScheme.error)
+                    }
+                    if (moderationError == null && moderationQueue.isEmpty()) {
+                        Text("There are no pending discussion messages.")
+                    }
+                    moderationQueue.forEach { item ->
+                        Text("${item.grade} · ${item.subject} · ${item.threadTitle}", style = MaterialTheme.typography.titleSmall)
+                        Text("By ${item.authorHandle} · Message ID: ${item.messageId}", style = MaterialTheme.typography.bodySmall)
+                        Text(item.text, style = MaterialTheme.typography.bodyMedium)
+                        Row(horizontalArrangement = Arrangement.spacedBy(TusomeSpacing.sm)) {
+                            TextButton(
+                                enabled = processingMessageId == null,
+                                onClick = {
+                                    scope.launch {
+                                        processingMessageId = item.messageId
+                                        moderationActionError = null
+                                        try {
+                                            apiClient.approveMessage(item.messageId)
+                                            moderationQueue = apiClient.listAdminModerationMessages()
+                                        } catch (error: Exception) {
+                                            moderationActionError = error.message?.takeIf { it.isNotBlank() }
+                                                ?: "Approval failed. The server did not confirm the action."
+                                        } finally {
+                                            processingMessageId = null
+                                        }
+                                    }
+                                }
+                            ) { Text(if (processingMessageId == item.messageId) "Saving…" else "Approve") }
+                            TextButton(
+                                enabled = processingMessageId == null,
+                                onClick = {
+                                    scope.launch {
+                                        processingMessageId = item.messageId
+                                        moderationActionError = null
+                                        try {
+                                            apiClient.rejectMessage(item.messageId)
+                                            moderationQueue = apiClient.listAdminModerationMessages()
+                                        } catch (error: Exception) {
+                                            moderationActionError = error.message?.takeIf { it.isNotBlank() }
+                                                ?: "Removal failed. The server did not confirm the action."
+                                        } finally {
+                                            processingMessageId = null
+                                        }
+                                    }
+                                }
+                            ) { Text("Remove") }
+                        }
+                        HorizontalDivider()
+                    }
+                    Text(
+                        "Decisions use the authenticated moderation endpoints and are recorded in the backend audit trail.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
 
                 AdminSection("Security audit trail · ${auditLogs.size} records") {

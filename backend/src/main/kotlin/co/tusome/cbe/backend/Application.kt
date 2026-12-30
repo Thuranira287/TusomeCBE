@@ -1570,6 +1570,38 @@ fun Application.module(corpusDir: File, port: Int) {
                         AuditLogEntryDto(it.logId, it.actorRole, it.action, it.targetId, it.createdAt)
                     })
                 }
+                get("/moderation/messages") {
+                    if (call.requireAdmin() == null) return@get
+                    val requestedStatus = call.request.queryParameters["status"]?.lowercase() ?: "pending"
+                    val allowedStatuses = setOf("pending", "approved", "removed", "all")
+                    if (requestedStatus !in allowedStatuses) {
+                        return@get call.respond(HttpStatusCode.BadRequest, mapOf("error" to "status must be pending, approved, removed or all"))
+                    }
+                    val threadById = threads.all().associateBy { it.threadId }
+                    val queue = messages.all()
+                        .filter { message ->
+                            val thread = threadById[message.threadId] ?: return@filter false
+                            (requestedStatus == "all" || message.moderationStatus == requestedStatus) &&
+                                thread.grade.isNotBlank() && thread.subject.isNotBlank()
+                        }
+                        .sortedBy { it.postedAt }
+                        .take(500)
+                        .mapNotNull { message ->
+                            val thread = threadById[message.threadId] ?: return@mapNotNull null
+                            AdminModerationMessageDto(
+                                messageId = message.messageId,
+                                threadId = message.threadId,
+                                grade = thread.grade,
+                                subject = thread.subject,
+                                threadTitle = thread.title,
+                                authorHandle = message.authorHandle,
+                                text = message.text,
+                                postedAt = message.postedAt,
+                                moderationStatus = message.moderationStatus
+                            )
+                        }
+                    call.respond(queue)
+                }
                 get("/curriculum/sources") {
                     if (call.requireAdmin() == null) return@get
                     call.respond(PublicationService().listSources())
