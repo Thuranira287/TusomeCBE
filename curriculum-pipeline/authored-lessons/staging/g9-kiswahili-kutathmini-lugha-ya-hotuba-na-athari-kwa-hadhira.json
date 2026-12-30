@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-a1",
-      "prompt": "Hadhira huathirije uchaguzi wa lugha?",
-      "expected_answer": "Mzungumzaji huchagua msamiati, mifano na toni kulingana na maarifa na mazingira ya wasikilizaji.",
-      "mark_allocation": 4
+      "prompt": "Soma dondoo ya hotuba: “Wenzangu, maji ni uhai. Kila tone tunalopoteza leo linaweza kuhitajika kesho. Je, tutasubiri mpaka kisima kikauke ndipo tuchukue hatua?” Tambua hadhira, toni na matumizi mawili ya lugha. Eleza athari ya kila matumizi. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua hadhira ya wanafunzi/wenzake; alama 1 kwa kueleza toni ya kuhimiza au kuonya; alama 1 kwa kutambua sitiari “maji ni uhai” na athari yake; alama 1 kwa kutambua swali la balagha na athari yake; alama 1 kwa kutumia ushahidi sahihi kutoka dondoo.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-kiswahili-kutathmini-lugha-ya-hotuba-na-athari-kwa-hadhira-a2",
-      "prompt": "Taja kipengele kimoja cha kutathmini toni.",
-      "expected_answer": "Iwapo toni inafaa kusudi na hadhira na haidhalilishi wasikilizaji.",
-      "mark_allocation": 6
+      "prompt": "Andika upya ujumbe mkuu wa hotuba hiyo kama tangazo fupi rasmi kwa wanafunzi wote. Eleza mabadiliko mawili ya msamiati au toni uliyofanya ili tangazo lifae hadhira hiyo. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kuhifadhi ujumbe wa kutunza maji; alama 1 kwa kutumia lugha rasmi na ya moja kwa moja; alama 1 kwa kutoa hatua ya vitendo; alama 1 kwa kuzingatia hadhira ya shule; alama 1 kwa kueleza mabadiliko mawili ya msamiati au toni.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "302b4306c08c4aaf5468683836aa529f594384d29bb32b53cd4d23a8b88971bb"
+  "content_hash": "c89e0ae5c203821ed442f0fc04571295d52652797d40651e6bcdcd0cac8d5969"
 }

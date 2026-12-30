@@ -93,15 +93,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-pressure-a1",
-      "prompt": "Explain why water pressure at the bottom of a tank is greater than pressure near the surface.",
-      "expected_answer": "The bottom is deeper and supports a taller column of water above it, so liquid pressure is greater.",
-      "mark_allocation": 3
+      "prompt": "A teacher uses a lightweight plastic container with three safely prepared holes at different heights above a tray. Describe the pattern you would expect in the water streams and explain how the observations support the idea that pressure increases with depth. State one safety rule. (5 marks)",
+      "expected_answer": "1 mark for predicting the lowest hole's stream generally travels farthest; 1 mark for stating that the lowest hole is at the greatest depth; 1 mark for explaining that pressure increases with depth in the same still liquid; 1 mark for linking the observation to the greater pressure; 1 mark for a safety rule such as teacher preparation, tray/spill control and keeping water away from electrical equipment.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-pressure-a2",
-      "prompt": "Describe one safe classroom demonstration that can show how pressure changes with depth.",
-      "expected_answer": "A teacher uses a safe plastic container with holes at different heights over a tray and observes that water from a lower hole travels farther.",
-      "mark_allocation": 3
+      "prompt": "Point A is 20 cm below the surface of a still water tank and Point B is 60 cm below the surface. State which point experiences greater liquid pressure and explain why. Name one other factor that can affect liquid pressure and one reason the classroom model cannot be used to design a real tank. (5 marks)",
+      "expected_answer": "1 mark for selecting Point B; 1 mark for explaining it is deeper and has a taller column of water above it; 1 mark for identifying liquid density as another factor; 1 mark for recognising the simplified model does not account for all structural/design conditions; 1 mark for stating that real tanks must be designed or assessed by qualified professionals.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -125,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0d2886f6e3613ef1423de76c77c66464753466d5c2a0c3e98676e6d09fd2bb01"
+  "content_hash": "5bc3a4174f199891f924cf5fb40c6a97f717a23d0e1cb268683f7aa0abef8382"
 }

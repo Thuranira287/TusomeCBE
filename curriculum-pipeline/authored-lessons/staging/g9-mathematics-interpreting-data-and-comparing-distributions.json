@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-a1",
-      "prompt": "Wastani wa seti 2, 4, 6 ni upi?",
-      "expected_answer": "4.",
-      "mark_allocation": 4
+      "prompt": "Set A contains the values 4, 5, 5, 6 and 10. Calculate its mean, median and range, showing your working. (5 marks)",
+      "expected_answer": "1 mark for the sum 30; 1 mark for dividing by 5 to obtain mean 6; 1 mark for ordering the data correctly; 1 mark for median 5; 1 mark for range 10 − 4 = 6.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g9-mathematics-interpreting-data-and-comparing-distributions-a2",
-      "prompt": "Ni kwa nini wastani wa kati unaweza kuwa bora wakati kuna thamani iliyopitiliza?",
-      "expected_answer": "Kwa sababu thamani moja iliyopitiliza haiuvuti sana kama inavyoweza kuathiri wastani.",
-      "mark_allocation": 6
+      "prompt": "Set B contains 4, 5, 6, 7 and 8. Calculate its mean, median and range. Compare the two sets and explain why the mean alone does not describe the spread of the data. (5 marks)",
+      "expected_answer": "1 mark for mean 6; 1 mark for median 6; 1 mark for range 4; 1 mark for noting both sets have the same mean but different medians/ranges; 1 mark for explaining that the range shows Set A is more spread out than Set B.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "86a43b1ded0780cded825a2aeed8fdf0ff8a3325914fbcc5cf7b54c7ccd7ecda"
+  "content_hash": "cc984a1c002ddff57b29d9ae4e5c72ce574d7cfc834ed0cf617ab945a48f2371"
 }
