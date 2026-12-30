@@ -107,3 +107,25 @@ Source-level spot checks confirmed placeholder-style glossary meanings in:
 - G10 Media Technology — `g10-media-technology-audio-recording-levels` (microphone, gain, clipping, acoustics).
 
 For example, defining “gross margin” only as “a key term for explaining using farm records…” does not teach the term. These definitions should be replaced with concise subject-accurate meanings and, where helpful, units or a short contextual example. Other files should not be changed solely because they match a search phrase; inspect the actual glossary field first.
+
+## F. Follow-up source verification and revision tracking
+
+A follow-up inspection of the ten remaining files listed in section D was completed against the repository source after the initial screen. **All ten already contained a topic-specific third practice question and expected answer**; they should not be classified as confirmed boilerplate defects. No changes were made to those ten files in this follow-up.
+
+The ten verified files are:
+- G7 Islamic Religious Education — `g7-ire-ulumul-quran-revelation-guidance`
+- G7 English — `g7-english-summarising-informational-texts`
+- G9 Christian Religious Education — `g9-cre-work-responsibility-christian-ethics`
+- G12 English — `g12-english-forum-interpretation-and-response-dossier`
+- G11 French — `g11-french-interview-listening-and-spoken-account`
+- G11 English — `g11-english-critical-listening-and-panel-response`
+- G11 Arabic — `g11-arabic-extended-interview-reading-and-oral-retelling`
+- G8 Creative Arts and Sports — `g8-creative-arts-and-sports-elements-of-a-verse`
+- G9 Creative Arts and Sports — `g9-creative-arts-and-sports-elements-of-a-play`
+- G8 Creative Arts and Sports — `g8-creative-arts-and-sports-three-dimensional-form-and-recycled-material-sculpture`
+
+The original search-led list in section D therefore contained false positives. The twelve other section-D lessons with boilerplate practice prompts were revised in PR #65, which is now merged. The eight lessons in section A were revised in PR #64, also merged. Their source changes improve supplementary lesson quality but do not constitute independent subject-specialist approval.
+
+Follow-up vocabulary checks also confirmed that phrase searches need field-level inspection. PR #64 replaced placeholder glossary definitions in the Home Science, Agriculture and Media Technology lessons listed in section A. Four further Science glossary/assessment revisions are proposed separately in PR #66; that PR remains subject to its own CI and review.
+
+This addendum does not certify KICD alignment or clear any lesson for publication. All affected authored lesson records remain `PENDING_REVIEW` until independently reviewed and approved through the authorised workflow.
