@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g12-biology-enzyme-activity-temperature-data-p1",
-      "prompt": "Which variable belongs on the horizontal axis?",
-      "expected_answer": "Temperature, the independent variable.",
-      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "prompt": "A learner plots enzyme reaction rate against temperature. Identify the independent and dependent variables and describe what the peak of the curve represents.",
+      "expected_answer": "Temperature is the independent variable; reaction rate is the dependent variable. The peak is the highest measured rate among the tested temperatures under the stated conditions.",
+      "explanation": "Put the variable deliberately changed on the horizontal axis and the measured response on the vertical axis. Do not claim a universal optimum from a limited dataset.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-biology-enzyme-activity-temperature-data-p2",
-      "prompt": "What does the peak rate suggest?",
-      "expected_answer": "The highest measured activity under the tested conditions.",
-      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "prompt": "A fictional dataset gives relative rates 2, 5, 9, 12, 8 and 1 units at 10, 20, 30, 40, 50 and 60 °C. Describe the pattern and identify the highest recorded rate.",
+      "expected_answer": "Rate rises from 2 to 12 units between 10 and 40 °C, then falls to 1 unit at 60 °C. The highest recorded rate is 12 units at 40 °C.",
+      "explanation": "Describe both the rising and falling sections and identify the actual tested temperature, not an unmeasured exact optimum.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-biology-enzyme-activity-temperature-data-p3",
-      "prompt": "Why control pH?",
-      "expected_answer": "pH can affect enzyme structure and activity, confounding the temperature comparison.",
-      "explanation": "Use the relevant subject concept and connect it directly to the evidence or scenario.",
+      "prompt": "Explain why pH and enzyme concentration should be controlled when testing temperature, and why a decline at high temperature may occur.",
+      "expected_answer": "Changing pH can alter the active site and reaction rate; changing enzyme concentration changes the number of available active sites. High temperature can disrupt the enzyme's structure, reducing activity through denaturation.",
+      "explanation": "A fair test changes temperature while keeping other influential variables and measurement time consistent. Interpret the pattern only for the enzyme and conditions tested.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-biology-enzyme-activity-temperature-data-a1",
-      "prompt": "Explain the key concepts in interpreting the effect of temperature on enzyme activity and apply them to a new example.",
-      "expected_answer": "A clear explanation uses accurate subject vocabulary and applies it to relevant evidence or a reasoned example.",
-      "mark_allocation": 5
+      "prompt": "Use the dataset 2, 5, 9, 12, 8 and 1 relative rate units at 10, 20, 30, 40, 50 and 60 °C. Identify the maximum recorded rate, describe the trend on either side, and explain the pattern using enzyme structure and particle movement. (6 marks)",
+      "expected_answer": "Maximum recorded rate is 12 units at 40 °C (1). Rate increases from 10 to 40 °C (1) and decreases from 40 to 60 °C (1). Increasing temperature initially increases kinetic energy/collision frequency (1). Above the peak, enzyme structure/active site may change through denaturation (1). Qualify the conclusion as applying to this dataset and conditions (1).",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-biology-enzyme-activity-temperature-data-a2",
-      "prompt": "Evaluate a conclusion or proposed action by considering evidence, limitations and an appropriate next step.",
-      "expected_answer": "A balanced response distinguishes evidence from assumption, explains a limitation and justifies a suitable next step.",
-      "mark_allocation": 5
+      "prompt": "Design a fair comparison of enzyme activity at different temperatures. Name two variables to control, describe how to improve reliability, and state one limitation of inferring an exact optimum. (4 marks)",
+      "expected_answer": "Control pH and enzyme/substrate concentration or reaction time (2). Repeat each temperature and calculate a mean (1). The true peak may lie between tested temperatures and results depend on the specific enzyme and conditions (1).",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "ae09e8315e80fd14506f7939c22dd5313fa98ffa711124b57e24d71160cdfdbb"
+  "content_hash": "0e09938e2f81b9dd0b628f269f048d705f1a43e2de05ae060699b23469df399e"
 }
