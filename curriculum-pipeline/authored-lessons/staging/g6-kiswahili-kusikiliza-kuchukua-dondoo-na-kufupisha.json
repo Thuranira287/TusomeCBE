@@ -37,22 +37,22 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano",
-      "body": "Maelezo yakisema kuwa miti hutoa kivuli, husaidia kuhifadhi udongo na ni makazi ya baadhi ya viumbe, dondoo zinaweza kuwa kivuli, udongo na makazi. Muhtasari unaweza kuunganisha hoja hizo kwa sentensi moja au mbili."
+      "body": "SCRIPT YA KUSIKILIZWA — SHUGHULI YA KUPANDA MITI\n“Madarasa ya sita yatashiriki katika shughuli ya kupanda miti karibu na maktaba siku ya Ijumaa. Kila darasa litapanda miche miwili. Wanafunzi watakutana saa mbili asubuhi kwenye uwanja wa shule. Kila kikundi kinapaswa kuleta chupa ndogo ya maji na lebo ya kuandika jina la mti. Mwalimu atakagua eneo na kueleza namna ya kushika miche kabla ya shughuli kuanza. Baada ya kupanda, kila kikundi kitakagua mti wake kila wiki na kuripoti kama unahitaji kumwagiliwa.”\nDondoo muhimu: madarasa ya sita yatapanda miti; eneo ni karibu na maktaba; siku ni Ijumaa saa mbili asubuhi; kila darasa litapanda miche miwili; vikundi vilette maji na lebo; mwalimu atakagua eneo na kuelekeza; vikundi vitafuatilia miche kila wiki. Muhtasari wa mfano: “Madarasa ya sita yatapanda miche karibu na maktaba siku ya Ijumaa. Wanafunzi watakutana saa mbili asubuhi, waje na maji na lebo, kisha wafuatilie miche yao kila wiki.” Dondoo huhifadhi taarifa muhimu bila kunakili kila sentensi."
     },
     {
       "section_type": "guided_practice",
       "heading": "Sikiliza na uandike",
-      "body": "Sikiliza kifungu kifupi kinachosomwa na mwalimu. Andika hoja tatu muhimu na linganisha dondoo zako na za mwenzako."
+      "body": "Mwalimu asome script ya kupanda miti katika mfano mara mbili kwa kasi ya kawaida. Mara ya kwanza, sikiliza ujumbe mzima bila kuandika sentensi zote. Mara ya pili, andika maneno muhimu kuhusu shughuli, mahali, muda, maandalizi na ufuatiliaji. Linganisha dondoo na mwenzako na urekebishe taarifa iliyokosewa au kuhusishwa na sehemu isiyo sahihi."
     },
     {
       "section_type": "independent_practice",
       "heading": "Andika muhtasari",
-      "body": "Tumia dondoo zako kuandika muhtasari mfupi. Usiongeze maoni ambayo hayakutolewa na mzungumzaji."
+      "body": "Baada ya kusikiliza script hiyo, andika muhtasari wa sentensi mbili au tatu kwa maneno yako mwenyewe. Hakikisha umehifadhi shughuli kuu na taarifa muhimu za maandalizi au ufuatiliaji. Usiongeze taarifa ambazo hazikutajwa."
     },
     {
       "section_type": "reflection",
       "heading": "Kagua maana",
-      "body": "Hakikisha muhtasari umehifadhi ujumbe wa awali na haujajumuisha maelezo yasiyo muhimu."
+      "body": "Linganisha muhtasari wako na script. Je, umetaja shughuli, mahali au muda muhimu? Je, umehifadhi maandalizi na ufuatiliaji? Weka alama kwenye dondoo moja uliyorekebisha baada ya kusikiliza mara ya pili na ueleze kwa nini."
     }
   ],
   "practice_questions": [
@@ -106,7 +106,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "da4afe7e6a16da582f21519882d04bf4757164c13481e0415f9149d74a6205c4",
+  "content_hash": "e0188403ba95461fea6a14664e96d5d94c706a0db7c637adec30ff78639c7473",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
