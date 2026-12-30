@@ -95,14 +95,14 @@
   "assessment_questions": [
     {
       "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-assessment-1",
-      "prompt": "Describe composition, focal point and negative space in your own words.",
-      "expected_answer": "Composition is the arrangement of visual elements; the focal point attracts attention first; negative space is the area around and between elements.",
+      "prompt": "A class is designing an A4 notice for a school clean-up on Friday at 9:00 a.m. Describe where you would place the title, date and meeting place, and identify the focal point. Explain how contrast and negative space would help the notice remain readable. (5 marks)",
+      "expected_answer": "1 mark for a clear, prominent title; 1 mark for placing date and meeting place where they are easy to find; 1 mark for identifying a suitable focal point such as an original broom/clean-up illustration; 1 mark for explaining useful contrast; 1 mark for explaining how negative space reduces clutter and supports readability.",
       "mark_allocation": 5
     },
     {
       "question_id": "g7-creative-arts-and-sports-visual-composition-and-focal-point-assessment-2",
-      "prompt": "Explain two design choices you would make for a school notice and justify how each helps the audience.",
-      "expected_answer": "A response should identify two relevant choices such as a clear focal point, readable contrast, balanced arrangement or sufficient negative space and explain their purpose.",
+      "prompt": "Create two thumbnail layouts for the same clean-up notice: one using symmetrical balance and one using asymmetrical balance. State which is clearer for the intended audience and justify your choice with two visual reasons. (5 marks)",
+      "expected_answer": "1 mark for a recognisable symmetrical layout; 1 mark for a recognisable asymmetrical layout; 1 mark for selecting one layout for the audience/purpose; 1 mark for one relevant reason such as hierarchy, contrast or balance; 1 mark for a second relevant reason such as spacing, focal point or readability.",
       "mark_allocation": 5
     }
   ],
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "88af845243e54692c500ca8052ca2964dc92d4edcf9e6df9d997f80c746b7f7f",
+  "content_hash": "38a66d7368802b66493748c13ef1212b82cc34f6ebbe91897018a370f16a0f4e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
