@@ -93,25 +93,21 @@ Eight original supplementary lessons have been added, one per subject in each of
 
 A full-body spot audit of Grade 12 technical lessons found that mapped lesson counts alone concealed a second class of gaps: generic vocabulary definitions, broad assessment prompts and activities that did not require subject-specific reasoning. This is a quality finding, not a claim about KICD alignment.
 
-Three Grade 12 lessons have been substantively strengthened in the technical-quality remediation branch:
+Nine Grade 12 lessons have been substantively strengthened in the technical-quality remediation branch:
 
 | Subject | Revised lesson | Added depth |
 |---|---|---|
 | Media Technology | Digital editing workflow, consent, attribution and licence checks | Reversible project workflow; asset-log decisions; licence/consent distinctions; accessibility/export checks; scenario-based marking guidance |
 | Wood Technology | Production planning, cutting-list yield and dimensional quality control | Cutting-list logic; material-area and cost calculations; tolerance classification; non-conformance records; safe inspection planning |
 | Power Mechanics | Condition monitoring and preventive-maintenance planning | Symptom-versus-cause reasoning; service-interval calculations; risk-based escalation; competence and isolation boundaries |
+| Aviation | Human factors: workload, fatigue and safety communication | Workload/fatigue risks; read-back; checklist and reporting controls; scenario-based assessment |
+| Building Construction | Site quality inspection and non-conformance control | Tolerance calculations; drawing-revision traceability; inspection evidence; hold-point decisions |
+| Electricity | Energy-use analysis and diagnostic evidence | kWh/power/tariff calculations; safe efficiency decisions; observation-versus-inference distinctions using de-energised training-model records |
+| Metalwork | Dimensional inspection and production defect prevention | Measurement uncertainty; tolerance classification; first-off/in-process checks; containment and corrective-action evidence |
 
-All three retain `PENDING_REVIEW`; their canonical hashes were recalculated using the repository validator's canonical JSON rules. The content remains original supplementary material and does not claim verified KICD outcome alignment.
+All nine retain `PENDING_REVIEW`; their canonical hashes were recalculated using the repository validator's canonical JSON rules. The content remains original supplementary material and does not claim verified KICD outcome alignment. CI validation and merge do not approve or publish lessons; independent subject-specialist review and authorised administrator approval remain required.
 
-The same spot audit identified further Grade 12 lesson-body weaknesses that should be addressed before adding more lesson counts:
-
-- **Aviation — Human factors:** generic vocabulary definitions and broad practice prompts need replacement with specific workload, fatigue, communication and checklist scenarios.
-- **Building Construction — Site quality checks:** generic vocabulary and broad assessment need dimension/specification evidence, inspection records and non-conformance decisions.
-- **Electricity — Energy audit:** generic vocabulary and generic guided work need explicit kWh, demand, tariff and evidence-based efficiency calculations, with no electrical repair activity.
-- **Electricity — Diagnostic evidence:** generic vocabulary and weakly differentiated assessment need clear distinctions among observation, test record, inference and confirmed fault, using de-energised training-model data only.
-- **Metalwork — Product quality inspection and production planning:** generic terminology and broad prompts need tolerance/measurement uncertainty, inspection sampling, traceable non-conformance and process-control scenarios. No machine settings or unsupervised hot-work instructions should be added.
-
-These are concrete content-quality remediation targets based on repository lesson bodies. They do not establish that these subjects are more important than other subjects in the official curriculum. The next technical pass should remediate these identified lessons and inspect the remaining Grade 10–12 technical lesson bodies for the same generic-template pattern before authoring additional lessons.
+The full-body spot audit identified these technical lesson-body weaknesses, now addressed in this remediation wave. The next technical pass should inspect the remaining Grade 10–12 technical lesson bodies for the same generic-template pattern, compare learning intentions, worked examples and assessment evidence, and prioritise gaps based on that evidence before adding lesson counts. Practical activities remain bounded to supplied records and safe, supervised contexts; no unsupervised machinery, hot-work, mains electricity, structural work or aircraft operations are authorised.
 
 ## Catalogue entries not mapped as authored lessons
 
