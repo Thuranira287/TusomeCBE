@@ -75,21 +75,21 @@
       "question_id": "g11-electricity-protection-isolation-p1",
       "prompt": "A fictional appliance fault causes current to rise above the safe design level. Explain the role of a correctly selected fuse or circuit breaker.",
       "expected_answer": "The protective device interrupts the circuit when current exceeds its specified operating condition, helping reduce risk of overheating, fire or equipment damage.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "A correctly selected fuse or circuit breaker opens the circuit under specified overcurrent conditions, limiting the duration of excessive current.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-electricity-protection-isolation-p2",
       "prompt": "Explain the difference between a protective earth path and a fuse or circuit breaker.",
       "expected_answer": "Earthing provides a designed low-resistance path for fault current in an appropriate installation; a fuse or breaker disconnects the circuit when its operating condition is met. They perform different protective roles.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Earthing provides a designed path for fault current from exposed conductive parts; a fuse or circuit breaker interrupts current when its operating conditions are met.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-electricity-protection-isolation-p3",
       "prompt": "Why must a learner never open a live distribution board or attempt to perform electrical isolation independently?",
       "expected_answer": "Live electrical systems can cause fatal shock, burns or fire. Isolation is a formal procedure for competent persons using approved equipment; learners should use diagrams or simulations only.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "Live distribution boards can expose people to lethal electric shock and arc hazards. Learners must use diagrams or simulations and leave isolation, testing and repair to qualified personnel.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "7c49d0ba05cebafa9a5ac78a6ebe32d2c73f833380a47205cb2c15dabe123b0f"
+  "content_hash": "2194f7b3d94328675be350aae3bb1eccae7a89f91ab19681be0d779c78a1fe07"
 }

@@ -75,21 +75,21 @@
       "question_id": "g10-electricity-ohms-law-p1",
       "prompt": "A 6 V low-voltage source is connected to a 30 Ω resistor in a simulation. Calculate the current using Ohm's law.",
       "expected_answer": "I = V ÷ R = 6 ÷ 30 = 0.2 A.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "Use I = V/R: 6 V ÷ 30 Ω = 0.2 A. State amperes as the unit.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-electricity-ohms-law-p2",
       "prompt": "A resistor of 10 Ω carries a current of 0.2 A. Calculate the potential difference across it.",
       "expected_answer": "V = IR = 0.2 × 10 = 2 V.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Use V = IR: 0.2 A × 10 Ω = 2 V. State volts as the unit.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-electricity-ohms-law-p3",
       "prompt": "State how a voltmeter and ammeter are connected when measuring a resistor in a suitable low-voltage circuit.",
       "expected_answer": "A voltmeter is connected in parallel across the resistor. An ammeter is connected in series with the circuit. Correct meter ranges and approved low-voltage equipment are essential.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "Connect the ammeter in series so the circuit current passes through it; connect the voltmeter in parallel across the resistor.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "8ba3ee4d98635399ca71b6f4e835baa7ceffdaecdc68ebdcd2f632ccbf9b3068"
+  "content_hash": "ca32b107067aa8976595a09323ce260eed7e870525d7dfe8ffd878dc2bc54236"
 }

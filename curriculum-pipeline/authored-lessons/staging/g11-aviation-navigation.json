@@ -75,21 +75,21 @@
       "question_id": "g11-aviation-navigation-p1",
       "prompt": "On a classroom grid, waypoint A is at (1, 2) and waypoint B is at (4, 6). Find the horizontal and vertical coordinate changes and the straight-line grid distance.",
       "expected_answer": "Horizontal change = 3 units; vertical change = 4 units. Straight-line distance = √(3² + 4²) = 5 grid units.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "Coordinate changes are 3 units horizontally and 4 vertically. Straight-line grid distance = √(3² + 4²) = 5 units.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-aviation-navigation-p2",
       "prompt": "A map scale is 1 cm to 2 km. A classroom route measures 3.5 cm. Calculate the represented straight-line distance.",
       "expected_answer": "3.5 × 2 = 7 km, assuming the drawing is measured accurately and the stated scale applies.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Ground distance = map distance × scale = 3.5 cm × 2 km/cm = 7 km.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-aviation-navigation-p3",
       "prompt": "Give three reasons why a straight line on a classroom grid is not automatically a safe or authorised aircraft route.",
       "expected_answer": "Real routes must consider current approved charts, airspace restrictions, weather, terrain, aircraft performance, fuel, navigation procedures and qualified pilot judgement.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "A straight line on a classroom grid does not account for controlled or restricted airspace, terrain, obstacles, weather, aircraft capability or approved operational procedures.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "426619e8e5a167c622b345fe656896850ff4c4c4f3907310f6f751d86f3318e0"
+  "content_hash": "0727267388b9a6d3c4f6bbed778b2ca9e1e1faed957ca8ae1121b2b526d95940"
 }

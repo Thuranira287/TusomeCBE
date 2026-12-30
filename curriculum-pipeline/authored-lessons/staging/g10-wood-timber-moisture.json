@@ -75,21 +75,21 @@
       "question_id": "g10-wood-timber-moisture-p1",
       "prompt": "Explain why timber can shrink or swell when its moisture content changes.",
       "expected_answer": "Timber exchanges moisture with its surroundings. As moisture content changes, its dimensions can change; movement differs along and across the grain.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "Timber generally shrinks as it loses moisture and swells as it absorbs moisture below the fibre-saturation region. The amount of movement depends on grain direction.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-wood-timber-moisture-p2",
       "prompt": "A supplied board record shows moisture content falling from 20% to 12%. State one reason this change matters before fitting the board indoors.",
       "expected_answer": "The board may shrink as it dries, so dimensions and fit may change. The timber should be assessed and allowed to reach suitable service conditions before installation.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "A fall from 20% to 12% indicates drying. If the board is fitted before it acclimatises, later shrinkage may affect joints or dimensions.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-wood-timber-moisture-p3",
       "prompt": "Why should two timber boards not automatically be assumed to move by the same amount when their moisture content changes?",
       "expected_answer": "Species, grain orientation, defects, initial moisture content, dimensions and drying conditions can differ, affecting movement.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "Movement differs with species, board cut, grain orientation, initial moisture content and the surrounding temperature and humidity.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "29e3bd889f551781e12521fc837fa7a4bf99d29e86d1e21aadc2f463d361d5df"
+  "content_hash": "1d85f461e3b7419db9fc50efb497495255451b6b2346e006485809aa60e72aed"
 }

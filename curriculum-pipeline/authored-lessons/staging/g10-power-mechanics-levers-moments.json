@@ -75,21 +75,21 @@
       "question_id": "g10-power-mechanics-levers-moments-p1",
       "prompt": "A 20 N force acts perpendicular to a lever at a distance of 0.5 m from the pivot. Calculate its moment.",
       "expected_answer": "Moment = force × perpendicular distance = 20 × 0.5 = 10 N m.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "Moment = force × perpendicular distance = 20 N × 0.5 m = 10 N m.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-power-mechanics-levers-moments-p2",
       "prompt": "A 10 N load acts 1 m from a pivot. What opposing force at 0.5 m would balance it in an ideal lever?",
       "expected_answer": "Clockwise moment = 10 × 1 = 10 N m. Required opposing force = 10 ÷ 0.5 = 20 N.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Balance requires equal opposing moments: 10 N m ÷ 0.5 m = 20 N.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-power-mechanics-levers-moments-p3",
       "prompt": "Why must the distance used in a moment calculation be perpendicular to the force?",
       "expected_answer": "The turning effect depends on the perpendicular distance from the pivot to the force's line of action; using another distance gives an incorrect moment.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "The moment arm is the perpendicular distance from the pivot to the force's line of action, not automatically the full length of the lever.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "c56418bd3974a9ec1dbdf658d5e995e0fab58ff37f60449408d3c2addbeabd40"
+  "content_hash": "3ac0db40db91df374153578ce674aaf134eb859196869f741cedc7e56d05827f"
 }

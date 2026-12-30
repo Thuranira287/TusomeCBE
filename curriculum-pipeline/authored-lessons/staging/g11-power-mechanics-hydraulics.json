@@ -75,21 +75,21 @@
       "question_id": "g11-power-mechanics-hydraulics-p1",
       "prompt": "A small piston has an area of 2 cm² and an applied force of 10 N. Calculate the pressure transmitted in the ideal model.",
       "expected_answer": "Pressure = force ÷ area = 10 ÷ 2 = 5 N/cm².",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "Pressure = force ÷ input area = 10 N ÷ 2 cm² = 5 N/cm² in the ideal model.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-power-mechanics-hydraulics-p2",
       "prompt": "The pressure is 5 N/cm² and the output piston area is 10 cm². Calculate the ideal output force.",
       "expected_answer": "Output force = pressure × area = 5 × 10 = 50 N.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Ideal output force = pressure × output area = 5 N/cm² × 10 cm² = 50 N.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-power-mechanics-hydraulics-p3",
       "prompt": "Why does a larger output force in an ideal hydraulic system not mean that energy is created?",
       "expected_answer": "The output piston moves a shorter distance for the same displaced fluid volume. Force increases while distance decreases; the ideal model conserves work, and real systems have losses.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "An ideal system trades force for distance: the output piston moves a shorter distance. Work is not created, and real systems also lose energy through friction, leakage and deformation.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "3669f5f854e565aa182b5b1b097e6be94417ae46e9cb81f73f68bface756fd88"
+  "content_hash": "d2da74183bfe4fc6c419203d97a9fa94ccf6fa03aba60225cffb895ae2db800b"
 }
