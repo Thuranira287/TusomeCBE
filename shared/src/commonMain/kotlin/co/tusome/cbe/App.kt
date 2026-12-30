@@ -305,9 +305,23 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                     if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
                 }
                 is Screen.GuardianRequests -> GuardianRequestsScreen(screen.ctx.learnerProfileId)
-                is Screen.LearnerProfile -> LearnerProfileScreen(screen.ctx) {
-                    if (backStack.size > 1) backStack.removeAt(backStack.size - 1)
-                }
+                is Screen.LearnerProfile -> LearnerProfileScreen(
+                    ctx = screen.ctx,
+                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
+                    onLogout = {
+                        syncScope.launch {
+                            try {
+                                apiClient.logoutRemote()
+                            } finally {
+                                sessionStorage.clear()
+                                restoredLearnerContext = null
+                                lastLearnerContext = null
+                                backStack.clear()
+                                backStack.add(Screen.RoleSelect)
+                            }
+                        }
+                    }
+                )
                 is Screen.DiscussionList -> MainShellWithNav(screen.ctx, MainTab.DISCUSS, backStack)
                 is Screen.ExamTaking -> MainShellWithNav(screen.ctx, MainTab.EXAM, backStack, examTerm = screen.term)
                 is Screen.CareerGuidance -> MainShellWithNav(screen.ctx, MainTab.CAREERS, backStack)
