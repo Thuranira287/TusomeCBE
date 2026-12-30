@@ -88,13 +88,13 @@
       "question_id": "g12-cyber-a1",
       "prompt": "A staff member receives an urgent message asking them to enter their password and one-time code on a linked page. Identify two phishing warning signs and describe the safe response. (5 marks)",
       "expected_answer": "Urgency/threats and a request for credentials or one-time code are warning signs. Do not open the link or share the code; verify through the official app/address and report the message through the approved process.",
-      "mark_allocation": 4
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-cyber-a2",
       "prompt": "Explain the difference between authentication and authorisation using an example of a learner who signs in successfully but cannot open an administrator page. Then name one suitable multi-factor combination. (5 marks)",
       "expected_answer": "Authentication verifies the learner's identity; authorisation prevents access to a function not permitted for that account. Example factors: a password (something known) and a registered security key/device (something possessed).",
-      "mark_allocation": 4
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "816e6d8c4f10c14c0a56c16f31b748e776b235786a0556bf8deb8a3c2b43c039",
+  "content_hash": "86c9187b781828b3e0fd82ab0a08d9b62f55a8b501382634e74b7b5b046aebd7",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
