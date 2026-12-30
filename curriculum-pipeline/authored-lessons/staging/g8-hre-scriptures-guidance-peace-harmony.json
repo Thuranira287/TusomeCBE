@@ -11,9 +11,10 @@
     "Explain how selected scriptural teachings can guide conduct and contribute to peace and harmony while recognising the distinct traditions represented."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify a relevant action or interpretation.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully.",
-    "I can identify an appropriate source or person to consult when a detail needs clarification."
+    "I can identify the tradition and source for one selected text from the lesson without mixing it with another tradition.",
+    "I can explain one value or teaching from that source in its context, using an approved HRE resource.",
+    "I can formulate a practical conduct statement based on the value and explain how it could support peace or harmony.",
+    "I can compare two examples respectfully, noting a similarity only when supported by the sources and preserving meaningful differences."
   ],
   "key_vocabulary": [
     {
@@ -121,7 +122,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "510852c2ec18f2d284720b02cc8eb1234edfe29f8a274d5d676025670bc1fe23",
+  "content_hash": "0b05910233fe34fe29cdcda37a7302c6b89ff508feb3d45b30ee99e5aaafe6ea",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
