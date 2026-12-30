@@ -87,14 +87,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-cre-healing-blind-bartimaeus-assessment-1",
-      "prompt": "Summarise the account of Blind Bartimaeus and identify one lesson about how people should treat others.",
-      "expected_answer": "Accurately summarise Mark 10:46–52 and explain a relevant lesson such as compassion, faith or respectful inclusion.",
-      "mark_allocation": 4
+      "prompt": "Summarise two important events in the account of Blind Bartimaeus in Mark 10:46–52 and explain one value shown through the response to him. (5 marks)",
+      "expected_answer": "1 mark for identifying Bartimaeus calling out to Jesus; 1 mark for noting that people tried to silence him or that he was invited forward; 1 mark for accurately describing the healing/request in the account; 1 mark for identifying a relevant value such as faith, persistence or compassion; 1 mark for explaining the value using an event from the passage.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-cre-healing-blind-bartimaeus-assessment-2",
-      "prompt": "Describe two actions a school learner could take to make an activity more inclusive for a classmate with a visual impairment.",
-      "expected_answer": "Ask what format helps, arrange accessible materials with the teacher, describe visual information and ensure equal participation.",
+      "prompt": "A class is preparing a group activity that includes a learner with a visual impairment. Describe two practical adjustments and explain how the learner's preferences should guide the support. (5 marks)",
+      "expected_answer": "1 mark for asking the learner what format/support is useful; 1 mark for providing accessible materials or verbal descriptions of visual information; 1 mark for arranging safe access to the activity space; 1 mark for ensuring equal participation rather than exclusion; 1 mark for coordinating support respectfully with the teacher and learner.",
       "mark_allocation": 5
     }
   ],
@@ -117,7 +117,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "a6bc1e6b81a2a378d2b2df6e86b4fddd42a628807a93c2ff7d7c2e26bd25e304",
+  "content_hash": "66b97e783faff3920e4b0fa25e0b10a2951fd471b90e461be2f3400bdd2899db",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
