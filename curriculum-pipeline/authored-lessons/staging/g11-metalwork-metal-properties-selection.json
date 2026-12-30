@@ -18,19 +18,19 @@
   "key_vocabulary": [
     {
       "term": "ductility",
-      "meaning": "A key term for explaining selecting metals by material properties accurately."
+      "meaning": "The ability of a material to deform in tension and be drawn into wire without breaking."
     },
     {
       "term": "hardness",
-      "meaning": "A key term for explaining selecting metals by material properties accurately."
+      "meaning": "A material's resistance to indentation, scratching or local wear."
     },
     {
       "term": "corrosion",
-      "meaning": "A key term for explaining selecting metals by material properties accurately."
+      "meaning": "The deterioration of a metal through chemical or electrochemical reaction with its environment."
     },
     {
       "term": "alloy",
-      "meaning": "A key term for explaining selecting metals by material properties accurately."
+      "meaning": "A metallic material made by combining a metal with one or more other elements to change its properties."
     }
   ],
   "sections": [
@@ -52,7 +52,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided investigation",
-      "body": "Examine another example of selecting metals by material properties. Identify the information supplied, choose a method, record steps and check whether the result is reasonable. Use diagrams, datasets or simulation where practical work could create risk."
+      "body": "A workshop must select a material for an outdoor sign bracket. Compare three options using supplied qualitative information: mild steel—strong and low cost but needs corrosion protection; aluminium—low mass and naturally forms a protective oxide layer but may not provide the required strength in every design; stainless steel—good corrosion resistance but higher cost. Recommend an option for the stated conditions and identify a trade-off."
     },
     {
       "section_type": "independent_practice",
@@ -73,38 +73,38 @@
   "practice_questions": [
     {
       "question_id": "g11-metalwork-metal-properties-selection-p1",
-      "prompt": "Explain one key principle in selecting metals by material properties.",
-      "expected_answer": "A relevant principle is stated accurately and connected to the example.",
-      "explanation": "Define the principle and explain how it applies to the situation.",
+      "prompt": "Explain the difference between ductility and hardness. Give one suitable example of how each property matters when selecting a metal.",
+      "expected_answer": "Ductility is the ability to deform in tension, such as drawing a metal into wire. Hardness is resistance to indentation or scratching, which matters for a surface exposed to wear.",
+      "explanation": "Do not treat hardness and strength as identical properties.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g11-metalwork-metal-properties-selection-p2",
-      "prompt": "What evidence or calculation supports the conclusion?",
-      "expected_answer": "Relevant observations, data, units and a correct method are identified.",
-      "explanation": "The method should be clear enough for another learner to follow and check.",
+      "prompt": "A metal component will be used outdoors in a damp environment. Explain why corrosion resistance should be considered and name one way to protect a susceptible metal.",
+      "expected_answer": "Moisture and other environmental conditions can cause corrosion, weakening or damaging a component. Protection may include a suitable coating, painting, galvanising or choosing a corrosion-resistant material.",
+      "explanation": "The method must suit the metal, exposure and intended use.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g11-metalwork-metal-properties-selection-p3",
-      "prompt": "Identify one limitation or safety consideration and explain how to address it.",
-      "expected_answer": "A realistic limitation or risk is identified with a proportionate response.",
-      "explanation": "Explain why the limitation matters and give a safe, practical control.",
+      "prompt": "Why should a material choice consider function, cost, mass and maintenance rather than one property alone?",
+      "expected_answer": "A material must meet the component's performance needs over its service life. A low-cost or light material may require extra support, protection or maintenance; a more corrosion-resistant option may cost more initially.",
+      "explanation": "Credit a reasoned trade-off, not a claim that one metal is always best.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g11-metalwork-metal-properties-selection-a1",
-      "prompt": "Describe the main ideas in selecting metals by material properties and apply them to a new example.",
-      "expected_answer": "Accurate explanation using appropriate vocabulary and an evidence-supported application.",
-      "mark_allocation": 5
+      "prompt": "For the outdoor sign bracket in the guided task, compare mild steel, aluminium and stainless steel. Recommend one option for a damp location where low maintenance is important, and justify the choice using at least two properties and one trade-off. (6 marks)",
+      "expected_answer": "Marking guide: 1 mark for a relevant comparison of mild steel; 1 mark for aluminium; 1 mark for stainless steel; 2 marks for a justified recommendation using corrosion resistance and a relevant functional property; 1 mark for acknowledging a trade-off such as higher initial cost, mass or design requirements. Accept another defensible choice if assumptions are stated.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g11-metalwork-metal-properties-selection-a2",
-      "prompt": "Evaluate a proposed action using evidence, limitations and safety or sustainability considerations.",
-      "expected_answer": "A reasoned conclusion distinguishes evidence from assumptions and explains a relevant precaution.",
-      "mark_allocation": 5
+      "prompt": "Select a property that is especially relevant for (a) a metal wire that must be drawn into shape and (b) a tool surface exposed to repeated indentation or wear. Explain each choice. (4 marks)",
+      "expected_answer": "Marking guide: 2 marks for ductility linked to drawing wire without breaking; 2 marks for hardness linked to resistance to indentation or wear. Accept other accurate reasoning where the stated use is interpreted correctly.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "157653050a02add4ed862e77415350b47149cb845b72fdbca88a4536f12ccaab"
+  "content_hash": "c96b39385225547f9f543287f2dc60d7d16fbc72879b30accc319bb729a418a9"
 }
