@@ -91,8 +91,8 @@
   "assessment_questions": [
     {
       "question_id": "g9-creative-arts-and-sports-fair-play-and-sporting-ethics-a1",
-      "prompt": "Describe four behaviours that demonstrate fair play in a school sporting activity.",
-      "expected_answer": "Examples include following rules, respecting officials, treating opponents fairly, avoiding dangerous conduct, accepting decisions and supporting teammates.",
+      "prompt": "Describe four behaviours that demonstrate fair play in a school sporting activity and explain how one of them helps protect fairness or safety. (5 marks)",
+      "expected_answer": "Award 1 mark each for four appropriate behaviours, such as following rules, respecting officials, treating opponents fairly, avoiding dangerous conduct, accepting decisions or supporting teammates. Award 1 additional mark for explaining how one behaviour protects fairness, respect or safety.",
       "mark_allocation": 5
     },
     {
@@ -120,7 +120,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "e66decabf07bd8656c77cf605d709bea00ea4e1f621434f5e2c6453845b02183",
+  "content_hash": "3f2708a6272b455fac3d19cf0909c64dc1e6b12bccf41c3b6ac0c8d73dafeae5",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
