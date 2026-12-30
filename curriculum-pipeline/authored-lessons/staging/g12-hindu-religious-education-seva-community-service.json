@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-a1",
-      "prompt": "Prepare a short seva-inspired plan for improving a school reading corner. Include one consultation step, three practical tasks and how volunteers will share responsibility. (5 marks)",
-      "expected_answer": "Consult users first; tasks may include sorting books, labelling shelves and arranging a reading schedule; allocate roles fairly and explain how the plan respects dignity and community needs.",
-      "mark_allocation": 4
+      "prompt": "Andaa mpango mfupi unaotumia wazo la seva kuboresha kona ya kusoma shuleni. Jumuisha hatua moja ya kushauriana na watumiaji, kazi tatu za vitendo na namna ya kugawa majukumu kwa haki. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kushauriana na wanafunzi/watumiaji ili kutambua mahitaji; alama 1 kwa lengo linalofaa; alama 1 kwa kutaja kazi tatu zinazotekelezeka; alama 1 kwa kugawa majukumu kwa haki; alama 1 kwa kueleza namna mpango unavyoheshimu utu na mahitaji ya jamii.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-a2",
-      "prompt": "A team has organised a service activity without asking the intended users. Identify two risks and propose two changes before the activity continues. (5 marks)",
-      "expected_answer": "The activity may not meet actual needs or may undermine dignity/choice. Pause to consult users, obtain permission, adapt the activity and agree how feedback will be used.",
-      "mark_allocation": 6
+      "prompt": "Timu imeandaa shughuli ya huduma bila kuwauliza watu waliokusudiwa kusaidiwa. Taja hatari mbili na hatua mbili za kurekebisha mpango kabla ya kuendelea. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kutambua kuwa shughuli inaweza kutokidhi mahitaji; alama 1 kwa kutambua hatari ya kudhoofisha utu/uchaguzi wa watumiaji; alama 1 kwa kusitisha au kupitia upya mpango; alama 1 kwa kushauriana na kupata ruhusa; alama 1 kwa kurekebisha na kuweka njia ya kupokea maoni.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "357c1ad02e748bddeeb2d75f2a74b42e846d8b3bfb8eb7e9f557a56f034e9218"
+  "content_hash": "0b3bcf968525ba83641941c66b98ef6a10dbf0725bf95bda67d7dde78c1119a2"
 }
