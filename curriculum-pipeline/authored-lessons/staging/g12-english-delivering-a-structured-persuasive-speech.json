@@ -82,14 +82,14 @@
     {
       "question_id": "g12-english-delivering-a-structured-persuasive-speech-assessment-1",
       "prompt": "Prepare a persuasive speech outline on the topic “Schools should provide more reading time”. State a clear thesis, two ordered reasons, one supporting example for each reason and a closing call to action. (5 marks)",
-      "expected_answer": "A clear position is stated; two relevant reasons are logically ordered; each is supported by an appropriate example or evidence; the conclusion reinforces the position and gives a suitable action.",
-      "mark_allocation": 4
+      "expected_answer": "1 mark for a clear thesis; 1 mark for two relevant reasons; 1 mark for a supporting example or evidence for each reason; 1 mark for logical signposting/order; 1 mark for a closing call to action linked to the thesis.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g12-english-delivering-a-structured-persuasive-speech-assessment-2",
       "prompt": "Deliver or rehearse a two-minute persuasive speech. Identify two delivery choices you would use and explain how you would adapt them for the intended audience. (5 marks)",
-      "expected_answer": "Suitable choices include pace, volume, pronunciation, eye contact, tone and signposting. Explanation should connect delivery to audience, clarity and emphasis.",
-      "mark_allocation": 6
+      "expected_answer": "1 mark for a suitable pace; 1 mark for clear volume and pronunciation; 1 mark for an effective tone, eye contact or gesture; 1 mark for adapting vocabulary/examples to the intended audience; 1 mark for explaining how rehearsal or feedback would improve delivery.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -106,7 +106,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "ae8d0e836f16b4443a5b4e638bb649041ec7d5bb7d26083129155d6b4c8ac918",
+  "content_hash": "d0307ffd498107e8bcd0cd5e1f9fa4ff3442e8c348e9006b84dc6303a6cbab77",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
