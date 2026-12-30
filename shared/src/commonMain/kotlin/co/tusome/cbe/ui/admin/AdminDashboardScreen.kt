@@ -33,6 +33,14 @@ fun AdminDashboardScreen(
     var isLoading by remember { mutableStateOf(true) }
     var loadError by remember { mutableStateOf<String?>(null) }
     var overview by remember { mutableStateOf<AdminOverviewDto?>(null) }
+    var authoredQueue by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
+    var publishedAuthored by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
+    var curriculumSources by remember { mutableStateOf<List<AdminCurriculumSourceDto>>(emptyList()) }
+    var curriculumReviewError by remember { mutableStateOf<String?>(null) }
+    var selectedLesson by remember { mutableStateOf<AdminAuthoredLessonDto?>(null) }
+    var reviewNotes by remember { mutableStateOf("") }
+    var reviewActionError by remember { mutableStateOf<String?>(null) }
+    var isReviewingLesson by remember { mutableStateOf(false) }
     var users by remember { mutableStateOf<List<AdminUserDto>>(emptyList()) }
     var corpus by remember { mutableStateOf<List<AdminCorpusItemDto>>(emptyList()) }
     var payments by remember { mutableStateOf<List<PaymentHistoryItem>>(emptyList()) }
@@ -56,6 +64,10 @@ fun AdminDashboardScreen(
         loadError = null
         // Never leave stale administrator records visible after a refresh starts or fails.
         overview = null
+        authoredQueue = emptyList()
+        publishedAuthored = emptyList()
+        curriculumSources = emptyList()
+        curriculumReviewError = null
         users = emptyList()
         corpus = emptyList()
         payments = emptyList()
@@ -66,6 +78,14 @@ fun AdminDashboardScreen(
         try {
             // Each result is fetched from an ADMIN-protected backend route.
             overview = apiClient.getAdminOverview()
+            try {
+                authoredQueue = apiClient.listAdminAuthoredLessonReviewQueue()
+                publishedAuthored = apiClient.listAdminPublishedAuthoredLessons()
+                curriculumSources = apiClient.listAdminCurriculumSources()
+            } catch (error: Exception) {
+                curriculumReviewError = error.message?.takeIf { it.isNotBlank() }
+                    ?: "Curriculum review data could not be loaded."
+            }
             users = apiClient.listAdminUsers()
             corpus = apiClient.listAdminCorpus()
             payments = apiClient.listAdminPayments()
