@@ -75,21 +75,21 @@
       "question_id": "g10-aviation-aircraft-materials-p1",
       "prompt": "A fictional table gives Material A a density of 2.7 g/cm³ and strength of 300 MPa, and Material B a density of 1.6 g/cm³ and strength of 180 MPa. Calculate the strength-to-density indicator for each material.",
       "expected_answer": "Material A: 300 ÷ 2.7 ≈ 111.1 MPa per (g/cm³). Material B: 180 ÷ 1.6 = 112.5 MPa per (g/cm³). The indicators are close and do not alone determine suitability.",
-      "explanation": "A strong response names each principle, explains its meaning and connects it to evidence from the worked example.",
+      "explanation": "Strength-to-density indicator = strength ÷ density. Material A: 300 ÷ 2.7 ≈ 111.1; Material B: 180 ÷ 1.6 = 112.5 MPa per (g/cm³).",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-aviation-aircraft-materials-p2",
       "prompt": "Name three further properties or records needed before comparing the materials for an aircraft component.",
       "expected_answer": "Relevant examples include fatigue performance, corrosion behaviour, joining method, inspection needs, repairability, operating environment and certified material data. Explain why at least three matter.",
-      "explanation": "Recommendations should follow recorded evidence. State what was measured or observed and identify information that is still missing.",
+      "explanation": "Relevant further evidence includes fatigue performance, corrosion behaviour, temperature limits, joining methods, inspectability, repairability and applicable certification requirements.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-aviation-aircraft-materials-p3",
       "prompt": "A learner recommends Material B solely because its calculated indicator is slightly higher. Identify one strength and two limitations of that recommendation.",
       "expected_answer": "The calculation is a useful comparison of the supplied values, but fatigue, corrosion, joining, repair and certification are not represented. A classroom indicator cannot certify a component.",
-      "explanation": "Identify a specific risk, explain who or what could be affected and propose a proportionate control.",
+      "explanation": "A slightly higher indicator compares only the two supplied values. It does not establish fatigue life, damage tolerance, corrosion performance, manufacturability or certified suitability.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e33a0d02daa1ab32dcc5b9653d1738587a1e276958be48aa7e8fe46cd04c86e1"
+  "content_hash": "dc736235079c00a563915d4d06f8773f752d77a3674a051391eccdda43bdef38"
 }
