@@ -81,8 +81,8 @@
   "assessment_questions": [
     {
       "question_id": "g5-social-studies-caring-for-community-resources-a1",
-      "prompt": "Choose a community resource and state three ways to care for it.",
-      "expected_answer": "Responses should identify practical, safe and fair actions appropriate to the resource.",
+      "prompt": "Chagua rasilimali moja ya jamii. Itaje, eleza njia tatu salama za kuitunza na ueleze kwa nini kuitunza husaidia watu kuitumia kwa haki. (alama 5)",
+      "expected_answer": "Alama 1 kwa kutaja rasilimali inayofaa; alama 1 kwa kila njia tatu za kuitunza ambazo ni salama na za vitendo; alama 1 kwa kueleza jinsi utunzaji unavyosaidia matumizi endelevu au ufikiaji wa haki.",
       "mark_allocation": 5
     }
   ],
@@ -100,7 +100,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "a7d37dbfd190da3896699509ac3a1248f4b393ab7080aee652bad9c69241c2fe",
+  "content_hash": "3767b40d78a1ac0833f8c367cd1fe71a83781eaa2eea496df9e5cc96734612ed",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
