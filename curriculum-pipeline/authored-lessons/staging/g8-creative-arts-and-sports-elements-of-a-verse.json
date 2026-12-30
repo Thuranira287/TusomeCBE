@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-a1",
-      "prompt": "Read a short verse provided by the teacher and identify its character, setting and possible theme. Support each answer with a detail from the verse.",
-      "expected_answer": "The response should correctly identify the character, a plausible time/place setting and a theme supported by a specific word or detail.",
-      "mark_allocation": 6
+      "prompt": "Read a short verse supplied by the teacher. Identify one character, one setting detail and one possible theme. Support each identification with a word or detail from the verse. (5 marks)",
+      "expected_answer": "1 mark for correctly identifying a character; 1 mark for a setting detail; 1 mark for a plausible theme; 1 mark for relevant textual evidence; 1 mark for explaining how the evidence supports the interpretation.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g8-creative-arts-and-sports-elements-of-a-verse-a2",
-      "prompt": "Write a short original verse and annotate its character, setting and theme.",
-      "expected_answer": "The verse should contain a recognisable character, a setting and a central idea. Annotations should explain each element.",
+      "prompt": "Write an original short verse that includes a recognisable character and setting. Add an annotation explaining the theme and how one word or image helps communicate it. (5 marks)",
+      "expected_answer": "1 mark for a clear character; 1 mark for an identifiable setting; 1 mark for a coherent central idea/theme; 1 mark for an effective word/image choice; 1 mark for an annotation that explains the link between the choice and theme.",
       "mark_allocation": 5
     }
   ],
@@ -120,7 +120,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "c90d490f68aa40117aac534a975e2a60413cf06fb0c9a08e4a89259ec3face1b",
+  "content_hash": "6c5ba05bcc09f082a0adf7db2a1efb8ea7da2b4874d989d949ada7752a3080c2",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
