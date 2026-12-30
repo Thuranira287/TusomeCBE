@@ -11,8 +11,9 @@
     "Explain how selected farm enterprises can complement one another and develop a simple resource-conscious integrated farm plan."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can select two or more farm enterprises that can reasonably support one another in a stated local context.",
+    "I can draw or describe at least two safe resource links between the enterprises, such as crop residues used as feed only where suitable and advised.",
+    "I can identify one resource constraint and include relevant animal-welfare, hygiene or food-safety precautions in the plan."
   ],
   "key_vocabulary": [
     {
@@ -111,7 +112,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "e8e90ec4e2e43e99fa51d6171d9a7f3efbd74c4420b3a3d51acfed97ace2ccfb",
+  "content_hash": "8e1e6e4d728473eaea8c3c119af30982ebd2dfe52b015c828d398db9f3eb34e5",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
