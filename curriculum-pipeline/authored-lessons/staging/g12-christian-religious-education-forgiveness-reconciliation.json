@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-p1",
-      "prompt": "What is one key idea in forgiveness, reconciliation and repairing harm?",
-      "expected_answer": "Distinguish forgiveness from reconciliation and identify responsible steps after harm.",
+      "prompt": "A learner admits damaging a shared project and offers to repair it. Explain how accountability differs from forgiveness in this situation.",
+      "expected_answer": "Accountability involves admitting the action and taking responsibility for repair. Forgiveness is a response by the person harmed; it cannot be demanded or assumed.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Why should reconciliation not be forced on a learner who has been harmed?",
+      "expected_answer": "Reconciliation requires safety and willingness. Pressure can cause further harm and ignores the affected person's boundaries.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Give two signs that adult support may be needed after a conflict.",
+      "expected_answer": "Threats, repeated harm, intimidation, serious damage, fear or an imbalance of power are reasons to seek a trusted adult or safeguarding support.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-a1",
-      "prompt": "What is one key idea in forgiveness, reconciliation and repairing harm?",
-      "expected_answer": "Distinguish forgiveness from reconciliation and identify responsible steps after harm.",
+      "prompt": "A learner damages a group project, admits the mistake and offers to help repair it. Describe how the group can support accountability while respecting the feelings and choices of the learner who was harmed. (5 marks)",
+      "expected_answer": "Acknowledge the harm, agree a fair repair/prevention step, allow the harmed learner time and choice, avoid public humiliation and seek teacher support where appropriate.",
       "mark_allocation": 4
     },
     {
       "question_id": "g12-christian-religious-education-forgiveness-reconciliation-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "Explain the difference between forgiveness and reconciliation. Give one situation in which boundaries or adult support should remain necessary even if forgiveness is offered. (5 marks)",
+      "expected_answer": "Forgiveness and reconciliation are related but not identical; reconciliation involves restoring a relationship and requires safety and willingness. Boundaries/adult support may remain necessary after repeated harm, threats or serious misconduct.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "3ff6a93a7ce1c548f9690c193371fe5754728c16e722eb392aaab9b723b62dec"
+  "content_hash": "ee8d6210044a3789a4d4c8861f13b7b2d62435c0f356c1540c8403b51d1bd645"
 }
