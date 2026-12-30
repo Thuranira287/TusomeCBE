@@ -11,8 +11,9 @@
     "Interpret selected symbols, relief and human activities represented on a topographical map."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can use a map key, scale, direction and grid reference to locate selected features.",
+    "I can interpret contour spacing to describe relief and support an inference about a human activity with map evidence.",
+    "I can distinguish a visible map feature from an explanation and state one limitation of the map."
   ],
   "key_vocabulary": [
     {
@@ -53,7 +54,7 @@
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+      "body": "Choose one inference you made about settlement, transport or cultivation. Point to the map symbol, grid reference or contour pattern that supports it. State one other factor the map does not show—such as land ownership, seasonal change or current road condition—that would need field evidence before reaching a firm conclusion."
     }
   ],
   "practice_questions": [
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "b384a3005b4dcfcdcb6185998cef0c970f7040b30ecac2e0defda60f4c12714a",
+  "content_hash": "88cb2511432af90a811a55549a6c9aa025a75eed2b2c418d4caa23b07c073572",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
