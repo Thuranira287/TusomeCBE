@@ -276,6 +276,9 @@ class PublicationService {
         val submitterId = source[ApprovedCurriculumSourcesTable.submittedBy]
         val sourceApproverId = source[ApprovedCurriculumSourcesTable.approvedBy]
             ?: return failure("Curriculum source approval is incomplete")
+        if (reviewerId == sourceApproverId) {
+            return failure("Curriculum content reviewer must be a different administrator from the source approver")
+        }
         val activeSourceReviewers = transaction {
             UsersTable.selectAll().where {
                 (UsersTable.id inList listOf(submitterId, sourceApproverId)) and
