@@ -69,6 +69,26 @@ object AuthoredLessonVerifier {
             .digest(value.toByteArray(Charsets.UTF_8))
             .joinToString("") { "%02x".format(it) }
 
+
+    fun validateApproved(rawJsonText: String, expectedLessonId: String, expectedHash: String): JsonObject? =
+        runCatching {
+            require(rawJsonText.isNotBlank() && rawJsonText.length <= 1_000_000)
+            val root = json.parseToJsonElement(rawJsonText) as? JsonObject ?: error("invalid JSON object")
+            require(root.string("lesson_id") == expectedLessonId)
+            require(root.string("content_hash") == expectedHash)
+            require(sha256(canonicalContent(root)) == expectedHash)
+            val provenance = root.obj("provenance")
+            require(provenance.string("content_origin") == "original_tusome")
+            require(provenance.string("rights_owner") == "Tusome")
+            require(provenance.boolean("third_party_material_used") == false)
+            val review = root.obj("review_status")
+            require(review.string("state") == "APPROVED")
+            require(review.string("reviewed_content_hash") == expectedHash)
+            require(review.string("reviewed_by").isNotBlank())
+            require(review.string("reviewed_at").isNotBlank())
+            root
+        }.getOrNull()
+
     fun approvedJson(root: JsonObject, reviewerEmail: String, reviewedAt: String, notes: String): String {
         val review = root.obj("review_status").toMutableMap()
         review["state"] = JsonPrimitive("APPROVED")
