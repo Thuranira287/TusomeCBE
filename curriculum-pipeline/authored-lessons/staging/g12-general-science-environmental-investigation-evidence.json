@@ -47,7 +47,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Guided practice",
-      "body": "Review a fictional data table. Identify a pattern, unusual value, uncertainty source and additional measurement."
+      "body": "Use this fictional stream-temperature dataset. Three readings (°C) were taken at each site during the same morning: Site A = 14, 15, 13; Site B = 18, 19, 17; Site C = 15, 16, 14. Calculate the mean and range for each site. Discuss what the pattern supports and what it cannot establish about the cause of the differences."
     },
     {
       "section_type": "independent_practice",
@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g12-general-science-environmental-investigation-evidence-p1",
-      "prompt": "Why repeat measurements?",
-      "expected_answer": "To check consistency and reduce the influence of an unusual reading.",
-      "explanation": "Repeated results help assess reliability.",
+      "prompt": "Why should an environmental investigation repeat measurements at each site?",
+      "expected_answer": "Repeats help assess consistency, reveal unusual readings and provide a more reliable summary than a single measurement.",
+      "explanation": "Repeats do not remove every source of uncertainty; they help show variation within the method.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g12-general-science-environmental-investigation-evidence-p2",
-      "prompt": "What is uncertainty?",
-      "expected_answer": "Doubt associated with a measurement or estimate.",
-      "explanation": "Do not claim more precision than the method allows.",
+      "prompt": "For Site A readings of 14°C, 15°C and 13°C, calculate the mean and range.",
+      "expected_answer": "Mean = (14 + 15 + 13) ÷ 3 = 14°C. Range = 15 − 13 = 2°C.",
+      "explanation": "Show the sum divided by three, then subtract the lowest reading from the highest.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g12-general-science-environmental-investigation-evidence-p3",
-      "prompt": "Why consider alternatives?",
-      "expected_answer": "A pattern may have more than one possible cause.",
-      "explanation": "Alternatives prevent overclaiming.",
+      "prompt": "Site B is warmer than Site A in the fictional dataset. Give one possible explanation and one additional measurement that could help test it.",
+      "expected_answer": "Possible explanations include shade, depth, flow, time of sampling or a local heat source. A repeat survey at matched times and depths, together with shade/flow observations, could help distinguish these possibilities.",
+      "explanation": "A difference in the data does not by itself prove its cause.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g12-general-science-environmental-investigation-evidence-a1",
-      "prompt": "Why repeat measurements?",
-      "expected_answer": "To check consistency and reduce the influence of an unusual reading.",
-      "mark_allocation": 4
+      "prompt": "Use the fictional dataset: Site A = 14, 15, 13°C; Site B = 18, 19, 17°C; Site C = 15, 16, 14°C. Calculate the mean temperature and range for each site, then identify the site with the highest mean. (6 marks)",
+      "expected_answer": "Marking guide: 1 mark for A mean = 14°C; 1 mark for B mean = 18°C; 1 mark for C mean = 15°C; 1 mark for correctly calculating each site's range as 2°C (award this mark if all three are correct); 1 mark for identifying B as the highest mean; 1 mark for using °C and showing a valid method. Data are fictional.",
+      "mark_allocation": 6
     },
     {
       "question_id": "g12-general-science-environmental-investigation-evidence-a2",
-      "prompt": "Why consider alternatives?",
-      "expected_answer": "A pattern may have more than one possible cause.",
-      "mark_allocation": 6
+      "prompt": "State two factors that could affect the readings and propose one follow-up measurement or sampling change before concluding why the sites differ. (4 marks)",
+      "expected_answer": "Marking guide: 1 mark each for two plausible factors (such as time, depth, shade, flow, recent weather or instrument calibration); 1 mark for a suitable follow-up (repeat at matched times/depths, more sites, calibrated instrument or additional environmental variable); 1 mark for explaining how it helps test an alternative explanation or reduce uncertainty.",
+      "mark_allocation": 4
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "771bf2fb716cff6a812c9a4d8464c2e04d1658c69807f52acffa123710e38a1c"
+  "content_hash": "9c6671ca15074cd09c36678254db4f25884cb6e5b8bb5a553a7c9698a04a692e"
 }
