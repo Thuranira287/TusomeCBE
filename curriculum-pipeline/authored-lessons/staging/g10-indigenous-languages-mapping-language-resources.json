@@ -63,22 +63,22 @@
   "practice_questions": [
     {
       "question_id": "g10-indigenous-languages-mapping-language-resources-p1",
-      "prompt": "What is one key idea in mapping community language resources?",
-      "expected_answer": "Identify language resources through respectful, consent-based consultation.",
+      "prompt": "A learner wants to add a community member's greeting to a school language map. What should be agreed before recording or displaying it?",
+      "expected_answer": "Explain the purpose and intended audience, obtain voluntary informed permission, agree how the contributor is identified or anonymised, confirm the wording/orthography and agree where the information may be shared.",
       "explanation": "Use the definition and worked example to explain the key idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-indigenous-languages-mapping-language-resources-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
+      "prompt": "Why should a language map not label every person in a community as speaking the same variety?",
+      "expected_answer": "Language use varies between people, families, settings and generations. A small group of contributors cannot automatically represent the whole community.",
       "explanation": "Check the relevant information and consider limitations.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-indigenous-languages-mapping-language-resources-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A contributor permits a greeting to be written on a classroom poster but not recorded or posted online. State what the learner may do and what must be avoided.",
+      "expected_answer": "The learner may use the greeting only in the agreed classroom poster context, following the agreed attribution. Do not record it or publish it online without separate permission.",
       "explanation": "Give a specific example and explain your reasoning.",
       "difficulty": "PROFICIENT"
     }
@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-indigenous-languages-mapping-language-resources-a1",
-      "prompt": "What is one key idea in mapping community language resources?",
-      "expected_answer": "Identify language resources through respectful, consent-based consultation.",
+      "prompt": "Prepare a short consent-based plan for mapping language resources in a school community. Include three neutral questions, how permission will be recorded and how uncertain spellings or translations will be checked. (5 marks)",
+      "expected_answer": "Questions should avoid assumptions and invite contributors to state their own language variety and preferred forms. Record voluntary permission and agreed use; validate spelling/translation with competent speakers or community reviewers; document uncertainty.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-indigenous-languages-mapping-language-resources-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
+      "prompt": "A contributor agrees to share a phrase in class but refuses online publication. Explain how the learner should record the permission boundary, protect the contributor's information and respond if another learner uploads the phrase publicly. (5 marks)",
+      "expected_answer": "Record the classroom-only scope, avoid unnecessary personal data, do not upload or redistribute, request removal through the responsible teacher/platform process and explain that consent for one use does not imply consent for another.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "06a062a5689f126f1b14f80e50f2b38b51cf5989f09ba09fba444b32591dbbd9"
+  "content_hash": "b2e2af5383f280e0c203aab3346cdfa2c3079df2ff38286dbfa8b36790b37fe7"
 }
