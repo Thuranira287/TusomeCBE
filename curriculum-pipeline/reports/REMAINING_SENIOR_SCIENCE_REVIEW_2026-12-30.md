@@ -49,3 +49,23 @@ This is an editorial and subject-content screen, not a formal KICD alignment cer
 - Production data changed: **none**.
 
 The ten lessons revised in PR #60 are a separate set and are not counted in the fourteen above.
+
+## Follow-up: remediation status after review
+
+The nine lessons identified above for assessment, marking-guide or vocabulary improvement have now received source revisions in merged PRs #66 and #68.
+
+| Lesson | Remediation |
+|---|---|
+| G10 General Science — `g10-general-science-water-quality-indicators` | PR #66: defined key vocabulary; added fictional sample-card data, evidence interpretation, limitations and safe-testing guidance. |
+| G11 General Science — `g11-general-science-heat-transfer-insulation` | PR #66: defined heat-transfer vocabulary; added controlled cooling data, cooling-rate calculations, fair-test controls and limitations. |
+| G10 Biology — `g10-biology-observing-variation-and-fair-sampling` | PR #68: added fictional plant-height datasets, mean/range interpretation, sampling-bias reasoning and fair-sampling criteria; preserved Swahili. |
+| G10 Chemistry — `g10-chemistry-separating-mixtures` | PR #68: added a complete separation sequence for iron, sand and salt, property-based reasoning and laboratory safeguards. |
+| G11 Biology — `g11-biology-ecosystem-sampling-population-data` | PR #68: added quadrat-count data, mean abundance estimates, scaling assumptions and sampling limitations. |
+| G11 Chemistry — `g11-chemistry-particle-model-and-conservation-in-chemical-change` | PR #68: added atom-counting and equation-balancing tasks, coefficient/subscript reasoning and open-system interpretation; preserved Swahili. |
+| G11 Physics — `g11-physics-energy-transfer-efficiency` | PR #68: added efficiency and wasted-energy calculations, plus power-versus-efficiency distinctions. |
+| G12 General Science — `g12-general-science-environmental-investigation-evidence` | PR #68: added repeated multi-site temperature data, mean/range calculations, uncertainty and alternative explanations. |
+| G12 Physics — `g12-physics-electrical-power-and-energy-in-household-circuits` | PR #68: added kWh conversion and illustrative household-cost calculations; retained the no-mains-access safety boundary and Swahili. |
+
+The ten lessons revised in PR #60 and the five lessons that had no major assessment-design blocker in the initial screen remain as recorded in the original review. The source revisions above improve supplementary authored material; they do **not** establish formal KICD alignment or constitute academic approval.
+
+All affected lesson records remain `PENDING_REVIEW`. No lesson has been approved or published through this remediation work. A subject-specialist review and the authorised administrator approval workflow remain mandatory.
