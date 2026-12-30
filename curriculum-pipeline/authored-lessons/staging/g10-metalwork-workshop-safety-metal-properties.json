@@ -63,38 +63,38 @@
   "practice_questions": [
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-p1",
-      "prompt": "What is one key idea in workshop safety and basic metal properties?",
-      "expected_answer": "Identify common metal properties and safe workshop behaviours before practical work.",
-      "explanation": "Use the definition and worked example to explain the key idea.",
+      "prompt": "Kikundi kinatengeneza kielelezo cha kishikio cha bango kitakachowekwa nje. Eleza sifa tatu za metali ambazo zingesaidia kuchagua nyenzo na kwa nini kila sifa ni muhimu.",
+      "expected_answer": "Sifa zinazokubalika ni uimara, upinzani dhidi ya kutu, ductility au uzito. Kila sifa iunganishwe na mzigo, mazingira ya nje, uundaji au urahisi wa kushikilia.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-p2",
-      "prompt": "Why is context or evidence important?",
-      "expected_answer": "It helps make an accurate, appropriate and well-supported explanation or decision.",
-      "explanation": "Check the relevant information and consider limitations.",
+      "prompt": "Katika mchoro wa karakana, kipande cha metali kina kingo kali na kifaa cha kukatia hakijafungwa vizuri. Taja hatari mbili na udhibiti unaofaa kwa kila moja.",
+      "expected_answer": "Kingo kali zinaweza kusababisha mikato; tumia utunzaji na kinga iliyoidhinishwa chini ya usimamizi. Kifaa kisichofungwa kinaweza kusogea; kisimamishe na mwalimu/mtu mwenye uwezo akague na kukiweka salama.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-p3",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "explanation": "Give a specific example and explain your reasoning.",
+      "prompt": "Kwa nini uchaguzi wa metali haupaswi kutegemea ugumu pekee? Tumia mfano wa waya na kishikio cha nje katika jibu lako.",
+      "expected_answer": "Waya unahitaji ductility ili kuvutwa bila kuvunjika; kishikio cha nje kinahitaji kuzingatia kutu, uimara, uzito na gharama. Sifa sahihi hutegemea matumizi.",
+      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-a1",
-      "prompt": "What is one key idea in workshop safety and basic metal properties?",
-      "expected_answer": "Identify common metal properties and safe workshop behaviours before practical work.",
-      "mark_allocation": 4
+      "prompt": "Bango la shule linahitaji kishikio cha metali cha nje. Linganisha chuma cha kawaida, alumini na chuma cha pua kwa kuzingatia kutu, uzito na gharama. Pendekeza chaguo moja na ueleze faida mbili na kikwazo kimoja. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kulinganisha nyenzo mbili au zaidi kwa usahihi; alama 1 kwa kuzingatia upinzani wa kutu; alama 1 kwa kuzingatia uzito/uimara; alama 1 kwa pendekezo lenye sababu; alama 1 kwa kutaja kikwazo kama gharama, matengenezo au mahitaji ya muundo. Kubali chaguo tofauti lenye hoja sahihi.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-a2",
-      "prompt": "How can this learning be applied responsibly?",
-      "expected_answer": "Apply the idea in a suitable real-life or classroom situation while respecting safety and other people.",
-      "mark_allocation": 6
+      "prompt": "Mwanafunzi anaona kingo kali, sakafu yenye mafuta na kifaa cha kukatia kisicho na kinga. Taja hatari tatu na udhibiti unaofaa kwa kila moja, kisha eleza kwa nini mwanafunzi hapaswi kuanza kutumia mashine bila ruhusa na usimamizi. (Alama 5)",
+      "expected_answer": "Alama 1 kwa kila hatari na udhibiti unaolingana (hadi 3); alama 1 kwa kueleza umuhimu wa kusafisha/kuripoti eneo na kifaa; alama 1 kwa kutaja maelekezo, tathmini ya hatari na usimamizi wa mwalimu au mtu mwenye uwezo. Hakuna matumizi ya mashine katika zoezi hili.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e7ff56e60292865a523674dd574dcdd8b4a94cc49f1e0b21c699ca0d1a935484"
+  "content_hash": "281d2b6add99d3bc8197492bc8aa0584ab4252346aecb9fe606976543fe409b0"
 }
