@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g5-mathematics-finding-fractions-of-quantities-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of equal sharing, unit fractions and multiplication and gives a relevant example.",
+      "prompt": "Find three quarters of 28 and show how you use division and multiplication.",
+      "expected_answer": "One quarter = 28 ÷ 4 = 7. Three quarters = 3 × 7 = 21. The answer is 21 items (or units matching the question).",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "66e227a9366de4dd458933a7d4f8a0e97eacb4e1e7a1469b154a3c88ff0e7eaf",
+  "content_hash": "06303325f597e6765f6dfd57462edd5f5ab085df0397b37a4d2815e27255098d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

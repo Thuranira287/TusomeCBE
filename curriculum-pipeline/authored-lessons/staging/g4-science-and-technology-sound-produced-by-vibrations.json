@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g4-science-and-technology-sound-produced-by-vibrations-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of sound sources, vibrations and safe listening and gives a relevant example.",
+      "prompt": "A learner gently plucks a safely secured rubber band. Describe what the band does while the sound is heard and what happens when the vibration stops.",
+      "expected_answer": "The rubber band moves back and forth (vibrates) while sound is produced. When the vibration stops, the sound stops. The activity must be gentle and teacher-supervised; never aim a stretched band at anyone.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "e51730b08820f85c3395ff730c2ad70c324b0d30b2001bc80e2d6e169ae35f8b",
+  "content_hash": "7caa5f2b1a2ee08fa7d90ad1046c23728ffddf2a80b611c67542852c5814af8e",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

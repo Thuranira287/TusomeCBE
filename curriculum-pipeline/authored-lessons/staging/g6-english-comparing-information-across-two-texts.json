@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g6-english-comparing-information-across-two-texts-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of similarities, differences, evidence and purpose and gives a relevant example.",
+      "prompt": "Using two teacher-provided texts on the same topic, identify one shared idea and one difference in how each text presents it. Support your comparison with one detail from each text.",
+      "expected_answer": "A successful response identifies a genuinely shared idea, explains one difference in detail, and attributes supporting evidence to the correct text. Accept accurate quotations or paraphrases from both texts; do not award full credit for unsupported general statements.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "cc3e7d7bcf4e849f42dc9dc9301b8643239811a483660be81cbe8a62b51376dd",
+  "content_hash": "fa3485aaff9f7432e75db08450afd813f7daeb1c2cfa69a2d4c902dba1a789ed",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

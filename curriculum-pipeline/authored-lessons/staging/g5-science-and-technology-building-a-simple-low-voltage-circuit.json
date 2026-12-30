@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g5-science-and-technology-building-a-simple-low-voltage-circuit-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of cells, connecting wires, a switch and a lamp and gives a relevant example.",
+      "prompt": "In a teacher-supervised low-voltage circuit, predict what happens to the lamp when the switch is open and when it is closed. Explain your answer using the idea of a complete path.",
+      "expected_answer": "With the switch open, the path is broken and the lamp does not light. With the switch closed, the path is complete and current can flow, so the lamp may light if the cell, wires and lamp are connected correctly. Never use a wall socket or mains electricity.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "32b6404e1329fb6e9c094ff4c5ee3dbf7c53227080239f2e5ba5db76478c9c7e",
+  "content_hash": "42fa4042912ba7d99fb027647017573cd9cb1932805a19b3a5afd91d23f66da6",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

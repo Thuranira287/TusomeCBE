@@ -89,8 +89,8 @@
     },
     {
       "question_id": "g6-mathematics-finding-perimeter-and-area-of-rectangles-a2",
-      "prompt": "Explain one important idea from the lesson and give an example showing how it is used.",
-      "expected_answer": "The response demonstrates understanding of length, width, perimeter and square units and gives a relevant example.",
+      "prompt": "A rectangular garden is 7 m long and 4 m wide. Calculate the length of fencing needed around it and the area to be covered with grass. Include the correct units.",
+      "expected_answer": "Perimeter = 2 × (7 + 4) = 22 m of fencing. Area = 7 × 4 = 28 m² of grass. Perimeter uses linear units; area uses square units.",
       "mark_allocation": 3
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "b94cd78fabbc12056359dc43b16fee585090462f025e779516fb4e1af9388a15",
+  "content_hash": "ef551b846c963468c2ef0eab486fb78af0485930e031dfd6e0e2af73f16adb29",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
