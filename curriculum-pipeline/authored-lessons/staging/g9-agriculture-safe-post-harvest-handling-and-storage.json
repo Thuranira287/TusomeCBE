@@ -93,7 +93,7 @@
     },
     {
       "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-a2",
-      "prompt": "Eleza kwa nini njia moja ya uhifadhi haifai kwa kila zao. Linganisha hatua mbili za utunzaji au uhifadhi zinazofaa kwa mazao mawili tofauti, na utoe tahadhari moja ya usalama wa chakula. (6 marks)",
+      "prompt": "Eleza kwa nini njia moja ya uhifadhi haifai kwa kila zao. Linganisha hatua mbili za utunzaji au uhifadhi zinazofaa kwa mazao mawili tofauti, na utoe tahadhari moja ya usalama wa chakula. (alama 6)",
       "expected_answer": "Mwongozo wa alama: alama 2 kwa kueleza kuwa mahitaji hutofautiana kulingana na aina ya zao, unyevunyevu na hali ya uhifadhi; alama 2 kwa kulinganisha hatua mbili zinazofaa kwa mazao yaliyotajwa (kwa mfano ukaushaji unaofaa kwa nafaka dhidi ya uhifadhi safi na wenye ubaridi unaofaa kwa baadhi ya mazao mabichi); alama 1 kwa kutaja usafi/kuzuia wadudu au uchafuzi; alama 1 kwa kutambua kuwa njia lazima ilingane na zao na hali za eneo. Usipendekeze kemikali zisizoruhusiwa.",
       "mark_allocation": 6
     }
@@ -119,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "c576c1e33ee23bbade60e843630e075d0d73e0913a80ee8245649a90ff03575a"
+  "content_hash": "d64b1a37240ccc305e31af2566b966e56f29c99bf8e80fc3c76fd740dd3f0533"
 }
