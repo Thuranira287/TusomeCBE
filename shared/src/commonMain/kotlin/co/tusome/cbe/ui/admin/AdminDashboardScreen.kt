@@ -15,7 +15,6 @@ import co.tusome.cbe.data.remote.AdminCorpusItemDto
 import co.tusome.cbe.data.remote.AuditLogEntryDto
 import co.tusome.cbe.data.remote.PaymentHistoryItem
 import co.tusome.cbe.data.remote.TusomeApiClient
-import co.tusome.cbe.ui.theme.TusomeSpacing
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -419,7 +418,7 @@ private fun EmptyState(message: String) {
     Surface(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surfaceContainerLow
+        color = MaterialTheme.colorScheme.surfaceVariant
     ) {
         Text(
             message,
