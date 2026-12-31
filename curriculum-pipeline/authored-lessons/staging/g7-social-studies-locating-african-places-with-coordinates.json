@@ -11,8 +11,9 @@
     "Use latitude and longitude to describe the location of selected places in Africa and interpret simple map coordinates."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can explain the difference between latitude and longitude and identify the Equator and Prime Meridian as reference lines.",
+    "I can read a stated latitude and longitude in the correct order and identify its north/south and east/west hemispheres.",
+    "I can use a labelled grid or map to locate a place and check that the coordinate notation matches the map."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "b56a1263dfc7b3bbd1db13c25b80fa2a536f747830a374cd810d4517a5d8f4d2",
+  "content_hash": "4b357ac8a22f5e0fd40e9bfcd0e370a99b8630ef527de995f2b9749fbeea7653",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

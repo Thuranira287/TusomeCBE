@@ -11,8 +11,9 @@
     "Explain how education, skills, prudent resource use and community initiatives can contribute to poverty reduction."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can explain at least three dimensions or contributing factors of poverty without blaming affected people or communities.",
+    "I can propose an initiative linked to an identified community need and identify intended participants or beneficiaries.",
+    "I can state one measurable indicator and time period for checking progress and explain one inclusion or sustainability consideration."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "851b5228ec4b681a8f4ece333fd37b58aa3c4395ea2ab5c4cda559135c010a59",
+  "content_hash": "eacd1b083d10826567f60161711858daf4e64c24b475c814bf6521b1000d0ab6",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

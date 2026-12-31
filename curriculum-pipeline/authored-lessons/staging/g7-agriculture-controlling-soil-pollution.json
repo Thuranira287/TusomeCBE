@@ -11,8 +11,9 @@
     "Identify common sources of soil pollution and propose safe, practical actions that reduce contamination of agricultural soil."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can identify at least three possible sources of soil pollution and describe a plausible pathway by which each may reach soil.",
+    "I can distinguish ordinary litter from unknown or hazardous materials that learners must not touch or move.",
+    "I can propose two prevention measures and describe how to report an unknown chemical, battery, medical waste or sharp object safely."
   ],
   "key_vocabulary": [
     {
@@ -119,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "b625801f0fb379e0bace299a95ea180f973869c68c79c6cf59db65661dcfb605",
+  "content_hash": "c3aaa65a8d6fa677ed67b3dd948a86c2cde4637ce2d0b8e65822c9b8d61645b6",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

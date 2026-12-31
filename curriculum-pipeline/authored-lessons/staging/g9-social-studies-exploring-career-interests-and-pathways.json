@@ -11,8 +11,9 @@
     "Relate personal interests and abilities to career information and identify questions to guide informed future learning choices."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can compare two occupations by describing a typical task and a relevant skill for each.",
+    "I can identify reliable sources for checking training routes, entry requirements, accreditation or working conditions.",
+    "I can explain why interests should be considered alongside abilities, learning opportunities and verified information before choosing a pathway."
   ],
   "key_vocabulary": [
     {
@@ -111,7 +112,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "c1ea519bd71dae2f804e9e61d892b6ee61222b82ae4519fe48e605f97a76bd34",
+  "content_hash": "79275d580a29c0491b6b929e531b600bd49b1b37e389c753094ab1d3c7b30c8a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

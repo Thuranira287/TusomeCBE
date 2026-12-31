@@ -11,7 +11,9 @@
     "Describe safe steps for preparing a small seedbed and caring for young seedlings."
   ],
   "success_criteria": [
-    "Describe safe steps for preparing a small seedbed and caring for young seedlings."
+    "I can identify a suitable seedbed area by checking light, drainage and access to water.",
+    "I can describe safe bed preparation and explain why seeds need the recommended depth and spacing.",
+    "I can prepare a simple care schedule that checks soil moisture and seedling growth without using unknown chemicals."
   ],
   "key_vocabulary": [
     {
@@ -107,7 +109,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "6976f15350499616a54b64ad8677f74e6f5e950791db829fe1c9625e63f92584",
+  "content_hash": "5b211ec2d15c72501041029235cb00c5a7dfa7fd9e7fb6a47c834e9d8cfcdf79",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
