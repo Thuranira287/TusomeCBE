@@ -37,7 +37,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "Synthesis is more than placing summaries side by side. First identify a common question. Record the main idea from each source, note where the sources agree or differ, and group related information. Then write a connected explanation in your own words and acknowledge the sources used. Do not copy long passages or present another writer's idea as your own."
+      "body": "Two fictional school information cards answer the question, “How can learners reduce water waste?” Card A says that a leaking tap should be reported promptly and repaired by an authorised person. Card B says that rainwater may be collected for approved garden use. A synthesis could state: “Both cards describe ways to reduce pressure on the school's water supply. One prevents water from being lost through leaks, while the other collects water for a suitable use.” The final sentence connects the shared purpose and explains the difference rather than simply summarising each card separately."
     },
     {
       "section_type": "guided_practice",
@@ -106,7 +106,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "68a00f8a403a9126ea23011833f125c0b1e7e7e6f8d6d1ac2e3f3fc01a18f241",
+  "content_hash": "cd9ff7736a294f4bd7b2c5ceb70e28f1179279735e26ab679fd26fcfd4f132c9",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
