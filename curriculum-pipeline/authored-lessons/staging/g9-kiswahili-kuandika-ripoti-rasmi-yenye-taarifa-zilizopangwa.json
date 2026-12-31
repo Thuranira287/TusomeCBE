@@ -66,21 +66,21 @@
       "question_id": "g9sw-p1",
       "prompt": "Ni sehemu gani hueleza kwa nini uchunguzi ulifanywa?",
       "expected_answer": "Madhumuni katika utangulizi.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Madhumuni katika utangulizi hueleza sababu ya kufanya uchunguzi au kuandika ripoti.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g9sw-p2",
       "prompt": "Kwa nini matokeo yatenganishwe na mapendekezo?",
       "expected_answer": "Matokeo ni taarifa zilizorekodiwa, huku mapendekezo ni hatua zinazotokana na matokeo.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Matokeo huonyesha taarifa zilizorekodiwa; mapendekezo hutaja hatua zinazofaa kutokana na taarifa hizo.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g9sw-p3",
       "prompt": "Pendekezo linapaswa kuhusiana vipi na matokeo?",
       "expected_answer": "Lijibu hitaji au tatizo lililoonyeshwa na matokeo.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Pendekezo linalofaa hutokana na hitaji lililoonekana katika matokeo na halipaswi kuongeza sababu ambazo hazikuchunguzwa.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "97496e347bbd6239d69811f1e2ec62cb672011584e8d42649bb5f9ad3568d0db",
+  "content_hash": "e4b61b78497893a052959a821a710fd342a3eeb9c76cfd4becbd2c1ffe9d87b4",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
