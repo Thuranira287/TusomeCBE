@@ -91,14 +91,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-building-construction-setting-out-and-dimension-checks-a1",
-      "prompt": "What is the purpose of a datum?",
-      "expected_answer": "It provides a fixed reference from which measurements are taken.",
+      "prompt": "A fictional rectangular room measures 6 m by 4 m. On a 1:100 drawing, calculate the represented length and width in centimetres and the diagonal using Pythagoras' theorem. (5 marks)",
+      "expected_answer": "1 mark for converting 6 m to 600 cm and dividing by 100 to get 6 cm; 1 mark for converting 4 m to 400 cm and dividing by 100 to get 4 cm; 1 mark for setting up √(6² + 4²); 1 mark for obtaining √52; 1 mark for the approximate diagonal 7.21 cm with units.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-building-construction-setting-out-and-dimension-checks-a2",
-      "prompt": "On a 1:100 drawing, what length represents 4 m?",
-      "expected_answer": "4 cm.",
+      "prompt": "Explain how you would use a datum and a diagonal check to mark out the same rectangle on graph paper. State two reasons the classroom result must not be transferred directly to a live construction site. (5 marks)",
+      "expected_answer": "1 mark for choosing and labelling a fixed datum/reference edge; 1 mark for measuring and marking the stated sides from the datum; 1 mark for measuring both diagonals and comparing them; 1 mark for identifying the need for current approved drawings and verified site measurements; 1 mark for stating that real construction requires competent supervision and checks beyond a classroom diagram.",
       "mark_allocation": 5
     }
   ],
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "06e4056c3c3c708c8a3a167ecca1629ea9ffc311f2446c5b32698d4c4da2f62a"
+  "content_hash": "ac546289b33134d137aa33b1e96b5075cf6b3ca9e1c028415369ddd89d247931"
 }
