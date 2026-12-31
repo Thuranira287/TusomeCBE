@@ -91,13 +91,13 @@
     {
       "question_id": "g10-ire-shura-consultation-decisions-a1",
       "prompt": "Evaluate the fictional consultation process using shura and accountability.",
-      "expected_answer": "Consultation (4), information quality (3), fair disagreement (3), accountability (5).",
+      "expected_answer": "Award 4 marks for explaining how shura is demonstrated through meaningful consultation; 3 for checking relevant and reliable information; 3 for fair participation and respectful handling of disagreement; and 5 for recording reasons, assigning responsibilities and explaining how decision-makers account for outcomes.",
       "mark_allocation": 15
     },
     {
       "question_id": "g10-ire-shura-consultation-decisions-a2",
       "prompt": "Why might a safeguarding issue require more than a group vote?",
-      "expected_answer": "Confidentiality, urgent safety steps or qualified advice may be required.",
+      "expected_answer": "Award 2 marks for identifying confidentiality or privacy needs; 2 for explaining why urgent safeguarding action or qualified adult/specialist advice may be necessary; and 1 for recognising that a vote cannot replace required safety procedures.",
       "mark_allocation": 5
     }
   ],
@@ -122,5 +122,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
   },
-  "content_hash": "ad088010f12c6620a263103fb7a6960d101d0c0a502ff1d46960b5098f957962"
+  "content_hash": "36eb47290872d443d16bcabf415fe273fe6791b6d7c03998656ecb5cbea2fa3c"
 }
