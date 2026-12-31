@@ -86,15 +86,15 @@
   "assessment_questions": [
     {
       "question_id": "g10-agriculture-soil-moisture-conservation-a1",
-      "prompt": "How does mulch conserve soil moisture?",
-      "expected_answer": "It reduces evaporation and can slow runoff.",
-      "mark_allocation": 4
+      "prompt": "A school garden team compares bare soil with soil covered by mulch. Design a fair test to find out whether mulch helps conserve moisture. State what should be kept the same, what should be measured and when measurements should be taken. (5 marks)",
+      "expected_answer": "1 mark for using the same soil type and amount; 1 mark for using equal starting water amounts; 1 mark for keeping container size, light and conditions consistent; 1 mark for measuring soil moisture or mass at stated equal time intervals; 1 mark for recording and comparing results before drawing a conclusion.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g10-agriculture-soil-moisture-conservation-a2",
-      "prompt": "Why not pile mulch against stems?",
-      "expected_answer": "It can keep stems too wet and encourage decay or pests.",
-      "mark_allocation": 6
+      "prompt": "A vegetable plot is on a gentle slope. Prepare a moisture-conservation plan that uses mulch, root-zone watering and one runoff-control method. Include one precaution to prevent waterlogging or stem decay. (5 marks)",
+      "expected_answer": "1 mark for selecting and applying suitable mulch to reduce evaporation; 1 mark for directing measured water to the crop root zone; 1 mark for naming a suitable runoff-control method, such as a contour-aligned barrier or vegetated strip across the slope; 1 mark for keeping mulch clear of stems to reduce decay; 1 mark for checking soil moisture and drainage and avoiding excess water to prevent waterlogging.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "56ff477bc919e6ec69311869e29671875a06b0c5a84aeebc7204119a31c87056"
+  "content_hash": "52de6b05a4e1451a8a5ca40ff097bb7f1b88ab41c5bb2b5edd5f06406c93ccfa"
 }
