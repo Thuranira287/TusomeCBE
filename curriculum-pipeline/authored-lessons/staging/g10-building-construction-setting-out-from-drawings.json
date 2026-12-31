@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-building-construction-setting-out-from-drawings",
+  "grade": "10",
+  "learning_area": "Building Construction",
+  "topic": "Setting out a rectangular footprint from a scale drawing",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Convert a scaled plan into site dimensions and use independent checks to test a rectangular footprint."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in setting out a rectangular footprint from a scale drawing using accurate subject vocabulary.",
+    "Complete the worked and independent task with correct units and evidence.",
+    "Interpret the result, state a limitation and communicate a justified conclusion."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "scale",
+      "meaning": "The ratio between a drawing length and the corresponding real length, using the same units."
+    },
+    {
+      "term": "baseline",
+      "meaning": "A fixed reference line from which positions and offsets are measured."
+    },
+    {
+      "term": "diagonal check",
+      "meaning": "A comparison of the two corner-to-corner lengths of a rectangle; equal diagonals support accurate setting out but do not replace survey control."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Context and problem",
+      "body": "A classroom plan shows a rectangle 8 cm by 6 cm at 1:50. Convert the dimensions, calculate the represented area and check the geometry on paper. This is a simulated exercise, not an instruction to set out a real building."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Concepts and method",
+      "body": "At 1:50, 1 cm represents 50 cm. Thus 8 cm represents 4 m and 6 cm represents 3 m. Area = 4 × 3 = 12 m². By Pythagoras, the diagonal = √(4² + 3²) = 5 m. Both diagonals should be equal in an ideal rectangle. Actual construction also requires authorised drawings, verified boundaries, survey control and competent supervision."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For an 8 cm × 6 cm plan at 1:50: length = 4 m; width = 3 m; area = 12 m²; diagonal = 5 m. If a simulated second diagonal is 5.08 m, the 0.08 m discrepancy requires checking; it should not be ignored or concealed."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Convert a 7 cm × 5 cm drawing at 1:100 into metres. Calculate its area and diagonal. Compare the result with a simulated second diagonal of 8.70 m and explain whether the discrepancy needs checking."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "Prepare a labelled record for a 9 cm × 6 cm plan at 1:50. Show conversions, area and theoretical diagonal. A simulated check gives 9.05 m and 9.00 m: calculate the difference, identify two possible sources of error and recommend a verification step before any real work."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and reflect",
+      "body": "Explain why scale conversion, a fixed baseline and diagonal checks answer different questions. Identify information that must be verified from an authorised site drawing or survey."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-p1",
+      "prompt": "A 5 cm line on a 1:100 plan represents what real length?",
+      "expected_answer": "5 m",
+      "explanation": "At 1:100, 1 cm represents 100 cm; 5 cm represents 500 cm, or 5 m.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-p2",
+      "prompt": "A rectangle is 4 m by 3 m. Calculate its area and diagonal.",
+      "expected_answer": "Area = 12 m²; diagonal = 5 m.",
+      "explanation": "Area is 4 × 3. By Pythagoras, diagonal = √(16 + 9) = 5 m.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-p3",
+      "prompt": "Two simulated diagonals differ by 60 mm. Give two possible causes and one safe next step.",
+      "expected_answer": "Possible causes include inaccurate corner marking, tape alignment, reading error or an irregular baseline. Recheck measurements with the supervisor and verify the drawing; do not proceed on an unexplained discrepancy.",
+      "explanation": "A discrepancy is evidence to investigate, not proof of one specific cause.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-a1",
+      "prompt": "A 10 cm × 7 cm rectangle is drawn at 1:50. Convert both dimensions to metres and calculate its area.",
+      "expected_answer": "5 m × 3.5 m; area = 17.5 m².",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-building-construction-setting-out-from-drawings-a2",
+      "prompt": "The theoretical diagonals are equal but a simulated check differs by 40 mm. Explain what this indicates, two possible errors and why authorised survey information is still required.",
+      "expected_answer": "The layout or measurement may be inaccurate. Possible causes include marking, alignment or reading errors. A verified survey/drawing and competent supervision are still required.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson is mapped to the grade/subject catalogue only; it does not claim a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval.",
+    "Practical work is restricted to paper, diagram or simulation activities unless a suitably qualified instructor separately approves and directly supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-31T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "3fa468da31a6acc8e5688ffb270d0fb52eaaf534eefc75d6558b077138debb93"
+}

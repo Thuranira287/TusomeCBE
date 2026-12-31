@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g10-essential-mathematics-proportional-reasoning",
+  "grade": "10",
+  "learning_area": "Essential Mathematics",
+  "topic": "Comparing value using ratios and unit rates",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Kutumia uwiano na bei kwa kipimo kimoja kulinganisha chaguo za ununuzi kwa vipimo vinavyolingana."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in comparing value using ratios and unit rates using accurate subject vocabulary.",
+    "Complete the worked and independent task with correct units and evidence.",
+    "Interpret the result, state a limitation and communicate a justified conclusion."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "uwiano",
+      "meaning": "Ulinganisho wa kiasi cha vitu viwili au zaidi kwa mpangilio maalumu."
+    },
+    {
+      "term": "kipimo cha msingi",
+      "meaning": "Kiasi kimoja kinachotumika kama msingi wa kulinganisha, kwa mfano kilo moja au lita moja."
+    },
+    {
+      "term": "bei kwa kipimo",
+      "meaning": "Gharama inayolingana na kipimo kimoja cha bidhaa baada ya kubadilisha vipimo kuwa sawa."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Context and problem",
+      "body": "Duka lina pakiti ya unga ya gramu 500 kwa KSh 90 na pakiti ya kilo 1 kwa KSh 160. Linganisha bei kwa kilo; kisha fikiria kiasi kinachohitajika, bajeti na uwezo wa kuhifadhi."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Concepts and method",
+      "body": "Badili gramu kuwa kilo: 500 g = 0.5 kg. Bei ya pakiti ndogo kwa kilo ni 90 ÷ 0.5 = KSh 180/kg. Pakiti ya kilo moja ni KSh 160/kg. Hivyo pakiti kubwa ina bei ndogo kwa kilo kwa KSh 20. Hata hivyo, mnunuzi anayehitaji nusu kilo tu anaweza kutumia pesa nyingi zaidi au kupoteza chakula akinunua pakiti kubwa. Linganisha vitengo sawa na mahitaji halisi."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Chaguo A: 750 ml ya mafuta kwa KSh 225. Chaguo B: lita 1.5 kwa KSh 420. 750 ml = 0.75 L. A: 225 ÷ 0.75 = KSh 300/L. B: 420 ÷ 1.5 = KSh 280/L. B ni nafuu kwa KSh 20 kwa lita. Kwa lita 1.5, tofauti ni KSh 30."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Linganisha mchele wa kilo 2 kwa KSh 340 na kilo 5 kwa KSh 800. Pata bei kwa kilo na eleza sababu mbili zinazoweza kufanya familia ichague pakiti ndogo."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "Sabuni A ya gramu 400 inauzwa KSh 120 na sabuni B ya gramu 750 inauzwa KSh 210. Kokotoa bei kwa kilo kwa kila sabuni, pata tofauti na andika ushauri unaozingatia bajeti na kiasi kinachohitajika."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and reflect",
+      "body": "Eleza kwa nini kulinganisha bei za pakiti bila kubadili vipimo kunaweza kupotosha. Taja hali moja ambapo bidhaa yenye bei ndogo kwa kilo si chaguo bora."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-p1",
+      "prompt": "Badili gramu 250 kuwa kilo.",
+      "expected_answer": "0.25 kg",
+      "explanation": "Kilo moja ni gramu 1,000; 250 ÷ 1,000 = 0.25 kg.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-p2",
+      "prompt": "Pakiti ya kilo 2 inagharimu KSh 360. Bei yake kwa kilo ni kiasi gani?",
+      "expected_answer": "KSh 180 kwa kilo.",
+      "explanation": "Gawa gharama kwa uzito: 360 ÷ 2 = 180.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-p3",
+      "prompt": "Bidhaa A ni KSh 150 kwa kilo na B ni KSh 140 kwa kilo. Taja jambo moja zaidi ya bei linaloweza kuathiri uamuzi.",
+      "expected_answer": "Kiasi kinachohitajika, ubora, tarehe ya mwisho wa matumizi, gharama ya usafiri au uwezo wa kuhifadhi.",
+      "explanation": "Uamuzi hutumia kipimo kinacholingana pamoja na mahitaji na masharti halisi.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-a1",
+      "prompt": "Bidhaa X ya kilo 0.5 inauzwa KSh 95 na bidhaa Y ya kilo 1.25 inauzwa KSh 225. Kokotoa bei kwa kilo na uonyeshe ipi ni nafuu.",
+      "expected_answer": "X = KSh 190/kg; Y = KSh 180/kg; Y ni nafuu kwa KSh 10/kg.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g10-essential-mathematics-proportional-reasoning-a2",
+      "prompt": "Mteja ana KSh 100 na anahitaji gramu 400 tu. Eleza kwa nini bei kwa kilo peke yake haitoshi kufanya uamuzi.",
+      "expected_answer": "Zingatia bei ya pakiti nzima, kiasi kinachohitajika, bajeti na uwezekano wa kuhifadhi kilichobaki.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson is mapped to the grade/subject catalogue only; it does not claim a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-31T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "b0b3e3c674a8462701bc2e336cc1bd060eb2bcd33d65f980375d6f134b1b6012"
+}

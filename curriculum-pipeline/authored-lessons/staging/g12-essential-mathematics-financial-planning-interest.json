@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-essential-mathematics-financial-planning-interest",
+  "grade": "12",
+  "learning_area": "Essential Mathematics",
+  "topic": "Planning savings and borrowing using simple interest",
+  "sequence": 2,
+  "language": "sw",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Kukokotoa riba rahisi na jumla ya malipo, kisha kutathmini athari za muda, kiwango na masharti ya kifedha."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in planning savings and borrowing using simple interest using accurate subject vocabulary.",
+    "Complete the worked and independent task with correct units and evidence.",
+    "Interpret the result, state a limitation and communicate a justified conclusion."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "mtaji",
+      "meaning": "Kiasi cha awali cha fedha kilichowekwa akiba au kukopwa."
+    },
+    {
+      "term": "riba rahisi",
+      "meaning": "Riba inayokokotolewa kwa kutumia mtaji wa awali pekee kwa kila kipindi."
+    },
+    {
+      "term": "jumla ya kurejesha",
+      "meaning": "Mtaji pamoja na riba na ada nyingine zinazotumika kulingana na masharti."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Context and problem",
+      "body": "Mwanafunzi anapanga kuweka akiba ya KSh 20,000 kwa mwaka mmoja kwa riba rahisi ya 8% kwa mwaka. Kiwango hiki ni cha mfano kwa mafunzo, si ofa ya benki wala ushauri wa mkopo."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Concepts and method",
+      "body": "Riba rahisi I = P × r × t; P ni mtaji, r ni kiwango cha mwaka katika desimali na t ni muda kwa miaka. Kwa P=20,000, r=0.08 na t=1: I=KSh 1,600; jumla A=P+I=KSh 21,600. Kwa miezi 9, t=9/12=0.75 na I=KSh 1,200. Ada, kodi, riba inayojumlishwa na masharti ya taasisi vinaweza kubadilisha gharama halisi."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "Mkopo wa KSh 30,000 una riba rahisi ya 12% kwa mwaka kwa miezi 6. t=0.5. I=30,000 × 0.12 × 0.5=KSh 1,800. Jumla kabla ya ada ni KSh 31,800. Ada ya mfano ya KSh 500 huongeza jumla kuwa KSh 32,300; onyesha ada kando."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Kokotoa riba rahisi kwa akiba ya KSh 15,000 kwa 6% kwa mwaka kwa miezi 18. Badili miezi kuwa miaka, pata riba na jumla. Eleza athari ya kuongeza muda kwa miezi sita ikiwa kiwango hakibadiliki."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "Linganisha mipango miwili ya mfano ya KSh 40,000 kwa miaka 2: A ina 7% simple interest; B ina 6.5% simple interest na ada ya mara moja ya KSh 300. Kokotoa riba na thamani halisi baada ya ada, kisha taja mambo mengine ya kuthibitisha kabla ya kuchagua."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and reflect",
+      "body": "Eleza tofauti kati ya riba rahisi na gharama halisi ya mkopo au faida halisi ya akiba. Taja kwa nini ada, muda, masharti ya mapema na usalama wa taasisi ni muhimu."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-p1",
+      "prompt": "Andika 9% kama desimali.",
+      "expected_answer": "0.09",
+      "explanation": "Gawa asilimia kwa 100: 9 ÷ 100 = 0.09.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-p2",
+      "prompt": "Kokotoa riba rahisi ya KSh 10,000 kwa 5% kwa miaka 2.",
+      "expected_answer": "I = 10,000 × 0.05 × 2 = KSh 1,000; jumla = KSh 11,000 kabla ya ada.",
+      "explanation": "Tumia I = P × r × t.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-p3",
+      "prompt": "Kwa nini ada ya mkopo inapaswa kuonyeshwa kando na riba?",
+      "expected_answer": "Ili mkopaji aone gharama zote na kulinganisha mikopo kwa masharti yanayofanana.",
+      "explanation": "Riba pekee inaweza kupunguza makadirio ya gharama ikiwa ada nyingine zipo.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-a1",
+      "prompt": "Akiba ya KSh 25,000 ina riba rahisi ya 8% kwa mwaka kwa miezi 9. Kokotoa muda kwa miaka, riba na jumla.",
+      "expected_answer": "t=0.75; I=25,000 × 0.08 × 0.75=KSh 1,500; jumla=KSh 26,500.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-essential-mathematics-financial-planning-interest-a2",
+      "prompt": "Mkopo wa KSh 50,000 una riba rahisi ya 10% kwa mwaka kwa miezi 8 na ada ya KSh 750. Kokotoa riba na jumla, kisha eleza jambo moja la kuchunguza kabla ya kusaini.",
+      "expected_answer": "t=8/12; I=KSh 3,333.33; jumla pamoja na ada=KSh 54,083.33. Chunguza ratiba, adhabu, ada nyingine na masharti ya mapema.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson is mapped to the grade/subject catalogue only; it does not claim a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-31T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "9b36e15db7c52188e2a8cbfca56547d4ff8c6dd0b849cb708a774dffcb87b350"
+}
