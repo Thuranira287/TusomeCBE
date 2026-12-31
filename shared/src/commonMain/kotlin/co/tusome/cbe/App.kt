@@ -11,6 +11,7 @@ import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import co.tusome.cbe.di.appModule
@@ -266,7 +267,6 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
                 )
                 is Screen.AdminDashboard -> AdminDashboardScreen(
                     apiClient = apiClient,
-                    onBack = { if (backStack.size > 1) backStack.removeAt(backStack.size - 1) },
                     onLogout = {
                         syncScope.launch {
                             try {
@@ -393,45 +393,51 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
             tonalElevation = 3.dp
         ) {
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = activeTab == MainTab.HOME,
                 onClick = { backStack.add(Screen.Home(ctx)) },
                 icon = { Icon(Icons.Default.Home, contentDescription = "Home") },
-                label = { Text("Home", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                label = { Text("Home", maxLines = 1, softWrap = false, overflow = TextOverflow.Clip, style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp)) },
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = activeTab == MainTab.TUTOR,
                 onClick = { backStack.add(Screen.Tutor(ctx)) },
                 icon = { Icon(Icons.Default.AutoAwesome, contentDescription = "AI Tutor") },
-                label = { Text("Tutor", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                label = { Text("Tutor", maxLines = 1, softWrap = false, overflow = TextOverflow.Clip, style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp)) },
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = activeTab == MainTab.DISCUSS,
                 onClick = { backStack.add(Screen.DiscussionList(ctx)) },
                 icon = { Icon(Icons.Default.Forum, contentDescription = "Discussions") },
-                label = { Text("Talk", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                label = { Text("Talk", maxLines = 1, softWrap = false, overflow = TextOverflow.Clip, style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp)) },
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = false,
                 onClick = { backStack.add(Screen.LearnerProfile(ctx)) },
                 icon = { Icon(Icons.Default.Person, contentDescription = "Profile") },
-                label = { Text("Profile", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                label = { Text("Profile", maxLines = 1, softWrap = false, overflow = TextOverflow.Clip, style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp)) },
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = false,
                 onClick = { backStack.add(Screen.GuardianRequests(ctx)) },
                 icon = { Icon(Icons.Default.FamilyRestroom, contentDescription = "Family") },
-                label = { Text("Family", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                label = { Text("Family", maxLines = 1, softWrap = false, overflow = TextOverflow.Clip, style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp)) },
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = false,
                 onClick = { backStack.add(Screen.Subscription()) },
                 icon = { Icon(Icons.Default.CreditCard, contentDescription = "Subscription") },
-                label = { Text("Plan", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                label = { Text("Plan", maxLines = 1, softWrap = false, overflow = TextOverflow.Clip, style = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp)) },
                 alwaysShowLabel = false
             )
         }
