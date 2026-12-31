@@ -176,63 +176,63 @@ fun AdminDashboardScreen(
                     )
                     MetricRow(
                         AdminMetric("Completed payments", data.completedPaymentsCount.toString()),
-                        AdminMetric("Recorded value", "KES \${data.totalRevenueKes}")
+                        AdminMetric("Recorded value", "KES ${data.totalRevenueKes}")
                     )
                 }
             }
 
             if (overview != null) {
-                AdminSection("Curriculum library", "\${corpus.size} published records") {
+                AdminSection("Curriculum library", "${corpus.size} published records") {
                     if (corpus.isEmpty()) EmptyState("No published curriculum records were returned by the backend.")
                     corpus.take(8).forEach { unit ->
                         RecordItem(
-                            title = "\${unit.grade} · \${unit.learningArea}",
-                            detail = "\${unit.strandTitle} / \${unit.subStrandTitle}",
-                            supporting = "Source: \${unit.sourceTitle}"
+                            title = "${unit.grade} · ${unit.learningArea}",
+                            detail = "${unit.strandTitle} / ${unit.subStrandTitle}",
+                            supporting = "Source: ${unit.sourceTitle}"
                         )
                         Text(
-                            "SHA-256 · \${unit.contentHash}",
+                            "SHA-256 · ${unit.contentHash}",
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
-                    if (corpus.size > 8) SectionFootnote("Showing 8 of \${corpus.size} records.")
+                    if (corpus.size > 8) SectionFootnote("Showing 8 of ${corpus.size} records.")
                 }
 
-                AdminSection("Payment activity", "\${payments.size} records") {
+                AdminSection("Payment activity", "${payments.size} records") {
                     if (payments.isEmpty()) EmptyState("No payment records were returned by the backend.")
                     payments.take(8).forEach { payment ->
                         RecordItem(
-                            title = "\${payment.provider} · KES \${payment.amountKes}",
-                            detail = "Status: \${payment.status}",
-                            supporting = "Transaction: \${payment.transactionId}"
+                            title = "${payment.provider} · KES ${payment.amountKes}",
+                            detail = "Status: ${payment.status}",
+                            supporting = "Transaction: ${payment.transactionId}"
                         )
                         Text(
-                            "Receipt: \${payment.receiptNumber ?: "Not recorded"}",
+                            "Receipt: ${payment.receiptNumber ?: "Not recorded"}",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
-                    if (payments.size > 8) SectionFootnote("Showing 8 of \${payments.size} records.")
+                    if (payments.size > 8) SectionFootnote("Showing 8 of ${payments.size} records.")
                     SectionFootnote("Payment history does not indicate provider connectivity or webhook health.")
                 }
 
-                AdminSection("Account directory", "\${users.size} records") {
+                AdminSection("Account directory", "${users.size} records") {
                     if (users.isEmpty()) EmptyState("No user records were returned by the backend.")
                     users.take(8).forEach { user ->
                         RecordItem(
                             title = user.email.ifBlank { "Phone-registered account" },
-                            detail = "Role: \${user.role}",
-                            supporting = "Account ID: \${user.userId}"
+                            detail = "Role: ${user.role}",
+                            supporting = "Account ID: ${user.userId}"
                         )
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
-                    if (users.size > 8) SectionFootnote("Showing 8 of \${users.size} records.")
+                    if (users.size > 8) SectionFootnote("Showing 8 of ${users.size} records.")
                 }
 
-                AdminSection("Discussion moderation", "\${moderationQueue.size} pending") {
+                AdminSection("Discussion moderation", "${moderationQueue.size} pending") {
                     moderationActionError?.let { Text(it, color = MaterialTheme.colorScheme.error) }
                     moderationError?.let { error ->
                         Text("Moderation queue unavailable: $error", color = MaterialTheme.colorScheme.error)
@@ -243,12 +243,12 @@ fun AdminDashboardScreen(
                     moderationQueue.forEach { item ->
                         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                             Text(
-                                "\${item.grade} · \${item.subject}",
+                                "${item.grade} · ${item.subject}",
                                 style = MaterialTheme.typography.labelMedium,
                                 color = MaterialTheme.colorScheme.primary
                             )
                             Text(item.threadTitle, style = MaterialTheme.typography.titleSmall)
-                            Text("By \${item.authorHandle}", style = MaterialTheme.typography.bodySmall)
+                            Text("By ${item.authorHandle}", style = MaterialTheme.typography.bodySmall)
                             Text(item.text, style = MaterialTheme.typography.bodyMedium)
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
@@ -301,22 +301,22 @@ fun AdminDashboardScreen(
                     SectionFootnote("Moderation decisions use authenticated endpoints and are recorded in the backend audit trail.")
                 }
 
-                AdminSection("Security audit trail", "\${auditLogs.size} records") {
+                AdminSection("Security audit trail", "${auditLogs.size} records") {
                     if (auditLogs.isEmpty()) EmptyState("No audit events were returned by the backend.")
                     auditLogs.take(10).forEach { event ->
                         RecordItem(
                             title = event.action,
-                            detail = "Actor role: \${event.actorRole}",
-                            supporting = "Target: \${event.targetId}"
+                            detail = "Actor role: ${event.actorRole}",
+                            supporting = "Target: ${event.targetId}"
                         )
                         Text(
-                            "Event ID: \${event.logId}",
+                            "Event ID: ${event.logId}",
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                         HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                     }
-                    if (auditLogs.size > 10) SectionFootnote("Showing 10 of \${auditLogs.size} records.")
+                    if (auditLogs.size > 10) SectionFootnote("Showing 10 of ${auditLogs.size} records.")
                 }
             }
             Spacer(Modifier.height(8.dp))
