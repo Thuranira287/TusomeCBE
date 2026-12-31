@@ -157,7 +157,7 @@ The previous Grades 4–9 maximum-set validation has been replaced by grade_subj
 | 4–6 | Upper Primary | English, Kiswahili, Mathematics, Science and Technology, Agriculture, Social Studies, Creative Arts; separate Religious Education options |
 | 7–9 | Junior School | English, Kiswahili, Mathematics, Integrated Science, Social Studies, Agriculture, Pre-Technical Studies, Creative Arts and Sports; separate Religious Education options |
 
-Optional language listings are recorded per grade in the registry. Grade 9's current online catalogue section lists Hindu Religious Education and Islamic Religious Education but does not list Christian Religious Education. Grade 9 CRE is therefore marked unresolved and is not treated as verified until its exact grade-specific design/listing is confirmed.
+Optional language listings are recorded per grade in the registry. The current online Grade 9 catalogue section lists Hindu Religious Education and Islamic Religious Education but omits Christian Religious Education. The registry separately records a KICD-hosted Grade 9 CRE design PDF whose cover identifies it as the Grade 9 Junior School CRE design; this direct grade-specific document evidence supports CRE subject eligibility while the catalogue-page omission remains visible for reviewer awareness. This is subject-availability evidence only and does not establish lesson-level strand, outcome, sequence or assessment alignment.
 
 This audit confirms subject availability in the KICD online catalogue only. It does not claim that any Tusome lesson is aligned to a specific strand, sub-strand, specific learning outcome, sequence or assessment rubric. Those claims require review against the exact grade-specific design. Catalogue metadata remains online-reference-only; KICD design content is not copied, downloaded or ingested without source-specific written permission.
 
@@ -192,7 +192,7 @@ The Senior School content registry also classifies English and Kiswahili lesson 
 ## Coverage and verification limits
 
 - Grade 5 now has original starter lessons in Science and Technology, Social Studies, Creative Arts and Agriculture. These are samples, not complete courses.
-- Grades 4–9 now use explicit grade-level catalogue subject lists rather than a single maximum subject set. Grade 9 CRE remains unresolved.
+- Grades 4–9 now use explicit grade-level catalogue subject lists rather than a single maximum subject set. Grade 9 CRE subject eligibility is supported by a separate KICD-hosted Grade 9 design PDF, while the omission from the current online catalogue page remains documented; lesson-level alignment is not inferred.
 - Senior School subject availability, compulsory core requirements and pathway-elective classification are maintained separately. The subject catalogue does not imply that every school offers every elective.
 - All new original lessons remain pending administrator review. No pending lesson is learner content.
 
