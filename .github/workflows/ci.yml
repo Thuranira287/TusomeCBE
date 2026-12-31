@@ -62,7 +62,20 @@ jobs:
           DATABASE_PASSWORD: test
         run: bash ./gradlew :backend:build --no-daemon
       - name: Build Android debug APK
-        run: bash ./gradlew :androidApp:assembleDebug --no-daemon
+        env:
+          TUTOR_BACKEND_BASE_URL: https://tusomecbe.onrender.com
+          CONTENT_BASE_URL: ${{ vars.CONTENT_BASE_URL }}
+        run: |
+          bash ./gradlew :androidApp:assembleDebug --no-daemon \
+            -PTUTOR_BACKEND_BASE_URL="$TUTOR_BACKEND_BASE_URL" \
+            -PCONTENT_BASE_URL="$CONTENT_BASE_URL"
+      - name: Upload Android debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: tusome-android-debug-${{ github.sha }}
+          path: androidApp/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 30
 
   curriculum:
     runs-on: ubuntu-latest
