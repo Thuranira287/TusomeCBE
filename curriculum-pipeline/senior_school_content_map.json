@@ -1345,6 +1345,51 @@
       "subject": "Wood Technology",
       "role": "PATHWAY_ELECTIVE",
       "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-building-construction-setting-out-from-drawings",
+      "grade": "10",
+      "subject": "Building Construction",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g10-essential-mathematics-proportional-reasoning",
+      "grade": "10",
+      "subject": "Essential Mathematics",
+      "role": "CORE_SELECTION_OPTION",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
+    },
+    {
+      "lesson_id": "g11-core-mathematics-function-model-comparison",
+      "grade": "11",
+      "subject": "Core Mathematics",
+      "role": "CORE_SELECTION_OPTION",
+      "selection_group": "mathematics_core",
+      "selection_option": "CORE_MATHEMATICS"
+    },
+    {
+      "lesson_id": "g11-electricity-diagnosing-low-voltage-circuit-faults",
+      "grade": "11",
+      "subject": "Electricity",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
+    },
+    {
+      "lesson_id": "g12-essential-mathematics-financial-planning-interest",
+      "grade": "12",
+      "subject": "Essential Mathematics",
+      "role": "CORE_SELECTION_OPTION",
+      "selection_group": "mathematics_core",
+      "selection_option": "ESSENTIAL_MATHEMATICS"
+    },
+    {
+      "lesson_id": "g12-metalwork-dimensional-tolerance-inspection",
+      "grade": "12",
+      "subject": "Metalwork",
+      "role": "PATHWAY_ELECTIVE",
+      "pathway": "STEM"
     }
   ],
   "core_selection_groups": [
