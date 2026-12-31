@@ -95,13 +95,13 @@
     {
       "question_id": "g10-hre-purusharthas-life-choices-a1",
       "prompt": "Complete a four-lens decision map and justify a recommendation.",
-      "expected_answer": "Four accurate aims (4), relevant questions (4), reasoned recommendation (4), cultural nuance (3).",
+      "expected_answer": "Award 1 mark for accurately identifying each of dharma, artha, kama and moksha (4); 1 mark for each relevant question or consideration linked to an aim (4); 4 for a feasible recommendation supported by reasoning about the fictional case; and 3 for acknowledging contextual variation and avoiding claims that all Hindu communities interpret the aims identically.",
       "mark_allocation": 15
     },
     {
       "question_id": "g10-hre-purusharthas-life-choices-a2",
       "prompt": "Explain one limitation of using the four aims as a checklist.",
-      "expected_answer": "Meanings vary and the framework does not remove contextual ethical judgement.",
+      "expected_answer": "Award 2 marks for identifying a limitation of treating the aims as a checklist; 2 for explaining that interpretations and emphases vary by context or tradition; and 1 for applying that limitation to a relevant decision.",
       "mark_allocation": 5
     }
   ],
@@ -126,5 +126,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
   },
-  "content_hash": "c619f050506fa91dfe8355bcc20154808aada6eb69e74691c4b5e84de586c9dc"
+  "content_hash": "0b2675c0009a7e8c3c36c4bd11e6c7a209036196287d2fe23cf1fcd83663369d"
 }
