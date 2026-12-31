@@ -11,8 +11,9 @@
     "Explain how technical drawings communicate information and identify basic conventions used in simple designs."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can produce a clear technical drawing with a suitable title or view, neat outlines and accurate labels.",
+    "I can add dimensions with consistent units and use a stated scale or line convention correctly where required.",
+    "I can explain what information the drawing communicates and identify details or specifications that it does not provide."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "6f5400f1955754cdd08cb67e67142ad77d61fe751b42a46fed887ca516238938",
+  "content_hash": "b66940c8fdd4e2ff00cb79fead48e75fe344dfb0d5b8d859322b15ebd8637153",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
