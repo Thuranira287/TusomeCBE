@@ -11,8 +11,10 @@
     "Examine how evidence, consultation and civic values improve community decisions."
   ],
   "success_criteria": [
-    "I can examine how evidence, consultation and civic values improve community decisions.",
-    "I can support my explanation with evidence and identify one limitation or safety consideration."
+    "I can identify affected groups and explain why their views should be considered in a public decision.",
+    "I can distinguish direct evidence from an assumption and identify information that is still missing.",
+    "I can recommend a fair consultation process that protects minority interests and explains how views will be considered.",
+    "I can identify records, reasons and follow-up responsibilities that make a decision accountable."
   ],
   "key_vocabulary": [
     {
@@ -87,13 +89,13 @@
     {
       "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-a1",
       "prompt": "Why is public participation important?",
-      "expected_answer": "It brings in information and views decision-makers may otherwise miss.",
+      "expected_answer": "Award 1 mark for explaining that participation brings in views from affected people or groups; 1 for explaining how it can reveal information decision-makers may otherwise miss; 1 for linking participation to fairness or inclusion; and 1 for recognising that decision-makers should explain how the views informed the final decision.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-history-and-citizenship-evidence-civic-values-public-decisions-a2",
       "prompt": "How can accountability be strengthened?",
-      "expected_answer": "Publish reasons, records and follow-up responsibilities.",
+      "expected_answer": "Award 2 marks for publishing clear reasons for the decision and how evidence was considered; 1 for keeping accessible, accurate records of the process; 1 for naming who is responsible for each follow-up action; 1 for setting a way to monitor or report progress; and 1 for allowing affected people to understand or question the outcome through an appropriate channel.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "c561355f64387517a903553149617ca16c9fd368e7f435c7370dfd8e8228edb5"
+  "content_hash": "43d6a1f79b7cbc1b7072bff387664a83fdd2250074a0e2710a0ce25ce29ad061"
 }
