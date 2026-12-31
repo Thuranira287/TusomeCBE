@@ -3,15 +3,14 @@ package co.tusome.cbe.ui.components
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.semantics.heading
@@ -22,7 +21,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.i18n.Strings
 import co.tusome.cbe.ui.theme.LocalAppLanguage
-import co.tusome.cbe.ui.theme.TusomePalette
 import co.tusome.cbe.ui.theme.TusomeSpacing
 import org.jetbrains.compose.resources.painterResource
 import tusomecbe.shared.generated.resources.Res
@@ -86,22 +84,11 @@ fun TusomeBrandHeader(
             modifier = Modifier.semantics { heading() }
         )
         Spacer(Modifier.height(TusomeSpacing.xs))
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp)
-        ) {
-            Box(
-                modifier = Modifier
-                    .size(6.dp)
-                    .clip(CircleShape)
-                    .background(TusomePalette.WarmOrange)
-            )
-            Text(
-                text = Strings.get("tagline", lang),
-                style = MaterialTheme.typography.bodyMedium,
-                color = taglineColor,
-                textAlign = if (centered) TextAlign.Center else TextAlign.Start
-            )
-        }
+        Text(
+            text = Strings.get("tagline", lang),
+            style = MaterialTheme.typography.bodyMedium,
+            color = taglineColor,
+            textAlign = if (centered) TextAlign.Center else TextAlign.Start
+        )
     }
 }

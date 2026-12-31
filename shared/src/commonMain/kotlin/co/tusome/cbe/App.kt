@@ -1,15 +1,22 @@
 package co.tusome.cbe
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AutoAwesome
+import androidx.compose.material.icons.filled.CreditCard
+import androidx.compose.material.icons.filled.FamilyRestroom
+import androidx.compose.material.icons.filled.Forum
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import co.tusome.cbe.di.appModule
 import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
 import co.tusome.cbe.domain.model.SeniorSchoolPathway
 import co.tusome.cbe.i18n.AppLanguage
-import co.tusome.cbe.i18n.Strings
 import co.tusome.cbe.platform.BackPressHandler
 import co.tusome.cbe.ui.admin.AdminDashboardScreen
 import co.tusome.cbe.ui.auth.AuthScreen
@@ -355,7 +362,6 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
 
 @Composable
 private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack: MutableList<Screen>, examTerm: String? = null) {
-    val lang = ctx.appLanguage()
     Column(modifier = Modifier.fillMaxSize()) {
         Box(modifier = Modifier.weight(1f)) {
             when (activeTab) {
@@ -382,13 +388,52 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 MainTab.CAREERS -> CareerGuidanceScreen(ctx.pathway, ctx.electives)
             }
         }
-        NavigationBar {
-            NavigationBarItem(selected = activeTab == MainTab.HOME, onClick = { backStack.add(Screen.Home(ctx)) }, icon = {}, label = { Text("Home") })
-            NavigationBarItem(selected = activeTab == MainTab.TUTOR, onClick = { backStack.add(Screen.Tutor(ctx)) }, icon = {}, label = { Text(Strings.get("tutor_title", lang)) })
-            NavigationBarItem(selected = activeTab == MainTab.DISCUSS, onClick = { backStack.add(Screen.DiscussionList(ctx)) }, icon = {}, label = { Text(Strings.get("discussions_title", lang)) })
-            NavigationBarItem(selected = false, onClick = { backStack.add(Screen.LearnerProfile(ctx)) }, icon = {}, label = { Text("Profile") })
-            NavigationBarItem(selected = false, onClick = { backStack.add(Screen.GuardianRequests(ctx)) }, icon = {}, label = { Text("Family") })
-            NavigationBarItem(selected = false, onClick = { backStack.add(Screen.Subscription()) }, icon = {}, label = { Text("Subscription") })
+        NavigationBar(
+            containerColor = MaterialTheme.colorScheme.surface,
+            tonalElevation = 3.dp
+        ) {
+            NavigationBarItem(
+                selected = activeTab == MainTab.HOME,
+                onClick = { backStack.add(Screen.Home(ctx)) },
+                icon = { Icon(Icons.Default.Home, contentDescription = "Home") },
+                label = { Text("Home", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                alwaysShowLabel = false
+            )
+            NavigationBarItem(
+                selected = activeTab == MainTab.TUTOR,
+                onClick = { backStack.add(Screen.Tutor(ctx)) },
+                icon = { Icon(Icons.Default.AutoAwesome, contentDescription = "AI Tutor") },
+                label = { Text("Tutor", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                alwaysShowLabel = false
+            )
+            NavigationBarItem(
+                selected = activeTab == MainTab.DISCUSS,
+                onClick = { backStack.add(Screen.DiscussionList(ctx)) },
+                icon = { Icon(Icons.Default.Forum, contentDescription = "Discussions") },
+                label = { Text("Talk", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                alwaysShowLabel = false
+            )
+            NavigationBarItem(
+                selected = false,
+                onClick = { backStack.add(Screen.LearnerProfile(ctx)) },
+                icon = { Icon(Icons.Default.Person, contentDescription = "Profile") },
+                label = { Text("Profile", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                alwaysShowLabel = false
+            )
+            NavigationBarItem(
+                selected = false,
+                onClick = { backStack.add(Screen.GuardianRequests(ctx)) },
+                icon = { Icon(Icons.Default.FamilyRestroom, contentDescription = "Family") },
+                label = { Text("Family", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                alwaysShowLabel = false
+            )
+            NavigationBarItem(
+                selected = false,
+                onClick = { backStack.add(Screen.Subscription()) },
+                icon = { Icon(Icons.Default.CreditCard, contentDescription = "Subscription") },
+                label = { Text("Plan", maxLines = 1, style = MaterialTheme.typography.labelSmall.copy(fontSize = 10.sp)) },
+                alwaysShowLabel = false
+            )
         }
     }
 }

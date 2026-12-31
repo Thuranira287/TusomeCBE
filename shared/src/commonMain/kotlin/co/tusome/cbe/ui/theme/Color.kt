@@ -3,29 +3,30 @@ package co.tusome.cbe.ui.theme
 import androidx.compose.ui.graphics.Color
 
 object TusomePalette {
-    // Core brand tokens
-    val PrimaryBlue = Color(0xFF1756A9)
-    val DeepNavy = Color(0xFF102D55)
-    val SecondaryBlue = Color(0xFF2876D2)
-    val WarmOrange = Color(0xFFF59E0B)
+    // Brand palette: confident navy, clear blue and a restrained teal accent.
+    val PrimaryBlue = Color(0xFF1769AA)
+    val DeepNavy = Color(0xFF102A43)
+    val SecondaryBlue = Color(0xFF2F80C5)
+    val Teal = Color(0xFF0F766E)
+    val WarmOrange = Color(0xFFF2A93B)
 
     // Light surfaces & text
-    val BackgroundLight = Color(0xFFF5F8FC)
+    val BackgroundLight = Color(0xFFF6F8FB)
     val SurfaceLight = Color(0xFFFFFFFF)
-    val SurfaceSoftBlueLight = Color(0xFFEAF2FD)
-    val SurfaceNeutralLight = Color(0xFFF0F4F9)
-    val OutlineLight = Color(0xFFD6E0EC)
-    val PrimaryTextLight = Color(0xFF172B45)
-    val SecondaryTextLight = Color(0xFF66758A)
+    val SurfaceSoftBlueLight = Color(0xFFEAF3FC)
+    val SurfaceNeutralLight = Color(0xFFF0F4F8)
+    val OutlineLight = Color(0xFFE0E7EF)
+    val PrimaryTextLight = Color(0xFF172B3A)
+    val SecondaryTextLight = Color(0xFF64748B)
 
     // Dark surfaces & text
-    val BackgroundDark = Color(0xFF091526)
-    val SurfaceDark = Color(0xFF102544)
-    val SurfaceElevatedDark = Color(0xFF16325C)
-    val SurfaceSoftBlueDark = Color(0xFF1A3A6E)
-    val OutlineDark = Color(0xFF2B4C7E)
-    val PrimaryTextDark = Color(0xFFF5F8FC)
-    val SecondaryTextDark = Color(0xFFAEBED4)
+    val BackgroundDark = Color(0xFF0B1725)
+    val SurfaceDark = Color(0xFF122337)
+    val SurfaceElevatedDark = Color(0xFF1A3048)
+    val SurfaceSoftBlueDark = Color(0xFF1A3A58)
+    val OutlineDark = Color(0xFF30465D)
+    val PrimaryTextDark = Color(0xFFF4F7FB)
+    val SecondaryTextDark = Color(0xFFB5C2D0)
 
     // Semantic status tokens
     val Success = Color(0xFF16845B)
