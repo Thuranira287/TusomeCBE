@@ -1,1 +1,126 @@
-{"schema_version":1,"lesson_id":"g10-english-evaluating-counterarguments-editorial","grade":"10","learning_area":"English","topic":"Evaluating counterarguments in an editorial","sequence":2,"language":"en","estimated_minutes":50,"learning_intentions":["Evaluate how an editorial presents a claim, supports it with evidence and responds to a counterargument."],"success_criteria":["Evaluate how an editorial presents a claim, supports it with evidence and responds to a counterargument.","I can use subject-specific evidence or language accurately and explain my reasoning."],"key_vocabulary":[{"term":"claim","meaning":"A position or point an author wants readers to accept."},{"term":"evidence","meaning":"Information used to support a claim."},{"term":"counterargument","meaning":"A reasoned opposing position."},{"term":"rebuttal","meaning":"A response explaining why an opposing argument is limited or unconvincing."}],"sections":[{"section_type":"introduction","heading":"Purpose and prior knowledge","body":"Introduce evaluating counterarguments in an editorial with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."},{"section_type":"explanation","heading":"Key concepts","body":"Distinguish a writer's claim from supporting evidence and examples. A counterargument presents a credible alternative view; a rebuttal responds to it with reasoning and evidence. Check whether sources are relevant and whether language is fair rather than misleading."},{"section_type":"guided_practice","heading":"Collaborative subject task","body":"Groups annotate a short teacher-created editorial about a school environmental proposal. Mark the claim, two pieces of evidence, one counterargument and the rebuttal. Discuss whether the response addresses the opposing point fairly."},{"section_type":"independent_practice","heading":"Individual application","body":"Write a 180–220 word balanced editorial paragraph presenting a claim, relevant evidence, a fair counterargument and a reasoned rebuttal. Use linking expressions and avoid unsupported generalisations."},{"section_type":"reflection","heading":"Review and self-check","body":"Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."}],"practice_questions":[{"question_id":"g10-english-evaluating-counterarguments-editorial-p1","prompt":"What is a counterargument?","expected_answer":"A reasoned opposing position.","explanation":"Identify the position it challenges.","difficulty":"FOUNDATION"},{"question_id":"g10-english-evaluating-counterarguments-editorial-p2","prompt":"How does a rebuttal differ from merely repeating a claim?","expected_answer":"A rebuttal responds to the opposing reason with evidence or logical explanation.","explanation":"Link the response to the counterargument.","difficulty":"DEVELOPING"},{"question_id":"g10-english-evaluating-counterarguments-editorial-p3","prompt":"Why evaluate the quality of evidence?","expected_answer":"Relevant and credible evidence makes a claim more reliable.","explanation":"Check source relevance and whether the evidence supports the claim.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g10-english-evaluating-counterarguments-editorial-a1","prompt":"Annotate the supplied editorial to identify claim, evidence, counterargument and rebuttal.","expected_answer":"Correct claim (2), evidence (4), counterargument (3), rebuttal (3), explanation (3).","mark_allocation":15},{"question_id":"g10-english-evaluating-counterarguments-editorial-a2","prompt":"Write a balanced 180–220 word editorial paragraph.","expected_answer":"Clear claim (3), relevant evidence (3), fair counterargument (3), reasoned rebuttal (3), coherence and language (3).","mark_allocation":15}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-28T20:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorized administrator approval; not available for learner publication."},"content_hash":"c761e026f48297de239e2a74f3186e57937bad335a54973d66d2c646adbbe284"}
+{
+  "schema_version": 1,
+  "lesson_id": "g10-english-evaluating-counterarguments-editorial",
+  "grade": "10",
+  "learning_area": "English",
+  "topic": "Evaluating counterarguments in an editorial",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Evaluate how an editorial presents a claim, supports it with evidence and responds to a counterargument."
+  ],
+  "success_criteria": [
+    "Evaluate how an editorial presents a claim, supports it with evidence and responds to a counterargument.",
+    "I can use subject-specific evidence or language accurately and explain my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "claim",
+      "meaning": "A position or point an author wants readers to accept."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Information used to support a claim."
+    },
+    {
+      "term": "counterargument",
+      "meaning": "A reasoned opposing position."
+    },
+    {
+      "term": "rebuttal",
+      "meaning": "A response explaining why an opposing argument is limited or unconvincing."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and prior knowledge",
+      "body": "Introduce evaluating counterarguments in an editorial with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts",
+      "body": "Distinguish a writer's claim from supporting evidence and examples. A counterargument presents a credible alternative view; a rebuttal responds to it with reasoning and evidence. Check whether sources are relevant and whether language is fair rather than misleading."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Collaborative subject task",
+      "body": "Using the lunch-time library editorial in the worked example, work in pairs to mark the central claim, each supporting reason, the counterargument, the rebuttal and the condition placed on the proposal. Decide whether the rebuttal directly addresses the staffing concern. Identify one piece of additional evidence the school would need before deciding, such as a safe duty rota or a record of learner demand."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Individual application",
+      "body": "Write a 180–220 word balanced editorial paragraph on a school or community proposal. State a clear claim, support it with at least one relevant and verifiable example or piece of evidence, present a fair counterargument, and respond with a reasoned rebuttal. Acknowledge a genuine limitation where appropriate. Do not invent survey results, quotations or statistics; identify any evidence that would still need to be collected."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and self-check",
+      "body": "Underline your claim, label each reason and its evidence, place brackets around the counterargument, and box the rebuttal. Check whether the rebuttal answers the opposing point directly. Circle any statistic or factual statement that needs a source or verification."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example: claim, counterargument and rebuttal",
+      "body": "Read this original fictional editorial excerpt about a proposed lunch-time library opening. “The school should keep the library open during lunch on two days each week. Learners who need a quiet place can read or complete assignments, and a supervised trial could help the school check demand before making a permanent decision. Some staff may argue that opening the library adds supervision duties during a busy break. That concern is reasonable. However, a short trial with a published duty rota would show whether the arrangement is manageable; if staffing cannot be arranged safely, the trial should not proceed. The school should therefore test the proposal only when supervision is confirmed.” The central claim is that the school should test limited lunch-time opening. The quiet study space and supervised trial are reasons supporting it. The concern about extra staff duties is the counterargument. The response about a limited trial and duty rota is the rebuttal because it addresses the concern rather than ignoring it. The final condition recognises a limit instead of claiming the proposal will work in every circumstance."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-english-evaluating-counterarguments-editorial-p1",
+      "prompt": "What is a counterargument?",
+      "expected_answer": "A reasoned opposing position.",
+      "explanation": "Identify the position it challenges.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-english-evaluating-counterarguments-editorial-p2",
+      "prompt": "How does a rebuttal differ from merely repeating a claim?",
+      "expected_answer": "A rebuttal responds to the opposing reason with evidence or logical explanation.",
+      "explanation": "Link the response to the counterargument.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-english-evaluating-counterarguments-editorial-p3",
+      "prompt": "Why evaluate the quality of evidence?",
+      "expected_answer": "Relevant and credible evidence makes a claim more reliable.",
+      "explanation": "Check source relevance and whether the evidence supports the claim.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-english-evaluating-counterarguments-editorial-a1",
+      "prompt": "Read the fictional editorial excerpt in the worked example about opening the school library during lunch. Identify the writer's central claim (2 marks), two supporting reasons (4 marks), the counterargument (3 marks), the rebuttal (3 marks), and explain whether the rebuttal addresses the counterargument fairly (3 marks).",
+      "expected_answer": "Claim: test opening the library during lunch on two days each week (2). Supporting reasons: provides a quiet place for reading/assignments and allows a supervised trial to measure demand (2 marks each). Counterargument: extra supervision duties during a busy break (3). Rebuttal: a limited trial with a published duty rota could test manageability, and it should not proceed without safe staffing (3). Explanation: it acknowledges the staffing concern and proposes a conditional way to test it rather than dismissing it (3).",
+      "mark_allocation": 15
+    },
+    {
+      "question_id": "g10-english-evaluating-counterarguments-editorial-a2",
+      "prompt": "Write a balanced 180–220 word editorial paragraph on a school or community proposal. Include a clear claim, relevant evidence, a fair counterargument, a reasoned rebuttal and a limitation or condition. (15 marks)",
+      "expected_answer": "Clear, focused claim (3); relevant and accurately represented evidence (3); fair explanation of an opposing position (3); rebuttal that directly addresses the opposing reason (3); coherent organisation, suitable linking language and a fair acknowledgement of limitations (3).",
+      "mark_allocation": 15
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T20:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
+  },
+  "content_hash": "03e4366138a04e42222b65d4a6d7ffa182793a9ad6ceece26e808dc3b79480e1"
+}
