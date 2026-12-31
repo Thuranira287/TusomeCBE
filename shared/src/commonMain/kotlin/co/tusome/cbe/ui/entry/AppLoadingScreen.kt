@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -37,10 +36,10 @@ fun AppLoadingScreen() {
             ) {
                 TusomeBrandHeader(logoSize = 104.dp)
                 Spacer(Modifier.height(32.dp))
-                CircularProgressIndicator(
-                    modifier = Modifier.padding(4.dp),
+                LinearProgressIndicator(
+                    modifier = Modifier.fillMaxWidth(0.58f).height(5.dp),
                     color = MaterialTheme.colorScheme.primary,
-                    strokeWidth = 3.dp
+                    trackColor = MaterialTheme.colorScheme.surfaceVariant
                 )
                 Spacer(Modifier.height(20.dp))
                 Text(
