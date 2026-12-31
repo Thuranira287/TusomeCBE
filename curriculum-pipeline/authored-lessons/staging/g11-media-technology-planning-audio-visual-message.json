@@ -11,8 +11,9 @@
     "Plan a short audio-visual message with audience, purpose, sequence and ethical media choices."
   ],
   "success_criteria": [
-    "Plan a short audio-visual message with audience, purpose, sequence and ethical media choices.",
-    "I can explain a relevant example and identify one limitation, context or safety consideration."
+    "I can plan a short audio-visual message by identifying its audience, purpose and a logical sequence of visual and spoken information.",
+    "I can create a six-frame storyboard in which each frame contributes relevant, accurate information and supports a clear beginning, message and closing action.",
+    "I can complete pre-publication checks for factual accuracy, captions/contrast/audio accessibility, informed consent, media licences and attribution, and identify evidence that each check was completed."
   ],
   "key_vocabulary": [
     {
@@ -87,14 +88,14 @@
     {
       "question_id": "g11-media-technology-planning-audio-visual-message-a1",
       "prompt": "Create a six-frame storyboard outline for a short school announcement. For each frame, state the visual action and the information the audience should receive. (5 marks)",
-      "expected_answer": "Frames should have a logical beginning, essential message and clear closing/action; visuals and text should reinforce the intended information without adding unsupported details.",
-      "mark_allocation": 4
+      "expected_answer": "Marking guide (5 marks): 1 mark for a clear opening/context; 2 marks for a logical sequence of visual actions that communicate the essential announcement accurately; 1 mark for a clear closing or action for the audience; 1 mark for matching visual/text information without unsupported claims.",
+      "mark_allocation": 5
     },
     {
       "question_id": "g11-media-technology-planning-audio-visual-message-a2",
       "prompt": "List three pre-publication checks for facts, accessibility and media rights, and explain the evidence needed to show each check was completed. (5 marks)",
-      "expected_answer": "Fact check against an authorised source/script; accessibility check such as captions, contrast and audio clarity; rights check for consent, licences and attribution. Evidence may include a signed/recorded approval, caption review and completed asset log.",
-      "mark_allocation": 6
+      "expected_answer": "Marking guide (5 marks): 1 mark for checking facts against an authorised source or approved script; 1 mark for checking captions and visual/audio accessibility; 1 mark for confirming consent for identifiable people; 1 mark for verifying licences/permission for third-party media; 1 mark for recording evidence such as a reviewed caption file, consent record or asset/attribution log.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -118,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "ea4e817e62e3e89430af79c332195bdda1edd4ff64737cc071ccb8e9478c5889"
+  "content_hash": "271d8b58298fe7b86900b1bcd577a900623521c68655af6107a565382ce0e71b"
 }
