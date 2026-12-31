@@ -39,17 +39,17 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano",
-      "body": "Soma kifungu kuhusu uhifadhi wa maji. Tambua wazo kuu, chagua maelezo matatu yanayoliunga mkono, kisha andika muhtasari wa sentensi nne."
+      "body": "Soma kifungu hiki cha mfano kuhusu uhifadhi wa maji: “Shule ya Mwangaza ilianzisha mfumo wa kuvuna maji ya mvua. Paa la maktaba linaelekeza maji kwenye tanki lenye mfuniko. Katika mwezi wa kwanza, tanki lilijazwa mara mbili. Maji hayo hutumika kusafisha sakafu na kumwagilia bustani; hayatumiki kunywa. Mfumo huo hupunguza matumizi ya maji ya bomba wakati wa mvua.” Wazo kuu ni kuwa shule inavuna na kutumia maji ya mvua kwa shughuli zisizo za kunywa. Maelezo saidizi ni paa kuelekeza maji kwenye tanki, tanki kujazwa mara mbili na matumizi ya maji kusafisha na kumwagilia. Muhtasari huhifadhi wazo kuu na maelezo muhimu bila kuongeza madai ambayo kifungu hakijataja."
     },
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Fanyeni shughuli hii kwa jozi. Mwanafunzi mmoja aeleze hatua au hoja; mwenzake aangalie kama jibu linatumia dhana sahihi. Badilishaneni majukumu na mjadili tofauti."
+      "body": "Someni kifungu cha mfano kuhusu uhifadhi wa maji kilicho kwenye sehemu ya “Mfano uliofafanuliwa”. Kwa pamoja: (1) pigia mstari sentensi inayoonyesha wazo kuu; (2) weka namba 1–3 kwenye maelezo yanayoliunga mkono; (3) weka mabano kwenye taarifa inayoweka mpaka wa matumizi ya maji; na (4) andika muhtasari wa sentensi mbili. Linganisha majibu na kifungu na ondoa maelezo yasiyounga mkono wazo kuu."
     },
     {
       "section_type": "independent_practice",
       "heading": "Mazoezi binafsi",
-      "body": "Andika muhtasari wa kifungu utakachopewa na mwalimu. Andika jibu lako kwa mpangilio na utoe sababu."
+      "body": "Tumia kifungu kipya atakachotoa mwalimu. Andika wazo kuu kwa sentensi moja, chagua maelezo saidizi mawili au matatu, kisha andika muhtasari wa sentensi mbili au tatu kwa maneno yako mwenyewe. Usiongeze taarifa ambazo hazipo kwenye kifungu."
     },
     {
       "section_type": "reflection",
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "c14bb4f81f3b8f4e4aed0e8eb2cdced25c9a27944ae0b0d541c17b812f30cd67",
+  "content_hash": "7a8ea05c7d2cda6838879c5e59e990898591a56c940cdc16bd328de140f7faf5",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
