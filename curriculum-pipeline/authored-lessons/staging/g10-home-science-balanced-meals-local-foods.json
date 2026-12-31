@@ -11,9 +11,9 @@
     "Plan a balanced meal using locally available foods while considering nutrition, budget, seasonality and food safety."
   ],
   "success_criteria": [
-    "Plan a balanced meal using locally available foods while considering nutrition, budget, seasonality and food safety.",
-    "Use evidence, vocabulary or calculations to support an explanation.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can plan a varied meal using the foods and prices supplied, calculate its total cost and cost per serving, and show that the plan stays within the stated budget.",
+    "I can explain how the selected foods contribute variety and identify a reasonable adaptation for availability, affordability or a stated dietary need without making assumptions about a household.",
+    "I can describe a safe preparation sequence that separates raw and ready-to-eat foods and includes hand, utensil, water and storage hygiene."
   ],
   "key_vocabulary": [
     {
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "6078cacd6d6272ccedae50c0ce5b4895bccb0105afa959e0d5d139c32bceb6eb"
+  "content_hash": "029217a17dab3df33492ec3409ce86d6ca87b090e0e3fe0206db9c9b5b630eba"
 }
