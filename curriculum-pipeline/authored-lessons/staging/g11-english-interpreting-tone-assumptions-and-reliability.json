@@ -12,8 +12,11 @@
     "Identify tone, assumptions, omissions and evidence that affect reliability."
   ],
   "success_criteria": [
-    "Compare how two original short texts frame the same community issue for different audiences.",
-    "Identify tone, assumptions, omissions and evidence that affect reliability."
+    "Identify the intended audience and purpose of each notice, citing one feature from each text.",
+    "Compare the notices' tone using at least two specific words or phrases as evidence.",
+    "Distinguish each explicit claim from an implied assumption and identify one relevant omission.",
+    "Judge the reliability and limits of each notice by separating stated facts, unsupported promises and information that needs corroboration.",
+    "Write two precise verification questions that address evidence missing from the notices."
   ],
   "key_vocabulary": [
     {
@@ -47,7 +50,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "Text A says, 'The new space will transform every learner's experience.' Text B says, 'The committee is reviewing a proposal; no decision has been made.' The first uses an expansive promise without evidence; the second limits its claim to the current status. Neither should be treated as proof of the eventual outcome.\n\nORIGINAL READING PACK — TWO FICTIONAL NOTICES\nNotice A: “Our brilliant new study corner will solve every learner's study problem. Everyone will benefit immediately.”\nNotice B: “The student committee is considering a supervised study corner for two afternoons each week. A four-week trial will be reviewed using attendance records and learner feedback.”\nThe notices concern the same proposal but differ in certainty, tone and evidence. Neither notice establishes that every learner will benefit.\n\nTEACHER-READ LISTENING SCRIPT\nStudent 1: The first notice sounds confident. It promises that every problem will be solved.\nStudent 2: That is a broad claim. It gives no evidence or conditions.\nStudent 1: The second notice is more cautious. It describes a trial and says how it will be reviewed.\nStudent 2: It still does not tell us whether the study corner will be affordable or accessible to all learners.\nStudent 1: So we should separate the proposal from what has actually been tested."
+      "body": "ORIGINAL READING PACK — TWO FICTIONAL NOTICES\nNotice A: “Our brilliant new study corner will solve every learner's study problem. Everyone will benefit immediately.”\nNotice B: “The student committee is considering a supervised study corner for two afternoons each week. A four-week trial will be reviewed using attendance records and learner feedback.”\nThe notices concern the same proposal but differ in certainty, tone and evidence. Neither notice establishes that every learner will benefit.\n\nTEACHER-READ LISTENING SCRIPT\nStudent 1: The first notice sounds confident. It promises that every problem will be solved.\nStudent 2: That is a broad claim. It gives no evidence or conditions.\nStudent 1: The second notice is more cautious. It describes a trial and says how it will be reviewed.\nStudent 2: It still does not tell us whether the study corner will be affordable or accessible to all learners.\nStudent 1: So we should separate the proposal from what has actually been tested."
     },
     {
       "section_type": "guided_practice",
@@ -124,5 +127,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "1a94fc7e59bc67a5854f4521fb2b1f8019c3b823796a8987853f8505eb9d0ce9"
+  "content_hash": "c81c93e361c3f5cae8e9cf084328cf513f2004e933116fc9782d89c69a63497c"
 }
