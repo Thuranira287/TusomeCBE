@@ -12,8 +12,11 @@
     "Kutathmini jinsi uteuzi wa maneno na mbinu za lugha unavyoathiri maana na hadhira."
   ],
   "success_criteria": [
-    "Kuchambua dhamira na mtazamo wa mwandishi kwa kutumia ushahidi kutoka katika matini asilia fupi.",
-    "Kutathmini jinsi uteuzi wa maneno na mbinu za lugha unavyoathiri maana na hadhira."
+    "Kutaja dhamira kuu inayojitokeza katika matini na kuieleza kwa sentensi moja.",
+    "Kubainisha mtazamo wa mwandishi kwa kurejelea angalau maneno au kauli mbili kutoka katika matini.",
+    "Kuchagua mbinu mbili za lugha na kueleza athari ya kila moja kwa maana au hadhira.",
+    "Kutofautisha ujumbe ulio wazi na maana inayodokezwa, huku ukitoa ushahidi wa matini.",
+    "Kuandika hitimisho linalounganisha dhamira, mtazamo na ushahidi bila kuongeza madai yasiyothibitishwa."
   ],
   "key_vocabulary": [
     {
@@ -52,7 +55,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Uchambuzi na mazoezi ya pamoja",
-      "body": "Kwa vikundi, weka alama kwenye maneno yanayojenga taswira na yale yanayoonyesha mtazamo. Andika dhamira inayowezekana, kisha toa ushahidi wa maneno mawili au zaidi. Linganisha tafsiri tofauti na tathmini ni ipi inayoungwa mkono vizuri zaidi.\n\nASSESSMENT RUBRIC — 20 MARKS\nKazi ya 1: uchambuzi wa matini (15): dhamira (3), mtazamo (3), ushahidi unaofaa (4), uchambuzi wa mbinu mbili za lugha na athari zake (5).\nKazi ya 2: hitimisho (5): kuunganisha hoja (2), kutumia ushahidi (2), kutumia lugha sanifu na inayoeleweka (1).\nTeacher reads the listening script twice at a natural pace; do not claim an audio recording exists. Apply approved accessibility accommodations consistently."
+      "body": "Kwa vikundi, weka alama kwenye maneno yanayojenga taswira na yale yanayoonyesha mtazamo. Andika dhamira inayowezekana, kisha toa ushahidi wa maneno mawili au zaidi. Linganisha tafsiri tofauti na tathmini ni ipi inayoungwa mkono vizuri zaidi.\n\nMWONGOZO WA UPIMAJI — ALAMA 20\nKazi ya 1: uchambuzi wa matini (15): dhamira (3), mtazamo (3), ushahidi unaofaa (4), uchambuzi wa mbinu mbili za lugha na athari zake (5).\nKazi ya 2: hitimisho (5): kuunganisha hoja (2), kutumia ushahidi (2), kutumia lugha sanifu na inayoeleweka (1).\nMwalimu asome maandishi ya kusikiliza mara mbili kwa kasi ya kawaida; asidai kuwa kuna rekodi ya sauti. Atumie marekebisho ya ufikivu yaliyoidhinishwa kwa uthabiti."
     },
     {
       "section_type": "independent_practice",
@@ -124,5 +127,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "fcde7fc7e314a32c2d3d4aeb03cd75e60ef871bee75b6cb1e8c092bc0aaf7723"
+  "content_hash": "9b4014ea3787358fd2ec735fd2e62d3bed07fbfef223ddf67cff4992b7f7cde7"
 }
