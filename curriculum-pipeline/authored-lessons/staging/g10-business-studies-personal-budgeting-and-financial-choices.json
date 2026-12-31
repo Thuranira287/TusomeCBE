@@ -11,7 +11,10 @@
     "Prepare a simple personal budget and explain how needs, wants, income and planned saving affect financial decisions."
   ],
   "success_criteria": [
-    "Prepare a simple personal budget and explain how needs, wants, income and planned saving affect financial decisions."
+    "I can identify fictional income and group planned expenses into essential needs and optional wants.",
+    "I can calculate total planned expenses and the remaining balance using consistent units and a stated period.",
+    "I can check whether a fictional budget fits available income and explain one adjustment if it does not.",
+    "I can explain how planned saving and unexpected costs may affect a budget without assuming extra income."
   ],
   "key_vocabulary": [
     {
@@ -86,7 +89,7 @@
     {
       "question_id": "g10-business-studies-personal-budgeting-and-financial-choices-a1",
       "prompt": "Prepare a balanced fictional budget and show the remaining balance.",
-      "expected_answer": "The totals must be calculated correctly and planned expenses must not exceed fictional income.",
+      "expected_answer": "Award 1 mark for stating a plausible fictional income and the period covered; 1 for listing relevant expenses and distinguishing essential needs from optional wants; 2 for correctly calculating total expenses with clear working; 1 for correctly calculating the remaining balance (income minus expenses); and 1 for showing that planned expenses do not exceed income or identifying a realistic adjustment to make the budget balance. Accept different internally consistent fictional figures.",
       "mark_allocation": 6
     }
   ],
@@ -105,7 +108,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "30cc8b091fb52284ccc904c2a8024885aeeda035efe3a027514ddbee4ab336a1",
+  "content_hash": "b2a3c75ef3ece8b557415d9905fbe4c555c3b7815f91e014586e9df466df91b5",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
