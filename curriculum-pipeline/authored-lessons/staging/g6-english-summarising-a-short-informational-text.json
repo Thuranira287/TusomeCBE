@@ -11,7 +11,9 @@
     "Write a concise summary that preserves the main idea and essential supporting points."
   ],
   "success_criteria": [
-    "I can explain summarising a short informational text using an example and justify my answer."
+    "I can identify the topic and main idea of an informational paragraph.",
+    "I can select essential details and leave out unrelated or repeated information.",
+    "I can write a concise summary in my own words without changing the meaning."
   ],
   "key_vocabulary": [
     {
@@ -37,12 +39,12 @@
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "A summary gives the important information in fewer words. First identify the topic. Then select the central idea and only the details needed to explain it. Leave out repeated examples, minor descriptions and personal reactions. Use your own wording without changing the meaning."
+      "body": "Read this original informational paragraph: “The school has planted trees along the eastern fence. Learners water the young trees on their class duty days. Mulch is placed around each tree to help the soil retain moisture. The gardening club also painted a noticeboard for its next meeting.” Topic: caring for the newly planted trees. Main idea: the school community is helping young trees grow. Essential details: learners water them on duty days and mulch helps the soil retain moisture. The noticeboard detail is not needed because it does not explain how the trees are cared for. A concise summary is: “The school community cares for newly planted trees by watering them regularly and using mulch to help the soil retain moisture.” This keeps the central message without copying every detail."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise with support",
-      "body": "Read a short text about saving water. State its main idea in one sentence, then choose two supporting actions such as closing taps and repairing leaks. Combine them into a short summary."
+      "body": "Read the worked-example paragraph again. In pairs, identify the topic, state the main idea in one sentence, select two details that explain it and cross out the unrelated noticeboard detail. Compare your summary with the original and check that it does not add a new fact or change the meaning."
     },
     {
       "section_type": "independent_practice",
@@ -52,7 +54,7 @@
     {
       "section_type": "reflection",
       "heading": "Explain and check",
-      "body": "Explain summarising a short informational text in your own words. Identify one step where a mistake could occur and describe how you would check it. Use a new example to show that you can apply the idea rather than only repeat the worked example."
+      "body": "Compare your summary with the original paragraph. Check that it states the central idea, keeps only essential supporting details, uses your own wording and does not add information. Explain one detail you left out and why it was not needed."
     }
   ],
   "practice_questions": [
@@ -107,7 +109,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "0ceb701ce7ad36995506ad09d63d430c20bf1c0cbce22dc9e4ef258cc1061cb6",
+  "content_hash": "627a32e78920dbf918eea1c0e4f04d5e1f34cc223eee207869ebee72480b9432",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
