@@ -401,6 +401,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = activeTab == MainTab.TUTOR,
                 onClick = { backStack.add(Screen.Tutor(ctx)) },
                 icon = { Icon(Icons.Default.AutoAwesome, contentDescription = "AI Tutor") },
@@ -408,6 +409,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = activeTab == MainTab.DISCUSS,
                 onClick = { backStack.add(Screen.DiscussionList(ctx)) },
                 icon = { Icon(Icons.Default.Forum, contentDescription = "Discussions") },
@@ -415,6 +417,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = false,
                 onClick = { backStack.add(Screen.LearnerProfile(ctx)) },
                 icon = { Icon(Icons.Default.Person, contentDescription = "Profile") },
@@ -422,6 +425,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = false,
                 onClick = { backStack.add(Screen.GuardianRequests(ctx)) },
                 icon = { Icon(Icons.Default.FamilyRestroom, contentDescription = "Family") },
@@ -429,6 +433,7 @@ private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack:
                 alwaysShowLabel = false
             )
             NavigationBarItem(
+                modifier = Modifier.weight(1f),
                 selected = false,
                 onClick = { backStack.add(Screen.Subscription()) },
                 icon = { Icon(Icons.Default.CreditCard, contentDescription = "Subscription") },
