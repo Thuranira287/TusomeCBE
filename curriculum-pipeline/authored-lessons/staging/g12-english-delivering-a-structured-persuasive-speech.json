@@ -11,7 +11,10 @@
     "Plan and deliver a persuasive speech with a focused thesis, logically ordered points, supporting evidence and a purposeful conclusion."
   ],
   "success_criteria": [
-    "Plan and deliver a persuasive speech with a focused thesis, logically ordered points, supporting evidence and a purposeful conclusion."
+    "I can state a focused thesis suited to a defined audience.",
+    "I can organise two or three supporting points and connect each to a relevant example or evidence.",
+    "I can use signposting and a purposeful conclusion to guide listeners.",
+    "I can adapt pace, volume, tone and vocabulary to the audience."
   ],
   "key_vocabulary": [
     {
@@ -37,7 +40,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "A persuasive speech is designed for listeners. Begin with an opening that establishes the issue and states the central position. Organise two or three main points in a clear order. Support each point with a relevant example, fact or reason. Use signposting phrases so listeners can follow the structure. End by restating the position and giving the audience a clear final thought or action. Adapt vocabulary, pace and tone to the audience."
+      "body": "Topic: “Schools should provide a regular reading period.” Sample outline: Opening — “A quiet reading period can help learners build a consistent reading habit.” Thesis — “Our school should provide a 20-minute reading period twice each week.” Point 1 — regular time gives learners a predictable opportunity to read; supporting example — a class can use the period for silent reading or paired reading from available books. Signpost — “A second benefit is that learners can discuss and recommend books.” Point 2 — brief peer recommendations can help learners discover suitable reading material; supporting example — learners can keep a simple class recommendation list. Conclusion — “A short, regular reading period is practical to trial. Let us begin twice a week, review participation after a month and adjust the plan using feedback.” Notice how the outline moves from a focused thesis to two ordered points, gives an example for each, uses a signpost and ends with a specific call to action. The examples illustrate a possible plan; they are not claims of measured results."
     },
     {
       "section_type": "guided_practice",
@@ -52,7 +55,7 @@
     {
       "section_type": "reflection",
       "heading": "Reflection and checking",
-      "body": "Explain delivering a structured persuasive speech in your own words. Identify one possible error and describe how you would check your reasoning."
+      "body": "After rehearsing, listen to your recording or use feedback from a partner. Check that the thesis is clear, each main point supports it, examples are relevant, signposting helps listeners follow the order, and the conclusion gives a purposeful final thought or action. Identify one delivery choice—pace, volume, pronunciation, tone or eye contact—to improve in the next rehearsal."
     }
   ],
   "practice_questions": [
@@ -106,7 +109,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "d0307ffd498107e8bcd0cd5e1f9fa4ff3442e8c348e9006b84dc6303a6cbab77",
+  "content_hash": "e8eb604e48855573a59a6f019683202ed9d6081e1e98b61ace882b60ddb6d99c",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
