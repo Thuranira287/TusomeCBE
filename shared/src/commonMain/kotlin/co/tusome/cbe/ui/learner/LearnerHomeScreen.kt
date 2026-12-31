@@ -1,19 +1,25 @@
 package co.tusome.cbe.ui.learner
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.LearnerContext
 import co.tusome.cbe.data.remote.TusomeApiClient
 import co.tusome.cbe.ui.components.*
+import co.tusome.cbe.ui.theme.TusomePalette
 import co.tusome.cbe.ui.theme.TusomeSpacing
 import coil3.compose.AsyncImage
 import org.koin.compose.koinInject
@@ -58,135 +64,183 @@ fun LearnerHomeScreen(
     }
 
     LazyColumn(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(TusomeSpacing.lg),
-        verticalArrangement = Arrangement.spacedBy(TusomeSpacing.lg)
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 18.dp, vertical = 18.dp),
+        verticalArrangement = Arrangement.spacedBy(20.dp)
     ) {
-        // Welcome Header & Offline sync indicator
         item {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Column {
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(
-                        text = "Jambo, ${ctx.displayHandle}! 👋",
-                        style = MaterialTheme.typography.headlineMedium,
+                        text = "Jambo, ${ctx.displayHandle} 👋",
+                        style = MaterialTheme.typography.headlineSmall,
+                        fontWeight = FontWeight.Bold,
                         color = MaterialTheme.colorScheme.onBackground
                     )
-                    Spacer(Modifier.height(2.dp))
-                    Text(
-                        text = "Grade ${ctx.grade}" + (ctx.pathway?.let { " · ${it.replace("_", " ")}" } ?: ""),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(7.dp)) {
+                        TusomeStatusPill(
+                            label = "GRADE ${ctx.grade}",
+                            containerColor = MaterialTheme.colorScheme.primaryContainer,
+                            contentColor = MaterialTheme.colorScheme.primary
+                        )
+                        ctx.pathway?.takeIf { it.isNotBlank() }?.let {
+                            Text(
+                                it.replace("_", " "),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                maxLines = 1
+                            )
+                        }
+                    }
                 }
-                IconButton(onClick = onOpenOfflineDownloads) {
-                    Icon(Icons.Default.CloudDownload, contentDescription = "Offline Downloads & Storage", tint = MaterialTheme.colorScheme.primary)
+                Surface(
+                    modifier = Modifier.size(46.dp),
+                    shape = CircleShape,
+                    color = MaterialTheme.colorScheme.surface,
+                    border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+                ) {
+                    IconButton(onClick = onOpenOfflineDownloads) {
+                        Icon(
+                            Icons.Default.CloudDownload,
+                            contentDescription = "Offline Downloads & Storage",
+                            tint = MaterialTheme.colorScheme.primary
+                        )
+                    }
                 }
             }
         }
 
-        // Hero Continue Learning Card
         item {
             TusomeHeroBannerCard {
-                Text(
-                    text = "Continue Learning",
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onPrimary
-                )
-                Spacer(Modifier.height(4.dp))
-                Text(
-                    text = "Pick up right where you left off in Grade ${ctx.grade}.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.9f)
-                )
-                Spacer(Modifier.height(TusomeSpacing.md))
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.Top
+                ) {
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                        TusomeStatusPill(
+                            label = "YOUR LEARNING SPACE",
+                            containerColor = Color.White.copy(alpha = 0.14f),
+                            contentColor = Color.White
+                        )
+                        Text(
+                            "Ready for your next lesson?",
+                            style = MaterialTheme.typography.headlineSmall,
+                            fontWeight = FontWeight.Bold,
+                            color = Color.White
+                        )
+                        Text(
+                            "Build your skills one step at a time with your AI learning companion.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = Color.White.copy(alpha = 0.84f)
+                        )
+                    }
+                    Icon(
+                        Icons.Default.AutoAwesome,
+                        contentDescription = null,
+                        tint = Color.White.copy(alpha = 0.8f),
+                        modifier = Modifier.size(30.dp)
+                    )
+                }
+                Spacer(Modifier.height(18.dp))
                 Button(
                     onClick = onOpenTutor,
-                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.tertiary, contentColor = MaterialTheme.colorScheme.onTertiary)
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color.White,
+                        contentColor = TusomePalette.DeepNavy
+                    ),
+                    shape = MaterialTheme.shapes.large
                 ) {
                     Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
-                    Spacer(Modifier.width(6.dp))
-                    Text("Ask AI Tutor / Resume")
+                    Spacer(Modifier.width(7.dp))
+                    Text("Continue with AI Tutor", fontWeight = FontWeight.SemiBold)
                 }
             }
         }
 
-        // Gamification Metrics Row
         item {
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(TusomeSpacing.md)
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 TusomeMetricTile(
-                    label = "Learning Streak",
-                    value = currentStreakDays?.let { "🔥 $it Days" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
+                    label = "Learning streak",
+                    value = currentStreakDays?.let { "$it days" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
                     icon = Icons.Default.LocalFireDepartment,
-                    tint = MaterialTheme.colorScheme.tertiary,
-                    containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                    tint = Color(0xFFD97706),
+                    containerColor = Color(0xFFFFF1D6),
                     modifier = Modifier.weight(1f)
                 )
                 TusomeMetricTile(
-                    label = "Total Points",
-                    value = totalPoints?.let { "⭐ $it XP" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
+                    label = "Total points",
+                    value = totalPoints?.let { "$it XP" } ?: if (gamificationLoadFailed) "Unavailable" else "—",
                     icon = Icons.Default.Star,
-                    tint = MaterialTheme.colorScheme.primary,
+                    tint = TusomePalette.PrimaryBlue,
                     containerColor = MaterialTheme.colorScheme.primaryContainer,
                     modifier = Modifier.weight(1f)
                 )
             }
         }
 
-        // Quick Actions Section
         item {
-            TusomeSectionHeader(title = "Quick Access")
-            Spacer(Modifier.height(TusomeSpacing.sm))
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(TusomeSpacing.md)
-            ) {
-                TusomeSecondaryButton(
-                    text = "Exams & Terms",
-                    onClick = { showExamTermPicker = true },
-                    icon = Icons.Default.Assignment,
-                    modifier = Modifier.weight(1f)
-                )
-                TusomeSecondaryButton(
-                    text = "Career Paths",
-                    onClick = onOpenCareers,
-                    icon = Icons.Default.Explore,
-                    modifier = Modifier.weight(1f)
-                )
+            Column(verticalArrangement = Arrangement.spacedBy(11.dp)) {
+                TusomeSectionHeader(title = "Quick access")
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    QuickActionCard(
+                        title = "Exams & Terms",
+                        subtitle = "Test your progress",
+                        icon = Icons.Default.Assignment,
+                        accent = TusomePalette.PrimaryBlue,
+                        modifier = Modifier.weight(1f),
+                        onClick = { showExamTermPicker = true }
+                    )
+                    QuickActionCard(
+                        title = "Career paths",
+                        subtitle = "Explore your future",
+                        icon = Icons.Default.Explore,
+                        accent = TusomePalette.Teal,
+                        modifier = Modifier.weight(1f),
+                        onClick = onOpenCareers
+                    )
+                }
             }
         }
 
-        // Enrolled Subjects Grid Section
         item {
             TusomeSectionHeader(
-                title = if (lang.name == "KISWAHILI") "Masomo Yako" else "My Enrolled Subjects",
-                actionLabel = "View All",
+                title = if (lang.name == "KISWAHILI") "Masomo Yako" else "Explore subjects",
+                actionLabel = "View all",
                 onActionClick = { showAllSubjectsDialog = true }
             )
-            Spacer(Modifier.height(TusomeSpacing.sm))
         }
 
         if (subjects.isEmpty()) {
             item {
-                Text(
-                    text = "Your grade curriculum subjects will appear here when curriculum content is available.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
+                TusomeCard(modifier = Modifier.fillMaxWidth()) {
+                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Icon(Icons.Default.MenuBook, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                        Text("Your subjects will appear here", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            "Your grade curriculum subjects will appear when curriculum content is available.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
             }
         }
 
         items(subjects.chunked(2)) { rowSubjects ->
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(TusomeSpacing.md)
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 rowSubjects.forEach { subject ->
                     Box(modifier = Modifier.weight(1f)) {
@@ -197,11 +251,8 @@ fun LearnerHomeScreen(
                         )
                     }
                 }
-                if (rowSubjects.size == 1) {
-                    Spacer(modifier = Modifier.weight(1f))
-                }
+                if (rowSubjects.size == 1) Spacer(modifier = Modifier.weight(1f))
             }
-            Spacer(Modifier.height(8.dp))
         }
     }
 
@@ -271,6 +322,35 @@ fun LearnerHomeScreen(
 }
 
 @Composable
+private fun QuickActionCard(
+    title: String,
+    subtitle: String,
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    accent: Color,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit
+) {
+    TusomeCard(modifier = modifier, onClick = onClick) {
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(9.dp)
+        ) {
+            Surface(
+                modifier = Modifier.size(40.dp),
+                shape = MaterialTheme.shapes.medium,
+                color = accent.copy(alpha = 0.12f)
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(icon, contentDescription = null, tint = accent, modifier = Modifier.size(21.dp))
+                }
+            }
+            Text(title, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onSurface)
+            Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+@Composable
 private fun SubjectCardVisual(
     subjectName: String,
     grade: String,
@@ -283,11 +363,11 @@ private fun SubjectCardVisual(
     ) {
         Column(
             modifier = Modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(9.dp)
         ) {
             Surface(
-                modifier = Modifier.fillMaxWidth().height(100.dp),
-                shape = MaterialTheme.shapes.small,
+                modifier = Modifier.fillMaxWidth().height(112.dp),
+                shape = MaterialTheme.shapes.medium,
                 color = MaterialTheme.colorScheme.surfaceVariant
             ) {
                 Box(contentAlignment = Alignment.Center) {
@@ -303,18 +383,26 @@ private fun SubjectCardVisual(
                 text = subjectName,
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurface,
-                maxLines = 1
+                maxLines = 2,
+                minLines = 1
             )
-            Text(
-                text = "Grade $grade · Learning Hub",
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-            TusomeStatusPill(
-                label = "Explore",
-                containerColor = MaterialTheme.colorScheme.primaryContainer,
-                contentColor = MaterialTheme.colorScheme.primary
-            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Text(
+                    text = "Grade $grade",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Icon(
+                    Icons.Default.ArrowForward,
+                    contentDescription = "Open $subjectName",
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.size(18.dp)
+                )
+            }
         }
     }
 }

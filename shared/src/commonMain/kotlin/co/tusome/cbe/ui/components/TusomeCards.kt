@@ -29,18 +29,21 @@ fun TusomeCard(
     borderColor: Color = TusomeTheme.colors.cardBorder,
     content: @Composable ColumnScope.() -> Unit
 ) {
-    val baseModifier = if (onClick != null) {
-        modifier.clip(TusomeShapes.medium).clickable(onClick = onClick)
+    val cardModifier = if (onClick != null) {
+        modifier.clip(TusomeShapes.large).clickable(onClick = onClick)
     } else modifier
 
     Card(
-        modifier = baseModifier,
-        shape = TusomeShapes.medium,
+        modifier = cardModifier,
+        shape = TusomeShapes.large,
         colors = CardDefaults.cardColors(containerColor = containerColor),
-        border = BorderStroke(1.dp, borderColor),
-        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+        border = BorderStroke(1.dp, borderColor.copy(alpha = 0.72f)),
+        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp)
     ) {
-        Column(modifier = Modifier.padding(TusomeSpacing.lg), content = content)
+        Column(
+            modifier = Modifier.padding(TusomeSpacing.lg),
+            content = content
+        )
     }
 }
 
@@ -50,17 +53,22 @@ fun TusomeHeroBannerCard(
     content: @Composable ColumnScope.() -> Unit
 ) {
     val gradient = Brush.linearGradient(
-        colors = listOf(TusomePalette.DeepNavy, TusomePalette.PrimaryBlue, TusomePalette.SecondaryBlue)
+        colors = listOf(
+            TusomePalette.DeepNavy,
+            Color(0xFF174D78),
+            TusomePalette.PrimaryBlue
+        )
     )
     Surface(
         modifier = modifier.fillMaxWidth(),
-        shape = TusomeShapes.large,
-        shadowElevation = 3.dp
+        shape = TusomeShapes.extraLarge,
+        color = TusomePalette.DeepNavy,
+        shadowElevation = 2.dp
     ) {
         Column(
             modifier = Modifier
                 .background(gradient)
-                .padding(TusomeSpacing.xl),
+                .padding(horizontal = 22.dp, vertical = 24.dp),
             content = content
         )
     }
@@ -76,13 +84,13 @@ fun TusomeStatusPill(
 ) {
     Surface(
         modifier = modifier,
-        shape = TusomeShapes.extraLarge,
+        shape = CircleShape,
         color = containerColor
     ) {
         Row(
-            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+            modifier = Modifier.padding(horizontal = 11.dp, vertical = 6.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(4.dp)
+            horizontalArrangement = Arrangement.spacedBy(5.dp)
         ) {
             if (icon != null) {
                 Icon(icon, contentDescription = null, tint = contentColor, modifier = Modifier.size(14.dp))
@@ -106,12 +114,12 @@ fun TusomeSectionHeader(
     ) {
         Text(
             text = title,
-            style = MaterialTheme.typography.titleMedium,
+            style = MaterialTheme.typography.titleLarge,
             color = MaterialTheme.colorScheme.onBackground,
             modifier = Modifier.semantics { heading() }
         )
         if (actionLabel != null && onActionClick != null) {
-            TextButton(onClick = onActionClick, modifier = Modifier.defaultMinSize(minHeight = 48.dp)) {
+            TextButton(onClick = onActionClick, modifier = Modifier.defaultMinSize(minHeight = 44.dp)) {
                 Text(actionLabel, style = MaterialTheme.typography.labelLarge)
             }
         }
@@ -128,19 +136,33 @@ fun TusomeMetricTile(
     modifier: Modifier = Modifier
 ) {
     TusomeCard(modifier = modifier) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
             Box(
                 modifier = Modifier
-                    .size(40.dp)
+                    .size(42.dp)
                     .clip(CircleShape)
                     .background(containerColor),
                 contentAlignment = Alignment.Center
             ) {
-                Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(20.dp))
+                Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(21.dp))
             }
-            Column {
-                Text(value, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onSurface)
-                Text(label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    value,
+                    style = MaterialTheme.typography.titleLarge,
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 1
+                )
+                Text(
+                    label,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 2
+                )
             }
         }
     }
