@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-core-mathematics-function-model-comparison",
+  "grade": "11",
+  "learning_area": "Core Mathematics",
+  "topic": "Comparing linear models using gradients and intersections",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Construct and compare linear models, interpret gradient and intercept, and explain the meaning and limits of an intersection."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in comparing linear models using gradients and intersections using accurate subject vocabulary.",
+    "Complete the worked and independent task with correct units and evidence.",
+    "Interpret the result, state a limitation and communicate a justified conclusion."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "gradient",
+      "meaning": "The constant rate of change of a linear function; in y = mx + c it is m."
+    },
+    {
+      "term": "vertical intercept",
+      "meaning": "The value of y when x = 0, represented by c in y = mx + c."
+    },
+    {
+      "term": "break-even point",
+      "meaning": "The input value at which two modelled quantities are equal, subject to the assumptions."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Context and problem",
+      "body": "Two delivery services charge a fixed booking fee plus a cost per kilometre. A(x) = 120 + 18x and B(x) = 60 + 28x, where x is distance in kilometres and the result is cost in shillings."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Concepts and method",
+      "body": "In y = mx + c, m is the change per additional unit and c is the value at x = 0. A has gradient 18 and fixed fee 120; B has gradient 28 and fixed fee 60. Set equal: 120 + 18x = 60 + 28x, so 60 = 10x and x = 6. Both cost KSh 228 at 6 km. Below 6 km B is cheaper; above 6 km A is cheaper, assuming no extra charges and constant rates."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "At 4 km, A = KSh 192 and B = KSh 172. At 8 km, A = KSh 264 and B = KSh 284. The ranking changes between these distances. Solving algebraically gives the crossover at 6 km and KSh 228."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Create a table for x = 0, 3, 6 and 9 km for both services. Plot both models, label units, identify the steeper gradient and check the intersection algebraically."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A supplier charges KSh 300 fixed and KSh 45 per unit; another charges KSh 150 fixed and KSh 60 per unit. Define both functions, solve their intersection, calculate cost at 8 units and recommend a supplier for 5 and 12 units. State one assumption that could change the recommendation."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and reflect",
+      "body": "Explain the difference between a fixed fee and a rate of change. Describe why extrapolating a linear model far beyond the observed range may be unreliable."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-p1",
+      "prompt": "For f(x) = 7x + 35, state and interpret the gradient and intercept.",
+      "expected_answer": "Gradient 7; intercept 35. Cost rises by 7 per input unit and the initial charge is 35.",
+      "explanation": "Compare with y = mx + c.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-p2",
+      "prompt": "Solve 90 + 12x = 30 + 22x and interpret the solution.",
+      "expected_answer": "x = 6; both models give 162 at x = 6.",
+      "explanation": "Subtract 30 and 12x: 60 = 10x, hence x = 6. Substitute to obtain 162.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-p3",
+      "prompt": "Give one reason a linear model fitted from 0 to 10 units may not remain accurate at 100 units.",
+      "expected_answer": "Rates or conditions may change; capacity limits, tiered pricing or extra charges may apply.",
+      "explanation": "A model is conditional on its data range and assumptions.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-a1",
+      "prompt": "For P(x) = 250 + 15x and Q(x) = 100 + 25x, find the intersection and common value.",
+      "expected_answer": "250 + 15x = 100 + 25x; 150 = 10x; x = 15; common value = 475.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-core-mathematics-function-model-comparison-a2",
+      "prompt": "Compare the models at x = 10 and x = 20, then explain the cheaper option and one limitation.",
+      "expected_answer": "At 10: P=400, Q=350 so Q is cheaper. At 20: P=550, Q=600 so P is cheaper. Omitted charges or changing rates may alter the recommendation.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson is mapped to the grade/subject catalogue only; it does not claim a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-31T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "391f2007a69519c8fa9c6d0a4ac3e666782b93552233aa4b86b431324b877ef6"
+}
