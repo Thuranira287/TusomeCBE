@@ -87,13 +87,13 @@
     {
       "question_id": "g10-cre-parable-interpretation-evidence-a1",
       "prompt": "Write a 120–150 word interpretation using a claim, two details, reasoning and contextual application.",
-      "expected_answer": "Claim (3), two details (4), reasoning (4), context-aware application (4).",
+      "expected_answer": "Award 3 marks for a clear, defensible claim; 2 marks for each of two accurate narrative details (4 total); 4 for explaining how the details support the claim rather than merely listing them; and 4 for a relevant, context-aware application that avoids claiming more than the evidence supports.",
       "mark_allocation": 15
     },
     {
       "question_id": "g10-cre-parable-interpretation-evidence-a2",
       "prompt": "Explain why a parable should not be reduced to a slogan.",
-      "expected_answer": "Narrative context and evidence shape meaning; application requires judgement.",
+      "expected_answer": "Award 2 marks for explaining how narrative context shapes meaning; 2 for explaining why a proposed message needs textual evidence; and 1 for noting that contemporary application requires contextual judgement rather than a slogan.",
       "mark_allocation": 5
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
   },
-  "content_hash": "4262a8c7b30abe38ad4091abef3f7b3691f46784dc43437667ca7ad6610052b2"
+  "content_hash": "6a8b951266852f384cb3a7e05a2bd036901e9bf8eeb2a3f9de373e88938075c6"
 }
