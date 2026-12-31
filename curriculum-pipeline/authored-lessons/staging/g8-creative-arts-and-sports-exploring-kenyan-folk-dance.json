@@ -11,8 +11,9 @@
     "Describe selected features of a Kenyan folk dance and create a respectful group movement sequence inspired by local cultural research."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can describe a researched Kenyan folk-dance example by identifying its community or context, occasion and observable movement or rhythm features without treating one example as representative of all communities.",
+    "I can create and perform or present a short, safe movement sequence that uses identified rhythm or movement patterns and explain how the sequence relates to the researched example.",
+    "I can identify the source of cultural information, seek appropriate permission before using or recording community material, and avoid presenting restricted or sacred practices without authorization."
   ],
   "key_vocabulary": [
     {
@@ -119,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "2d4307f81d20748ec09c4f7ce6449a68589536e432051a173420966c18daa471",
+  "content_hash": "11e7c249092fb18edb9d10ab433856c2241c2bad78500eb168bd288fd9f17213",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
