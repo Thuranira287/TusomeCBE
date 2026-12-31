@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g12-metalwork-dimensional-tolerance-inspection",
+  "grade": "12",
+  "learning_area": "Metalwork",
+  "topic": "Interpreting tolerance and making a dimensional inspection decision",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Interpret bilateral dimensional tolerance, classify measurements and produce a traceable inspection record that accounts for instrument limits."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in interpreting tolerance and making a dimensional inspection decision using accurate subject vocabulary.",
+    "Complete the worked and independent task with correct units and evidence.",
+    "Interpret the result, state a limitation and communicate a justified conclusion."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "nominal dimension",
+      "meaning": "The stated target size of a feature before permitted variation is considered."
+    },
+    {
+      "term": "tolerance",
+      "meaning": "The permitted variation from a nominal dimension, defining acceptable upper and lower limits."
+    },
+    {
+      "term": "resolution",
+      "meaning": "The smallest change in measurement an instrument can display or reliably distinguish."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Context and problem",
+      "body": "A training drawing specifies a shaft diameter of 20.00 mm ±0.10 mm. The acceptable interval is 19.90–20.10 mm. Learners classify supplied readings and discuss why a measurement close to a limit needs care."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Concepts and method",
+      "body": "Lower limit = 20.00 − 0.10 = 19.90 mm; upper limit = 20.00 + 0.10 = 20.10 mm. A reading within the inclusive interval meets the stated dimensional requirement only if the instrument is suitable, calibrated and correctly used. Resolution is not accuracy: a display increment of 0.01 mm does not prove accuracy to 0.01 mm. Record instrument identity, calibration status, method and actual reading."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "For 20.00 mm ±0.10 mm, 19.94 and 20.08 mm are within limits; 20.13 mm is outside. The 20.08 mm reading is only 0.02 mm below the upper limit. If instrument uncertainty or calibration is inadequate, hold the decision for review rather than declaring a confident pass."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "A component is specified as 12.50 mm ±0.05 mm. Calculate limits and classify 12.44, 12.50 and 12.54 mm. State the instrument details that belong in the inspection record."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "For a 35.00 mm ±0.15 mm feature, classify readings 34.88, 34.91, 35.00, 35.13 and 35.18 mm. Write a non-conformance note for any reading outside the interval. Explain why a borderline result may need confirmation with a suitable calibrated instrument."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and reflect",
+      "body": "Explain why a tolerance decision requires both the drawing specification and trustworthy measurement evidence. Distinguish an out-of-tolerance result from a measurement whose uncertainty is too large to decide confidently."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-p1",
+      "prompt": "For 10.00 mm ±0.20 mm, state the lower and upper limits.",
+      "expected_answer": "9.80 mm and 10.20 mm.",
+      "explanation": "Subtract and add the tolerance to the nominal dimension.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-p2",
+      "prompt": "Classify 24.92 mm against 25.00 mm ±0.05 mm.",
+      "expected_answer": "Outside the lower limit; acceptable interval is 24.95–25.05 mm.",
+      "explanation": "24.92 mm is 0.03 mm below the lower limit.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-p3",
+      "prompt": "Why record instrument identity and calibration status?",
+      "expected_answer": "To make the result traceable and assess whether the instrument is suitable for the tolerance.",
+      "explanation": "A reading without instrument context cannot be reliably reproduced or evaluated.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-a1",
+      "prompt": "A component is specified as 16.00 mm ±0.08 mm. Calculate limits and classify 15.95, 16.07 and 16.10 mm.",
+      "expected_answer": "Limits 15.92–16.08 mm; 15.95 and 16.07 pass; 16.10 fails.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g12-metalwork-dimensional-tolerance-inspection-a2",
+      "prompt": "A reading is 16.08 mm at the upper limit, but instrument calibration is overdue. Explain why a pass decision is not supported and state the next action.",
+      "expected_answer": "The reading is borderline and instrument reliability is not established; hold the decision and remeasure with a suitable calibrated instrument under the approved procedure.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson is mapped to the grade/subject catalogue only; it does not claim a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval.",
+    "Practical work is restricted to paper, diagram or simulation activities unless a suitably qualified instructor separately approves and directly supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-31T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "59ee911fb89ab5cdc970aaf81b3bc41d7277ec86e97098f590624a84cc4506b4"
+}
