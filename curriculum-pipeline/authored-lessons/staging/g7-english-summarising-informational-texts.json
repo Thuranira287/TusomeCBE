@@ -39,7 +39,7 @@
     {
       "section_type": "worked_example",
       "heading": "Worked example",
-      "body": "Read a short teacher-provided text about a local environmental issue. Highlight the central idea, select details that explain it and leave out repetition or unrelated examples. Write a summary of no more than five sentences."
+      "body": "Read this original paragraph: “The school planted trees along the playground fence. Their branches provide shade for learners waiting outside. The roots help hold soil during heavy rain. Learners water the young trees when the weather is dry. The school choir practises on Wednesday.” Central idea: trees benefit the school environment and need care. A concise summary is: “Trees along the playground fence provide shade and help hold soil. Learners water the young trees during dry weather.” The choir practice is left out because it is unrelated to the trees."
     },
     {
       "section_type": "guided_practice",
@@ -62,21 +62,21 @@
       "question_id": "g7-english-summarising-informational-texts-p1",
       "prompt": "What is the central idea of an informational text?",
       "expected_answer": "The main point or message the text communicates.",
-      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "explanation": "The central idea is the point that the other important details develop; it is broader than one example or a minor fact.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g7-english-summarising-informational-texts-p2",
       "prompt": "Why should a summary leave out repeated examples?",
       "expected_answer": "A summary should be concise and focus on the most important information.",
-      "explanation": "Make sure your answer connects the concept to the example.",
+      "explanation": "Repeated examples take up space without adding a new important point, so removing them helps a summary stay brief while keeping the meaning.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g7-english-summarising-informational-texts-p3",
       "prompt": "Read this paragraph: “Trees in the school compound provide shade. Their roots help hold soil in place. Learners water young trees during dry periods. The school holds assembly on Monday.” Summarise the main information in one or two sentences and identify one detail you would leave out.",
       "expected_answer": "A suitable summary states that trees provide shade and help hold soil in place, and may mention that learners water young trees in dry periods. The Monday assembly detail is unrelated to the main idea and can be left out. Accept concise wording in the learner's own words.",
-      "explanation": "Answer in clear steps and give relevant reasons.",
+      "explanation": "The tree sentences explain how trees help the school compound. The Monday assembly sentence is about a different event, so it does not belong in a summary of the tree information.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "d44153d3c1927bcacc46f91483987779bf28bf956e735ab4bddaa2835f53f874",
+  "content_hash": "03e2ccd7ee6d0de7526eed9f7693a9364df1d74e4b7998de791de4d58004e473",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
