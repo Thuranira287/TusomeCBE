@@ -1,1 +1,121 @@
-{"schema_version":1,"lesson_id":"g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini","grade":"10","learning_area":"Kiswahili","topic":"Kusoma na kuchambua hoja katika matini","sequence":1,"language":"sw","estimated_minutes":40,"learning_intentions":["Kutambua hoja kuu, sababu na ushahidi katika matini ya maoni na kutathmini uhusiano wake."],"success_criteria":["Kutambua hoja kuu, sababu na ushahidi katika matini ya maoni na kutathmini uhusiano wake."],"key_vocabulary":[{"term":"hoja","meaning":"Msimamo au wazo kuu linaloungwa mkono kwa sababu."},{"term":"ushahidi","meaning":"Taarifa inayotumika kuunga mkono hoja."}],"sections":[{"section_type":"introduction","heading":"Utangulizi","body":"Anza kwa kuhusisha mada hii na hali inayofahamika shuleni au katika jamii. Waulize wanafunzi waeleze wanachojua na watoe utabiri."},{"section_type":"explanation","heading":"Dhana kuu","body":"Matini ya hoja huwa na msimamo ambao mwandishi anataka msomaji au msikilizaji auzingatie. Mwandishi huunga mkono msimamo huo kwa sababu na ushahidi. Ushahidi unaweza kuwa mfano, uchunguzi, takwimu au taarifa kutoka chanzo kinachoaminika. Hoja huwa na nguvu zaidi pale ambapo sababu zinahusiana moja kwa moja na msimamo na ushahidi unaunga mkono sababu hizo."},{"section_type":"worked_example","heading":"Mfano uliofafanuliwa","body":"Matini ya hoja huwa na msimamo ambao mwandishi anataka msomaji au msikilizaji auzingatie. Mwandishi huunga mkono msimamo huo kwa sababu na ushahidi. Ushahidi unaweza kuwa mfano, uchunguzi, takwimu au taarifa kutoka chanzo kinachoaminika. Hoja huwa na nguvu zaidi pale ambapo sababu zinahusiana moja kwa moja na msimamo na ushahidi unaunga mkono sababu hizo."},{"section_type":"guided_practice","heading":"Mazoezi ya pamoja","body":"Soma kifungu kifupi cha maoni kuhusu kupunguza upotevu wa chakula shuleni. Pigia mstari msimamo wa mwandishi, weka namba kwenye sababu na zungushia mifano inayotumika kama ushahidi."},{"section_type":"independent_practice","heading":"Zoezi la binafsi","body":"Andika aya ya hoja kuhusu kuboresha mazingira ya shule. Toa msimamo mmoja, sababu mbili na ushahidi au mfano unaounga mkono angalau sababu moja."},{"section_type":"reflection","heading":"Tafakari na ukague","body":"Eleza mada hii kwa maneno yako mwenyewe. Taja hatua moja inayoweza kusababisha kosa na ueleze jinsi utakavyokagua jibu lako."}],"practice_questions":[{"question_id":"g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-practice-1","prompt":"Hoja kuu ni nini?","expected_answer":"Ni msimamo au wazo kuu ambalo mwandishi anataka kuunga mkono.","explanation":"Hoja kuu huongoza sababu na ushahidi.","difficulty":"FOUNDATION"},{"question_id":"g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-practice-2","prompt":"Kwa nini ushahidi unapaswa kuhusiana na hoja?","expected_answer":"Ili uunge mkono moja kwa moja msimamo au sababu inayotolewa.","explanation":"Ushahidi usiohusiana hauimarishi hoja.","difficulty":"DEVELOPING"},{"question_id":"g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-practice-3","prompt":"Je, kurudia kauli mara nyingi kunathibitisha ukweli wake?","expected_answer":"Hapana.","explanation":"Kauli inahitaji ushahidi unaoweza kuchunguzwa.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-assessment-1","prompt":"Hoja kuu ni nini?","expected_answer":"Ni msimamo au wazo kuu ambalo mwandishi anataka kuunga mkono.","mark_allocation":4},{"question_id":"g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-assessment-2","prompt":"Je, kurudia kauli mara nyingi kunathibitisha ukweli wake?","expected_answer":"Hapana.","mark_allocation":6}],"teacher_notes":["Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.","Senior School core-subject labels follow the project's current canonical subject model; confirm grade-specific KICD source mapping before claiming formal curriculum alignment.","Review subject accuracy, language quality, learner level and assessment validity before administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-26T10:30:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"content_hash":"6dcb418ecc6b4789f3d919eb77f1f836a20d05a593f290b86e0af3aa501a1131","review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Awaiting review and approval by an authorized Tusome administrator before learner publication."}}
+{
+  "schema_version": 1,
+  "lesson_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini",
+  "grade": "10",
+  "learning_area": "Kiswahili",
+  "topic": "Kusoma na kuchambua hoja katika matini",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kutambua hoja kuu, sababu na ushahidi katika matini ya maoni na kutathmini uhusiano wake."
+  ],
+  "success_criteria": [
+    "Kutambua msimamo mkuu wa mwandishi katika kifungu na kuutaja kwa sentensi moja.",
+    "Kutofautisha angalau sababu mbili zinazotolewa kuunga mkono msimamo huo.",
+    "Kuchagua ushahidi au mifano kutoka katika kifungu na kueleza uhusiano wake na sababu husika.",
+    "Kutambua kauli inayohitaji uthibitisho zaidi na kueleza kwa nini kurudiwa kwake hakuthibitishi ukweli.",
+    "Kutoa tathmini fupi ya jinsi ushahidi ulivyoimarisha au kudhoofisha hoja ya mwandishi."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hoja",
+      "meaning": "Msimamo au wazo kuu linaloungwa mkono kwa sababu."
+    },
+    {
+      "term": "ushahidi",
+      "meaning": "Taarifa inayotumika kuunga mkono hoja."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Anza kwa kuhusisha mada hii na hali inayofahamika shuleni au katika jamii. Waulize wanafunzi waeleze wanachojua na watoe utabiri."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Dhana kuu",
+      "body": "Matini ya hoja huwa na msimamo ambao mwandishi anataka msomaji au msikilizaji auzingatie. Mwandishi huunga mkono msimamo huo kwa sababu na ushahidi. Ushahidi unaweza kuwa mfano, uchunguzi, takwimu au taarifa kutoka chanzo kinachoaminika. Hoja huwa na nguvu zaidi pale ambapo sababu zinahusiana moja kwa moja na msimamo na ushahidi unaunga mkono sababu hizo."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofafanuliwa",
+      "body": "Soma kifungu hiki cha kubuni kuhusu kupunguza upotevu wa chakula shuleni.\n\nKIFUNGU: “Shule yetu inapaswa kupanga kiasi cha chakula kulingana na idadi ya wanafunzi wanaotarajiwa kuhudhuria. Wiki iliyopita, sehemu ya chakula kilichopikwa ilibaki baada ya baadhi ya wanafunzi kutohudhuria. Mabaki yaliyohifadhiwa kwa usalama yalitumika katika mlo uliofuata, lakini sehemu nyingine iliharibika kwa sababu haikuhifadhiwa vizuri. Kupanga mahitaji mapema na kufuata kanuni za usalama wa chakula kutapunguza upotevu.”\n\nUCHAMBUZI ULIOFAFANULIWA: Msimamo ni kwamba shule ipange chakula kulingana na mahudhurio yanayotarajiwa. Sababu ya kwanza ni kuwa mahudhurio hubadilika; ushahidi ni chakula kilichobaki baada ya baadhi ya wanafunzi kutohudhuria. Sababu ya pili ni umuhimu wa uhifadhi salama; ushahidi ni sehemu ya chakula kuharibika. Hitimisho kuhusu kupunguza upotevu lina mantiki, lakini kifungu hakitoi takwimu za kiasi cha chakula kilichookolewa. Kwa hiyo, dai la kiwango cha upungufu lingehitaji data zaidi."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Tumia kifungu cha kubuni kuhusu kupunguza upotevu wa chakula shuleni kilicho katika mfano uliofafanuliwa. Pigia mstari sentensi inayoonyesha msimamo, weka namba kwenye sababu mbili, kisha zungushia ushahidi unaounga mkono kila sababu. Kwa jozi, eleza dai moja ambalo linahitaji takwimu zaidi kabla ya kukubaliwa."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Zoezi la binafsi",
+      "body": "Mwalimu atoe kifungu kipya kifupi cha maoni kuhusu kuboresha mazingira ya shule. Kisome na uandike uchambuzi unaotaja msimamo mmoja, sababu mbili, ushahidi unaounga mkono angalau sababu moja, na dai moja linalohitaji uthibitisho zaidi. Usibuni ushahidi ambao haupo katika kifungu."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na ukague",
+      "body": "Eleza mada hii kwa maneno yako mwenyewe. Taja hatua moja inayoweza kusababisha kosa na ueleze jinsi utakavyokagua jibu lako."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-practice-1",
+      "prompt": "Hoja kuu ni nini?",
+      "expected_answer": "Ni msimamo au wazo kuu ambalo mwandishi anataka kuunga mkono.",
+      "explanation": "Hoja kuu huongoza sababu na ushahidi.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-practice-2",
+      "prompt": "Kwa nini ushahidi unapaswa kuhusiana na hoja?",
+      "expected_answer": "Ili uunge mkono moja kwa moja msimamo au sababu inayotolewa.",
+      "explanation": "Ushahidi usiohusiana hauimarishi hoja.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-practice-3",
+      "prompt": "Je, kurudia kauli mara nyingi kunathibitisha ukweli wake?",
+      "expected_answer": "Hapana.",
+      "explanation": "Kauli inahitaji ushahidi unaoweza kuchunguzwa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-assessment-1",
+      "prompt": "Soma kifungu kipya cha maoni. Taja msimamo mkuu wa mwandishi na ueleze kwa kifupi.",
+      "expected_answer": "Msimamo umetambuliwa kwa usahihi (2); umeelezwa kwa sentensi iliyo wazi na inayolingana na kifungu (2).",
+      "mark_allocation": 4
+    },
+    {
+      "question_id": "g10-kiswahili-kusoma-na-kuchambua-hoja-katika-matini-assessment-2",
+      "prompt": "Chambua sababu na ushahidi katika kifungu hicho, kisha tathmini kama ushahidi unaunga mkono msimamo.",
+      "expected_answer": "Sababu mbili zinazofaa (2); ushahidi unaohusishwa na sababu (2); tathmini fupi ya uhusiano kati ya ushahidi na msimamo (2).",
+      "mark_allocation": 6
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "Senior School core-subject labels follow the project's current canonical subject model; confirm grade-specific KICD source mapping before claiming formal curriculum alignment.",
+    "Review subject accuracy, language quality, learner level and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T10:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "1c22b6673702318a594b2cb96b43e9cc56c7d02a56d20c3dd35ab743d8b6f64f",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
