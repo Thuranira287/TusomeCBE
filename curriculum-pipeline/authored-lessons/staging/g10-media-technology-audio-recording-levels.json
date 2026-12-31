@@ -11,9 +11,9 @@
     "Plan an audio recording using microphone placement, input levels, room acoustics and an editing checklist."
   ],
   "success_criteria": [
-    "Plan an audio recording using microphone placement, input levels, room acoustics and an editing checklist.",
-    "Use evidence, vocabulary or calculations to support an explanation.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can compare the supplied test takes using peak level, clipping, audible noise and clarity, and justify which take is the best starting point.",
+    "I can plan a repeat recording by adjusting microphone position, input gain and room conditions, then checking a short test before recording the full programme.",
+    "I can explain why editing cannot reliably restore clipped detail and identify the need for permission before recording identifiable people."
   ],
   "key_vocabulary": [
     {
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "ab1661ff86cef21b76c2fb9915edc263033cc09407429cc01ef1582a16fe1fb2"
+  "content_hash": "cf8fdd0bdaf6e1bc29a006d9f69f1f654bf2172aef697e8358cfe7260a2c6d36"
 }

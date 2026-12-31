@@ -11,9 +11,9 @@
     "Choose a microphone position for a stated recording task and trace the signal path from source to recorded output."
   ],
   "success_criteria": [
-    "Use relevant vocabulary, data or calculations to explain the main idea.",
-    "Apply the method to a new example and justify the conclusion with evidence.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can trace an audio signal from the speaker through the microphone and preamplifier/interface to recording software and stored file, identifying where input gain is checked.",
+    "I can select a microphone position and explain how distance, direction, room noise and input gain affect clarity and clipping.",
+    "I can evaluate a test recording through playback, recommend specific corrections and explain why permission is required before recording people."
   ],
   "key_vocabulary": [
     {
@@ -124,5 +124,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0c01536d700e871a8e424ab1abded6b2e11d1f040609b98710f1981ac6de23e2"
+  "content_hash": "0d11a4f2196207aac4921af2e82f88349f8ec90eb2b9df2a655f8e72f5f884a3"
 }
