@@ -11,7 +11,10 @@
     "Identify a community need using respectful observation and consultation, then write an evidence-informed service goal."
   ],
   "success_criteria": [
-    "Identify a community need using respectful observation and consultation, then write an evidence-informed service goal."
+    "I can record a specific observation in a shared space without intruding on anyone's privacy.",
+    "I can identify affected stakeholders and propose a respectful, consent-based way to hear their views.",
+    "I can separate direct evidence from assumptions and avoid treating one person's view as everyone's view.",
+    "I can write a feasible, measurable service goal that does not promise resources or outcomes outside the team's control."
   ],
   "key_vocabulary": [
     {
@@ -86,13 +89,13 @@
     {
       "question_id": "g10-community-service-learning-identifying-community-needs-assessment-1",
       "prompt": "State one evidence-informed community need and write a realistic service goal.",
-      "expected_answer": "Example: Repeated litter observed at a shared walkway; goal: work with users and school staff to improve waste sorting at that walkway.",
+      "expected_answer": "Award 2 marks for stating a specific need supported by a relevant observation or stakeholder information, distinguishing evidence from assumption; 2 for a realistic service goal that names an intended improvement and a place or group; and 1 for making the goal feasible and respectful of consent and privacy. Accept other evidence-informed examples, not only litter.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-community-service-learning-identifying-community-needs-assessment-2",
       "prompt": "Give two safe and respectful ways to learn about a community need.",
-      "expected_answer": "Observe shared spaces without intruding; consult willing stakeholders with consent; avoid collecting unnecessary personal data.",
+      "expected_answer": "Award 2 marks for a safe, non-intrusive observation of a shared space; 2 for consulting willing stakeholders with consent and without pressuring participation; and 1 for protecting privacy by avoiding unnecessary personal details, photographs or recordings.",
       "mark_allocation": 5
     }
   ],
@@ -110,7 +113,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "01f2810a07500ad9c8bb415d960de0ac6e26d3a9202d5551a07563227c9137a4",
+  "content_hash": "0b38d226a7f086319ee37f13f570e483c801f5cc1177f5ffd098afe317d1598a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
