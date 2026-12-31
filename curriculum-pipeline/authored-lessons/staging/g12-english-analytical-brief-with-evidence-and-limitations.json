@@ -12,8 +12,12 @@
     "Present a justified recommendation while acknowledging uncertainty and limitations."
   ],
   "success_criteria": [
-    "Synthesize a small set of original fictional data and statements into a coherent analytical brief.",
-    "Present a justified recommendation while acknowledging uncertainty and limitations."
+    "State the decision question the brief is intended to answer.",
+    "Accurately report the attendance figures and distinguish recorded data from anonymous comments.",
+    "Explain what the evidence supports without making unsupported causal or achievement claims.",
+    "Identify at least two limitations, including the small number of trial sessions and the uncertain representativeness of comments.",
+    "Make one feasible recommendation that is explicitly linked to a finding and a stated limitation.",
+    "Organise the brief with a clear title, evidence summary, interpretation, limitations and recommendation."
   ],
   "key_vocabulary": [
     {
@@ -37,7 +41,7 @@
     {
       "section_type": "introduction",
       "heading": "Purpose and context",
-      "body": "A fictional school committee provides a short attendance table and three anonymous comments about a proposed after-school study session. Decide what the committee needs from an analytical brief, not a persuasive speech."
+      "body": "A fictional school committee provides an attendance table from three trial sessions and seven anonymous comments about a proposed after-school study session. Decide what the committee needs from an analytical brief, not a persuasive speech."
     },
     {
       "section_type": "explanation",
@@ -75,9 +79,9 @@
     },
     {
       "question_id": "g12-english-analytical-brief-with-evidence-and-limitations-p2",
-      "prompt": "Why are three comments insufficient to establish a general cause?",
-      "expected_answer": "They are a small set of views and may not represent all learners or explain the attendance pattern.",
-      "explanation": "The scope and representativeness of evidence limit the strength of an inference.",
+      "prompt": "Why are seven anonymous comments insufficient to establish a general cause of the attendance pattern?",
+      "expected_answer": "They are a small, potentially unrepresentative set of views and do not explain the attendance pattern or represent all learners.",
+      "explanation": "The scope and representativeness of evidence limit the strength of an inference; comments alone do not establish causation.",
       "difficulty": "DEVELOPING"
     },
     {
@@ -124,5 +128,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "3d4e0bb63d64a4d55f162cdde951de53ca0d54b7e7eaa7f989237846f3b06cdf"
+  "content_hash": "3ea7c81fdcef05d9e8fcb452f5d41429065b2eb0995289e94c2784f44ba08b3b"
 }
