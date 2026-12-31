@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "lesson_id": "g11-electricity-diagnosing-low-voltage-circuit-faults",
+  "grade": "11",
+  "learning_area": "Electricity",
+  "topic": "Systematic diagnosis of faults in an isolated low-voltage training circuit",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Use a safe, ordered fault-finding process on a supervised extra-low-voltage training model and interpret simple measurements."
+  ],
+  "success_criteria": [
+    "Explain the key concepts in systematic diagnosis of faults in an isolated low-voltage training circuit using accurate subject vocabulary.",
+    "Complete the worked and independent task with correct units and evidence.",
+    "Interpret the result, state a limitation and communicate a justified conclusion."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "open circuit",
+      "meaning": "A break in the conducting path that prevents current flowing through the intended loop."
+    },
+    {
+      "term": "short circuit",
+      "meaning": "An unintended low-resistance connection that can cause excessive current and damage or heating."
+    },
+    {
+      "term": "continuity test",
+      "meaning": "A test on an isolated, de-energised circuit to check whether a conducting path is complete."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Context and problem",
+      "body": "A classroom board uses a current-limited 12 V DC supply, switch, fuse, lamp and leads. The lamp does not light. Learners diagnose a simulated fault using a diagram and instructor-approved measurements. No mains electricity or live fault-finding is involved."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Concepts and method",
+      "body": "Report the symptom. The instructor isolates the supply and verifies the board is de-energised before continuity or resistance testing. Check the diagram, ratings and visible condition. Continuity can identify an open lead or switch; resistance must never be measured on an energised circuit. Only after the instructor confirms safe reassembly may a supervised voltage check be demonstrated at approved test points. Never bypass a fuse, short terminals to test them or work on household mains."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Worked example",
+      "body": "On an isolated board, the instructor demonstrates continuity across a removed test lead. A sound lead gives a near-zero resistance reading; a broken lead gives an open-circuit indication. The instructor replaces it with an approved component and checks polarity and fuse rating before restoring the current-limited supply. Learners record evidence and do not energise an unresolved circuit."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Guided practice",
+      "body": "Using a printed series-circuit diagram, label supply, fuse, switch, lamp and return path. For an open switch, broken lead and blown fuse, state the symptom and safe de-energised check that could distinguish each fault."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Independent application",
+      "body": "A simulated case is isolated. Continuity records show the switch and lamp paths are complete but one lead is open. Identify the likely fault location, cite the evidence, propose an authorised replacement and list two checks required before the instructor restores power."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and reflect",
+      "body": "Explain why isolation comes before continuity testing and why a fuse must never be bypassed. Distinguish an observation, a measurement and a conclusion."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-electricity-diagnosing-low-voltage-circuit-faults-p1",
+      "prompt": "Why must a circuit be isolated before a resistance or continuity test?",
+      "expected_answer": "An energised circuit can give invalid readings and expose the learner or meter to danger; the instructor must verify isolation.",
+      "explanation": "These modes are intended for de-energised circuits and the procedure reduces shock and instrument-damage risk.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-electricity-diagnosing-low-voltage-circuit-faults-p2",
+      "prompt": "A de-energised lead shows an open-circuit indication. What does this suggest?",
+      "expected_answer": "The lead or its connection may be broken; confirm using the approved supervised procedure.",
+      "explanation": "No complete conducting path was detected. The reading is evidence to investigate, not permission to repair unsupervised.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-electricity-diagnosing-low-voltage-circuit-faults-p3",
+      "prompt": "Why is bypassing a blown fuse unacceptable?",
+      "expected_answer": "It removes overcurrent protection and can cause overheating, equipment damage or fire if a fault remains.",
+      "explanation": "Replace only with the specified rating after the underlying fault is investigated by an authorised person.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-electricity-diagnosing-low-voltage-circuit-faults-a1",
+      "prompt": "Describe a safe sequence for investigating a lamp that does not light on a 12 V training board. Include isolation, two checks and the condition for restoring power.",
+      "expected_answer": "Report and isolate; instructor verifies de-energised; inspect diagram/components; perform approved continuity checks; correct with approved part; check polarity/rating and enclosure; instructor authorises re-energising.",
+      "mark_allocation": 5
+    },
+    {
+      "question_id": "g11-electricity-diagnosing-low-voltage-circuit-faults-a2",
+      "prompt": "A continuity test indicates an open lead while switch and lamp test normally. State the likely fault, what the evidence supports and two prohibited actions.",
+      "expected_answer": "Likely broken lead/connection; reading supports an interrupted path but requires confirmation. Do not test resistance live, bypass a fuse, short terminals or energise an unresolved circuit.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This lesson is mapped to the grade/subject catalogue only; it does not claim a verified KICD strand, sub-strand, learning outcome or sequence.",
+    "Review subject accuracy, grade appropriateness, accessibility and assessment validity before administrator approval.",
+    "Practical work is restricted to paper, diagram or simulation activities unless a suitably qualified instructor separately approves and directly supervises a safe activity."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-31T00:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
+  },
+  "content_hash": "6cea6a28573d88aeb9e870893620965ed19a43bfdcd004e08dc60f6ad3b258a1"
+}
