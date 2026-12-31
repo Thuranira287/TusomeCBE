@@ -11,9 +11,9 @@
     "Kuelewa na kutumia hoja, sababu, mifano na viunganishi katika mifano na shughuli za darasani."
   ],
   "success_criteria": [
-    "Ninaweza kueleza hoja, sababu, mifano na viunganishi kwa maneno yangu.",
-    "Ninaweza kutumia dhana katika mfano mpya.",
-    "Ninaweza kutoa sababu za hatua au jibu langu."
+    "Ninaweza kutaja msimamo mkuu wa aya ya hoja.",
+    "Ninaweza kutoa sababu zinazounga mkono msimamo na mfano unaofaa.",
+    "Ninaweza kupanga mawazo kwa viunganishi na kuhitimisha aya kwa mantiki."
   ],
   "key_vocabulary": [
     {
@@ -39,22 +39,22 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano",
-      "body": "Jadili mada ya kuweka mazingira ya shule safi. Toa hoja moja, sababu mbili na mfano mmoja. Andika aya yenye sentensi zinazofuatana kwa mantiki na zinazohusiana na mada."
+      "body": "Mada: Kwa nini wanafunzi wanapaswa kutunza maji shuleni? Mfano wa aya: “Shule inapaswa kutunza maji kwa sababu maji yanahitajika katika shughuli za kila siku. Kwanza, kufunga bomba baada ya kutumia maji huzuia upotevu. Kwa mfano, mwanafunzi anaweza kuhakikisha bomba limefungwa vizuri baada ya kunawa mikono. Aidha, kuripoti bomba linalovuja husaidia fundi kulirekebisha mapema. Kwa hiyo, kila mwanafunzi ana wajibu wa kutumia maji kwa uangalifu.” Msimamo ni kwamba shule inapaswa kutunza maji. Sababu ya kwanza ni kufunga mabomba; mfano unaonyesha hatua inayoweza kuchukuliwa. Sababu ya pili ni kuripoti uvujaji. Hitimisho linaunganisha wajibu wa kila mwanafunzi na msimamo mkuu."
     },
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Fanyeni shughuli hii kwa jozi. Mwanafunzi mmoja aeleze hatua au hoja; mwenzake aangalie kama jibu linatumia dhana sahihi. Badilishaneni majukumu na mjadili tofauti."
+      "body": "Someni aya ya mfano kuhusu kutunza maji. Pigia mstari msimamo, weka namba kwenye sababu mbili, zungushia mfano unaounga mkono sababu na tia alama kwenye hitimisho. Kwa jozi, jadilini kama mfano unahusiana moja kwa moja na sababu ya kufunga bomba. Ongezeni sababu nyingine inayofaa bila kurudia wazo lilelile."
     },
     {
       "section_type": "independent_practice",
       "heading": "Mazoezi binafsi",
-      "body": "Andika aya kuhusu matumizi bora ya maji shuleni ukiwa na hoja na sababu mbili. Andika jibu lako kwa mpangilio na utoe sababu."
+      "body": "Andika aya ya maneno 100–130 kuhusu namna wanafunzi wanavyoweza kutunza mazingira ya shule. Weka msimamo mmoja ulio wazi, sababu mbili, mfano mmoja unaounga mkono mojawapo ya sababu na hitimisho. Tumia viunganishi vinavyoonyesha uhusiano wa mawazo na epuka madai yasiyothibitishwa."
     },
     {
       "section_type": "reflection",
       "heading": "Tathmini binafsi",
-      "body": "Eleza jambo moja ulilojifunza na hatua moja ambayo ungeboresha. Hakikisha unaweza kueleza kwa nini jibu lako ni sahihi."
+      "body": "Kagua aya yako. Je, msimamo unaeleweka? Je, kila sababu inauunga mkono? Je, mfano unafafanua sababu badala ya kuleta mada nyingine? Je, hitimisho linaendana na msimamo? Rekebisha sentensi zisizo na uhusiano au zinazojirudia."
     }
   ],
   "practice_questions": [
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "0da03628b69bf86f7182825132ec3852b8abc93b758c9e6f62aea52555f05385",
+  "content_hash": "42fb9689b546193746faba55c0eb4ac3a43e801f46f7a93626e05e47e58a7ade",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
