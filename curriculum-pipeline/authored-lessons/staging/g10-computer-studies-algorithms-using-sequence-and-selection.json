@@ -11,8 +11,10 @@
     "Write precise ordered instructions and express a decision using a condition."
   ],
   "success_criteria": [
-    "I can explain the main idea in algorithms using sequence and selection.",
-    "I can complete a new example and explain how I checked my reasoning."
+    "I can trace an algorithm in order and record the output for each supplied input.",
+    "I can evaluate a selection condition correctly, including a boundary value such as exactly 50.",
+    "I can write pseudocode that identifies inputs, processing, selection and outputs in a logical order.",
+    "I can test an algorithm with more than one value and explain how the test checks its behaviour."
   ],
   "key_vocabulary": [
     {
@@ -87,13 +89,13 @@
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-1",
       "prompt": "Trace this algorithm for scores 50 and 49: INPUT score; IF score >= 50 THEN OUTPUT “Meets threshold” ELSE OUTPUT “Below threshold”. Record the output for each score and explain why 50 follows the true branch. (5 marks)",
-      "expected_answer": "For 50, the condition 50 >= 50 is true and “Meets threshold” is displayed. For 49, the condition is false and “Below threshold” is displayed. “At least 50” includes 50.",
+      "expected_answer": "Award 1 mark for the correct output “Meets threshold” for score 50; 1 for the correct output “Below threshold” for score 49; 1 for correctly evaluating each comparison; 1 for explaining that >= includes the boundary value 50; and 1 for recording the two results clearly.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-computer-studies-algorithms-using-sequence-and-selection-assessment-2",
       "prompt": "Write ordered pseudocode to read three item prices, calculate their total and display “Large purchase” when the total is at least KES 1,000; otherwise display “Within limit”. Identify the inputs, processing and outputs. (5 marks)",
-      "expected_answer": "INPUT price1, price2, price3; total ← price1 + price2 + price3; IF total >= 1000 THEN OUTPUT “Large purchase” ELSE OUTPUT “Within limit”. Inputs are the three prices; processing is addition and comparison; outputs are total and the label.",
+      "expected_answer": "Award 1 mark for reading all three prices as inputs; 1 for adding the three values in the correct order to form total; 1 for testing total >= 1000; 1 for giving the correct labels for the true and false branches; and 1 for clearly identifying inputs, processing and outputs.",
       "mark_allocation": 5
     }
   ],
@@ -111,7 +113,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1aeac1f8d9e5c9b28c79cb954b5af11cd8dbba40274b36fc0b73efa3577039a0",
+  "content_hash": "4ca6ce15781dce2cc449bf42400d6e22bce732013aad7af947df0400e507554f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
