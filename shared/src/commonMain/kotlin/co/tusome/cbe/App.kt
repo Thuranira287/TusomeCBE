@@ -17,7 +17,6 @@ import co.tusome.cbe.di.appModule
 import co.tusome.cbe.domain.model.SeniorSchoolCurriculum
 import co.tusome.cbe.domain.model.SeniorSchoolPathway
 import co.tusome.cbe.i18n.AppLanguage
-import co.tusome.cbe.i18n.Strings
 import co.tusome.cbe.platform.BackPressHandler
 import co.tusome.cbe.ui.admin.AdminDashboardScreen
 import co.tusome.cbe.ui.auth.AuthScreen
@@ -363,7 +362,6 @@ fun App(backendBaseUrl: String, contentBaseUrl: String, onOpenExternalUrl: (Stri
 
 @Composable
 private fun MainShellWithNav(ctx: LearnerContext, activeTab: MainTab, backStack: MutableList<Screen>, examTerm: String? = null) {
-    val lang = ctx.appLanguage()
     Column(modifier = Modifier.fillMaxSize()) {
         Box(modifier = Modifier.weight(1f)) {
             when (activeTab) {
