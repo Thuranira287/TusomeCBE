@@ -1,1 +1,130 @@
-{"schema_version":1,"lesson_id":"g10-hre-purusharthas-life-choices","grade":"10","learning_area":"Hindu Religious Education","topic":"The purusharthas and balanced life choices","sequence":2,"language":"en","estimated_minutes":50,"learning_intentions":["Describe dharma, artha, kama and moksha and apply them thoughtfully to a fictional decision."],"success_criteria":["Describe dharma, artha, kama and moksha and apply them thoughtfully to a fictional decision.","I can use subject-specific evidence or language accurately and explain my reasoning."],"key_vocabulary":[{"term":"purusharthas","meaning":"A framework commonly describing four aims of human life in Hindu thought."},{"term":"dharma","meaning":"Ethical duty or right conduct interpreted in context."},{"term":"artha","meaning":"Material wellbeing and resources."},{"term":"kama","meaning":"Enjoyment, affection or fulfilment within ethical limits."},{"term":"moksha","meaning":"Spiritual liberation, explained differently across traditions."}],"sections":[{"section_type":"introduction","heading":"Purpose and prior knowledge","body":"Introduce the purusharthas and balanced life choices with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."},{"section_type":"explanation","heading":"Key concepts","body":"Introduce the four aims as a framework found in many Hindu contexts. Emphases and interpretations vary across schools and communities; do not teach them as a fixed sequence or universal checklist."},{"section_type":"guided_practice","heading":"Collaborative subject task","body":"Groups consider a fictional learner balancing study, family duties, holiday work and rest. Prepare one question through each aim, identify tensions and explain why context matters."},{"section_type":"independent_practice","heading":"Individual application","body":"Create a four-lens decision map and recommend a balanced response to the fictional case. Acknowledge one tension and avoid generalising about all Hindu communities."},{"section_type":"reflection","heading":"Review and self-check","body":"Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."}],"practice_questions":[{"question_id":"g10-hre-purusharthas-life-choices-p1","prompt":"Name the four purusharthas.","expected_answer":"Dharma, artha, kama and moksha.","explanation":"Give the distinct broad meaning of each term.","difficulty":"FOUNDATION"},{"question_id":"g10-hre-purusharthas-life-choices-p2","prompt":"Why are the aims not an automatic decision formula?","expected_answer":"Interpretations vary and decisions require context, judgement and consideration of duties and consequences.","explanation":"Refer to the fictional scenario.","difficulty":"DEVELOPING"},{"question_id":"g10-hre-purusharthas-life-choices-p3","prompt":"How might artha and dharma frame a resource decision?","expected_answer":"Artha considers resources and material wellbeing; dharma considers duty, fairness and responsible conduct.","explanation":"Apply both lenses to one allocation choice.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g10-hre-purusharthas-life-choices-a1","prompt":"Complete a four-lens decision map and justify a recommendation.","expected_answer":"Four accurate aims (4), relevant questions (4), reasoned recommendation (4), cultural nuance (3).","mark_allocation":15},{"question_id":"g10-hre-purusharthas-life-choices-a2","prompt":"Explain one limitation of using the four aims as a checklist.","expected_answer":"Meanings vary and the framework does not remove contextual ethical judgement.","mark_allocation":5}],"teacher_notes":["Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.","This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.","Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-28T20:00:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Pending independent subject review and authorized administrator approval; not available for learner publication."},"content_hash":"a5dd63c31e3b8dbf5e332a9e10824e93c9ee8943018c80a22433dc8b9d27edbb"}
+{
+  "schema_version": 1,
+  "lesson_id": "g10-hre-purusharthas-life-choices",
+  "grade": "10",
+  "learning_area": "Hindu Religious Education",
+  "topic": "The purusharthas and balanced life choices",
+  "sequence": 2,
+  "language": "en",
+  "estimated_minutes": 50,
+  "learning_intentions": [
+    "Describe dharma, artha, kama and moksha and apply them thoughtfully to a fictional decision."
+  ],
+  "success_criteria": [
+    "Describe dharma, artha, kama and moksha and apply them thoughtfully to a fictional decision.",
+    "I can use subject-specific evidence or language accurately and explain my reasoning."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "purusharthas",
+      "meaning": "A framework commonly describing four aims of human life in Hindu thought."
+    },
+    {
+      "term": "dharma",
+      "meaning": "Ethical duty or right conduct interpreted in context."
+    },
+    {
+      "term": "artha",
+      "meaning": "Material wellbeing and resources."
+    },
+    {
+      "term": "kama",
+      "meaning": "Enjoyment, affection or fulfilment within ethical limits."
+    },
+    {
+      "term": "moksha",
+      "meaning": "Spiritual liberation, explained differently across traditions."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Purpose and prior knowledge",
+      "body": "Introduce the purusharthas and balanced life choices with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Key concepts",
+      "body": "Introduce the four aims as a framework found in many Hindu contexts. Emphases and interpretations vary across schools and communities; do not teach them as a fixed sequence or universal checklist."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Work through a subject-specific example",
+      "body": "A fictional learner has study responsibilities, a family task, an opportunity for holiday work and a need for rest. Using the four aims as lenses—not as a fixed sequence—the learner asks: what responsibilities and fair conduct matter (dharma); what resources and material needs must be considered (artha); what forms of enjoyment or fulfilment are appropriate in context (kama); and what longer-term spiritual purpose or liberation means within the tradition being studied (moksha). The learner notes a tension between earning money and completing study, checks the context with an approved HRE source or teacher, and explains a balanced choice without claiming that all Hindu communities interpret the aims identically."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Collaborative subject task",
+      "body": "Groups consider a fictional learner balancing study, family duties, holiday work and rest. Prepare one question through each aim, identify tensions and explain why context matters."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Individual application",
+      "body": "Create a four-lens decision map and recommend a balanced response to the fictional case. Acknowledge one tension and avoid generalising about all Hindu communities."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Review and self-check",
+      "body": "Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g10-hre-purusharthas-life-choices-p1",
+      "prompt": "Name the four purusharthas.",
+      "expected_answer": "Dharma, artha, kama and moksha.",
+      "explanation": "Give the distinct broad meaning of each term.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g10-hre-purusharthas-life-choices-p2",
+      "prompt": "Why are the aims not an automatic decision formula?",
+      "expected_answer": "Interpretations vary and decisions require context, judgement and consideration of duties and consequences.",
+      "explanation": "Refer to the fictional scenario.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g10-hre-purusharthas-life-choices-p3",
+      "prompt": "How might artha and dharma frame a resource decision?",
+      "expected_answer": "Artha considers resources and material wellbeing; dharma considers duty, fairness and responsible conduct.",
+      "explanation": "Apply both lenses to one allocation choice.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g10-hre-purusharthas-life-choices-a1",
+      "prompt": "Complete a four-lens decision map and justify a recommendation.",
+      "expected_answer": "Award 1 mark for accurately identifying each of dharma, artha, kama and moksha (4); 1 mark for each relevant question or consideration linked to an aim (4); 4 for a feasible recommendation supported by reasoning about the fictional case; and 3 for acknowledging contextual variation and avoiding claims that all Hindu communities interpret the aims identically.",
+      "mark_allocation": 15
+    },
+    {
+      "question_id": "g10-hre-purusharthas-life-choices-a2",
+      "prompt": "Explain one limitation of using the four aims as a checklist.",
+      "expected_answer": "Award 2 marks for identifying a limitation of treating the aims as a checklist; 2 for explaining that interpretations and emphases vary by context or tradition; and 1 for applying that limitation to a relevant decision.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material. No KICD curriculum-design text, textbook passages, illustrations or third-party exercises are reproduced.",
+    "This independently authored resource does not claim alignment to a verified KICD strand, sub-strand, learning outcome, sequence or assessment criterion.",
+    "Review subject accuracy, cultural and religious sensitivity, language quality, learner level, accessibility and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored supplementary material. Explanations, examples, activities and questions are independently written; no third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-28T20:00:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
+  },
+  "content_hash": "0b2675c0009a7e8c3c36c4bd11e6c7a209036196287d2fe23cf1fcd83663369d"
+}

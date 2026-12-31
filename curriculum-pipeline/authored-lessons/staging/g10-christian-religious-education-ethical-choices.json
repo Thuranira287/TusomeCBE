@@ -87,13 +87,13 @@
     {
       "question_id": "g10-christian-religious-education-ethical-choices-a1",
       "prompt": "A learner discovers that a classmate has been blamed for damaging shared equipment, but the learner saw that the damage happened accidentally during a group activity. Describe a compassionate and honest response, including who should be informed and why. (4 marks)",
-      "expected_answer": "The learner should avoid spreading blame, share the relevant first-hand facts with an appropriate teacher, distinguish observation from assumption and support a fair response that considers the affected people.",
+      "expected_answer": "Award 1 mark for avoiding unsupported blame; 1 for reporting relevant first-hand facts to an appropriate teacher; 1 for distinguishing observation from assumption; and 1 for supporting a compassionate, fair response.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-christian-religious-education-ethical-choices-a2",
       "prompt": "A group project is submitted with only one learner named even though four learners contributed. Analyse the issue using honesty, fairness and responsibility, and propose two practical steps to address it. (6 marks)",
-      "expected_answer": "Identify inaccurate attribution and its effect; acknowledge contributions accurately; discuss the issue respectfully with the group/teacher; agree transparent roles or corrections. Explain how each step reflects the stated values.",
+      "expected_answer": "Award 2 marks for identifying the inaccurate attribution and its effect; 2 for accurately acknowledging all contributors; 1 for proposing a respectful discussion with the group or teacher; and 1 for a practical correction or transparent role agreement linked to honesty, fairness or responsibility.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "1c22f0c4b2a5d1d291bfc2e5059af4e0e772d76c56172fe51057c9c728b9cacc"
+  "content_hash": "6cdd56434cd3c17a7677b9a666ba74275c62167284b9ed3ba08336ce2bd9c69f"
 }
