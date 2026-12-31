@@ -11,8 +11,9 @@
     "Identify common metallic materials, describe selected physical properties and relate those properties to everyday uses."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can compare steel, aluminium and copper by describing a relevant property and matching it to a suitable everyday use.",
+    "I can use observations or reliable specifications to support a material choice and explain why appearance or one simple test alone may not identify a metal.",
+    "I can handle teacher-approved samples safely and explain why cutting, heating, sharp edges and mains-electricity tests are not appropriate for this activity."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "cd50552b233b4a6c9b9e23c67dc50748ced3c41eeda2726cc1f934820521495e",
+  "content_hash": "35f17ea871ef05efe0a835ad1b358fd777ee4dcbed0b876c60e00ae0bdd64865",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
