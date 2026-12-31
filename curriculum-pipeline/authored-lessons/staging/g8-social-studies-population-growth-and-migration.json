@@ -11,8 +11,9 @@
     "Identify causes and effects of population growth and migration and interpret simple demographic information."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can explain how births, deaths and migration contribute to population change.",
+    "I can calculate the numerical and percentage increase in a population using the original population as the base.",
+    "I can compare possible effects of migration on sending and receiving communities and explain why demographic data needs a date, source and defined population."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "4402a1a79bd4ac1c248b5c12b3c7b8c7469f7142d38ae4aa195e6c5907b4b84f",
+  "content_hash": "92503db7019d40fe64724ec1c5eb42d6ff7104253c6003a25ffd6b876d5ee3ba",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
