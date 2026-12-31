@@ -11,9 +11,9 @@
     "Interpret textile-care instructions and choose methods that protect fabric and resources."
   ],
   "success_criteria": [
-    "Interpret textile-care instructions and choose methods that protect fabric and resources.",
-    "Use evidence, vocabulary or calculations to support an explanation.",
-    "Identify one limitation and a safe or responsible next step."
+    "I can interpret the supplied care instructions and prepare a separate washing, drying and ironing plan for cotton, wool and synthetic garments.",
+    "I can justify each care choice using the label and relevant fibre or garment characteristics, rather than applying one treatment to every item.",
+    "I can identify practical ways to reduce water, energy and detergent use while explaining when stains, damaged labels or special finishes require additional advice."
   ],
   "key_vocabulary": [
     {
@@ -129,5 +129,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting independent academic review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "a45d17a13114ebdd8c5e489891bfc708838d2ebf910c3c6c5620dfb5c0bedef6"
+  "content_hash": "22a3c70750889a5d828176eebc795c2c84a35119d268b3670aa06b2f41a8165d"
 }
