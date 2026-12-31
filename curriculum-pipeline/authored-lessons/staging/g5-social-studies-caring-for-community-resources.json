@@ -81,15 +81,9 @@
   "assessment_questions": [
     {
       "question_id": "g5-social-studies-caring-for-community-resources-a1",
-      "prompt": "Choose a community resource and state three ways to care for it.",
-      "expected_answer": "Responses should identify practical, safe and fair actions appropriate to the resource.",
+      "prompt": "Chagua rasilimali moja ya jamii. Itaje, eleza njia tatu salama za kuitunza na ueleze kwa nini kuitunza husaidia watu kuitumia kwa haki. (alama 5)",
+      "expected_answer": "Alama 1 kwa kutaja rasilimali inayofaa; alama 1 kwa kila njia tatu za kuitunza ambazo ni salama na za vitendo; alama 1 kwa kueleza jinsi utunzaji unavyosaidia matumizi endelevu au ufikiaji wa haki.",
       "mark_allocation": 5
-    },
-    {
-      "question_id": "g5-social-studies-caring-for-community-resources-a2",
-      "prompt": "Bomba la maji la umma linavuja karibu na shule. Eleza hatua mbili salama ambazo wanafunzi wanaweza kuchukua na kwa nini hawapaswi kujaribu kulirekebisha wenyewe. (Alama 3)",
-      "expected_answer": "Alama 1 kwa kuripoti tatizo kwa mwalimu au kiongozi anayehusika; alama 1 kwa kuwaepusha wengine na eneo lenye maji au hatari na kufuata maelekezo; alama 1 kwa kueleza kuwa ukarabati unapaswa kufanywa na mtu mwenye ujuzi na vifaa vinavyofaa.",
-      "mark_allocation": 3
     }
   ],
   "teacher_notes": [
@@ -106,7 +100,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "090f920d5034f740ae9ccd355bdf7fa1044f4d8ed9550205d41d1ebc38ae7568",
+  "content_hash": "c33f197c2c01464d632fda5a22fe1d86b13c28945476f0963bf8b2e7a754fd1f",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
