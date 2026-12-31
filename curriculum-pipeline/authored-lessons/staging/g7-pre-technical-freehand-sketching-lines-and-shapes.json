@@ -11,8 +11,9 @@
     "Apply basic free-hand sketching techniques to produce clear lines and two-dimensional shapes."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can use light guide lines and controlled strokes to sketch horizontal, vertical, diagonal and curved lines clearly.",
+    "I can check relative width, height, alignment and angles, then revise a sketch before darkening its final outline.",
+    "I can label shapes and explain that a free-hand sketch communicates approximate form unless dimensions and tolerances are separately specified."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "7a4ee524f592536edb60923161f87de6109a7bffb5113bcd752d6e7f2ddc32f1",
+  "content_hash": "d8790872dde71cc150db2c0389b2fd7a3e7d4a1269b26f4d252eb8855e8e3dd6",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
