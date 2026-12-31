@@ -62,21 +62,21 @@
       "question_id": "g9-english-evaluating-arguments-evidence-p1",
       "prompt": "What is a claim in an argument?",
       "expected_answer": "A statement the writer wants the reader to accept or consider.",
-      "explanation": "Use the key idea from the lesson to explain your answer.",
+      "explanation": "A claim is the point the writer wants readers to accept; look for the statement that the reasons and evidence are intended to support.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g9-english-evaluating-arguments-evidence-p2",
       "prompt": "How is evidence different from an opinion?",
       "expected_answer": "Evidence is information used to support a claim; an opinion expresses a belief or judgement.",
-      "explanation": "Make sure your answer connects the concept to the example.",
+      "explanation": "Evidence can be checked or examined for its source and relevance, while an opinion expresses a person's belief or judgement. An opinion may accompany an argument but is not proof by itself.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g9-english-evaluating-arguments-evidence-p3",
       "prompt": "Evaluate one claim and two pieces of evidence in a teacher-provided persuasive text.",
       "expected_answer": "Identifies the claim, evaluates relevance and gives a reasoned judgement about support.",
-      "explanation": "Answer in clear steps and give relevant reasons.",
+      "explanation": "First state the writer's claim, then match each evidence item to the reason it is meant to support. Judge whether the source is trustworthy and whether the evidence is enough for the size of the claim.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -107,7 +107,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "af6f8828e712e4b665165de07689a057dd54ac817cfa516574dc0260c69482c3",
+  "content_hash": "c5da6e7636222ba086fac51193988cb28bd58f58b9b17e364005a7289ebb031d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
