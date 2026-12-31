@@ -66,21 +66,21 @@
       "question_id": "g8en-p1",
       "prompt": "What must remain unchanged when paraphrasing?",
       "expected_answer": "The original meaning and factual accuracy.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "A paraphrase changes the wording but keeps the same facts and message; the reader should still understand the original idea.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g8en-p2",
       "prompt": "Why is changing only a few words insufficient?",
       "expected_answer": "The sentence may still copy the source structure and expression.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Replacing only a few words can leave the source sentence pattern unchanged, so the result may still copy the original expression.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g8en-p3",
       "prompt": "How can you check a paraphrase?",
       "expected_answer": "Compare it with the source to ensure key facts and meaning are preserved.",
-      "explanation": "Use the key idea from the lesson and explain the reasoning that supports your answer.",
+      "explanation": "Reading the source again helps you notice missing facts, changed meaning or ideas that were not in the original.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "427577dbf1c98ea9eeeb48fe982ca5ecc938cc0576cbf03542b01db715c1ab51",
+  "content_hash": "b84a2d50ddfc450e31d444226be18a51d286c26bd70f1edb9ae7350e85889c03",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
