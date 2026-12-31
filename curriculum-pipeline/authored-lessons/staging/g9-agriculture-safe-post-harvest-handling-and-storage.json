@@ -11,8 +11,9 @@
     "Kuchagua hatua za kupunguza upotevu wa mazao baada ya kuvuna kwa kuzingatia usafi, ukavu na ufuatiliaji."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
-    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+    "Ninaweza kutambua sababu za kuharibika kwa mazao baada ya kuvuna, kama unyevunyevu, wadudu, majeraha, joto au uchafuzi, na kueleza athari zake.",
+    "Ninaweza kuchagua hatua za usafi, ukaushaji, upangaji na uhifadhi zinazofaa kwa aina ya zao na hali yake.",
+    "Ninaweza kueleza tahadhari za usalama wa chakula, ikiwemo kutotumia kemikali zisizoruhusiwa au kuchanganya mazao na kemikali za kilimo."
   ],
   "key_vocabulary": [
     {
@@ -87,13 +88,13 @@
     {
       "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-a1",
       "prompt": "Taja sababu mbili za kuharibika kwa mazao baada ya kuvuna.",
-      "expected_answer": "Unyevunyevu na wadudu; pia majeraha, joto au uchafuzi.",
+      "expected_answer": "Mwongozo wa alama: alama 2 kwa kila sababu mbili sahihi, alama 1 kwa kutaja sababu na alama 1 kwa kueleza jinsi inavyoharibu zao. Kubali unyevunyevu, wadudu, majeraha wakati wa kuvuna/kusafirisha, joto au uchafuzi.",
       "mark_allocation": 4
     },
     {
       "question_id": "g9-agriculture-safe-post-harvest-handling-and-storage-a2",
-      "prompt": "Je, njia moja ya uhifadhi inafaa kwa kila zao?",
-      "expected_answer": "Hapana; njia hutegemea aina ya zao na mahitaji yake.",
+      "prompt": "Eleza kwa nini njia moja ya uhifadhi haifai kwa kila zao. Linganisha hatua mbili za utunzaji au uhifadhi zinazofaa kwa mazao mawili tofauti, na utoe tahadhari moja ya usalama wa chakula. (6 marks)",
+      "expected_answer": "Mwongozo wa alama: alama 2 kwa kueleza kuwa mahitaji hutofautiana kulingana na aina ya zao, unyevunyevu na hali ya uhifadhi; alama 2 kwa kulinganisha hatua mbili zinazofaa kwa mazao yaliyotajwa (kwa mfano ukaushaji unaofaa kwa nafaka dhidi ya uhifadhi safi na wenye ubaridi unaofaa kwa baadhi ya mazao mabichi); alama 1 kwa kutaja usafi/kuzuia wadudu au uchafuzi; alama 1 kwa kutambua kuwa njia lazima ilingane na zao na hali za eneo. Usipendekeze kemikali zisizoruhusiwa.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e1ce5390f2f6605baa75d6341ea691fe4828001381364299c01e9e85029c0df3"
+  "content_hash": "c576c1e33ee23bbade60e843630e075d0d73e0913a80ee8245649a90ff03575a"
 }
