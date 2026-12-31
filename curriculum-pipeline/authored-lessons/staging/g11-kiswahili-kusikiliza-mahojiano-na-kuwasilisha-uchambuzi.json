@@ -12,10 +12,32 @@
     "Kuwasilisha maelezo ya mdomo yaliyo na mtiririko na kuandika jibu lililopangwa kwa hadhira maalumu."
   ],
   "success_criteria": [
-    "Ninaweza kubaini mawazo makuu, maelezo yanayoyaunga mkono na taarifa zisizo na uhakika katika matini na kazi ya kusikiliza.",
-    "Ninaweza kuzungumza kwa uwazi, kujibu swali na kuandika maelezo yenye mtiririko kwa kutaja vyanzo vya taarifa."
+    "Ninaweza kutaja mada kuu na mitazamo miwili kwa kutumia maelezo kutoka kwenye kifurushi cha mahojiano.",
+    "Ninaweza kutofautisha dai, ushahidi na taarifa ambayo bado haijathibitishwa.",
+    "Ninaweza kuwasilisha uchambuzi wa mdomo na tathmini ya maandishi ya maneno 300–400 huku nikihusisha kauli na chanzo chake."
   ],
-  "key_vocabulary": [],
+  "key_vocabulary": [
+    {
+      "term": "dai",
+      "meaning": "Kauli au msimamo unaotolewa ili ujadiliwe au ukubaliwe."
+    },
+    {
+      "term": "ushahidi",
+      "meaning": "Taarifa, mfano au kumbukumbu inayotumiwa kuunga mkono au kupinga dai."
+    },
+    {
+      "term": "mtazamo",
+      "meaning": "Namna mtu anavyoelewa au kutathmini jambo fulani."
+    },
+    {
+      "term": "dondoo",
+      "meaning": "Taarifa fupi iliyoandikwa kutoka kwenye matini au mazungumzo ili kusaidia uchambuzi."
+    },
+    {
+      "term": "hitimisho",
+      "meaning": "Uamuzi au kauli ya mwisho inayotokana na kuchunguza taarifa na ushahidi."
+    }
+  ],
   "sections": [
     {
       "section_type": "introduction",
@@ -75,7 +97,7 @@
     {
       "question_id": "g11-kiswahili-kusikiliza-mahojiano-na-kuwasilisha-uchambuzi-a1",
       "prompt": "Tumia kifurushi cha matini na mahojiano ya kubuni yaliyotolewa na mwalimu. Wasilisha dondoo za usomaji, jedwali la kusikiliza, uchambuzi wa mdomo na tathmini ya maandishi ya maneno 300–400.",
-      "expected_answer": "Reading comprehension 4; listening accuracy and evidence 5; oral clarity and interaction 5; written coherence and accuracy 6.",
+      "expected_answer": "Usomaji na ufahamu (alama 5): wazo kuu na madhumuni (2), maelezo mawili sahihi (2), kutofautisha ukweli na hitimisho (1). Kusikiliza (alama 5): misimamo ya wazungumzaji (2), maelezo mawili sahihi (2), kutambua utata mmoja (1). Kuzungumza (alama 5): mpangilio (2), kuhusisha kauli na chanzo na kutumia msamiati unaofaa (2), kujibu swali la nyongeza (1). Kuandika (alama 5): madhumuni na muundo (2), kutumia ushahidi na kutaja vyanzo (2), usahihi wa lugha (1).",
       "mark_allocation": 20
     },
     {
@@ -108,5 +130,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "685682461f89f5ac6409d68ae45d6875547b3fb6fab27b69d4f6b523ff4e60a7"
+  "content_hash": "a1d35b1f8578a75b81e793a22b22891a1f41e5c8affbfc8fe960d05195f1c666"
 }
