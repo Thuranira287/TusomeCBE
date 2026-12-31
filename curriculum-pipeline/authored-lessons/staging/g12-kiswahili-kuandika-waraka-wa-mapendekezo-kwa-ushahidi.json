@@ -12,8 +12,9 @@
     "Kutofautisha taarifa zilizothibitishwa, maoni na mapungufu ya ushahidi katika maandishi rasmi."
   ],
   "success_criteria": [
-    "Kuandaa waraka rasmi unaofafanua tatizo, ushahidi, athari na mapendekezo yanayotekelezeka.",
-    "Kutofautisha taarifa zilizothibitishwa, maoni na mapungufu ya ushahidi katika maandishi rasmi."
+    "Ninaweza kuandika waraka wenye kichwa, walengwa, madhumuni, tatizo, ushahidi, athari, mapendekezo na hitimisho.",
+    "Ninaweza kutaja chanzo au tarehe ya taarifa inapojulikana na kutofautisha ukweli, maoni na pengo la ushahidi.",
+    "Ninaweza kutoa angalau mapendekezo mawili yanayotekelezeka na kueleza namna ya kufuatilia matokeo."
   ],
   "key_vocabulary": [
     {
@@ -52,7 +53,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Uchambuzi na mazoezi ya pamoja",
-      "body": "Pitia jedwali la kubuni lenye tarehe, maeneo na idadi ya vifungashio vilivyoonekana. Tambua dai linaloweza kuthibitishwa, dai linalohitaji uchunguzi zaidi na pendekezo linalolingana na ushahidi. Panga hoja kwa mtiririko wa waraka.\n\nASSESSMENT RUBRIC — 22 MARKS\nKazi ya 1: waraka rasmi (18): muundo na walengwa (3), usahihi wa ushahidi (4), uchambuzi wa athari (3), kutambua mapungufu (2), mapendekezo yanayotokana na ushahidi (4), matumizi ya lugha (2).\nKazi ya 2: kuhariri madai mawili (4): kurekebisha kila dai kwa usahihi na kueleza sababu ya marekebisho (alama 2 kwa kila dai).\nTeacher reads the listening script twice at a natural pace; do not claim an audio recording exists. Apply approved accessibility accommodations consistently."
+      "body": "Pitia jedwali la kubuni lenye tarehe, maeneo na idadi ya vifungashio vilivyoonekana. Tambua dai linaloweza kuthibitishwa, dai linalohitaji uchunguzi zaidi na pendekezo linalolingana na ushahidi. Panga hoja kwa mtiririko wa waraka.\n\nRUBRIKI YA TATHMINI — ALAMA 22\nKazi ya 1: waraka rasmi (alama 18): muundo na walengwa (3), usahihi wa ushahidi (4), uchambuzi wa athari (3), kutambua mapungufu (2), mapendekezo yanayotokana na ushahidi (4), matumizi ya lugha (2).\nKazi ya 2: kuhariri madai mawili (alama 4): kurekebisha kila dai kwa usahihi na kueleza sababu ya marekebisho (alama 2 kwa kila dai).\nMwalimu asome maandishi ya kusikiliza mara mbili kwa kasi ya kawaida; asidai kuwa rekodi ya sauti ipo. Tumia marekebisho ya ufikivu yaliyoidhinishwa kwa usawa."
     },
     {
       "section_type": "independent_practice",
@@ -124,5 +125,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "d71299e6db74470cafbf1849e8c5d32dd65dd1e9e6cd2ed96b547713d13619bd"
+  "content_hash": "0f621d7eb08d969d768432b53f00d3ea2fa435495e6338871755f7d374ae7af2"
 }
