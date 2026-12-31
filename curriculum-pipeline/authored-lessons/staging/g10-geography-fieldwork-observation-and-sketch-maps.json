@@ -11,8 +11,10 @@
     "Kupanga uchunguzi salama wa eneo na kuwasilisha matokeo kwa ramani ya mchoro yenye alama na mwelekeo."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
-    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+    "Ninaweza kupanga uchunguzi kwa swali maalumu, kuchagua eneo lililoruhusiwa na kutaja tahadhari za usalama na ridhaa.",
+    "Ninaweza kurekodi angalau vitu vitano vinavyoonekana kwa alama zinazotumika kwa uthabiti.",
+    "Ninaweza kuchora ramani ya mchoro yenye kichwa, mshale wa kaskazini, alama na ufunguo unaoeleweka.",
+    "Ninaweza kutofautisha mpangilio unaoonekana na vipimo halisi, na kutaja kikomo kimoja cha ushahidi wangu."
   ],
   "key_vocabulary": [
     {
@@ -86,14 +88,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-a1",
-      "prompt": "Taja vipengele vitatu vya ramani ya mchoro.",
-      "expected_answer": "Kichwa, mwelekeo na ufunguo wa alama.",
+      "prompt": "Kwa kutumia mfano wa eneo la shule au eneo la umma lililoruhusiwa, taja na ueleze vipengele vinne vinavyopaswa kuonekana kwenye ramani ya mchoro ili msomaji aielewe. (Alama 4)",
+      "expected_answer": "Alama 1 kwa kichwa kinachoeleza eneo au mada ya ramani; alama 1 kwa mshale unaoonyesha kaskazini au mwelekeo uliotumika; alama 1 kwa alama rahisi zinazowakilisha vitu vinavyoonekana kama lango, jengo au njia; alama 1 kwa ufunguo unaoeleza maana ya alama hizo. Majibu mengine sahihi yanayolingana na vipengele vya ramani yakubaliwe.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-geography-fieldwork-observation-and-sketch-maps-a2",
-      "prompt": "Ramani ya mchoro inathibitisha umbali halisi?",
-      "expected_answer": "Si lazima; ni uwakilishi rahisi isipokuwa vipimo vimekusanywa na kuonyeshwa kwa kiwango.",
+      "prompt": "Eleza hatua sita za kupanga na kutekeleza uchunguzi salama wa nyanjani na kuwasilisha matokeo yake kwa ramani ya mchoro. Jumuisha swali la uchunguzi, usalama, ukusanyaji wa taarifa na kikomo kimoja cha ramani. (Alama 6)",
+      "expected_answer": "Alama 1 kwa kufafanua swali maalumu la uchunguzi; alama 1 kwa kuchagua eneo linaloruhusiwa na kuweka mipaka ya uchunguzi; alama 1 kwa kutaja mpango wa usalama na kuepuka kukusanya taarifa binafsi bila ridhaa; alama 1 kwa kurekodi vitu vinavyoonekana kwa alama au maelezo mafupi; alama 1 kwa kuandaa ramani yenye kichwa, mwelekeo, alama na ufunguo; alama 1 kwa kutaja kikomo, kwa mfano ramani ya mchoro haithibitishi umbali halisi bila vipimo na kiwango. Kubali hatua nyingine sahihi zenye maana sawa.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "e36721afedf30b71a31e30bf05fdb5e329238322f5539b997f1726c0360aa606"
+  "content_hash": "8e085ff142f11565860fa84a1978f583b0fbcfad815309c7c8549639fcb91202"
 }
