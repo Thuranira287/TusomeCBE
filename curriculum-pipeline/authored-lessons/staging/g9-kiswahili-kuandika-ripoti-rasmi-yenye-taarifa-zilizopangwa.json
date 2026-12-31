@@ -33,7 +33,7 @@
     {
       "section_type": "introduction",
       "heading": "Utangulizi",
-      "body": "Connect prior learning to the topic: Kuandika ripoti rasmi yenye taarifa zilizopangwa. Invite learners to share a familiar example and explain what they hope to understand. Establish the key question for the lesson."
+      "body": "Ripoti rasmi husaidia kuwasilisha matokeo ya uchunguzi au shughuli kwa mpangilio unaoweza kueleweka na kuchunguzwa. Katika somo hili tutatumia data ya kubuni kuhusu ukaguzi wa usafi wa madarasa. Tutatofautisha taarifa zilizorekodiwa, hitimisho linalotokana nazo na mapendekezo yanayoweza kutekelezwa."
     },
     {
       "section_type": "explanation",
@@ -43,22 +43,22 @@
     {
       "section_type": "worked_example",
       "heading": "Mfano uliofafanuliwa",
-      "body": "Ripoti kuhusu usafi wa darasa inaweza kutaja madhumuni, maeneo yaliyochunguzwa, matokeo yaliyoonekana, hitimisho na pendekezo la kuweka ratiba. Haitaji idadi ambayo haikurekodiwa."
+      "body": "DATA YA MFANO WA KUBUNI: Madarasa manne yalikaguliwa. Madarasa matatu yalikuwa na mapipa yenye lebo; darasa moja halikuwa na pipa lenye lebo. Madarasa mawili yalikuwa na ratiba ya usafi inayoonekana; madarasa mawili hayakuwa nayo.\n\nRIPOTI FUPI YA MFANO\nKichwa: Ripoti ya ukaguzi wa mpangilio wa usafi wa madarasa\nMadhumuni: Kuchunguza upatikanaji wa mapipa yenye lebo na ratiba za usafi katika madarasa manne.\nMbinu: Madarasa manne yalitembelewa na vitu vilivyoonekana vilirekodiwa kwa kutumia orodha ya ukaguzi.\nMatokeo: Madarasa matatu kati ya manne yalikuwa na mapipa yenye lebo. Darasa moja halikuwa nayo. Madarasa mawili yalikuwa na ratiba ya usafi inayoonekana, na mawili hayakuwa nayo.\nHitimisho: Mapipa yenye lebo yalipatikana katika madarasa mengi yaliyokaguliwa, lakini uwepo wa ratiba ya usafi haukuwa sawa katika madarasa yote.\nPendekezo: Shule izingatie kuweka pipa lenye lebo katika darasa lililokosa na kuhakikisha kila darasa lina ratiba ya usafi inayoonekana.\n\nTazama kuwa ripoti inatumia idadi iliyotolewa, haitungi sababu ya upungufu na inaunganisha mapendekezo na matokeo."
     },
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja",
-      "body": "Chunguzeni jedwali la mfano. Pangeni taarifa chini ya madhumuni, mbinu na matokeo. Jadili tofauti kati ya matokeo na pendekezo."
+      "body": "Tumia data na ripoti ya mfano. Weka alama kwenye sentensi zinazoonyesha madhumuni, mbinu, matokeo, hitimisho na mapendekezo. Eleza kwa nini “darasa moja halikuwa na pipa lenye lebo” ni tokeo lililorekodiwa, ilhali “pipa lilikosekana kwa sababu wanafunzi hawajali” ni hitimisho lisiloungwa mkono na data."
     },
     {
       "section_type": "independent_practice",
       "heading": "Mazoezi binafsi",
-      "body": "Andika ripoti kuhusu shughuli iliyofanyika kweli au data ya mfano uliyopewa. Usibuni matokeo."
+      "body": "Tumia data ya kubuni katika tathmini kuhusu ukaguzi wa matumizi ya maji, au data nyingine uliyopewa na mwalimu. Andika ripoti yenye kichwa, madhumuni, mbinu, matokeo, hitimisho na mapendekezo. Hakikisha kila namba inalingana na data, hitimisho halizidi ushahidi na mapendekezo yanajibu matokeo yaliyorekodiwa."
     },
     {
       "section_type": "reflection",
       "heading": "Tathmini binafsi",
-      "body": "Kagua kama kila pendekezo linaungwa mkono na matokeo na lugha inafaa hadhira rasmi."
+      "body": "Linganisha kila pendekezo na tokeo linaloliunga mkono. Pigia mstari taarifa zilizorekodiwa, duara hitimisho na weka nyota kwenye mapendekezo. Ondoa sababu au namba ambazo hazipo kwenye data na hakikisha lugha ni rasmi na wazi."
     }
   ],
   "practice_questions": [
@@ -111,7 +111,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "ec619beb2c76ae5caee0f2cdd0f45e6e78188f9b0ece9e5bd746a986c44e8882",
+  "content_hash": "97496e347bbd6239d69811f1e2ec62cb672011584e8d42649bb5f9ad3568d0db",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
