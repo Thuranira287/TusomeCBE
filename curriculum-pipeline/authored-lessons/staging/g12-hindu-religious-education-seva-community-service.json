@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-a1",
-      "prompt": "Andaa mpango mfupi unaotumia wazo la seva kuboresha kona ya kusoma shuleni. Jumuisha hatua moja ya kushauriana na watumiaji, kazi tatu za vitendo na namna ya kugawa majukumu kwa haki. (Alama 5)",
-      "expected_answer": "Alama 1 kwa kushauriana na wanafunzi/watumiaji ili kutambua mahitaji; alama 1 kwa lengo linalofaa; alama 1 kwa kutaja kazi tatu zinazotekelezeka; alama 1 kwa kugawa majukumu kwa haki; alama 1 kwa kueleza namna mpango unavyoheshimu utu na mahitaji ya jamii.",
+      "prompt": "Prepare a short plan for a seva-inspired activity to improve the school reading corner. Include one step for consulting users, three practical tasks and a fair way to allocate responsibilities. (5 marks)",
+      "expected_answer": "1 mark for consulting learners or users to identify needs; 1 mark for a suitable goal; 1 mark for identifying three feasible tasks; 1 mark for allocating responsibilities fairly; 1 mark for explaining how the plan respects people's dignity and the community's needs.",
       "mark_allocation": 5
     },
     {
       "question_id": "g12-hindu-religious-education-seva-community-service-a2",
-      "prompt": "Timu imeandaa shughuli ya huduma bila kuwauliza watu waliokusudiwa kusaidiwa. Taja hatari mbili na hatua mbili za kurekebisha mpango kabla ya kuendelea. (Alama 5)",
-      "expected_answer": "Alama 1 kwa kutambua kuwa shughuli inaweza kutokidhi mahitaji; alama 1 kwa kutambua hatari ya kudhoofisha utu/uchaguzi wa watumiaji; alama 1 kwa kusitisha au kupitia upya mpango; alama 1 kwa kushauriana na kupata ruhusa; alama 1 kwa kurekebisha na kuweka njia ya kupokea maoni.",
+      "prompt": "A team has planned a service activity without consulting the people it intends to support. Identify two risks and two steps the team should take to revise the plan before proceeding. (5 marks)",
+      "expected_answer": "1 mark for identifying that the activity may not meet people's needs; 1 mark for identifying the risk of undermining users' dignity or choices; 1 mark for pausing or reviewing the plan; 1 mark for consulting people and obtaining permission; 1 mark for revising the plan and establishing a way to receive feedback.",
       "mark_allocation": 5
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "0b3bcf968525ba83641941c66b98ef6a10dbf0725bf95bda67d7dde78c1119a2"
+  "content_hash": "2ecfb0f48df47360de1340f8481c3d81638b35961e08639b3b5f7a44c856ed98"
 }
