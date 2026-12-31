@@ -11,7 +11,9 @@
     "Infer a writer's tone and purpose using word choice, details and the intended audience."
   ],
   "success_criteria": [
-    "I can explain interpreting tone and purpose in a text using an example and justify my answer."
+    "I can distinguish a text's purpose from its tone.",
+    "I can infer audience, purpose and tone from several textual clues.",
+    "I can support an interpretation with relevant words or details from the text."
   ],
   "key_vocabulary": [
     {
@@ -37,12 +39,12 @@
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "Purpose is why a text was created, such as to inform, persuade, entertain or instruct. Tone is the writer's attitude, which may be serious, encouraging, critical or humorous. Readers infer both by examining word choice and the way information is presented, not by relying on one word alone."
+      "body": "Read this short notice: “Our school garden will be open to all classes on Friday. Please bring a labelled container and help water one seedling. We hope everyone will enjoy caring for the plants.” The likely purpose is to inform learners about the opening and encourage them to take part. The welcoming phrase “We hope everyone will enjoy” creates an encouraging tone. The direct instruction “Please bring a labelled container” is polite and practical. A reader should use several clues together: the date and instruction show the notice's informative purpose, while the inclusive invitation supports the encouraging tone."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise with support",
-      "body": "Compare “Please place waste in the labelled bins to keep the compound clean” with “Our compound is becoming untidy; everyone must help.” Both encourage responsible behaviour, but the second sounds more urgent. The audience is likely the school community."
+      "body": "Compare these two original messages. Message A: “The debate club meets in Room 4 at 1 p.m. on Thursday. New members are welcome.” Message B: “Do not leave bags across the doorway. Keep the exit clear at all times.” For each, identify the likely purpose and tone. Underline two words or details that support your inference. Message A mainly informs and welcomes; Message B gives a safety instruction in a firm, urgent tone. Explain how the wording supports those interpretations rather than relying only on the topic."
     },
     {
       "section_type": "independent_practice",
@@ -52,7 +54,7 @@
     {
       "section_type": "reflection",
       "heading": "Explain and check",
-      "body": "Explain interpreting tone and purpose in a text in your own words. Identify one step where a mistake could occur and describe how you would check it. Use a new example to show that you can apply the idea rather than only repeat the worked example."
+      "body": "Choose a short notice or paragraph that is suitable for classroom study. State its likely audience and purpose, describe its tone, and support each inference with two exact words or details. Check whether another interpretation is possible and explain why your chosen interpretation fits the evidence best."
     }
   ],
   "practice_questions": [
@@ -107,7 +109,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "1f7061dec687f62d854dbff562713048482aba9001213bf4f4e411d02a7f7b2e",
+  "content_hash": "723a506e6b3e29bbc5ce055922472c1dce07b4ce34598775daf95cd30faea9e1",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
