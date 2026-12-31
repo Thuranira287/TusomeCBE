@@ -1,1 +1,117 @@
-{"schema_version":1,"lesson_id":"g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti","grade":"11","learning_area":"Kiswahili","topic":"Kuandika muhtasari wa matini za vyanzo tofauti","sequence":1,"language":"sw","estimated_minutes":40,"learning_intentions":["Kuunganisha mawazo muhimu kutoka matini zaidi ya moja na kuandika muhtasari wenye mtiririko bila kupotosha maana."],"success_criteria":["Kuunganisha mawazo muhimu kutoka matini zaidi ya moja na kuandika muhtasari wenye mtiririko bila kupotosha maana."],"key_vocabulary":[{"term":"hoja","meaning":"Msimamo au wazo kuu linaloungwa mkono kwa sababu."},{"term":"ushahidi","meaning":"Taarifa inayotumika kuunga mkono hoja."}],"sections":[{"section_type":"introduction","heading":"Utangulizi","body":"Anza kwa kuhusisha mada hii na hali inayofahamika shuleni au katika jamii. Waulize wanafunzi waeleze wanachojua na watoe utabiri."},{"section_type":"explanation","heading":"Dhana kuu","body":"Muhtasari huwasilisha mawazo muhimu kwa ufupi. Unapotumia vyanzo viwili, tambua mada inayofanana, hoja kuu za kila chanzo, sehemu zinazoafikiana na tofauti zilizopo. Kisha unganisha mawazo yanayohusiana kwa lugha yako mwenyewe. Usinakili sentensi ndefu wala kuwasilisha mawazo ya mwandishi mwingine kana kwamba ni yako. Taja vyanzo vilivyotumika kulingana na maelekezo ya kazi."},{"section_type":"worked_example","heading":"Mfano uliofafanuliwa","body":"Muhtasari huwasilisha mawazo muhimu kwa ufupi. Unapotumia vyanzo viwili, tambua mada inayofanana, hoja kuu za kila chanzo, sehemu zinazoafikiana na tofauti zilizopo. Kisha unganisha mawazo yanayohusiana kwa lugha yako mwenyewe. Usinakili sentensi ndefu wala kuwasilisha mawazo ya mwandishi mwingine kana kwamba ni yako. Taja vyanzo vilivyotumika kulingana na maelekezo ya kazi."},{"section_type":"guided_practice","heading":"Mazoezi ya pamoja","body":"Vyanzo viwili vinaeleza uhifadhi wa maji. Chanzo kimoja kinajadili kurekebisha mabomba yanayovuja; kingine kinaeleza uvunaji wa maji ya mvua. Muhtasari wa pamoja unaweza kuonyesha kuwa njia zote hupunguza upotevu wa maji lakini hutekelezwa kwa namna tofauti."},{"section_type":"independent_practice","heading":"Zoezi la binafsi","body":"Chagua matini mbili fupi na zinazoaminika kuhusu mada moja. Tengeneza jedwali la mawazo yanayofanana na tofauti, kisha andika aya inayounganisha taarifa hizo kwa usahihi."},{"section_type":"reflection","heading":"Tafakari na ukague","body":"Eleza mada hii kwa maneno yako mwenyewe. Taja hatua moja inayoweza kusababisha kosa na ueleze jinsi utakavyokagua jibu lako."}],"practice_questions":[{"question_id":"g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-practice-1","prompt":"Muhtasari wa vyanzo viwili unapaswa kufanya nini?","expected_answer":"Kuunganisha mawazo muhimu yanayohusiana na kuonyesha tofauti muhimu.","explanation":"Muhtasari wa pamoja unaonyesha uhusiano wa taarifa.","difficulty":"FOUNDATION"},{"question_id":"g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-practice-2","prompt":"Kwa nini ni muhimu kutumia lugha yako mwenyewe?","expected_answer":"Ili kuonyesha uelewa na kuepuka kunakili matini ya chanzo.","explanation":"Mwandishi anapaswa kueleza mawazo kwa uaminifu.","difficulty":"DEVELOPING"},{"question_id":"g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-practice-3","prompt":"Unapaswa kufanya nini vyanzo vinapotofautiana?","expected_answer":"Kuchunguza ushahidi, muktadha na namna taarifa zilivyopatikana kabla ya kutoa hitimisho.","explanation":"Tofauti zinahitaji tathmini badala ya kufichwa.","difficulty":"PROFICIENT"}],"assessment_questions":[{"question_id":"g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-assessment-1","prompt":"Muhtasari wa vyanzo viwili unapaswa kufanya nini?","expected_answer":"Kuunganisha mawazo muhimu yanayohusiana na kuonyesha tofauti muhimu.","mark_allocation":4},{"question_id":"g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-assessment-2","prompt":"Unapaswa kufanya nini vyanzo vinapotofautiana?","expected_answer":"Kuchunguza ushahidi, muktadha na namna taarifa zilivyopatikana kabla ya kutoa hitimisho.","mark_allocation":6}],"teacher_notes":["Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.","Senior School core-subject labels follow the project's current canonical subject model; confirm grade-specific KICD source mapping before claiming formal curriculum alignment.","Review subject accuracy, language quality, learner level and assessment validity before administrator approval."],"provenance":{"content_origin":"original_tusome","authorship_statement":"Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.","created_by":"Tusome Content Team","created_at":"2026-12-26T10:30:00Z","rights_owner":"Tusome","third_party_material_used":false,"internal_references":[]},"content_hash":"f3079540ac4d34d502bd560136585209b27faeb2b275178fc1625b9bfe365704","review_status":{"state":"PENDING_REVIEW","reviewed_by":null,"reviewed_at":null,"reviewed_content_hash":null,"notes":"Awaiting review and approval by an authorized Tusome administrator before learner publication."}}
+{
+  "schema_version": 1,
+  "lesson_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti",
+  "grade": "11",
+  "learning_area": "Kiswahili",
+  "topic": "Kuandika muhtasari wa matini za vyanzo tofauti",
+  "sequence": 1,
+  "language": "sw",
+  "estimated_minutes": 40,
+  "learning_intentions": [
+    "Kuunganisha mawazo muhimu kutoka matini zaidi ya moja na kuandika muhtasari wenye mtiririko bila kupotosha maana."
+  ],
+  "success_criteria": [
+    "Kuunganisha mawazo muhimu kutoka matini zaidi ya moja na kuandika muhtasari wenye mtiririko bila kupotosha maana."
+  ],
+  "key_vocabulary": [
+    {
+      "term": "hoja",
+      "meaning": "Msimamo au wazo kuu linaloungwa mkono kwa sababu."
+    },
+    {
+      "term": "ushahidi",
+      "meaning": "Taarifa inayotumika kuunga mkono hoja."
+    }
+  ],
+  "sections": [
+    {
+      "section_type": "introduction",
+      "heading": "Utangulizi",
+      "body": "Anza kwa kuhusisha mada hii na hali inayofahamika shuleni au katika jamii. Waulize wanafunzi waeleze wanachojua na watoe utabiri."
+    },
+    {
+      "section_type": "explanation",
+      "heading": "Dhana kuu",
+      "body": "Muhtasari huwasilisha mawazo muhimu kwa ufupi. Unapotumia vyanzo viwili, tambua mada inayofanana, hoja kuu za kila chanzo, sehemu zinazoafikiana na tofauti zilizopo. Kisha unganisha mawazo yanayohusiana kwa lugha yako mwenyewe. Usinakili sentensi ndefu wala kuwasilisha mawazo ya mwandishi mwingine kana kwamba ni yako. Taja vyanzo vilivyotumika kulingana na maelekezo ya kazi."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano uliofafanuliwa",
+      "body": "Soma vyanzo hivi viwili vya kubuni kuhusu kuhifadhi maji shuleni.\n\nCHANZO A: “Shule inaweza kupunguza upotevu wa maji kwa kukagua mabomba mara kwa mara. Bomba linalovuja linapaswa kuripotiwa ili lirekebishwe. Kufunga bomba baada ya matumizi pia husaidia kuzuia upotevu.”\n\nCHANZO B: “Uvunaji wa maji ya mvua unaweza kuongeza maji yanayopatikana kwa shughuli zisizohitaji maji ya kunywa. Maji yaliyokusanywa yanaweza kutumika kumwagilia mimea. Matanki na mifereji yanapaswa kukaguliwa ili yawe salama na safi.”\n\nMawazo yanayofanana: vyanzo vyote vinapendekeza hatua za kuongeza matumizi bora ya maji shuleni. Tofauti: Chanzo A kinazingatia kuzuia upotevu katika mabomba na tabia za watumiaji; Chanzo B kinazingatia kukusanya na kutumia maji ya mvua. Mfano wa muhtasari: “Vyanzo vyote viwili vinaonyesha kuwa shule inaweza kuboresha uhifadhi wa maji kwa kupanga hatua za kila siku. Chanzo A kinapendekeza kukagua na kurekebisha mabomba pamoja na kuyafunga baada ya matumizi, ilhali Chanzo B kinaeleza uvunaji wa maji ya mvua kwa ajili ya kumwagilia mimea. Kwa hiyo, hatua hizo zinakamilishana kwa kupunguza upotevu na kuongeza maji yanayoweza kutumiwa.” Muhtasari huu unaunganisha mawazo bila kudai kuwa vyanzo vinatoa njia ileile."
+    },
+    {
+      "section_type": "guided_practice",
+      "heading": "Mazoezi ya pamoja",
+      "body": "Kwa kutumia Vyanzo A na B katika mfano, jaza jedwali lenye safu za chanzo, wazo kuu, hatua zinazopendekezwa na tofauti muhimu. Kisha andika sentensi moja inayoonyesha kufanana na nyingine inayoonyesha tofauti. Hakikisha umetaja chanzo husika na hujachanganya mawazo ya waandishi."
+    },
+    {
+      "section_type": "independent_practice",
+      "heading": "Zoezi la binafsi",
+      "body": "Tumia Vyanzo A na B katika mfano. Andika muhtasari wa maneno 100–120 unaounganisha mawazo muhimu, kueleza angalau jambo moja linalofanana na tofauti moja, na kuhusisha kila wazo na chanzo chake. Tumia lugha yako mwenyewe; usiongeze takwimu au madai ambayo hayapo katika vyanzo."
+    },
+    {
+      "section_type": "reflection",
+      "heading": "Tafakari na ukague",
+      "body": "Linganisha muhtasari wako na vyanzo vyote viwili. Hakikisha umehifadhi wazo kuu la kila chanzo, umeonyesha kufanana na tofauti kwa usahihi, umetaja chanzo cha kila wazo na hujabadilisha maana. Rekebisha sehemu yoyote inayoficha tofauti muhimu."
+    }
+  ],
+  "practice_questions": [
+    {
+      "question_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-practice-1",
+      "prompt": "Muhtasari wa vyanzo viwili unapaswa kufanya nini?",
+      "expected_answer": "Kuunganisha mawazo muhimu yanayohusiana na kuonyesha tofauti muhimu.",
+      "explanation": "Muhtasari wa pamoja unaonyesha uhusiano wa taarifa.",
+      "difficulty": "FOUNDATION"
+    },
+    {
+      "question_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-practice-2",
+      "prompt": "Kwa nini ni muhimu kutumia lugha yako mwenyewe?",
+      "expected_answer": "Ili kuonyesha uelewa na kuepuka kunakili matini ya chanzo.",
+      "explanation": "Mwandishi anapaswa kueleza mawazo kwa uaminifu.",
+      "difficulty": "DEVELOPING"
+    },
+    {
+      "question_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-practice-3",
+      "prompt": "Unapaswa kufanya nini vyanzo vinapotofautiana?",
+      "expected_answer": "Kuchunguza ushahidi, muktadha na namna taarifa zilivyopatikana kabla ya kutoa hitimisho.",
+      "explanation": "Tofauti zinahitaji tathmini badala ya kufichwa.",
+      "difficulty": "PROFICIENT"
+    }
+  ],
+  "assessment_questions": [
+    {
+      "question_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-assessment-1",
+      "prompt": "Kwa kutumia Vyanzo A na B katika mfano, andika muhtasari wa maneno 100–120 unaoonyesha wazo kuu la kila chanzo, jambo moja linalofanana na tofauti moja muhimu. Taja chanzo cha kila wazo. (Alama 10)",
+      "expected_answer": "Muhtasari unahifadhi hatua za Chanzo A kuhusu ukaguzi/urekebishaji wa mabomba na kufunga mabomba; unahifadhi hatua za Chanzo B kuhusu uvunaji na matumizi ya maji ya mvua; unaonyesha kwa usahihi kufanana na tofauti; unatambua chanzo cha kila wazo; unatumia lugha ya mwanafunzi bila kuongeza taarifa mpya.",
+      "mark_allocation": 10
+    },
+    {
+      "question_id": "g11-kiswahili-kuandika-muhtasari-wa-matini-za-vyanzo-tofauti-assessment-2",
+      "prompt": "Eleza kwa sentensi mbili jinsi hatua zinazopendekezwa katika Vyanzo A na B zinavyoweza kukamilishana bila kudai kuwa zinafanya kazi kwa njia ileile. (Alama 5)",
+      "expected_answer": "Jibu linaonyesha kuwa Chanzo A kinapunguza upotevu wa maji katika mfumo uliopo, huku Chanzo B kikiongeza maji yanayoweza kutumika kwa shughuli zinazofaa; linaeleza tofauti ya mbinu hizo kwa usahihi.",
+      "mark_allocation": 5
+    }
+  ],
+  "teacher_notes": [
+    "Original Tusome supplementary material; not a reproduction of a textbook or official KICD curriculum design.",
+    "Senior School core-subject labels follow the project's current canonical subject model; confirm grade-specific KICD source mapping before claiming formal curriculum alignment.",
+    "Review subject accuracy, language quality, learner level and assessment validity before administrator approval."
+  ],
+  "provenance": {
+    "content_origin": "original_tusome",
+    "authorship_statement": "Original Tusome-authored instructional material with independently written explanations, examples, learner activities and assessment prompts. No third-party textbook text, illustrations or exercises are reproduced.",
+    "created_by": "Tusome Content Team",
+    "created_at": "2026-12-26T10:30:00Z",
+    "rights_owner": "Tusome",
+    "third_party_material_used": false,
+    "internal_references": []
+  },
+  "content_hash": "4fd812de5323332481cd12a8d128aa8a70adbcb38c3ca05dd41a36a78001949d",
+  "review_status": {
+    "state": "PENDING_REVIEW",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "reviewed_content_hash": null,
+    "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
+  }
+}
