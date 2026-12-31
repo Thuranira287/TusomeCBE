@@ -86,13 +86,13 @@
   "assessment_questions": [
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-a1",
-      "prompt": "A disagreement about a shared study area has become heated. Propose a four-step response guided by ahimsa, respectful dialogue and fairness. (5 marks)",
+      "prompt": "A disagreement about a shared study area has become heated. Propose a four-step response guided by ahimsa, respectful dialogue and fairness. (4 marks)",
       "expected_answer": "De-escalate safely, allow each group to explain without insults, identify shared needs, agree a fair schedule or seek a responsible mediator, and review the agreement.",
       "mark_allocation": 4
     },
     {
       "question_id": "g11-hindu-religious-education-ahimsa-conflict-resolution-a2",
-      "prompt": "A learner is being threatened during a disagreement. Explain why a simple peer mediation may be inappropriate and identify two safe actions consistent with non-harm. (5 marks)",
+      "prompt": "A learner is being threatened during a disagreement. Explain why a simple peer mediation may be inappropriate and identify two safe actions consistent with non-harm. (6 marks)",
       "expected_answer": "Threats or danger require safeguarding rather than a routine mediation. Move to safety, alert a trusted teacher/adult or appropriate authority, and do not pressure the affected learner to confront the aggressor.",
       "mark_allocation": 6
     }
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "f2876d139cad217b5ca36c0fc84d5dc9cac4371db8cda9baef92d919b5cdae9c"
+  "content_hash": "5ef86507b18eb26a9ae1ca4e695b64fc3dd6c3071f237ac0ffd6d687dc4df598"
 }
