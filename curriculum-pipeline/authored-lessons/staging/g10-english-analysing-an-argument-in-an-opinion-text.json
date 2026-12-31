@@ -11,7 +11,9 @@
     "Identify a writer's claim, reasons and supporting evidence, then judge whether the argument is logically connected."
   ],
   "success_criteria": [
-    "Identify a writer's claim, reasons and supporting evidence, then judge whether the argument is logically connected."
+    "Identify the writer's main claim and distinguish it from supporting reasons.",
+    "Locate evidence offered for each reason and classify it as an example, observation, measurement or record.",
+    "Explain whether the evidence is relevant and sufficient, and identify one limitation or alternative explanation."
   ],
   "key_vocabulary": [
     {
@@ -106,7 +108,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "bce2309802018ddc460261fa774e1f6d1026ce3e02a087edf6ee34e213aedbf7",
+  "content_hash": "c55c19e02a59e2cc891549a9aa50c82efa5afadec6d245c6bd67838158a5015d",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
