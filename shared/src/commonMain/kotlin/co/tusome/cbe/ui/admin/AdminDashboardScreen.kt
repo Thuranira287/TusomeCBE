@@ -4,9 +4,15 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import co.tusome.cbe.data.remote.AdminAuthoredLessonDto
+import co.tusome.cbe.data.remote.AdminCurriculumSourceDto
 import co.tusome.cbe.data.remote.AdminOverviewDto
+import co.tusome.cbe.data.remote.OperationalMetricsDto
 import co.tusome.cbe.data.remote.AdminModerationMessageDto
 import co.tusome.cbe.data.remote.AdminUserDto
 import co.tusome.cbe.data.remote.AdminCorpusItemDto
@@ -28,6 +34,15 @@ fun AdminDashboardScreen(
     var isLoading by remember { mutableStateOf(true) }
     var loadError by remember { mutableStateOf<String?>(null) }
     var overview by remember { mutableStateOf<AdminOverviewDto?>(null) }
+    var operationalMetrics by remember { mutableStateOf<OperationalMetricsDto?>(null) }
+    var authoredQueue by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
+    var publishedAuthored by remember { mutableStateOf<List<AdminAuthoredLessonDto>>(emptyList()) }
+    var curriculumSources by remember { mutableStateOf<List<AdminCurriculumSourceDto>>(emptyList()) }
+    var curriculumReviewError by remember { mutableStateOf<String?>(null) }
+    var selectedLesson by remember { mutableStateOf<AdminAuthoredLessonDto?>(null) }
+    var reviewNotes by remember { mutableStateOf("") }
+    var reviewActionError by remember { mutableStateOf<String?>(null) }
+    var isReviewingLesson by remember { mutableStateOf(false) }
     var users by remember { mutableStateOf<List<AdminUserDto>>(emptyList()) }
     var corpus by remember { mutableStateOf<List<AdminCorpusItemDto>>(emptyList()) }
     var payments by remember { mutableStateOf<List<PaymentHistoryItem>>(emptyList()) }
@@ -43,6 +58,11 @@ fun AdminDashboardScreen(
         loadError = null
         // Never leave stale administrator records visible after a refresh starts or fails.
         overview = null
+        operationalMetrics = null
+        authoredQueue = emptyList()
+        publishedAuthored = emptyList()
+        curriculumSources = emptyList()
+        curriculumReviewError = null
         users = emptyList()
         corpus = emptyList()
         payments = emptyList()
@@ -53,6 +73,15 @@ fun AdminDashboardScreen(
         try {
             // Each result is fetched from an ADMIN-protected backend route.
             overview = apiClient.getAdminOverview()
+            operationalMetrics = apiClient.getAdminOperationalMetrics()
+            try {
+                authoredQueue = apiClient.listAdminAuthoredLessonReviewQueue()
+                publishedAuthored = apiClient.listAdminPublishedAuthoredLessons()
+                curriculumSources = apiClient.listAdminCurriculumSources()
+            } catch (error: Exception) {
+                curriculumReviewError = error.message?.takeIf { it.isNotBlank() }
+                    ?: "Curriculum review data could not be loaded."
+            }
             users = apiClient.listAdminUsers()
             corpus = apiClient.listAdminCorpus()
             payments = apiClient.listAdminPayments()
@@ -126,6 +155,23 @@ fun AdminDashboardScreen(
                 }
             }
 
+            operationalMetrics?.let { metrics ->
+                AdminSection("Operational health") {
+                    MetricLine("Database readiness", if (metrics.databaseReady) "Ready" else "Unavailable")
+                    MetricLine("Database pool · active", metrics.databasePool.active.toString())
+                    MetricLine("Database pool · idle", metrics.databasePool.idle.toString())
+                    MetricLine("Database pool · waiting", metrics.databasePool.waiting.toString())
+                    MetricLine("Payment transactions · pending", metrics.payments.pending.toString())
+                    MetricLine("Payment transactions · failed", metrics.payments.failed.toString())
+                    MetricLine("Payment transactions · cancelled", metrics.payments.cancelled.toString())
+                    Text(
+                        "These are backend operational metrics, not payment-provider connectivity or settlement confirmation.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+
             overview?.let { data ->
                 AdminSection("Live platform totals") {
                     MetricLine("Registered accounts", data.totalUsers.toString())
@@ -140,6 +186,47 @@ fun AdminDashboardScreen(
             }
 
             if (overview != null) {
+                AdminSection("Authored lesson review · ${authoredQueue.size} pending") {
+                    curriculumReviewError?.let { Text("Curriculum review unavailable: $it", color = MaterialTheme.colorScheme.error) }
+                    if (curriculumReviewError == null && authoredQueue.isEmpty()) {
+                        Text("The backend returned no pending authored lessons.")
+                    }
+                    authoredQueue.forEach { lesson ->
+                        Text("${lesson.grade} · ${lesson.learningArea}", style = MaterialTheme.typography.titleSmall)
+                        Text(lesson.topic, style = MaterialTheme.typography.bodyMedium)
+                        Text("Submitted: ${lesson.submittedAt} · Status: ${lesson.status}", style = MaterialTheme.typography.bodySmall)
+                        Text("SHA-256: ${lesson.contentHash}", style = MaterialTheme.typography.labelSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        Row(horizontalArrangement = Arrangement.spacedBy(TusomeSpacing.sm)) {
+                            TextButton(onClick = { selectedLesson = lesson; reviewNotes = ""; reviewActionError = null }) {
+                                Text("Review lesson")
+                            }
+                        }
+                        HorizontalDivider()
+                    }
+                    Text("Approval verifies the exact staged content hash on the server. Pending content is not published to learners.")
+                }
+
+                AdminSection("Published authored lessons · ${publishedAuthored.size}") {
+                    if (publishedAuthored.isEmpty()) Text("No published authored lessons were returned.")
+                    publishedAuthored.take(10).forEach { lesson ->
+                        Text("${lesson.grade} · ${lesson.learningArea}", style = MaterialTheme.typography.titleSmall)
+                        Text(lesson.topic, style = MaterialTheme.typography.bodySmall)
+                        Text("Hash: ${lesson.contentHash}", style = MaterialTheme.typography.labelSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    }
+                    if (publishedAuthored.size > 10) Text("Showing 10 of ${publishedAuthored.size} records.")
+                }
+
+                AdminSection("Curriculum source registry · ${curriculumSources.size}") {
+                    if (curriculumSources.isEmpty()) Text("No registered curriculum sources were returned.")
+                    curriculumSources.take(10).forEach { source ->
+                        Text(source.sourceTitle, style = MaterialTheme.typography.titleSmall)
+                        Text("${source.grade} · ${source.learningArea} · ${source.publisher}", style = MaterialTheme.typography.bodySmall)
+                        Text("Rights evidence: ${source.rightsEvidenceReference}", style = MaterialTheme.typography.bodySmall)
+                        Text("Approval: ${if (source.approvedAt != null) "Approved" else "Pending"} · Active: ${source.active}")
+                        HorizontalDivider()
+                    }
+                }
+
                 AdminSection("Curriculum corpus · ${corpus.size} published records") {
                     if (corpus.isEmpty()) Text("The backend returned no published curriculum records.")
                     corpus.take(8).forEach { unit ->
@@ -249,6 +336,68 @@ fun AdminDashboardScreen(
                 }
             }
         }
+    }
+
+    selectedLesson?.let { lesson ->
+        AlertDialog(
+            onDismissRequest = { if (!isReviewingLesson) selectedLesson = null },
+            title = { Text("Review authored lesson") },
+            text = {
+                Column(
+                    modifier = Modifier.fillMaxWidth().heightIn(max = 520.dp).verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(TusomeSpacing.sm)
+                ) {
+                    Text("${lesson.grade} · ${lesson.learningArea}", style = MaterialTheme.typography.titleSmall)
+                    Text(lesson.topic, style = MaterialTheme.typography.titleMedium)
+                    Text("Revision hash", style = MaterialTheme.typography.labelMedium)
+                    Text(lesson.contentHash, style = MaterialTheme.typography.bodySmall, fontFamily = FontFamily.Monospace)
+                    Text("Submitted lesson content", style = MaterialTheme.typography.titleSmall)
+                    Text(lesson.contentJson, style = MaterialTheme.typography.bodySmall, fontFamily = FontFamily.Monospace)
+                    OutlinedTextField(
+                        value = reviewNotes,
+                        onValueChange = { if (it.length <= 2000) reviewNotes = it },
+                        label = { Text("Review notes") },
+                        modifier = Modifier.fillMaxWidth(),
+                        minLines = 3,
+                        maxLines = 5,
+                        enabled = !isReviewingLesson
+                    )
+                    reviewActionError?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+                    Text(
+                        "Only approve after independent specialist review, source/rights verification and confirmation that this exact revision is suitable for publication.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.error
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = !isReviewingLesson && reviewNotes.isNotBlank(),
+                    onClick = {
+                        scope.launch {
+                            isReviewingLesson = true
+                            reviewActionError = null
+                            try {
+                                val result = apiClient.approveAdminAuthoredLesson(lesson.lessonId, lesson.contentHash, reviewNotes.trim())
+                                if (result.status != "APPROVED" || result.contentHash != lesson.contentHash) {
+                                    error("The server did not confirm approval of the reviewed revision.")
+                                }
+                                selectedLesson = null
+                                refreshDashboard()
+                            } catch (error: Exception) {
+                                reviewActionError = error.message?.takeIf { it.isNotBlank() }
+                                    ?: "Approval failed. No approval is assumed."
+                            } finally {
+                                isReviewingLesson = false
+                            }
+                        }
+                    }
+                ) { Text(if (isReviewingLesson) "Approving…" else "Approve exact revision") }
+            },
+            dismissButton = {
+                TextButton(onClick = { selectedLesson = null }) { Text("Close") }
+            }
+        )
     }
 
     if (showLogoutConfirmation) {

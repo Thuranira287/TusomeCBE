@@ -300,6 +300,28 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
 
     suspend fun listAdminModerationMessages(status: String = "pending"): List<AdminModerationMessageDto> =
         client.get("$baseUrl/v1/admin/moderation/messages") { parameter("status", status) }.body()
+
+    suspend fun getAdminOperationalMetrics(): OperationalMetricsDto =
+        client.get("$baseUrl/v1/admin/metrics").body()
+
+    suspend fun listAdminAuthoredLessonReviewQueue(): List<AdminAuthoredLessonDto> =
+        client.get("$baseUrl/v1/admin/authored-lessons/review-queue").body()
+
+    suspend fun listAdminPublishedAuthoredLessons(): List<AdminAuthoredLessonDto> =
+        client.get("$baseUrl/v1/admin/authored-lessons/published").body()
+
+    suspend fun approveAdminAuthoredLesson(
+        lessonId: String,
+        contentHash: String,
+        notes: String
+    ): AuthoredLessonReviewResult =
+        client.post("$baseUrl/v1/admin/authored-lessons/${lessonId}/approve") {
+            contentType(ContentType.Application.Json)
+            setBody(ApproveAuthoredLessonRequest(contentHash, notes))
+        }.body()
+
+    suspend fun listAdminCurriculumSources(): List<AdminCurriculumSourceDto> =
+        client.get("$baseUrl/v1/admin/curriculum/sources").body()
 }
 
 // ---- DTOs ----
@@ -484,6 +506,48 @@ class TusomeApiClient(private val baseUrl: String, engine: HttpClientEngine? = n
     val action: String,
     val targetId: String,
     val createdAt: Long
+)
+
+@Serializable data class OperationalMetricsDto(
+    val timestamp: Long,
+    val databaseReady: Boolean,
+    val databasePool: DatabasePoolMetricsDto,
+    val users: OperationalUserMetricsDto,
+    val payments: OperationalPaymentMetricsDto,
+    val pendingModeration: Int,
+    val publishedCurriculumUnits: Int
+)
+@Serializable data class DatabasePoolMetricsDto(val active: Int, val idle: Int, val total: Int, val waiting: Int)
+@Serializable data class OperationalUserMetricsDto(val total: Int, val learners: Int, val teachers: Int, val guardians: Int)
+@Serializable data class OperationalPaymentMetricsDto(val pending: Int, val completed: Int, val failed: Int, val cancelled: Int)
+
+@Serializable data class AdminAuthoredLessonDto(
+    val lessonId: String,
+    val contentHash: String,
+    val grade: String,
+    val learningArea: String,
+    val topic: String,
+    val status: String,
+    val submittedAt: Long,
+    val contentJson: String
+)
+@Serializable data class ApproveAuthoredLessonRequest(val contentHash: String, val notes: String = "")
+@Serializable data class AuthoredLessonReviewResult(val lessonId: String, val contentHash: String, val status: String)
+
+@Serializable data class AdminCurriculumSourceDto(
+    val sourceId: String,
+    val sourceUrl: String,
+    val sourceTitle: String,
+    val sourceSha256: String,
+    val publisher: String,
+    val grade: String,
+    val learningArea: String,
+    val rightsEvidenceReference: String,
+    val submittedBy: String,
+    val submittedAt: Long,
+    val approvedBy: String? = null,
+    val approvedAt: Long? = null,
+    val active: Boolean
 )
 
 @Serializable data class AdminModerationMessageDto(
