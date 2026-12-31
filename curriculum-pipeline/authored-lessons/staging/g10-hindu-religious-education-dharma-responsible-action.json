@@ -86,14 +86,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-a1",
-      "prompt": "A learner notices that a group member has been doing most of the assigned work. Use the ideas of dharma, duty and consideration of others to propose a fair response. Explain two actions the group could take. (5 marks)",
-      "expected_answer": "Acknowledge the imbalance honestly, discuss responsibilities respectfully, redistribute tasks fairly and agree how progress will be checked. Explain how the response considers duties and effects on others.",
+      "prompt": "A learner notices that a group member has been doing most of the assigned work. Use the ideas of dharma, duty and consideration of others to propose a fair response. Explain two actions the group could take. (4 marks)",
+      "expected_answer": "Award 1 mark for recognising and describing the unequal workload; 1 for respectful discussion; 1 for a fair redistribution of tasks; and 1 for agreeing how progress or responsibilities will be checked.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-hindu-religious-education-dharma-responsible-action-a2",
-      "prompt": "Explain why a responsible interpretation of dharma should consider context rather than apply one rule mechanically. Use a school or community example and acknowledge that interpretations may vary across Hindu traditions. (5 marks)",
-      "expected_answer": "A strong response explains that duties and consequences depend on circumstances and affected people, applies the idea to a relevant example, and avoids claiming that one interpretation represents all Hindu traditions.",
+      "prompt": "Explain why a responsible interpretation of dharma should consider context rather than apply one rule mechanically. Use a school or community example and acknowledge that interpretations may vary across Hindu traditions. (6 marks)",
+      "expected_answer": "Award 2 marks for explaining why context and affected people matter; 2 for applying the idea to a relevant school or community example; and 2 for recognising that interpretations may vary across Hindu traditions and avoiding an overgeneralisation.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "9ad07ad7de3e61123b986893e0623020224e82b07728d48a0c34f7692564f10c"
+  "content_hash": "c6dd60f796d76408a41e801d7b6031aacee03bba71370f2b00187a6a00efe849"
 }
