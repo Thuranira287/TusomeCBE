@@ -35,7 +35,7 @@
     {
       "section_type": "guided_practice",
       "heading": "Mazoezi ya pamoja ya kusoma na kusikiliza",
-      "body": "Kwa mwongozo wa mwalimu, weka alama kwenye kifurushi asilia cha matini. Tumia alama tofauti kwa mawazo makuu, ushahidi na taarifa zisizo na uhakika. Sikiliza mara ya kwanza kupata ujumbe wa jumla na mara ya pili kubaini maelezo. Linganisha kumbukumbu na mwenzako na sahihisha kauli iliyohusishwa na msemaji asiye sahihi.\n\nSCORING RUBRIC — 25 MARKS\nReading (5): central claim and purpose (2), two accurate details (2), limitation or missing evidence (1). Listening (5): identify speaker positions (2), accurately note two details (2), identify one qualification or uncertainty (1). Speaking (5): coherent oral account (2), precise attribution and register (2), relevant response to a follow-up (1). Writing (5): appropriate genre and structure (2), evidence-based synthesis (2), language accuracy and cohesion (1). Reflection/revision (5): identify one comprehension or language gap (2), justify a correction from the source (2), state a measurable improvement action (1). Use the same criteria for all learners; note accommodations separately."
+      "body": "Kwa mwongozo wa mwalimu, weka alama kwenye kifurushi asilia cha matini. Tumia alama tofauti kwa mawazo makuu, ushahidi na taarifa zisizo na uhakika. Sikiliza mara ya kwanza kupata ujumbe wa jumla na mara ya pili kubaini maelezo. Linganisha kumbukumbu na mwenzako na sahihisha kauli iliyohusishwa na msemaji asiye sahihi.\n\nKIGEZO CHA UPIMAJI — ALAMA 20\nKusoma (alama 4): tambua dai kuu na madhumuni (2), taja maelezo mawili sahihi (1), eleza kizuizi au ushahidi unaokosekana (1). Kusikiliza (alama 4): tambua misimamo ya wazungumzaji (2), rekodi maelezo sahihi (1), tambua tahadhari au kutokuwa na uhakika (1). Kuzungumza (alama 4): toa maelezo yenye mtiririko (2), husisha kauli na mzungumzaji na utumie sajili inayofaa (1), jibu swali la nyongeza (1). Kuandika (alama 4): tumia aina na muundo unaofaa (2), unganisha ushahidi (1), zingatia usahihi na mshikamano wa lugha (1). Tafakari na urekebishaji (alama 4): tambua pengo moja la uelewa au lugha (1), thibitisha marekebisho kwa chanzo (2), taja hatua inayopimika ya kuboresha (1). Tumia vigezo sawa kwa wanafunzi wote; rekodi marekebisho ya ufikivu kando."
     },
     {
       "section_type": "independent_practice",
@@ -75,7 +75,7 @@
     {
       "question_id": "g12-kiswahili-kutafsiri-matini-na-kuandika-tathmini-jumuishi-a1",
       "prompt": "Tumia kifurushi asilia cha matini na mjadala wa kubuni. Wasilisha uchambuzi wa vyanzo, kumbukumbu za usikilizaji, uwasilishaji wa mdomo na waraka binafsi wa maneno 450–550.",
-      "expected_answer": "Comparative reading and source interpretation 5; listening verification 4; oral briefing and interaction 5; written synthesis, register and accuracy 6.",
+      "expected_answer": "Kusoma na kutafsiri vyanzo (alama 5): dai kuu na madhumuni (2), maelezo mawili sahihi (2), kizuizi au ushahidi unaokosekana (1). Kusikiliza (alama 4): misimamo ya wazungumzaji (2), maelezo sahihi (1), tahadhari au kutokuwa na uhakika (1). Kuzungumza (alama 5): maelezo yenye mtiririko (2), kuhusisha kauli na mzungumzaji na kutumia sajili inayofaa (2), kujibu swali la nyongeza (1). Kuandika (alama 6): aina na muundo unaofaa (2), usanisi unaotegemea ushahidi (2), usahihi na mshikamano wa lugha (2).",
       "mark_allocation": 20
     },
     {
@@ -108,5 +108,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorised administrator approval; not available for learner publication."
   },
-  "content_hash": "1782ec2082fe0c7448a42aee3d636a72370376f0966c7af1768f694c3bf06feb"
+  "content_hash": "58bf27fbed2552b165393f59e2acaf454fccaf0c9c292bb924f563aa9b90f227"
 }
