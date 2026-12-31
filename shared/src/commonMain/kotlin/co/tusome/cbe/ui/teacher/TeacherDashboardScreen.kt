@@ -1,41 +1,29 @@
 package co.tusome.cbe.ui.teacher
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import co.tusome.cbe.data.remote.TeacherAssignmentDto
 import co.tusome.cbe.data.remote.TeacherOverviewDto
 import co.tusome.cbe.data.remote.TusomeApiClient
+import co.tusome.cbe.ui.components.TusomeCard
+import co.tusome.cbe.ui.components.TusomeHeroBannerCard
+import co.tusome.cbe.ui.components.TusomeMetricTile
+import co.tusome.cbe.ui.components.TusomeSectionHeader
+import co.tusome.cbe.ui.theme.TusomePalette
 import kotlinx.coroutines.launch
 import org.koin.compose.koinInject
+import androidx.compose.ui.graphics.Color
 
-@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TeacherDashboardScreen(
     onSchemeOfWork: () -> Unit,
@@ -57,8 +45,8 @@ fun TeacherDashboardScreen(
             val teacherAssignments = apiClient.listTeacherAssignments()
             overview = dashboard
             assignments = teacherAssignments
-        } catch (exception: Exception) {
-            error = "Teacher workspace could not be loaded. Check your connection and try again."
+        } catch (_: Exception) {
+            error = "Teacher workspace could not be refreshed. Check your connection and try again."
         } finally {
             isLoading = false
             isRefreshing = false
@@ -69,37 +57,97 @@ fun TeacherDashboardScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(title = { Text("Teacher Workspace") })
+            TopAppBar(
+                title = {
+                    Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                        Text("Teacher workspace", style = MaterialTheme.typography.titleLarge)
+                        Text(
+                            "Plan, support and track learning",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                },
+                actions = {
+                    IconButton(onClick = { scope.launch { refresh() } }, enabled = !isRefreshing) {
+                        if (isRefreshing) {
+                            CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp)
+                        } else {
+                            Icon(Icons.Default.Refresh, contentDescription = "Refresh teacher workspace")
+                        }
+                    }
+                }
+            )
         }
     ) { padding ->
-        if (isLoading) {
-            Column(
-                modifier = Modifier.fillMaxSize().padding(padding),
-                verticalArrangement = Arrangement.Center,
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                CircularProgressIndicator()
-            }
-            return@Scaffold
-        }
-
         LazyColumn(
-            modifier = Modifier.fillMaxSize().padding(padding).padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            modifier = Modifier.fillMaxSize().padding(padding),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(18.dp)
         ) {
             item {
-                error?.let {
-                    Card(
-                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer),
-                        modifier = Modifier.fillMaxWidth()
+                TusomeHeroBannerCard {
+                    Text(
+                        "YOUR TEACHING HUB",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = Color.White.copy(alpha = 0.78f),
+                        fontWeight = FontWeight.Bold
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        "Make every lesson count.",
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = Color.White,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Spacer(Modifier.height(5.dp))
+                    Text(
+                        "Prepare learning plans, support classroom discussions and keep track of assigned work.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Color.White.copy(alpha = 0.88f)
+                    )
+                    Spacer(Modifier.height(14.dp))
+                    Button(
+                        onClick = onSchemeOfWork,
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Color.White,
+                            contentColor = TusomePalette.DeepNavy
+                        )
                     ) {
-                        Column(Modifier.padding(16.dp)) {
-                            Text(it, color = MaterialTheme.colorScheme.onErrorContainer)
-                            Spacer(Modifier.height(8.dp))
+                        Icon(Icons.Default.MenuBook, contentDescription = null)
+                        Spacer(Modifier.width(8.dp))
+                        Text("Create scheme of work")
+                    }
+                }
+            }
+
+            if (isLoading) {
+                item {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        LinearProgressIndicator(Modifier.fillMaxWidth())
+                        Text("Loading your teaching data…", style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
+
+            error?.let { message ->
+                item {
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer)
+                    ) {
+                        Column(
+                            Modifier.fillMaxWidth().padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text("Workspace data unavailable", style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onErrorContainer)
+                            Text(message, color = MaterialTheme.colorScheme.onErrorContainer)
                             OutlinedButton(
-                                enabled = !isRefreshing,
-                                onClick = { scope.launch { refresh() } }
-                            ) { Text(if (isRefreshing) "Refreshing..." else "Retry") }
+                                onClick = { scope.launch { refresh() } },
+                                enabled = !isRefreshing
+                            ) { Text("Try again") }
                         }
                     }
                 }
@@ -107,74 +155,161 @@ fun TeacherDashboardScreen(
 
             overview?.let { data ->
                 item {
-                    Text("Teaching overview", style = MaterialTheme.typography.titleLarge)
-                    Spacer(Modifier.height(8.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                        OverviewMetric("Assigned grades", data.availableGrades.size.toString(), Modifier.weight(1f))
-                        OverviewMetric("Subjects", data.availableSubjects.size.toString(), Modifier.weight(1f))
+                    TusomeSectionHeader(title = "Teaching overview")
+                    Spacer(Modifier.height(10.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                        TusomeMetricTile(
+                            label = "Assigned grades",
+                            value = data.availableGrades.size.toString(),
+                            icon = Icons.Default.School,
+                            tint = MaterialTheme.colorScheme.primary,
+                            containerColor = MaterialTheme.colorScheme.primaryContainer,
+                            modifier = Modifier.weight(1f)
+                        )
+                        TusomeMetricTile(
+                            label = "Subjects",
+                            value = data.availableSubjects.size.toString(),
+                            icon = Icons.Default.MenuBook,
+                            tint = MaterialTheme.colorScheme.tertiary,
+                            containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                            modifier = Modifier.weight(1f)
+                        )
                     }
-                    Spacer(Modifier.height(8.dp))
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-                        OverviewMetric("Assignments", data.assignmentCount.toString(), Modifier.weight(1f))
-                        OverviewMetric("Pending moderation", data.pendingModerationCount.toString(), Modifier.weight(1f))
+                    Spacer(Modifier.height(10.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
+                        TusomeMetricTile(
+                            label = "Assignments",
+                            value = data.assignmentCount.toString(),
+                            icon = Icons.Default.Assignment,
+                            tint = MaterialTheme.colorScheme.secondary,
+                            containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                            modifier = Modifier.weight(1f)
+                        )
+                        TusomeMetricTile(
+                            label = "Pending moderation",
+                            value = data.pendingModerationCount.toString(),
+                            icon = Icons.Default.Forum,
+                            tint = MaterialTheme.colorScheme.error,
+                            containerColor = MaterialTheme.colorScheme.errorContainer,
+                            modifier = Modifier.weight(1f)
+                        )
                     }
-                    Spacer(Modifier.height(8.dp))
-                    OverviewMetric("Recent exam submissions", data.recentExamCount.toString(), Modifier.fillMaxWidth())
                 }
 
                 item {
-                    Text("Teacher tools", style = MaterialTheme.typography.titleLarge)
-                    Button(onClick = onSchemeOfWork, modifier = Modifier.fillMaxWidth()) {
-                        Text("Scheme of Work Generator")
-                    }
+                    TusomeSectionHeader(title = "Discussion moderation")
                     if (data.availableGrades.isEmpty()) {
-                        Text(
-                            "No grade assignments are linked to this account yet.",
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            style = MaterialTheme.typography.bodySmall
-                        )
+                        TusomeCard(Modifier.fillMaxWidth()) {
+                            Text("No grade assignments are linked to this account yet.",
+                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
                     } else {
-                        Text("Moderate learner discussions", style = MaterialTheme.typography.titleMedium)
-                        data.availableGrades.forEach { grade ->
-                            OutlinedButton(
-                                onClick = { onModerateGrade(grade) },
-                                modifier = Modifier.fillMaxWidth()
-                            ) { Text("Grade $grade discussion queue") }
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            data.availableGrades.forEach { grade ->
+                                TusomeCard(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    onClick = { onModerateGrade(grade) }
+                                ) {
+                                    Row(
+                                        Modifier.fillMaxWidth(),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.SpaceBetween
+                                    ) {
+                                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                                            Text("Grade $grade", style = MaterialTheme.typography.titleMedium)
+                                            Text("Open learner discussion queue",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                        }
+                                        Icon(Icons.Default.ChevronRight, contentDescription = "Open Grade $grade moderation")
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                item {
+                    TusomeSectionHeader(title = "Recent assessment activity")
+                    TusomeCard(Modifier.fillMaxWidth()) {
+                        Row(
+                            Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                                Text("Exam submissions", style = MaterialTheme.typography.titleMedium)
+                                Text("Recent submissions recorded for your teaching workspace",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                            Text(data.recentExamCount.toString(), style = MaterialTheme.typography.headlineMedium,
+                                color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                         }
                     }
                 }
             }
 
             item {
-                Text("Assigned work", style = MaterialTheme.typography.titleLarge)
-                if (assignments.isEmpty()) {
-                    Text(
-                        "There are no assignments available for this account.",
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
+                TusomeSectionHeader(title = "Assigned work")
+            }
+
+            if (!isLoading && overview != null && assignments.isEmpty()) {
+                item {
+                    TusomeCard(Modifier.fillMaxWidth()) {
+                        Icon(Icons.Default.Assignment, contentDescription = null,
+                            tint = MaterialTheme.colorScheme.primary)
+                        Spacer(Modifier.height(8.dp))
+                        Text("No assignments yet", style = MaterialTheme.typography.titleMedium)
+                        Text("Assignments linked to your account will appear here.",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
                 }
             }
 
             items(assignments, key = { it.assignmentId }) { assignment ->
-                Card(modifier = Modifier.fillMaxWidth()) {
-                    Column(Modifier.padding(16.dp)) {
-                        Text(assignment.title, style = MaterialTheme.typography.titleMedium)
-                        Spacer(Modifier.height(4.dp))
-                        Text("Grade ${assignment.grade} · ${assignment.subject}")
-                        Text("Due: ${assignment.dueDateText}", style = MaterialTheme.typography.bodySmall)
+                TusomeCard(Modifier.fillMaxWidth()) {
+                    Row(
+                        Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.Top,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Surface(
+                            color = MaterialTheme.colorScheme.primaryContainer,
+                            shape = MaterialTheme.shapes.medium
+                        ) {
+                            Icon(Icons.Default.Assignment, contentDescription = null,
+                                modifier = Modifier.padding(11.dp),
+                                tint = MaterialTheme.colorScheme.primary)
+                        }
+                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                            Text(assignment.title, style = MaterialTheme.typography.titleMedium)
+                            Text("Grade ${assignment.grade} · ${assignment.subject}",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Row(verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                                Icon(Icons.Default.CalendarToday, contentDescription = null,
+                                    modifier = Modifier.size(14.dp),
+                                    tint = MaterialTheme.colorScheme.secondary)
+                                Text("Due: ${assignment.dueDateText}",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = MaterialTheme.colorScheme.secondary)
+                            }
+                        }
                     }
                 }
             }
-        }
-    }
-}
 
-@Composable
-private fun OverviewMetric(label: String, value: String, modifier: Modifier = Modifier) {
-    Card(modifier = modifier) {
-        Column(Modifier.padding(12.dp)) {
-            Text(value, style = MaterialTheme.typography.headlineSmall)
-            Text(label, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            if (overview == null && !isLoading && error == null) {
+                item {
+                    TusomeCard(Modifier.fillMaxWidth()) {
+                        Text("Teaching data is not available yet.",
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
         }
     }
 }
