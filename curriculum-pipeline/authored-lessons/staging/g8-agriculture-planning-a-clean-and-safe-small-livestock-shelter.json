@@ -11,8 +11,9 @@
     "Kutambua mahitaji ya makazi ya mifugo midogo na kuchora mpango unaozingatia usafi, hewa na usalama."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
-    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+    "Ninaweza kuchora mpango unaoonyesha eneo kavu, sakafu inayoweza kusafishwa na mifereji inayoelekeza maji mbali na banda.",
+    "Ninaweza kuonyesha uingizaji hewa, sehemu za maji na chakula safi, na kinga dhidi ya wanyama wanaoweza kudhuru kwenye mpango wa makazi.",
+    "Ninaweza kueleza ukaguzi wa usafi na afya ya mifugo na kutambua wakati wa kupata ushauri wa afisa mifugo badala ya kubuni vipimo, msongamano au matibabu."
   ],
   "key_vocabulary": [
     {
@@ -118,5 +119,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "126936d9fbb451f234e56abd0073865537ca2a31c5d064dbfc6632720b694588"
+  "content_hash": "24895c9c0e1d65ef136a3fc1c4e65681d98d1e07d7ceaaa6f5c46af024e49769"
 }
