@@ -11,8 +11,9 @@
     "Identify forms of indigenous knowledge and explain how knowledge can support sustainable practices while being assessed responsibly."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can identify different forms of indigenous knowledge and explain how a specific example may contribute to community life or sustainable resource use.",
+    "I can distinguish a documented example from a broad assumption and explain why knowledge must be understood in its community and historical context.",
+    "I can describe respectful research practices, including informed consent, attribution, confidentiality and respecting knowledge that a community does not wish to share."
   ],
   "key_vocabulary": [
     {
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "dcded376edb6e16985ef9a19e7fa1cd1d5a4863cbd8a4b4618d2f0ec576aa7a4",
+  "content_hash": "7e10cb002d77c81f3b0582b2cbbecc0d310ee35ebc36e65104b2b268b6b902ce",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
