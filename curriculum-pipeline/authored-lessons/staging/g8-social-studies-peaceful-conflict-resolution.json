@@ -11,8 +11,9 @@
     "Identify causes of interpersonal conflict and apply respectful, non-violent steps for resolving disagreements."
   ],
   "success_criteria": [
-    "I can explain the key ideas accurately and use relevant evidence or examples to support my reasoning.",
-    "I can complete the learning activity, communicate my thinking respectfully and identify a limitation or question that needs checking."
+    "I can identify at least two causes of a disagreement without blaming a person.",
+    "I can use listening, respectful explanation and fair options to resolve a minor disagreement.",
+    "I can recognise threats, bullying or violence as situations requiring trusted-adult support rather than peer mediation."
   ],
   "key_vocabulary": [
     {
@@ -53,7 +54,7 @@
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Summarise the most important idea. Identify one question that remains and explain what reliable source, observation or calculation could help answer it. Use a fresh example to show how the learning can be applied in another context."
+      "body": "Review the fictional shared-room disagreement. Identify the need expressed by each group, the timetable evidence they checked and the reason their agreement is fair. Then name one sign—such as a threat, bullying or coercion—that would make it unsafe for learners to manage the situation themselves."
     }
   ],
   "practice_questions": [
@@ -112,7 +113,7 @@
       "https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "bb8af0f76370f39789cde9a7dcc27c3bca46277465d8328da955cf3d3a940dc2",
+  "content_hash": "a8ff63c5d787880a214b18286a7526e4f118a29a5cd70c53c48879f81b3b93c7",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,

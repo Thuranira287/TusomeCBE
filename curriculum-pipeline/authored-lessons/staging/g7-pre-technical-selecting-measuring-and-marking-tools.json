@@ -11,8 +11,9 @@
     "Identify common measuring and marking-out tools, select an appropriate tool for a simple task and describe safe care practices."
   ],
   "success_criteria": [
-    "I can explain the main idea using an example and justify my choice of action or method.",
-    "I can complete the guided or independent activity and communicate my reasoning respectfully."
+    "I can distinguish measuring from marking out and match a ruler, tape measure or pencil to a stated task.",
+    "I can mark and check a straight 12 cm line on cardboard using the zero mark correctly.",
+    "I can describe safe care and storage for measuring tools and identify when workshop supervision is needed."
   ],
   "key_vocabulary": [
     {
@@ -41,27 +42,27 @@
     {
       "section_type": "explanation",
       "heading": "Understand the key ideas",
-      "body": "Measuring tools help determine quantities such as length, mass, time or electrical values. Marking-out tools help transfer positions, lines or shapes to a material before work begins. A ruler or steel rule can measure short lengths, while a tape measure is useful for longer or curved surfaces. A pencil can mark cardboard; specialised workshop tools require teacher guidance and appropriate safety procedures. Tools should be stored clean and dry and used for their intended purpose. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+      "body": "Measuring tools determine dimensions or quantities. Marking-out tools transfer positions, lines or shapes to a material before work begins. A ruler or steel rule is suitable for many short straight measurements; a tape measure is useful for longer distances and some curved surfaces. A pencil can mark cardboard. Select a tool whose range and accuracy suit the task, use it for its intended purpose, and store it clean and dry. Sharp or specialised workshop tools require teacher guidance and the relevant safety procedures."
     },
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "To mark a 12 cm line on cardboard, a learner selects a ruler and pencil. The ruler is aligned with the edge, the zero mark is placed at the starting point, and the endpoint is marked at 12 cm before the line is drawn. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+      "body": "To mark a 12 cm line on cardboard, place the ruler flat and align its zero mark with the chosen starting point. Make a small mark at 12 cm, then draw the line along the ruler's edge. Check that the ruler did not move and that the measurement begins at zero rather than at the ruler's physical edge. A ruler and pencil are suitable because the task is a short straight line on cardboard."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise collaboratively",
-      "body": "Inspect teacher-approved classroom measuring tools. Match each tool to a task, practise measuring paper or cardboard, and record how each tool should be stored. Do not use sharp or powered workshop tools without direct supervision. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+      "body": "With teacher-approved tools, measure the length of a book, the width of a sheet of card and the perimeter of a desk. Record the tool selected, the reading and one reason the tool suits the task. Practise returning each tool to its designated storage place. Do not use sharp or powered workshop tools without direct supervision."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply the learning",
-      "body": "Choose suitable tools for measuring a book's length, marking a straight line on card and measuring the perimeter of a desk. Explain each choice. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+      "body": "Select tools for three tasks: measuring a book, measuring around a desk and marking a straight 12 cm line on cardboard. For each, name the tool and explain how its range, shape or accuracy suits the task. Demonstrate the 12 cm line and check it independently before submitting your work."
     },
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+      "body": "Check your 12 cm line against the ruler. Did you start at zero? Did the ruler stay in place? Name one measurement error you avoided and one care or storage practice that helps keep the tool accurate and ready for use."
     }
   ],
   "practice_questions": [
@@ -119,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "2fef0afd5741e4a24f0dcdbd051ce326502d164b33fde0c8a2ca60e3aca3b95e",
+  "content_hash": "eb9f828a9021d9eff8ed32b374659dad909fd86df7acb7d7a09d40ace12f1688",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
