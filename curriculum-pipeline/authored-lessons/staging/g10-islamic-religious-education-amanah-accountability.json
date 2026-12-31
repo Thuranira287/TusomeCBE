@@ -87,13 +87,13 @@
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-a1",
       "prompt": "A learner responsible for sports equipment discovers that two items are missing after practice. Describe the steps the learner should take to demonstrate amanah and accountability without accusing anyone without evidence. (4 marks)",
-      "expected_answer": "Check the authorised inventory/return record, report the missing items promptly to the teacher, state verified facts separately from assumptions and support a fair follow-up.",
+      "expected_answer": "Award 1 mark for checking the authorised inventory or return record; 1 for promptly reporting the missing items to the responsible teacher; 1 for separating verified facts from assumptions; and 1 for supporting a fair follow-up without accusing anyone without evidence.",
       "mark_allocation": 4
     },
     {
       "question_id": "g10-islamic-religious-education-amanah-accountability-a2",
       "prompt": "A class committee has KES 2,000 for an approved activity. A member proposes spending KES 500 on an unrelated personal item and replacing it later. Evaluate the proposal using amanah and accountability, then give two safeguards for the committee. (6 marks)",
-      "expected_answer": "The proposal is not acceptable without authorised approval because funds are entrusted for a defined purpose. Safeguards include an approved budget, two-person authorisation, receipts, a transaction log and transparent reporting.",
+      "expected_answer": "Award 2 marks for explaining why personal use breaches the entrusted purpose without prior authorisation; then award 1 mark each for an approved budget, two-person authorisation, receipts or transaction records, and transparent reporting.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "3b350e46474c05201078b8f677261b9eed43528c71758b943cd6bcd56ae36337"
+  "content_hash": "3a0d62ec0193935ba405c05a87713b8658299fa0441e9174f1b692db5d4c9f52"
 }
