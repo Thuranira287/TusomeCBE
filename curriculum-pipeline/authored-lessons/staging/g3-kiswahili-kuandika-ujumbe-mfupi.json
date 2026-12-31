@@ -66,15 +66,9 @@
   "assessment_questions": [
     {
       "question_id": "g3-kiswahili-kuandika-ujumbe-mfupi-a1",
-      "prompt": "Taja sehemu tatu za ujumbe wa kirafiki.",
-      "expected_answer": "Salamu, ujumbe mkuu na jina la mtumaji.",
-      "mark_allocation": 3
-    },
-    {
-      "question_id": "g3-kiswahili-kuandika-ujumbe-mfupi-a2",
-      "prompt": "Andika ujumbe mfupi kwa rafiki ukimjulisha kuwa mtakutana maktaba baada ya masomo. Tumia salamu, toa taarifa hiyo na uweke jina lako. Usijumuishe taarifa binafsi za mtu mwingine. (alama 3)",
-      "expected_answer": "Alama 1 kwa salamu inayofaa; alama 1 kwa taarifa iliyo wazi kuhusu kukutana maktaba baada ya masomo; alama 1 kwa kuweka jina la mtumaji na kuepuka taarifa binafsi za mtu mwingine.",
-      "mark_allocation": 3
+      "prompt": "Andika ujumbe mfupi wa kirafiki wa sentensi mbili au tatu kumjulisha rafiki yako kuwa mtakutana maktabani baada ya masomo. Jumuisha salamu, taarifa muhimu na jina lako. Usitumie taarifa binafsi za mtu mwingine. (alama 5)",
+      "expected_answer": "Alama 1: salamu inayofaa; alama 2: ujumbe mkuu ulio wazi unaotaja mahali na wakati; alama 1: jina la mtumaji; alama 1: lugha ya heshima na kulinda faragha.",
+      "mark_allocation": 5
     }
   ],
   "teacher_notes": [
@@ -92,7 +86,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "02911ee1d7b39eb33efd6d339464edc3387d1fbc13fa32bec5ed2a261be4ed48",
+  "content_hash": "4d05f98de0dbb347bfbf331cafacf23de32734c307727f2899b4bd72929fd8e5",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
