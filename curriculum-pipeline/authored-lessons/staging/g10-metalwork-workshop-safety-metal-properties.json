@@ -63,37 +63,37 @@
   "practice_questions": [
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-p1",
-      "prompt": "Kikundi kinatengeneza kielelezo cha kishikio cha bango kitakachowekwa nje. Eleza sifa tatu za metali ambazo zingesaidia kuchagua nyenzo na kwa nini kila sifa ni muhimu.",
-      "expected_answer": "Sifa zinazokubalika ni uimara, upinzani dhidi ya kutu, ductility au uzito. Kila sifa iunganishwe na mzigo, mazingira ya nje, uundaji au urahisi wa kushikilia.",
-      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
+      "prompt": "A group is making a metal bracket for a school noticeboard that will be placed outdoors. Explain three metal properties that would help them choose a suitable material and why each property matters.",
+      "expected_answer": "Acceptable properties include strength, corrosion resistance, ductility or weight. Each property should be linked to the load, outdoor conditions, ease of forming or ease of handling.",
+      "explanation": "Use the evidence in the question and explain the reasons for your answer.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-p2",
-      "prompt": "Katika mchoro wa karakana, kipande cha metali kina kingo kali na kifaa cha kukatia hakijafungwa vizuri. Taja hatari mbili na udhibiti unaofaa kwa kila moja.",
-      "expected_answer": "Kingo kali zinaweza kusababisha mikato; tumia utunzaji na kinga iliyoidhinishwa chini ya usimamizi. Kifaa kisichofungwa kinaweza kusogea; kisimamishe na mwalimu/mtu mwenye uwezo akague na kukiweka salama.",
-      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
+      "prompt": "In a workshop illustration, a piece of metal has sharp edges and a cutting tool is not securely fixed. Identify two hazards and give an appropriate control for each.",
+      "expected_answer": "Sharp edges can cause cuts; use approved handling and protective measures under supervision. An unsecured tool can move unexpectedly; stop work and ask the teacher or a competent person to inspect and secure it.",
+      "explanation": "Use the evidence in the question and explain the reasons for your answer.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-p3",
-      "prompt": "Kwa nini uchaguzi wa metali haupaswi kutegemea ugumu pekee? Tumia mfano wa waya na kishikio cha nje katika jibu lako.",
-      "expected_answer": "Waya unahitaji ductility ili kuvutwa bila kuvunjika; kishikio cha nje kinahitaji kuzingatia kutu, uimara, uzito na gharama. Sifa sahihi hutegemea matumizi.",
-      "explanation": "Tumia ushahidi uliotolewa katika swali na ueleze sababu za jibu lako.",
+      "prompt": "Why should metal selection not be based on hardness alone? Use a wire and an outdoor bracket as examples in your answer.",
+      "expected_answer": "Wire needs ductility so it can be drawn without breaking; an outdoor bracket requires consideration of corrosion resistance, strength, weight and cost. The appropriate properties depend on the intended use.",
+      "explanation": "Use the evidence in the question and explain the reasons for your answer.",
       "difficulty": "PROFICIENT"
     }
   ],
   "assessment_questions": [
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-a1",
-      "prompt": "Bango la shule linahitaji kishikio cha metali cha nje. Linganisha chuma cha kawaida, alumini na chuma cha pua kwa kuzingatia kutu, uzito na gharama. Pendekeza chaguo moja na ueleze faida mbili na kikwazo kimoja. (Alama 5)",
-      "expected_answer": "Alama 1 kwa kulinganisha nyenzo mbili au zaidi kwa usahihi; alama 1 kwa kuzingatia upinzani wa kutu; alama 1 kwa kuzingatia uzito/uimara; alama 1 kwa pendekezo lenye sababu; alama 1 kwa kutaja kikwazo kama gharama, matengenezo au mahitaji ya muundo. Kubali chaguo tofauti lenye hoja sahihi.",
+      "prompt": "A school noticeboard needs an outdoor metal bracket. Compare mild steel, aluminium and stainless steel in terms of corrosion, weight and cost. Recommend one option and explain two advantages and one limitation. (5 marks)",
+      "expected_answer": "1 mark for accurately comparing at least two materials; 1 mark for considering corrosion resistance; 1 mark for considering weight or strength; 1 mark for a reasoned recommendation; 1 mark for identifying a limitation such as cost, maintenance or design requirements. Accept different choices supported by sound reasoning.",
       "mark_allocation": 5
     },
     {
       "question_id": "g10-metalwork-workshop-safety-metal-properties-a2",
-      "prompt": "Mwanafunzi anaona kingo kali, sakafu yenye mafuta na kifaa cha kukatia kisicho na kinga. Taja hatari tatu na udhibiti unaofaa kwa kila moja, kisha eleza kwa nini mwanafunzi hapaswi kuanza kutumia mashine bila ruhusa na usimamizi. (Alama 5)",
-      "expected_answer": "Alama 1 kwa kila hatari na udhibiti unaolingana (hadi 3); alama 1 kwa kueleza umuhimu wa kusafisha/kuripoti eneo na kifaa; alama 1 kwa kutaja maelekezo, tathmini ya hatari na usimamizi wa mwalimu au mtu mwenye uwezo. Hakuna matumizi ya mashine katika zoezi hili.",
+      "prompt": "A learner notices sharp edges, an oily floor and a cutting tool without a guard. Identify three hazards and an appropriate control for each, then explain why the learner must not operate the machine without permission and supervision. (5 marks)",
+      "expected_answer": "Award 1 mark for each correctly matched hazard and control (up to 3); 1 mark for explaining the need to clean/report the area and equipment; 1 mark for identifying the need for instruction, risk assessment and teacher or competent-person supervision. No machine operation is part of this exercise.",
       "mark_allocation": 5
     }
   ],
@@ -118,5 +118,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "281d2b6add99d3bc8197492bc8aa0584ab4252346aecb9fe606976543fe409b0"
+  "content_hash": "f3ff6e02b64c1935548c2bde9155f9eaae696e71fb7a88c9da901edcff5b3c3f"
 }
