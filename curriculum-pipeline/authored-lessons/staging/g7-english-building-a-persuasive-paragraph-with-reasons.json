@@ -11,7 +11,10 @@
     "State a clear position and support it with relevant reasons and an appropriate conclusion."
   ],
   "success_criteria": [
-    "I can explain building a persuasive paragraph with reasons using an example and justify my answer."
+    "I can state a clear position in a persuasive paragraph.",
+    "I can give relevant reasons and support at least one reason with an example or evidence.",
+    "I can organise ideas coherently and finish with a conclusion linked to the position.",
+    "I can use respectful language and avoid unsupported generalisations."
   ],
   "key_vocabulary": [
     {
@@ -37,12 +40,12 @@
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "Persuasive writing aims to influence a reader. A strong paragraph states a position, gives reasons, supports those reasons with examples or evidence, and ends with a conclusion. Respectful language is more effective than insults or unsupported claims."
+      "body": "Topic: keeping the classroom reading corner tidy. Model paragraph: “Our class should keep the reading corner tidy because everyone needs a comfortable place to read. First, returning books to labelled shelves makes it easier to find a suitable book. For example, learners can place storybooks in one section and information books in another. A tidy reading corner also helps protect books from being stepped on or misplaced. For these reasons, all learners should return books carefully after reading.” The position is that the class should keep the reading corner tidy. The reasons concern finding books and protecting them. The labelled-shelf example supports the first reason. The final sentence restates the position. Notice that each reason connects to the main position and the language remains respectful."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise with support",
-      "body": "Position: “Our class should keep a labelled recycling point.” Reason: “It makes it easier to separate paper and plastic.” Support: “When materials are separated, they can be collected for suitable reuse or recycling.” Conclusion: “A labelled point would help the class manage waste responsibly.”"
+      "body": "Use the reading-corner model paragraph. Underline the position, number the two reasons, box the practical example and draw a line under the concluding sentence. In pairs, check whether the example supports the reason about finding books. Suggest one additional relevant reason without repeating the same idea."
     },
     {
       "section_type": "independent_practice",
@@ -52,7 +55,7 @@
     {
       "section_type": "reflection",
       "heading": "Explain and check",
-      "body": "Explain building a persuasive paragraph with reasons in your own words. Identify one step where a mistake could occur and describe how you would check it. Use a new example to show that you can apply the idea rather than only repeat the worked example."
+      "body": "Read your paragraph aloud. Check that the opening states a clear position, each reason supports it, any example illustrates a reason and the final sentence brings the argument to a close. Replace any insult, exaggeration or unsupported generalisation with a respectful and accurate statement."
     }
   ],
   "practice_questions": [
@@ -107,7 +110,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "57eb7715754b7295459d082198071ccfdad16a7c6447b4603ae3f42f12f9bce7",
+  "content_hash": "abb5cd5e3d506057dce7a3f0cd14005b52084f1b1e64894272e2384ee27f8d24",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
