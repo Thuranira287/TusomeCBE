@@ -11,8 +11,10 @@
     "Kueleza jinsi biashara inavyounganisha maeneo na kutofautisha faida za mabadilishano na changamoto zake."
   ],
   "success_criteria": [
-    "Ninaweza kueleza dhana kuu kwa maneno yangu na kutumia ushahidi au hesabu katika mfano mpya.",
-    "Ninaweza kuonyesha hatua zangu na kueleza kikomo kimoja cha hitimisho langu."
+    "Ninaweza kutambua wazalishaji, wasafirishaji, masoko na wanunuzi na kueleza jinsi wanavyounganishwa katika mtandao wa biashara.",
+    "Ninaweza kufuatilia safari ya bidhaa kutoka eneo la uzalishaji hadi kwa mtumiaji na kutaja sehemu ambapo thamani huongezwa au bidhaa inaweza kuharibika.",
+    "Ninaweza kutoa mfano wa mabadilishano ya kitamaduni yanayoweza kutokana na mawasiliano ya kibiashara bila kudhani kuwa jamii zote zina desturi zinazofanana.",
+    "Ninaweza kulinganisha manufaa na changamoto za biashara kwa kuzingatia makundi tofauti yanayoathiriwa."
   ],
   "key_vocabulary": [
     {
@@ -86,14 +88,14 @@
   "assessment_questions": [
     {
       "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-a1",
-      "prompt": "Biashara huunganisha maeneo kwa njia gani?",
-      "expected_answer": "Huunganisha wazalishaji, wasafirishaji, masoko na wanunuzi wa maeneo tofauti.",
+      "prompt": "Chagua bidhaa moja ya kawaida inayoweza kusafirishwa kutoka eneo la uzalishaji hadi mji. Eleza mtandao wake wa biashara kwa kutaja wazalishaji, wasafirishaji, wauzaji au soko na wanunuzi, kisha onyesha jinsi angalau wadau wawili wanavyotegemeana. (Alama 4)",
+      "expected_answer": "Alama 1 kwa kumtaja mzalishaji au eneo la uzalishaji; alama 1 kwa kueleza jukumu la msafirishaji; alama 1 kwa kueleza jukumu la muuzaji/soko na mnunuzi; alama 1 kwa kueleza utegemeano wa angalau wadau wawili, kwa mfano bidhaa haiwezi kumfikia mnunuzi bila usafirishaji na soko. Kubali mifano mingine sahihi ya bidhaa na wadau.",
       "mark_allocation": 4
     },
     {
       "question_id": "g8-social-studies-trade-networks-and-cultural-exchange-in-east-africa-a2",
-      "prompt": "Kwa nini ni muhimu kuchunguza changamoto za biashara pia?",
-      "expected_answer": "Ili kutambua athari kama uharibifu wa mazingira, upotevu wa bidhaa au faida zisizosambazwa kwa usawa.",
+      "prompt": "Eleza manufaa mawili na changamoto mbili zinazoweza kutokana na biashara kati ya maeneo ya Afrika Mashariki. Kwa kila hoja, taja kundi moja linaloweza kunufaika au kuathirika na utoe hitimisho lenye mizani. (Alama 6)",
+      "expected_answer": "Alama 1 kwa kila manufaa mawili yanayoelezwa kwa usahihi, kama upatikanaji wa bidhaa, kipato au ajira; alama 1 kwa kila changamoto mbili, kama uharibifu wa mazingira, upotevu wa bidhaa au mgawanyo usio sawa wa faida; alama 1 kwa kuhusisha hoja na makundi yanayoathiriwa; alama 1 kwa hitimisho linalozingatia manufaa na gharama badala ya kudai kuwa biashara ina athari sawa kwa kila mtu. Kubali hoja nyingine zinazofaa na zenye sababu.",
       "mark_allocation": 6
     }
   ],
@@ -118,5 +120,5 @@
     "reviewed_content_hash": null,
     "notes": "Awaiting review and approval by an authorized Tusome administrator before learner publication."
   },
-  "content_hash": "738668fda097e6325c8b5a4cf0049dbd51fc4b582099bffb9eb9e1d53c0372d7"
+  "content_hash": "bb273e8cb2866fa1bf55df1d342aa38bd42612e2f22329d26ab3c46af4539633"
 }
