@@ -7,10 +7,14 @@ Usage: python3 branding/generate_icons.py
 Requires: pip install Pillow --break-system-packages
 """
 import os
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = Image.open(os.path.join(ROOT, "branding/app_icon_source.png")).convert("RGBA")
+# Ignore transparent padding in the source artwork so the mark is not needlessly
+# shrunk inside Android's already-masked launcher icon viewport.
+_ALPHA_BOUNDS = SRC.getchannel("A").getbbox()
+ICON_ART = SRC.crop(_ALPHA_BOUNDS) if _ALPHA_BOUNDS else SRC
 
 
 def android_icons():
@@ -18,12 +22,15 @@ def android_icons():
     for folder, size in sizes.items():
         out = os.path.join(ROOT, f"androidApp/src/main/res/{folder}")
         os.makedirs(out, exist_ok=True)
-        resized = SRC.resize((size, size), Image.LANCZOS)
-        resized.save(f"{out}/ic_launcher.png")
+        canvas = Image.new("RGBA", (size, size), (11, 31, 58, 255))
+        legacy_art = ImageOps.contain(ICON_ART, (int(size * 0.88), int(size * 0.88)), Image.LANCZOS)
+        legacy_offset = ((size - legacy_art.width) // 2, (size - legacy_art.height) // 2)
+        canvas.paste(legacy_art, legacy_offset, legacy_art)
+        canvas.save(f"{out}/ic_launcher.png")
         mask = Image.new("L", (size, size), 0)
         ImageDraw.Draw(mask).ellipse((0, 0, size, size), fill=255)
-        round_icon = Image.new("RGBA", (size, size))
-        round_icon.paste(resized, (0, 0), mask)
+        round_icon = Image.new("RGBA", (size, size), (11, 31, 58, 255))
+        round_icon.paste(canvas, (0, 0), mask)
         round_icon.save(f"{out}/ic_launcher_round.png")
 
     adaptive = {"mdpi": 108, "hdpi": 162, "xhdpi": 216, "xxhdpi": 324, "xxxhdpi": 432}
@@ -31,9 +38,9 @@ def android_icons():
         out = os.path.join(ROOT, f"androidApp/src/main/res/mipmap-{density}")
         safe_zone = int(canvas_size * 0.66)
         fg = Image.new("RGBA", (canvas_size, canvas_size), (0, 0, 0, 0))
-        inner = SRC.resize((safe_zone, safe_zone), Image.LANCZOS)
-        offset = (canvas_size - safe_zone) // 2
-        fg.paste(inner, (offset, offset), inner)
+        inner = ImageOps.contain(ICON_ART, (safe_zone, safe_zone), Image.LANCZOS)
+        offset = ((canvas_size - inner.width) // 2, (canvas_size - inner.height) // 2)
+        fg.paste(inner, offset, inner)
         fg.save(f"{out}/ic_launcher_foreground.png")
 
 
