@@ -11,8 +11,9 @@
     "Kuandika hotuba fupi ya kushawishi inayowasilisha msimamo, hoja, ushahidi na hitimisho linalofaa hadhira."
   ],
   "success_criteria": [
-    "Kuandika hotuba fupi ya kushawishi inayowasilisha msimamo, hoja, ushahidi na hitimisho linalofaa hadhira.",
-    "I can use subject-specific evidence or language accurately and explain my reasoning."
+    "Ninaweza kutambua msimamo, hoja, ushahidi na hitimisho katika hotuba ya kushawishi.",
+    "Ninaweza kupanga hotuba yenye hoja zinazofuatana na mifano inayohusiana.",
+    "Ninaweza kuchagua lugha inayofaa hadhira na kutumia mwito wa hatua unaotekelezeka."
   ],
   "key_vocabulary": [
     {
@@ -40,17 +41,17 @@
     {
       "section_type": "introduction",
       "heading": "Purpose and prior knowledge",
-      "body": "Introduce kuandika hotuba ya kushawishi kwa hoja na ushahidi with a short teacher-created example. Learners identify what they already know and the practical question the lesson will answer."
+      "body": "Hotuba ya kushawishi hutolewa ili kuimarisha au kubadili mtazamo wa hadhira. Katika somo hili, tutatumia mfano wa hotuba kuhusu utunzaji wa mazingira ya shule. Tutasikiliza au kusoma hotuba, kutambua msimamo na hoja, kisha kupanga hotuba yetu wenyewe."
     },
     {
       "section_type": "explanation",
       "heading": "Key concepts",
-      "body": "Hotuba ya kushawishi huwa na salamu na utangulizi unaotaja mada, msimamo ulio wazi, hoja zinazofuatana, mifano au ushahidi, lugha inayofaa hadhira na hitimisho. Tofautisha hoja na ushahidi; epuka takwimu zisizothibitishwa na lugha ya kudhalilisha."
+      "body": "Hotuba ya kushawishi huanza kwa salamu na utangulizi unaotaja mada. Mzungumzaji hutoa msimamo ulio wazi, kisha hupanga hoja zinazounga mkono msimamo huo. Kila hoja inapaswa kufafanuliwa kwa sababu, mfano au ushahidi unaoweza kuthibitishwa. Viunganishi kama kwanza, aidha, kwa sababu hiyo na hatimaye huonyesha mtiririko. Hitimisho hufupisha msimamo na kutoa mwito wa hatua unaofaa hadhira. Epuka takwimu zisizo na chanzo na lugha ya kudhalilisha."
     },
     {
       "section_type": "guided_practice",
       "heading": "Collaborative subject task",
-      "body": "Katika vikundi, chunguza hotuba ya mfano iliyoandikwa na mwalimu kuhusu usafi wa mazingira ya shule. Panga hoja, weka alama kwa ushahidi na jadili kama lugha inafaa hadhira."
+      "body": "Someni hotuba ya mfano. Tambueni salamu na utangulizi, pigieni mstari msimamo, weka namba kwenye hoja mbili na zungushieni mfano. Jadili jinsi hitimisho linavyohimiza hadhira kuchukua hatua."
     },
     {
       "section_type": "independent_practice",
@@ -60,7 +61,12 @@
     {
       "section_type": "reflection",
       "heading": "Review and self-check",
-      "body": "Learners identify one accurate idea, one point requiring clarification and the evidence or language detail that supports their response."
+      "body": "Baada ya kuandika au kuwasilisha hotuba, hakiki kama msimamo uko wazi, hoja zinafuatana, mifano inaunga mkono hoja na hitimisho lina mwito wa hatua. Chagua kipengele kimoja cha uwasilishaji—kasi, sauti, matamshi au toni—unachotaka kuboresha."
+    },
+    {
+      "section_type": "worked_example",
+      "heading": "Mfano wa hotuba ya kushawishi",
+      "body": "Mada: Kutunza mazingira ya shule. “Mwalimu mkuu, walimu na wanafunzi wenzangu, hamjambo. Leo ningependa tuzungumzie wajibu wetu wa kutunza mazingira ya shule. Kwanza, tunapaswa kutupa taka katika mapipa yaliyowekwa kwa sababu taka zilizotapakaa hufanya maeneo yetu yawe machafu. Kwa mfano, kila darasa linaweza kupanga zamu ya kukagua usafi baada ya mapumziko. Aidha, tunapaswa kutunza miti na mimea kwa kumwagilia inapohitajika na kuepuka kuivunja. Mazingira safi na yanayotunzwa hutufanya tujifunze katika sehemu inayopendeza. Kwa hiyo, nawaomba tushirikiane kuweka taka mahali pake na kutunza mimea yetu kila siku. Asanteni kwa kunisikiliza.” Msimamo ni kwamba wanafunzi washirikiane kutunza mazingira. Hoja ni kuweka taka kwenye mapipa na kutunza mimea. Mfano wa zamu ya usafi unafafanua hatua ya kwanza. Hitimisho linatoa mwito wa hatua unaoendana na mada. Hotuba hii ni mfano wa lugha na mpangilio; haidai kuwa takwimu za matokeo zimekusanywa."
     }
   ],
   "practice_questions": [
@@ -89,14 +95,14 @@
   "assessment_questions": [
     {
       "question_id": "g10-kiswahili-hotuba-ya-ushawishi-a1",
-      "prompt": "Changanua hotuba ya mfano: tambua msimamo, hoja, ushahidi na hitimisho.",
-      "expected_answer": "Msimamo (3), hoja (4), ushahidi (4), hitimisho na mpangilio (4).",
+      "prompt": "Soma hotuba ya mfano kuhusu kutunza mazingira ya shule katika somo hili. Tambua msimamo (alama 3), hoja mbili (alama 4), mfano unaounga mkono hoja (alama 3), na eleza jinsi hitimisho linavyoihimiza hadhira kuchukua hatua (alama 5).",
+      "expected_answer": "Msimamo: wanafunzi washirikiane kutunza mazingira (3). Hoja: kuweka taka kwenye mapipa na kutunza miti/mimea (2 kila moja). Mfano: zamu ya darasa kukagua usafi baada ya mapumziko (3). Hitimisho: linawaomba wanafunzi kuweka taka mahali pake na kutunza mimea kila siku; mwito unaendana na msimamo na ni hatua inayotekelezeka (5).",
       "mark_allocation": 15
     },
     {
       "question_id": "g10-kiswahili-hotuba-ya-ushawishi-a2",
-      "prompt": "Andika hotuba ya kushawishi ya maneno 180–220.",
-      "expected_answer": "Msimamo (3), hoja (4), ushahidi (3), lugha na mtiririko (3), hitimisho (2).",
+      "prompt": "Andika hotuba ya maneno 180–220 kuhusu namna ya kuboresha ushirikiano katika jamii ya shule. Jumuisha salamu, utangulizi, msimamo, hoja tatu zenye mifano au ushahidi unaofaa na hitimisho lenye mwito wa hatua. (Alama 15)",
+      "expected_answer": "Salamu na utangulizi unaofaa (2); msimamo ulio wazi (3); hoja tatu zinazofuatana (4); mifano au ushahidi unaofaa na usiobuniwa (3); lugha inayofaa hadhira, mtiririko na mwito wa hatua (3).",
       "mark_allocation": 15
     }
   ],
@@ -121,5 +127,5 @@
     "reviewed_content_hash": null,
     "notes": "Pending independent subject review and authorized administrator approval; not available for learner publication."
   },
-  "content_hash": "58054c387551a5740ddc672d71ffd4978c9bb98ef2417958ba1e9d5cfd7cef10"
+  "content_hash": "43482fce3926ad129f2fcbc0be8361a9ae4ae8f9c62b744e75ff8ef3b9ae396e"
 }
