@@ -11,9 +11,9 @@
     "Distinguish two-dimensional shape from three-dimensional form and plan a stable sculpture using safe reusable materials."
   ],
   "success_criteria": [
-    "I can describe the main ideas using accurate subject vocabulary and a relevant example.",
-    "I can plan, practise or analyse the task and explain the choices I made.",
-    "I can work safely and respectfully, including adapting the activity so that everyone can participate."
+    "I can distinguish a two-dimensional shape from a three-dimensional form and describe volume, balance and viewpoints using a relevant example.",
+    "I can plan a sculpture with a stable base and suitable teacher-approved reusable materials, explaining how the structure supports its forms.",
+    "I can test and improve the sculpture's stability from more than one viewpoint and follow safe material selection, joining, workspace and disposal practices."
   ],
   "key_vocabulary": [
     {
@@ -122,7 +122,7 @@
     "third_party_material_used": false,
     "internal_references": []
   },
-  "content_hash": "21988b75b0cb93dd82205864a7d853822388083feecad3cdf45e1e65b7838f6b",
+  "content_hash": "3fb863aa79eb1951242f67adccbf7bba8c93b89dd9af9a55a19a931823f86534",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
