@@ -11,50 +11,58 @@
     "Relate personal interests and abilities to career information and identify questions to guide informed future learning choices."
   ],
   "success_criteria": [
-    "I can compare two occupations by describing a typical task and a relevant skill for each.",
-    "I can identify reliable sources for checking training routes, entry requirements, accreditation or working conditions.",
-    "I can explain why interests should be considered alongside abilities, learning opportunities and verified information before choosing a pathway."
+    "I can identify interests and abilities that may relate to different occupations.",
+    "I can compare two occupations using tasks, skills and learning routes.",
+    "I can identify reliable information sources and questions to verify before choosing a learning pathway."
   ],
   "key_vocabulary": [
     {
-      "term": "evidence",
-      "meaning": "Information or an observation used to support an explanation or decision."
+      "term": "career interest",
+      "meaning": "A type of activity or field of work that a person would like to explore."
     },
     {
-      "term": "reflection",
-      "meaning": "A process of reviewing what was learned and identifying a next step."
+      "term": "ability",
+      "meaning": "A skill or strength a person can demonstrate or develop through practice."
+    },
+    {
+      "term": "learning pathway",
+      "meaning": "A route of education, training and experience that can help someone prepare for work or further learning."
+    },
+    {
+      "term": "reliable source",
+      "meaning": "A source that is suitable and trustworthy for checking information, such as an official training provider or recognised regulator."
     }
   ],
   "sections": [
     {
       "section_type": "introduction",
       "heading": "Connect with a familiar situation",
-      "body": "A learner is exploring different occupations and wants to understand the education, skills and values involved before making choices. Invite learners to describe what they notice, share relevant prior experience and raise one question they would like to investigate. Establish any safety, inclusion or respect expectations before the activity."
+      "body": "People explore careers in different ways. A learner who enjoys solving practical problems may consider several occupations, not just one. Discuss activities you enjoy, skills you are developing and questions you would ask before deciding what to learn next. No occupation should be described as suitable only for a particular gender or social group."
     },
     {
       "section_type": "explanation",
       "heading": "Understand the key ideas",
-      "body": "Career exploration is a process of gathering information, reflecting on interests and abilities, and comparing possible learning routes. A career decision should not be based only on popularity or assumptions about gender, income or status. Useful information includes everyday tasks, required competencies, learning opportunities, working conditions and ways a person can continue developing. Interests can change as learners gain experience. Encourage learners to explain why the idea matters, identify conditions that may change a decision and use accurate vocabulary. Where local examples are used, distinguish observation from assumption."
+      "body": "Career exploration involves reflecting on interests and abilities, finding reliable information and comparing possible learning routes. For each occupation, investigate typical tasks, skills, entry or training requirements, costs where available, working conditions and opportunities to continue learning. Interests can change as people gain experience. Avoid making decisions based only on popularity, stereotypes or unverified claims about income and status."
     },
     {
       "section_type": "worked_example",
       "heading": "Study a worked example",
-      "body": "A learner enjoys solving practical problems and working with digital tools. Rather than selecting a career immediately, the learner lists related occupations, identifies common skills, interviews a trusted adult working in one field and records further questions about training and work conditions. Ask learners to identify the decision made, the evidence used and one alternative that could be considered. Emphasise the reasoning rather than memorising the example."
+      "body": "A learner enjoys solving practical problems and using digital tools. The learner compares a computer support role with a digital design role. For each, the learner lists typical tasks, skills to practise and questions about training. The learner then checks course information with an official training provider or recognised regulator rather than relying only on a social media post."
     },
     {
       "section_type": "guided_practice",
       "heading": "Practise collaboratively",
-      "body": "Create a career exploration card for one occupation. Record typical tasks, skills used, possible learning routes, one source of reliable information and two questions that still need answers. Share findings respectfully in pairs. The teacher observes participation, asks probing questions and provides accessible alternatives where a learner needs them. Learners should give constructive feedback and record their reasoning."
+      "body": "In pairs, choose two occupations that connect with a shared interest. Complete a comparison table with: two typical tasks for each occupation, one skill needed, one possible learning route, one reliable information source and one question that remains unanswered. Discuss how the same interest may connect to different occupations."
     },
     {
       "section_type": "independent_practice",
       "heading": "Apply the learning",
-      "body": "Write a brief reflection comparing two occupations that interest you. Explain which information you would need before deciding what to study next. Learners should present their work in an appropriate format such as a short explanation, labelled diagram, checklist or portfolio entry. They should state any assumption or information that still needs checking."
+      "body": "Write a short comparison of two occupations that interest you. Explain which tasks and skills appeal to you, identify a possible learning route for each, and list two pieces of information you would verify before making a decision. You do not need to make a final career choice."
     },
     {
       "section_type": "reflection",
       "heading": "Reflect and check understanding",
-      "body": "Explain one idea you understand more clearly and one question you still have. Identify how you would check the accuracy or safety of your next step. Use a new example to demonstrate transfer of learning."
+      "body": "Name one new occupation or learning route you discovered. Explain which information source you would use to check it and why that source is suitable."
     }
   ],
   "practice_questions": [
@@ -62,21 +70,21 @@
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-practice-1",
       "prompt": "Name two factors to consider when exploring a career.",
       "expected_answer": "Interests, abilities, required skills, learning routes or working conditions.",
-      "explanation": "Compare interests with abilities, skills, learning routes and working conditions; a suitable pathway should not be selected from one factor alone.",
+      "explanation": "A balanced choice uses several kinds of information rather than a single assumption.",
       "difficulty": "FOUNDATION"
     },
     {
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-practice-2",
       "prompt": "Why should career information be checked using reliable sources?",
       "expected_answer": "To reduce the risk of making choices based on outdated or inaccurate claims.",
-      "explanation": "Course entry rules, costs and accreditation can change. Check current information from an official regulator, recognised provider or trusted career adviser.",
+      "explanation": "Reliable information supports informed learning and career decisions.",
       "difficulty": "DEVELOPING"
     },
     {
       "question_id": "g9-social-studies-exploring-career-interests-and-pathways-practice-3",
       "prompt": "Does choosing an area of interest mean a learner can never change direction? Explain.",
       "expected_answer": "No. Interests and plans can develop as a learner gains knowledge and experience.",
-      "explanation": "Interests and abilities can develop with experience, new learning and changing opportunities, so career exploration is an ongoing process.",
+      "explanation": "Career development is an ongoing process, not a one-time irreversible decision.",
       "difficulty": "PROFICIENT"
     }
   ],
@@ -112,7 +120,7 @@
       "KICD Junior School Designs catalogue: https://kicd.ac.ke/cbc-materials/curriculum-designs/junior-school-designs/"
     ]
   },
-  "content_hash": "79275d580a29c0491b6b929e531b600bd49b1b37e389c753094ab1d3c7b30c8a",
+  "content_hash": "78f43fcbd42319d7c69ffda1406e46b73cd411be977c63013272667077cc659a",
   "review_status": {
     "state": "PENDING_REVIEW",
     "reviewed_by": null,
