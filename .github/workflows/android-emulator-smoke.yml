@@ -40,8 +40,8 @@ jobs:
           TUTOR_BACKEND_BASE_URL: https://tusomecbe.onrender.com
           CONTENT_BASE_URL: ${{ vars.CONTENT_BASE_URL }}
         run: |
-          bash ./gradlew :androidApp:assembleDebug --no-daemon \\
-            -PTUTOR_BACKEND_BASE_URL="$TUTOR_BACKEND_BASE_URL" \\
+          bash ./gradlew :androidApp:assembleDebug --no-daemon \
+            -PTUTOR_BACKEND_BASE_URL="$TUTOR_BACKEND_BASE_URL" \
             -PCONTENT_BASE_URL="$CONTENT_BASE_URL"
 
       - name: Boot emulator, install APK and verify startup
@@ -67,7 +67,7 @@ jobs:
             adb logcat -d -v threadtime > build/android-startup-diagnostics/logcat-full.txt
             if ! adb shell pidof co.tusome.cbe >/dev/null 2>&1; then
               echo "TusomeCBE process is not running after launch."
-              grep -E -i -C 8 'FATAL EXCEPTION|AndroidRuntime|Fatal signal|co\\.tusome\\.cbe|Process .* has died|ANR in' build/android-startup-diagnostics/logcat-full.txt | tail -n 300 || true
+              grep -E -i -C 8 'FATAL EXCEPTION|AndroidRuntime|Fatal signal|co\.tusome\\.cbe|Process .* has died|ANR in' build/android-startup-diagnostics/logcat-full.txt | tail -n 300 || true
               exit 1
             fi
             echo "TusomeCBE process remained alive for 45 seconds after launch."
@@ -82,7 +82,7 @@ jobs:
           adb shell dumpsys activity activities > build/android-startup-diagnostics/activity.txt 2>&1 || true
           adb shell dumpsys package co.tusome.cbe > build/android-startup-diagnostics/package.txt 2>&1 || true
           ps aux | grep -E '[e]mulator|[q]emu' > build/android-startup-diagnostics/emulator-processes.txt || true
-          find "$ANDROID_AVD_HOME" -type f -name '*.log' -maxdepth 5 -print 2>/dev/null | head -n 20 > build/android-startup-diagnostics/emulator-log-files.txt || true
+          find "$ANDROID_AVD_HOME" -maxdepth 5 -type f -name '*.log' -print 2>/dev/null | head -n 20 > build/android-startup-diagnostics/emulator-log-files.txt || true
 
       - name: Upload Android startup diagnostics
         if: always()
