@@ -67,7 +67,7 @@ jobs:
             adb logcat -d -v threadtime > build/android-startup-diagnostics/logcat-full.txt
             if ! adb shell pidof co.tusome.cbe >/dev/null 2>&1; then
               echo "TusomeCBE process is not running after launch."
-              grep -E -i -C 8 'FATAL EXCEPTION|AndroidRuntime|Fatal signal|co\.tusome\\.cbe|Process .* has died|ANR in' build/android-startup-diagnostics/logcat-full.txt | tail -n 300 || true
+              grep -E -i -C 8 'FATAL EXCEPTION|AndroidRuntime|Fatal signal|co\\.tusome\\.cbe|Process .* has died|ANR in' build/android-startup-diagnostics/logcat-full.txt | tail -n 300 || true
               exit 1
             fi
             echo "TusomeCBE process remained alive for 45 seconds after launch."
